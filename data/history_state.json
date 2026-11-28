@@ -4539,22 +4539,22 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 832,
-   "wins": 720,
-   "p_sum": 727.9503,
-   "price_sum": 923.424
+   "n": 833,
+   "wins": 721,
+   "p_sum": 728.8402,
+   "price_sum": 924.584
   },
   "0.75": {
-   "n": 888,
-   "wins": 676,
-   "p_sum": 687.7243,
-   "price_sum": 1084.034
+   "n": 889,
+   "wins": 677,
+   "p_sum": 688.4747,
+   "price_sum": 1085.314
   },
   "0.70": {
-   "n": 830,
-   "wins": 615,
-   "p_sum": 602.3895,
-   "price_sum": 1084.632
+   "n": 831,
+   "wins": 616,
+   "p_sum": 603.1394,
+   "price_sum": 1085.902
   },
   "0.90": {
    "n": 744,
@@ -4563,22 +4563,22 @@
    "price_sum": 789.239
   },
   "0.65": {
-   "n": 740,
-   "wins": 508,
-   "p_sum": 499.7662,
-   "price_sum": 1024.766
+   "n": 741,
+   "wins": 509,
+   "p_sum": 500.455,
+   "price_sum": 1025.986
   },
   "0.80": {
-   "n": 891,
-   "wins": 742,
-   "p_sum": 736.0376,
-   "price_sum": 1038.129
+   "n": 893,
+   "wins": 744,
+   "p_sum": 737.7161,
+   "price_sum": 1040.349
   },
   "0.95": {
-   "n": 318,
-   "wins": 299,
-   "p_sum": 305.5161,
-   "price_sum": 328.281
+   "n": 319,
+   "wins": 300,
+   "p_sum": 306.4723,
+   "price_sum": 329.301
   },
   "0.55": {
    "n": 287,
@@ -4587,10 +4587,10 @@
    "price_sum": 430.665
   },
   "0.60": {
-   "n": 752,
+   "n": 753,
    "wins": 487,
-   "p_sum": 470.7423,
-   "price_sum": 1109.107
+   "p_sum": 471.3611,
+   "price_sum": 1110.667
   }
  },
  "legs_pending": {
@@ -25187,139 +25187,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221422|ah:1:+1.5": {
-   "id": "id1000001772221422|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Ipswich Town +1.5 (handicap)",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.27,
-   "p_win": 0.7499,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221422|ah:2:+1.5": {
-   "id": "id1000001772221422|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Aston Villa +1.5 (handicap)",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.09,
-   "p_win": 0.8329,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221422|ou:1.5:over": {
-   "id": "id1000001772221422|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.16,
-   "p_win": 0.8899,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221422|ou:3.5:under": {
-   "id": "id1000001772221422|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.56,
-   "p_win": 0.6188,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221422|ou:4.5:under": {
-   "id": "id1000001772221422|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.22,
-   "p_win": 0.6888,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221422|ts:1:yes": {
-   "id": "id1000001772221422|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Ipswich Town to score",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.28,
-   "p_win": 0.7504,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221422|ts:2:yes": {
-   "id": "id1000001772221422|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Aston Villa to score",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.13,
-   "p_win": 0.8456,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1100013273697040|nba-ml:1": {
    "id": "id1100013273697040|nba-ml:1",
    "key": "nba-ml:1",
@@ -36518,25 +36385,6 @@
     "div": "E1",
     "home": "Preston",
     "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221422|ou:0.5:over": {
-   "id": "id1000001772221422|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Ipswich Town v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-11-28T17:30:00Z",
-   "price": 1.02,
-   "p_win": 0.9562,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Aston Villa"
    },
    "source": "sharp",
    "result": null,
@@ -58987,28 +58835,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 2968,
-    "wins": 2200,
-    "p_sum": 2149.3555,
-    "implied_sum": 2361.6221,
-    "claimed_sum": -266.3801,
-    "return_sum": -203.719
+    "n": 2974,
+    "wins": 2205,
+    "p_sum": 2153.8419,
+    "implied_sum": 2366.4539,
+    "claimed_sum": -266.7982,
+    "return_sum": -203.729
    },
    "flat": {
-    "n": 3146,
-    "wins": 2563,
-    "p_sum": 2597.8389,
-    "implied_sum": 2640.5254,
-    "claimed_sum": -50.7447,
-    "return_sum": -85.624
+    "n": 3147,
+    "wins": 2564,
+    "p_sum": 2598.7951,
+    "implied_sum": 2641.5058,
+    "claimed_sum": -50.7694,
+    "return_sum": -85.604
    },
    "some": {
-    "n": 126,
-    "wins": 92,
-    "p_sum": 101.6698,
-    "implied_sum": 99.3811,
-    "claimed_sum": 2.9043,
-    "return_sum": -9.704
+    "n": 127,
+    "wins": 93,
+    "p_sum": 102.5597,
+    "implied_sum": 100.2432,
+    "claimed_sum": 2.9366,
+    "return_sum": -9.544
    },
    "big": {
     "n": 42,
@@ -59021,20 +58869,20 @@
   },
   "source": {
    "model": {
-    "n": 180,
-    "wins": 162,
-    "p_sum": 156.0355,
-    "implied_sum": 160.3359,
-    "claimed_sum": -4.2942,
-    "return_sum": 2.26
+    "n": 183,
+    "wins": 165,
+    "p_sum": 158.4471,
+    "implied_sum": 162.9351,
+    "claimed_sum": -4.5137,
+    "return_sum": 2.73
    },
    "sharp": {
-    "n": 876,
-    "wins": 665,
-    "p_sum": 653.3339,
-    "implied_sum": 676.9436,
-    "claimed_sum": -30.153,
-    "return_sum": -13.39
+    "n": 881,
+    "wins": 669,
+    "p_sum": 657.2548,
+    "implied_sum": 681.0186,
+    "claimed_sum": -30.344,
+    "return_sum": -13.69
    },
    "unknown": {
     "n": 43,
@@ -59079,12 +58927,12 @@
   },
   "market": {
    "ou": {
-    "n": 481,
-    "wins": 400,
-    "p_sum": 393.0081,
-    "implied_sum": 402.4751,
-    "claimed_sum": -11.015,
-    "return_sum": -2.402
+    "n": 485,
+    "wins": 403,
+    "p_sum": 396.1618,
+    "implied_sum": 405.7783,
+    "claimed_sum": -11.2018,
+    "return_sum": -3.002
    },
    "dnb": {
     "n": 45,
@@ -59095,20 +58943,20 @@
     "return_sum": -1.734
    },
    "ah": {
-    "n": 132,
-    "wins": 108,
-    "p_sum": 103.7014,
-    "implied_sum": 107.4613,
-    "claimed_sum": -4.7114,
-    "return_sum": 0.653
+    "n": 134,
+    "wins": 110,
+    "p_sum": 105.2842,
+    "implied_sum": 109.1661,
+    "claimed_sum": -4.8511,
+    "return_sum": 1.013
    },
    "ts": {
-    "n": 229,
-    "wins": 173,
-    "p_sum": 178.0829,
-    "implied_sum": 183.9786,
-    "claimed_sum": -7.5177,
-    "return_sum": -12.79
+    "n": 231,
+    "wins": 175,
+    "p_sum": 179.6789,
+    "implied_sum": 185.6449,
+    "claimed_sum": -7.6017,
+    "return_sum": -12.38
    },
    "1x2": {
     "n": 35,
