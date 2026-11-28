@@ -586,10 +586,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-11-28T22:45:55Z"
+   "at": "2026-11-28T22:50:58Z"
   }
  },
- "last_called_at": "2026-11-28T22:45:55Z",
+ "last_called_at": "2026-11-28T22:50:58Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1119,11 +1119,12 @@
   "id1000001772221422": {
    "fd": "560653"
   },
-  "id1100013273719768": {}
+  "id1100013273719768": {},
+  "id1100013273719770": {}
  },
  "last_log": {
-  "at": "2026-11-28T22:45:55Z",
-  "want": 23,
+  "at": "2026-11-28T22:50:58Z",
+  "want": 24,
   "live": true,
   "called": true,
   "calls": [
@@ -1139,7 +1140,7 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 23,
+   "checked": 24,
    "api_football": 0,
    "football_data": 3,
    "unmatched": [
@@ -1162,7 +1163,8 @@
     "Fleetwood Town v Accrington Stanley (League Two)",
     "Rotherham United v Oldham Athletic (League Two)",
     "Walsall FC v Northampton Town (League Two)",
-    "Washington Wizards v Orlando Magic (NBA)"
+    "Washington Wizards v Orlando Magic (NBA)",
+    "Charlotte Hornets v Brooklyn Nets (NBA)"
    ]
   }
  },
