@@ -4539,34 +4539,34 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 830,
-   "wins": 718,
-   "p_sum": 726.2385,
-   "price_sum": 921.164
+   "n": 832,
+   "wins": 720,
+   "p_sum": 727.9503,
+   "price_sum": 923.424
   },
   "0.75": {
-   "n": 887,
+   "n": 888,
    "wins": 676,
-   "p_sum": 686.9537,
-   "price_sum": 1082.804
+   "p_sum": 687.7243,
+   "price_sum": 1084.034
   },
   "0.70": {
-   "n": 829,
-   "wins": 614,
-   "p_sum": 601.6844,
-   "price_sum": 1083.272
+   "n": 830,
+   "wins": 615,
+   "p_sum": 602.3895,
+   "price_sum": 1084.632
   },
   "0.90": {
-   "n": 743,
-   "wins": 671,
-   "p_sum": 688.3368,
-   "price_sum": 788.209
+   "n": 744,
+   "wins": 672,
+   "p_sum": 689.2833,
+   "price_sum": 789.239
   },
   "0.65": {
-   "n": 739,
-   "wins": 507,
-   "p_sum": 499.1003,
-   "price_sum": 1023.233
+   "n": 740,
+   "wins": 508,
+   "p_sum": 499.7662,
+   "price_sum": 1024.766
   },
   "0.80": {
    "n": 891,
@@ -4581,16 +4581,16 @@
    "price_sum": 328.281
   },
   "0.55": {
-   "n": 286,
-   "wins": 172,
-   "p_sum": 165.3944,
-   "price_sum": 429.375
+   "n": 287,
+   "wins": 173,
+   "p_sum": 165.9911,
+   "price_sum": 430.665
   },
   "0.60": {
-   "n": 751,
+   "n": 752,
    "wins": 487,
-   "p_sum": 470.1302,
-   "price_sum": 1107.557
+   "p_sum": 470.7423,
+   "price_sum": 1109.107
   }
  },
  "legs_pending": {
@@ -25182,158 +25182,6 @@
     "div": "E1",
     "home": "Preston",
     "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|ah:2:+1.5": {
-   "id": "id1000001872340100|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Stoke City +1.5 (handicap)",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.533,
-   "p_win": 0.6659,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|dnb:1": {
-   "id": "id1000001872340100|dnb:1",
-   "key": "dnb:1",
-   "label": "West Ham United (draw no bet)",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.29,
-   "p_win": 0.5967,
-   "p_void": 0.2187,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|ou:0.5:over": {
-   "id": "id1000001872340100|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.03,
-   "p_win": 0.9465,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|ou:1.5:over": {
-   "id": "id1000001872340100|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.23,
-   "p_win": 0.7706,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|ou:3.5:under": {
-   "id": "id1000001872340100|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7051,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|ou:4.5:under": {
-   "id": "id1000001872340100|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.13,
-   "p_win": 0.8607,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|ts:1:yes": {
-   "id": "id1000001872340100|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "West Ham United to score",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.13,
-   "p_win": 0.8511,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340100|ts:2:yes": {
-   "id": "id1000001872340100|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Stoke City to score",
-   "match": "West Ham United v Stoke City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T15:00:00Z",
-   "price": 1.55,
-   "p_win": 0.6121,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Stoke"
    },
    "source": "sharp",
    "result": null,
@@ -59139,28 +58987,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 2963,
-    "wins": 2197,
-    "p_sum": 2145.8199,
-    "implied_sum": 2357.7684,
-    "claimed_sum": -265.967,
-    "return_sum": -202.499
+    "n": 2968,
+    "wins": 2200,
+    "p_sum": 2149.3555,
+    "implied_sum": 2361.6221,
+    "claimed_sum": -266.3801,
+    "return_sum": -203.719
    },
    "flat": {
-    "n": 3144,
-    "wins": 2561,
-    "p_sum": 2596.0317,
-    "implied_sum": 2638.6695,
-    "claimed_sum": -50.6922,
-    "return_sum": -85.784
+    "n": 3146,
+    "wins": 2563,
+    "p_sum": 2597.8389,
+    "implied_sum": 2640.5254,
+    "claimed_sum": -50.7447,
+    "return_sum": -85.624
    },
    "some": {
-    "n": 125,
-    "wins": 91,
-    "p_sum": 101.0039,
-    "implied_sum": 98.7288,
-    "claimed_sum": 2.8835,
-    "return_sum": -10.237
+    "n": 126,
+    "wins": 92,
+    "p_sum": 101.6698,
+    "implied_sum": 99.3811,
+    "claimed_sum": 2.9043,
+    "return_sum": -9.704
    },
    "big": {
     "n": 42,
@@ -59181,12 +59029,12 @@
     "return_sum": 2.26
    },
    "sharp": {
-    "n": 868,
-    "wins": 659,
-    "p_sum": 647.3252,
-    "implied_sum": 670.5817,
-    "claimed_sum": -29.7082,
-    "return_sum": -12.863
+    "n": 876,
+    "wins": 665,
+    "p_sum": 653.3339,
+    "implied_sum": 676.9436,
+    "claimed_sum": -30.153,
+    "return_sum": -13.39
    },
    "unknown": {
     "n": 43,
@@ -59231,36 +59079,36 @@
   },
   "market": {
    "ou": {
-    "n": 477,
-    "wins": 397,
-    "p_sum": 389.7252,
-    "implied_sum": 399.0709,
-    "claimed_sum": -10.8692,
-    "return_sum": -1.922
+    "n": 481,
+    "wins": 400,
+    "p_sum": 393.0081,
+    "implied_sum": 402.4751,
+    "claimed_sum": -11.015,
+    "return_sum": -2.402
    },
    "dnb": {
-    "n": 44,
-    "wins": 36,
-    "p_sum": 30.4662,
-    "implied_sum": 37.5977,
-    "claimed_sum": -8.4876,
-    "return_sum": -2.024
+    "n": 45,
+    "wins": 37,
+    "p_sum": 31.0629,
+    "implied_sum": 38.3729,
+    "claimed_sum": -8.7179,
+    "return_sum": -1.734
    },
    "ah": {
-    "n": 131,
-    "wins": 107,
-    "p_sum": 103.0355,
-    "implied_sum": 106.809,
-    "claimed_sum": -4.7322,
-    "return_sum": 0.12
+    "n": 132,
+    "wins": 108,
+    "p_sum": 103.7014,
+    "implied_sum": 107.4613,
+    "claimed_sum": -4.7114,
+    "return_sum": 0.653
    },
    "ts": {
-    "n": 227,
-    "wins": 172,
-    "p_sum": 176.6197,
-    "implied_sum": 182.4484,
-    "claimed_sum": -7.4282,
-    "return_sum": -11.92
+    "n": 229,
+    "wins": 173,
+    "p_sum": 178.0829,
+    "implied_sum": 183.9786,
+    "claimed_sum": -7.5177,
+    "return_sum": -12.79
    },
    "1x2": {
     "n": 35,
