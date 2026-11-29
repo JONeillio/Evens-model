@@ -4200,8 +4200,8 @@
       "away": "Heerenveen"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1000001772221418|ou:4.5:under",
@@ -4781,8 +4781,8 @@
       "away": "Heerenveen"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1000001772221416|ts:2:yes",
@@ -5146,22 +5146,22 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 841,
-   "wins": 728,
-   "p_sum": 735.7979,
-   "price_sum": 933.644
+   "n": 844,
+   "wins": 731,
+   "p_sum": 738.4129,
+   "price_sum": 937.077
   },
   "0.75": {
-   "n": 893,
-   "wins": 679,
-   "p_sum": 691.5512,
-   "price_sum": 1090.294
+   "n": 895,
+   "wins": 681,
+   "p_sum": 693.0742,
+   "price_sum": 1092.87
   },
   "0.70": {
-   "n": 835,
-   "wins": 619,
-   "p_sum": 606.0642,
-   "price_sum": 1090.992
+   "n": 836,
+   "wins": 620,
+   "p_sum": 606.7783,
+   "price_sum": 1092.382
   },
   "0.90": {
    "n": 746,
@@ -5182,10 +5182,10 @@
    "price_sum": 1043.949
   },
   "0.95": {
-   "n": 321,
-   "wins": 302,
-   "p_sum": 308.3851,
-   "price_sum": 331.346
+   "n": 322,
+   "wins": 303,
+   "p_sum": 309.3478,
+   "price_sum": 332.386
   },
   "0.55": {
    "n": 287,
@@ -69747,139 +69747,6 @@
    "result": null,
    "score": null
   },
-  "id1000003772041274|ah:1:+1.5": {
-   "id": "id1000003772041274|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Fortuna Sittard +1.5 (handicap)",
-   "match": "Fortuna Sittard v SC Heerenveen",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-29T13:30:00Z",
-   "price": 1.39,
-   "p_win": 0.7141,
-   "p_void": 0.0,
-   "fd": {
-    "div": "N1",
-    "home": "For Sittard",
-    "away": "Heerenveen"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041274|ah:2:+1.5": {
-   "id": "id1000003772041274|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "SC Heerenveen +1.5 (handicap)",
-   "match": "Fortuna Sittard v SC Heerenveen",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-29T13:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8883,
-   "p_void": 0.0,
-   "fd": {
-    "div": "N1",
-    "home": "For Sittard",
-    "away": "Heerenveen"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041274|ou:0.5:over": {
-   "id": "id1000003772041274|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Fortuna Sittard v SC Heerenveen",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-29T13:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9627,
-   "p_void": 0.0,
-   "fd": {
-    "div": "N1",
-    "home": "For Sittard",
-    "away": "Heerenveen"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041274|ou:1.5:over": {
-   "id": "id1000003772041274|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Fortuna Sittard v SC Heerenveen",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-29T13:30:00Z",
-   "price": 1.19,
-   "p_win": 0.8527,
-   "p_void": 0.0,
-   "fd": {
-    "div": "N1",
-    "home": "For Sittard",
-    "away": "Heerenveen"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041274|ou:4.5:under": {
-   "id": "id1000003772041274|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Fortuna Sittard v SC Heerenveen",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-29T13:30:00Z",
-   "price": 1.286,
-   "p_win": 0.7712,
-   "p_void": 0.0,
-   "fd": {
-    "div": "N1",
-    "home": "For Sittard",
-    "away": "Heerenveen"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041274|ts:1:yes": {
-   "id": "id1000003772041274|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Fortuna Sittard to score",
-   "match": "Fortuna Sittard v SC Heerenveen",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-29T13:30:00Z",
-   "price": 1.29,
-   "p_win": 0.7518,
-   "p_void": 0.0,
-   "fd": {
-    "div": "N1",
-    "home": "For Sittard",
-    "away": "Heerenveen"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041274|ts:2:yes": {
-   "id": "id1000003772041274|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "SC Heerenveen to score",
-   "match": "Fortuna Sittard v SC Heerenveen",
-   "league": "Eredivisie",
-   "kickoff": "2026-11-29T13:30:00Z",
-   "price": 1.133,
-   "p_win": 0.874,
-   "p_void": 0.0,
-   "fd": {
-    "div": "N1",
-    "home": "For Sittard",
-    "away": "Heerenveen"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000004472514006|1x2:1": {
    "id": "id1000004472514006|1x2:1",
    "key": "1x2:1",
@@ -70917,28 +70784,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 2995,
-    "wins": 2220,
-    "p_sum": 2169.5023,
-    "implied_sum": 2383.06,
-    "claimed_sum": -267.9977,
-    "return_sum": -205.899
+    "n": 2996,
+    "wins": 2221,
+    "p_sum": 2170.2541,
+    "implied_sum": 2383.8352,
+    "claimed_sum": -268.0279,
+    "return_sum": -205.609
    },
    "flat": {
-    "n": 3158,
-    "wins": 2573,
-    "p_sum": 2607.973,
-    "implied_sum": 2650.9068,
-    "claimed_sum": -51.0275,
-    "return_sum": -85.629
+    "n": 3163,
+    "wins": 2578,
+    "p_sum": 2612.1833,
+    "implied_sum": 2655.1488,
+    "claimed_sum": -51.0657,
+    "return_sum": -84.67
    },
    "some": {
-    "n": 128,
-    "wins": 93,
-    "p_sum": 103.1995,
-    "implied_sum": 100.8761,
-    "claimed_sum": 2.9475,
-    "return_sum": -10.544
+    "n": 129,
+    "wins": 94,
+    "p_sum": 104.0522,
+    "implied_sum": 101.7164,
+    "claimed_sum": 2.9622,
+    "return_sum": -10.354
    },
    "big": {
     "n": 43,
@@ -70951,20 +70818,20 @@
   },
   "source": {
    "model": {
-    "n": 186,
-    "wins": 167,
-    "p_sum": 160.7009,
-    "implied_sum": 165.416,
-    "claimed_sum": -4.7875,
-    "return_sum": 2.12
+    "n": 187,
+    "wins": 168,
+    "p_sum": 161.5892,
+    "implied_sum": 166.3169,
+    "claimed_sum": -4.8015,
+    "return_sum": 2.23
    },
    "sharp": {
-    "n": 912,
-    "wins": 692,
-    "p_sum": 681.3694,
-    "implied_sum": 705.9974,
-    "claimed_sum": -31.4306,
-    "return_sum": -16.055
+    "n": 918,
+    "wins": 698,
+    "p_sum": 686.2959,
+    "implied_sum": 710.954,
+    "claimed_sum": -31.4703,
+    "return_sum": -14.726
    },
    "unknown": {
     "n": 43,
@@ -71009,12 +70876,12 @@
   },
   "market": {
    "ou": {
-    "n": 503,
-    "wins": 418,
-    "p_sum": 410.7876,
-    "implied_sum": 420.8788,
-    "claimed_sum": -11.7643,
-    "return_sum": -2.787
+    "n": 506,
+    "wins": 421,
+    "p_sum": 413.3742,
+    "implied_sum": 423.4582,
+    "claimed_sum": -11.7566,
+    "return_sum": -2.271
    },
    "dnb": {
     "n": 45,
@@ -71025,20 +70892,20 @@
     "return_sum": -1.734
    },
    "ah": {
-    "n": 139,
-    "wins": 114,
-    "p_sum": 108.6844,
-    "implied_sum": 112.9103,
-    "claimed_sum": -5.3035,
-    "return_sum": 1.473
+    "n": 141,
+    "wins": 116,
+    "p_sum": 110.2868,
+    "implied_sum": 114.5306,
+    "claimed_sum": -5.3249,
+    "return_sum": 1.973
    },
    "ts": {
-    "n": 241,
-    "wins": 181,
-    "p_sum": 187.3815,
-    "implied_sum": 193.627,
-    "claimed_sum": -7.9581,
-    "return_sum": -15.03
+    "n": 243,
+    "wins": 183,
+    "p_sum": 189.0073,
+    "implied_sum": 195.2848,
+    "claimed_sum": -7.9981,
+    "return_sum": -14.607
    },
    "1x2": {
     "n": 36,
