@@ -720,6 +720,22 @@
    "a": 1,
    "src": "fd",
    "at": "2026-11-29T11:41:57Z"
+  },
+  "id1000001872340096": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-11-29T12:39:49Z"
+  },
+  "id1000001772221418": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-11-29T12:39:49Z"
   }
  },
  "budget": {
@@ -736,10 +752,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-11-29T11:41:57Z"
+   "at": "2026-11-29T12:39:49Z"
   }
  },
- "last_called_at": "2026-11-29T11:41:57Z",
+ "last_called_at": "2026-11-29T12:39:49Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1273,12 +1289,21 @@
   "id1100013273719770": {},
   "id1100013273719772": {},
   "id1100013273719774": {},
-  "id1100013273719776": {}
+  "id1100013273719776": {},
+  "id1000001872340096": {
+   "fd": "561976"
+  },
+  "id1000001772221418": {
+   "fd": "560656"
+  },
+  "id1000004472514006": {},
+  "id1000004472514008": {},
+  "id1000004472514010": {}
  },
  "last_log": {
-  "at": "2026-11-29T11:41:57Z",
-  "want": 26,
-  "live": false,
+  "at": "2026-11-29T12:39:49Z",
+  "want": 28,
+  "live": true,
   "called": true,
   "calls": [
    {
@@ -1291,11 +1316,11 @@
     "results": 82
    }
   ],
-  "changed": 3,
+  "changed": 2,
   "coverage": {
-   "checked": 26,
+   "checked": 28,
    "api_football": 0,
-   "football_data": 3,
+   "football_data": 2,
    "unmatched": [
     "Pittsburgh Steelers v Denver Broncos (NFL)",
     "New York Knicks v Miami Heat (NBA)",
@@ -1319,10 +1344,12 @@
     "Charlotte Hornets v Brooklyn Nets (NBA)",
     "Chicago Bulls v Indiana Pacers (NBA)",
     "Milwaukee Bucks v Oklahoma City Thunder (NBA)",
-    "Houston Rockets v Philadelphia 76ers (NBA)"
+    "Houston Rockets v Philadelphia 76ers (NBA)",
+    "1. FC Magdeburg v Energie Cottbus (2. Bundesliga)",
+    "Eintracht Braunschweig v VFL Wolfsburg (2. Bundesliga)",
+    "Greuther Furth v Arminia Bielefeld (2. Bundesliga)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-11-29T00:01:52Z"
 }
