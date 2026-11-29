@@ -4143,8 +4143,8 @@
       "away": "Tottenham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001772221420|ou:4.5:under",
@@ -4162,8 +4162,8 @@
       "away": "Bournemouth"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1000001772221416|ou:4.5:under",
@@ -4181,8 +4181,8 @@
       "away": "Hull"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "2-3"
     },
     {
      "id": "id1000003772041274|ou:1.5:over",
@@ -4223,9 +4223,9 @@
      "score": "1-1"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-29T14:05:00Z",
@@ -4254,8 +4254,8 @@
       "away": "Tottenham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001772221420|ou:4.5:under",
@@ -4273,8 +4273,8 @@
       "away": "Bournemouth"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1000001772221412|ou:4.5:under",
@@ -4311,8 +4311,8 @@
       "away": "Hull"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-3"
     }
    ],
    "status": "pending",
@@ -4563,8 +4563,8 @@
       "away": "Tottenham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001772221420|ou:4.5:under",
@@ -4582,8 +4582,8 @@
       "away": "Bournemouth"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1000001772221416|ou:4.5:under",
@@ -4601,8 +4601,8 @@
       "away": "Hull"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "2-3"
     },
     {
      "id": "id1000004472514010|ou:3.5:under",
@@ -4624,9 +4624,9 @@
      "score": null
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-29T13:00:00Z",
@@ -4655,8 +4655,8 @@
       "away": "Tottenham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001772221420|ou:4.5:under",
@@ -4674,8 +4674,8 @@
       "away": "Bournemouth"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1000001772221416|ou:4.5:under",
@@ -4693,8 +4693,8 @@
       "away": "Hull"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "2-3"
     },
     {
      "id": "id1000005272723342|1x2:2",
@@ -4712,9 +4712,9 @@
      "score": null
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-29T13:30:00Z",
@@ -4743,8 +4743,8 @@
       "away": "Tottenham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001772221420|ou:4.5:under",
@@ -4762,8 +4762,8 @@
       "away": "Bournemouth"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1000003772041274|ou:1.5:over",
@@ -4800,13 +4800,13 @@
       "away": "Hull"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-3"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 1.983,
+   "profit_per_10": 9.83
   },
   {
    "key": "2026-11-29T20:30:00Z",
@@ -5146,58 +5146,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 844,
-   "wins": 731,
-   "p_sum": 738.4129,
-   "price_sum": 937.077
+   "n": 845,
+   "wins": 732,
+   "p_sum": 739.2803,
+   "price_sum": 938.207
   },
   "0.75": {
-   "n": 895,
-   "wins": 681,
-   "p_sum": 693.0742,
-   "price_sum": 1092.87
+   "n": 898,
+   "wins": 683,
+   "p_sum": 695.383,
+   "price_sum": 1096.61
   },
   "0.70": {
-   "n": 836,
-   "wins": 620,
-   "p_sum": 606.7783,
-   "price_sum": 1092.382
+   "n": 842,
+   "wins": 626,
+   "p_sum": 611.1713,
+   "price_sum": 1100.342
   },
   "0.90": {
-   "n": 746,
-   "wins": 673,
-   "p_sum": 691.1564,
-   "price_sum": 791.319
+   "n": 752,
+   "wins": 677,
+   "p_sum": 696.7144,
+   "price_sum": 797.799
   },
   "0.65": {
-   "n": 746,
-   "wins": 513,
-   "p_sum": 503.8805,
-   "price_sum": 1032.926
+   "n": 750,
+   "wins": 516,
+   "p_sum": 506.5264,
+   "price_sum": 1038.236
   },
   "0.80": {
-   "n": 896,
-   "wins": 747,
-   "p_sum": 740.149,
-   "price_sum": 1043.949
+   "n": 900,
+   "wins": 750,
+   "p_sum": 743.4722,
+   "price_sum": 1048.629
   },
   "0.95": {
-   "n": 322,
-   "wins": 303,
-   "p_sum": 309.3478,
-   "price_sum": 332.386
+   "n": 324,
+   "wins": 305,
+   "p_sum": 311.2648,
+   "price_sum": 334.496
   },
   "0.55": {
-   "n": 287,
-   "wins": 173,
-   "p_sum": 165.9911,
-   "price_sum": 430.665
+   "n": 288,
+   "wins": 174,
+   "p_sum": 166.5846,
+   "price_sum": 432.235
   },
   "0.60": {
-   "n": 759,
-   "wins": 490,
-   "p_sum": 475.1262,
-   "price_sum": 1119.647
+   "n": 763,
+   "wins": 491,
+   "p_sum": 477.6561,
+   "price_sum": 1125.427
   }
  },
  "legs_pending": {
@@ -35591,557 +35591,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221414|ah:2:+1.5": {
-   "id": "id1000001772221414|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Newcastle United +1.5 (handicap)",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.55,
-   "p_win": 0.6002,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221414|dnb:1": {
-   "id": "id1000001772221414|dnb:1",
-   "key": "dnb:1",
-   "label": "Brighton & Hove Albion (draw no bet)",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.2,
-   "p_win": 0.6452,
-   "p_void": 0.2062,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221414|ou:1.5:over": {
-   "id": "id1000001772221414|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.15,
-   "p_win": 0.8377,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221414|ou:3.5:under": {
-   "id": "id1000001772221414|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.57,
-   "p_win": 0.5935,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221414|ou:4.5:under": {
-   "id": "id1000001772221414|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.22,
-   "p_win": 0.7776,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221414|ts:1:yes": {
-   "id": "id1000001772221414|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Brighton & Hove Albion to score",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.09,
-   "p_win": 0.9005,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221414|ts:2:yes": {
-   "id": "id1000001772221414|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Newcastle United to score",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.44,
-   "p_win": 0.652,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221416|ah:2:+1.5": {
-   "id": "id1000001772221416|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Hull City +1.5 (handicap)",
-   "match": "Crystal Palace v Hull City",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.3,
-   "p_win": 0.7456,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Hull"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221416|ou:0.5:over": {
-   "id": "id1000001772221416|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Crystal Palace v Hull City",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.03,
-   "p_win": 0.9482,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Hull"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221416|ou:1.5:over": {
-   "id": "id1000001772221416|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Crystal Palace v Hull City",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.23,
-   "p_win": 0.6606,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Hull"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221416|ou:3.5:under": {
-   "id": "id1000001772221416|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Crystal Palace v Hull City",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.41,
-   "p_win": 0.6623,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Hull"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221416|ou:4.5:under": {
-   "id": "id1000001772221416|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Crystal Palace v Hull City",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.14,
-   "p_win": 0.9253,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Hull"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221416|ts:1:yes": {
-   "id": "id1000001772221416|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Crystal Palace to score",
-   "match": "Crystal Palace v Hull City",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.17,
-   "p_win": 0.8393,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Hull"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221416|ts:2:yes": {
-   "id": "id1000001772221416|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Hull City to score",
-   "match": "Crystal Palace v Hull City",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.4,
-   "p_win": 0.7141,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Hull"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ah:1:+1.5": {
-   "id": "id1000001772221420|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Fulham FC +1.5 (handicap)",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.16,
-   "p_win": 0.8404,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ah:2:+1.5": {
-   "id": "id1000001772221420|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "AFC Bournemouth +1.5 (handicap)",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.13,
-   "p_win": 0.8674,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ou:0.5:over": {
-   "id": "id1000001772221420|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.04,
-   "p_win": 0.9378,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ou:1.5:over": {
-   "id": "id1000001772221420|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.23,
-   "p_win": 0.671,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ou:3.5:under": {
-   "id": "id1000001772221420|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.38,
-   "p_win": 0.7019,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ou:4.5:under": {
-   "id": "id1000001772221420|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.13,
-   "p_win": 0.9206,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ts:1:yes": {
-   "id": "id1000001772221420|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Fulham FC to score",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.28,
-   "p_win": 0.7488,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221420|ts:2:yes": {
-   "id": "id1000001772221420|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "AFC Bournemouth to score",
-   "match": "Fulham FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.25,
-   "p_win": 0.7765,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221430|ah:1:+1.5": {
-   "id": "id1000001772221430|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Sunderland AFC +1.5 (handicap)",
-   "match": "Sunderland AFC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.27,
-   "p_win": 0.7547,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221430|ou:0.5:over": {
-   "id": "id1000001772221430|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Sunderland AFC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.05,
-   "p_win": 0.9256,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221430|ou:1.5:over": {
-   "id": "id1000001772221430|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Sunderland AFC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.3,
-   "p_win": 0.7372,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221430|ou:3.5:under": {
-   "id": "id1000001772221430|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Sunderland AFC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.3,
-   "p_win": 0.7454,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221430|ou:4.5:under": {
-   "id": "id1000001772221430|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Sunderland AFC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.09,
-   "p_win": 0.9538,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221430|ts:1:yes": {
-   "id": "id1000001772221430|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Sunderland AFC to score",
-   "match": "Sunderland AFC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.48,
-   "p_win": 0.6452,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221430|ts:2:yes": {
-   "id": "id1000001772221430|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Tottenham Hotspur to score",
-   "match": "Sunderland AFC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.2,
-   "p_win": 0.8058,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221412|ah:1:+1.5": {
    "id": "id1000001772221412|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -40851,25 +40300,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221414|1x2:1": {
-   "id": "id1000001772221414|1x2:1",
-   "key": "1x2:1",
-   "label": "Brighton & Hove Albion to win",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.55,
-   "p_win": 0.6393,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
    "result": null,
    "score": null
   },
@@ -58735,25 +58165,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221414|ou:0.5:over": {
-   "id": "id1000001772221414|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Brighton & Hove Albion v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T14:05:00Z",
-   "price": 1.02,
-   "p_win": 0.9632,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1400003171516062|nfl-sp:1:+1.5": {
    "id": "id1400003171516062|nfl-sp:1:+1.5",
    "key": "nfl-sp:1:+1.5",
@@ -70784,54 +70195,54 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 2996,
-    "wins": 2221,
-    "p_sum": 2170.2541,
-    "implied_sum": 2383.8352,
-    "claimed_sum": -268.0279,
-    "return_sum": -205.609
+    "n": 3013,
+    "wins": 2233,
+    "p_sum": 2182.2388,
+    "implied_sum": 2396.7794,
+    "claimed_sum": -269.2648,
+    "return_sum": -206.609
    },
    "flat": {
-    "n": 3163,
-    "wins": 2578,
-    "p_sum": 2612.1833,
-    "implied_sum": 2655.1488,
-    "claimed_sum": -51.0657,
-    "return_sum": -84.67
+    "n": 3174,
+    "wins": 2587,
+    "p_sum": 2621.5356,
+    "implied_sum": 2664.6927,
+    "claimed_sum": -51.2796,
+    "return_sum": -85.42
    },
    "some": {
-    "n": 129,
-    "wins": 94,
-    "p_sum": 104.0522,
-    "implied_sum": 101.7164,
-    "claimed_sum": 2.9622,
-    "return_sum": -10.354
+    "n": 131,
+    "wins": 96,
+    "p_sum": 105.9266,
+    "implied_sum": 103.5188,
+    "claimed_sum": 3.0421,
+    "return_sum": -10.134
    },
    "big": {
-    "n": 43,
+    "n": 44,
     "wins": 38,
-    "p_sum": 37.4268,
-    "implied_sum": 33.5466,
-    "claimed_sum": 5.1334,
-    "return_sum": 5.513
+    "p_sum": 38.3521,
+    "implied_sum": 34.4238,
+    "claimed_sum": 5.1882,
+    "return_sum": 4.513
    }
   },
   "source": {
    "model": {
-    "n": 187,
-    "wins": 168,
-    "p_sum": 161.5892,
-    "implied_sum": 166.3169,
-    "claimed_sum": -4.8015,
-    "return_sum": 2.23
+    "n": 196,
+    "wins": 175,
+    "p_sum": 169.0436,
+    "implied_sum": 174.0589,
+    "claimed_sum": -5.1618,
+    "return_sum": 1.42
    },
    "sharp": {
-    "n": 918,
-    "wins": 698,
-    "p_sum": 686.2959,
-    "implied_sum": 710.954,
-    "claimed_sum": -31.4703,
-    "return_sum": -14.726
+    "n": 940,
+    "wins": 714,
+    "p_sum": 702.9782,
+    "implied_sum": 728.3796,
+    "claimed_sum": -32.4261,
+    "return_sum": -16.446
    },
    "unknown": {
     "n": 43,
@@ -70876,44 +70287,44 @@
   },
   "market": {
    "ou": {
-    "n": 506,
-    "wins": 421,
-    "p_sum": 413.3742,
-    "implied_sum": 423.4582,
-    "claimed_sum": -11.7566,
-    "return_sum": -2.271
+    "n": 522,
+    "wins": 434,
+    "p_sum": 426.3359,
+    "implied_sum": 436.9274,
+    "claimed_sum": -12.4041,
+    "return_sum": -2.681
    },
    "dnb": {
-    "n": 45,
+    "n": 46,
     "wins": 37,
-    "p_sum": 31.0629,
-    "implied_sum": 38.3729,
-    "claimed_sum": -8.7179,
-    "return_sum": -1.734
+    "p_sum": 31.7081,
+    "implied_sum": 39.2062,
+    "claimed_sum": -8.9437,
+    "return_sum": -2.734
    },
    "ah": {
-    "n": 141,
-    "wins": 116,
-    "p_sum": 110.2868,
-    "implied_sum": 114.5306,
-    "claimed_sum": -5.3249,
-    "return_sum": 1.973
+    "n": 146,
+    "wins": 120,
+    "p_sum": 114.0951,
+    "implied_sum": 118.4795,
+    "claimed_sum": -5.5117,
+    "return_sum": 2.113
    },
    "ts": {
-    "n": 243,
-    "wins": 183,
-    "p_sum": 189.0073,
-    "implied_sum": 195.2848,
-    "claimed_sum": -7.9981,
-    "return_sum": -14.607
+    "n": 251,
+    "wins": 189,
+    "p_sum": 195.0895,
+    "implied_sum": 201.5558,
+    "claimed_sum": -8.245,
+    "return_sum": -14.867
    },
    "1x2": {
-    "n": 36,
+    "n": 37,
     "wins": 27,
-    "p_sum": 25.744,
-    "implied_sum": 25.9712,
-    "claimed_sum": -0.3243,
-    "return_sum": 1.14
+    "p_sum": 26.3833,
+    "implied_sum": 26.6164,
+    "claimed_sum": -0.3334,
+    "return_sum": 0.14
    },
    "btts": {
     "n": 2,
