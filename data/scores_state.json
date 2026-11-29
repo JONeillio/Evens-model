@@ -440,6 +440,132 @@
    "league": "NFL",
    "country": "USA",
    "kickoff": "2026-12-01T01:15:00Z"
+  },
+  "id1000004472514006": {
+   "home": "1. FC Magdeburg",
+   "away": "Energie Cottbus",
+   "league": "2. Bundesliga",
+   "country": "Germany",
+   "kickoff": "2026-11-29T12:30:00Z"
+  },
+  "id1000004472514008": {
+   "home": "Eintracht Braunschweig",
+   "away": "VFL Wolfsburg",
+   "league": "2. Bundesliga",
+   "country": "Germany",
+   "kickoff": "2026-11-29T12:30:00Z"
+  },
+  "id1000004472514010": {
+   "home": "Greuther Furth",
+   "away": "Arminia Bielefeld",
+   "league": "2. Bundesliga",
+   "country": "Germany",
+   "kickoff": "2026-11-29T12:30:00Z"
+  },
+  "id1000005272723342": {
+   "home": "Eyupspor",
+   "away": "Istanbul Basaksehir",
+   "league": "Super Lig",
+   "country": "Turkey",
+   "kickoff": "2026-11-29T13:00:00Z"
+  },
+  "id1000003772041274": {
+   "home": "Fortuna Sittard",
+   "away": "SC Heerenveen",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "kickoff": "2026-11-29T13:30:00Z"
+  },
+  "id1000005373093178": {
+   "home": "FC Sudtirol Bolzano",
+   "away": "Mantova 1911",
+   "league": "Serie B",
+   "country": "Italy",
+   "kickoff": "2026-11-29T14:00:00Z"
+  },
+  "id1000003672201734": {
+   "home": "Heart of Midlothian FC",
+   "away": "Celtic Glasgow",
+   "league": "Premiership",
+   "country": "Scotland",
+   "kickoff": "2026-11-29T15:00:00Z"
+  },
+  "id1100013273719784": {
+   "home": "Cleveland Cavaliers",
+   "away": "Miami Heat",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T20:30:00Z"
+  },
+  "id1100013273719778": {
+   "home": "Memphis Grizzlies",
+   "away": "Los Angeles Lakers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T21:00:00Z"
+  },
+  "id1100013273719780": {
+   "home": "San Antonio Spurs",
+   "away": "Boston Celtics",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T21:00:00Z"
+  },
+  "id1100013273719782": {
+   "home": "Utah Jazz",
+   "away": "Phoenix Suns",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T22:00:00Z"
+  },
+  "id1100013273719786": {
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T23:00:00Z"
+  },
+  "id1100013273719788": {
+   "home": "New York Knicks",
+   "away": "Atlanta Hawks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T23:00:00Z"
+  },
+  "id1100013273719790": {
+   "home": "Toronto Raptors",
+   "away": "Denver Nuggets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T23:00:00Z"
+  },
+  "id1100013273719792": {
+   "home": "Portland Trail Blazers",
+   "away": "New Orleans Pelicans",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-29T23:00:00Z"
+  },
+  "id1100013273719794": {
+   "home": "Golden State Warriors",
+   "away": "LA Clippers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-30T01:30:00Z"
+  },
+  "id1100013273719796": {
+   "home": "Sacramento Kings",
+   "away": "Minnesota Timberwolves",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-11-30T02:00:00Z"
+  },
+  "id1000001772221444": {
+   "home": "Coventry City",
+   "away": "Ipswich Town",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-01T20:00:00Z"
   }
  },
  "scores": {
@@ -570,6 +696,30 @@
    "a": 2,
    "src": "fd",
    "at": "2026-11-28T19:31:37Z"
+  },
+  "id1000001872340082": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-11-29T11:41:57Z"
+  },
+  "id1000001872340086": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-11-29T11:41:57Z"
+  },
+  "id1000001872340090": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-11-29T11:41:57Z"
   }
  },
  "budget": {
@@ -586,10 +736,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-11-29T00:52:42Z"
+   "at": "2026-11-29T11:41:57Z"
   }
  },
- "last_called_at": "2026-11-29T00:52:42Z",
+ "last_called_at": "2026-11-29T11:41:57Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1122,12 +1272,13 @@
   "id1100013273719768": {},
   "id1100013273719770": {},
   "id1100013273719772": {},
-  "id1100013273719774": {}
+  "id1100013273719774": {},
+  "id1100013273719776": {}
  },
  "last_log": {
-  "at": "2026-11-29T00:52:42Z",
+  "at": "2026-11-29T11:41:57Z",
   "want": 26,
-  "live": true,
+  "live": false,
   "called": true,
   "calls": [
    {
@@ -1137,16 +1288,15 @@
     "to": "2026-11-30",
     "status": 200,
     "error": "",
-    "results": 83
+    "results": 82
    }
   ],
-  "changed": 0,
+  "changed": 3,
   "coverage": {
    "checked": 26,
    "api_football": 0,
    "football_data": 3,
    "unmatched": [
-    "Buffalo Bills v Kansas City Chiefs (NFL)",
     "Pittsburgh Steelers v Denver Broncos (NFL)",
     "New York Knicks v Miami Heat (NBA)",
     "Toronto Raptors v Brooklyn Nets (NBA)",
@@ -1168,9 +1318,11 @@
     "Washington Wizards v Orlando Magic (NBA)",
     "Charlotte Hornets v Brooklyn Nets (NBA)",
     "Chicago Bulls v Indiana Pacers (NBA)",
-    "Milwaukee Bucks v Oklahoma City Thunder (NBA)"
+    "Milwaukee Bucks v Oklahoma City Thunder (NBA)",
+    "Houston Rockets v Philadelphia 76ers (NBA)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-11-29T00:01:52Z"
 }

@@ -5146,46 +5146,46 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 833,
-   "wins": 721,
-   "p_sum": 728.8402,
-   "price_sum": 924.584
+   "n": 837,
+   "wins": 724,
+   "p_sum": 732.327,
+   "price_sum": 929.034
   },
   "0.75": {
-   "n": 889,
-   "wins": 677,
-   "p_sum": 688.4747,
-   "price_sum": 1085.314
+   "n": 891,
+   "wins": 678,
+   "p_sum": 690.0066,
+   "price_sum": 1087.824
   },
   "0.70": {
-   "n": 831,
-   "wins": 616,
-   "p_sum": 603.1394,
-   "price_sum": 1085.902
+   "n": 834,
+   "wins": 618,
+   "p_sum": 605.34,
+   "price_sum": 1089.822
   },
   "0.90": {
-   "n": 744,
-   "wins": 672,
-   "p_sum": 689.2833,
-   "price_sum": 789.239
+   "n": 746,
+   "wins": 673,
+   "p_sum": 691.1564,
+   "price_sum": 791.319
   },
   "0.65": {
-   "n": 741,
-   "wins": 509,
-   "p_sum": 500.455,
-   "price_sum": 1025.986
+   "n": 744,
+   "wins": 511,
+   "p_sum": 502.5222,
+   "price_sum": 1030.126
   },
   "0.80": {
-   "n": 893,
-   "wins": 744,
-   "p_sum": 737.7161,
-   "price_sum": 1040.349
+   "n": 896,
+   "wins": 747,
+   "p_sum": 740.149,
+   "price_sum": 1043.949
   },
   "0.95": {
-   "n": 319,
-   "wins": 300,
-   "p_sum": 306.4723,
-   "price_sum": 329.301
+   "n": 320,
+   "wins": 301,
+   "p_sum": 307.4289,
+   "price_sum": 330.321
   },
   "0.55": {
    "n": 287,
@@ -5194,10 +5194,10 @@
    "price_sum": 430.665
   },
   "0.60": {
-   "n": 753,
-   "wins": 487,
-   "p_sum": 471.3611,
-   "price_sum": 1110.667
+   "n": 757,
+   "wins": 489,
+   "p_sum": 473.8658,
+   "price_sum": 1116.827
   }
  },
  "legs_pending": {
@@ -25376,424 +25376,6 @@
    "result": null,
    "score": null
   },
-  "id1000001872340082|ah:2:+1.5": {
-   "id": "id1000001872340082|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Charlton Athletic +1.5 (handicap)",
-   "match": "Blackburn Rovers v Charlton Athletic",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.26,
-   "p_win": 0.7682,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Charlton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340082|ou:0.5:over": {
-   "id": "id1000001872340082|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Blackburn Rovers v Charlton Athletic",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9313,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Charlton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340082|ou:1.5:over": {
-   "id": "id1000001872340082|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Blackburn Rovers v Charlton Athletic",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.28,
-   "p_win": 0.7486,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Charlton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340082|ou:3.5:under": {
-   "id": "id1000001872340082|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Blackburn Rovers v Charlton Athletic",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7293,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Charlton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340082|ou:4.5:under": {
-   "id": "id1000001872340082|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Blackburn Rovers v Charlton Athletic",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.1,
-   "p_win": 0.8803,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Charlton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340082|ts:1:yes": {
-   "id": "id1000001872340082|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Blackburn Rovers to score",
-   "match": "Blackburn Rovers v Charlton Athletic",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.22,
-   "p_win": 0.8006,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Charlton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340082|ts:2:yes": {
-   "id": "id1000001872340082|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Charlton Athletic to score",
-   "match": "Blackburn Rovers v Charlton Athletic",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.42,
-   "p_win": 0.6755,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Charlton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|1x2:2": {
-   "id": "id1000001872340086|1x2:2",
-   "key": "1x2:2",
-   "label": "Wolverhampton Wanderers to win",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.58,
-   "p_win": 0.6398,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|dnb:2": {
-   "id": "id1000001872340086|dnb:2",
-   "key": "dnb:2",
-   "label": "Wolverhampton Wanderers (draw no bet)",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.2,
-   "p_win": 0.6462,
-   "p_void": 0.2192,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|ou:0.5:over": {
-   "id": "id1000001872340086|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9418,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|ou:1.5:over": {
-   "id": "id1000001872340086|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.25,
-   "p_win": 0.7637,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|ou:3.5:under": {
-   "id": "id1000001872340086|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.34,
-   "p_win": 0.7227,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|ou:4.5:under": {
-   "id": "id1000001872340086|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8728,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|ts:1:yes": {
-   "id": "id1000001872340086|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Lincoln City to score",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.6,
-   "p_win": 0.6009,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340086|ts:2:yes": {
-   "id": "id1000001872340086|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Wolverhampton Wanderers to score",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.12,
-   "p_win": 0.8677,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|ah:1:+1.5": {
-   "id": "id1000001872340090|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Preston North End +1.5 (handicap)",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.36,
-   "p_win": 0.6963,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|dnb:2": {
-   "id": "id1000001872340090|dnb:2",
-   "key": "dnb:2",
-   "label": "Norwich City (draw no bet)",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.36,
-   "p_win": 0.5539,
-   "p_void": 0.2365,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|ou:1.5:over": {
-   "id": "id1000001872340090|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.18,
-   "p_win": 0.8175,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|ou:3.5:under": {
-   "id": "id1000001872340090|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.54,
-   "p_win": 0.6385,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|ou:4.5:under": {
-   "id": "id1000001872340090|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.2,
-   "p_win": 0.8148,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|ts:1:yes": {
-   "id": "id1000001872340090|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Preston North End to score",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.36,
-   "p_win": 0.6954,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|ts:2:yes": {
-   "id": "id1000001872340090|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Norwich City to score",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.12,
-   "p_win": 0.866,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1100013273697040|nba-ml:1": {
    "id": "id1100013273697040|nba-ml:1",
    "key": "nba-ml:1",
@@ -36009,25 +35591,6 @@
    "result": null,
    "score": null
   },
-  "id1000001872340086|ah:1:+1.5": {
-   "id": "id1000001872340086|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Lincoln City +1.5 (handicap)",
-   "match": "Lincoln City v Wolverhampton Wanderers",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.44,
-   "p_win": 0.6255,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Wolves"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221418|ah:1:+1.5": {
    "id": "id1000001772221418|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -36973,25 +36536,6 @@
     "div": "E0",
     "home": "Arsenal",
     "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340090|ou:0.5:over": {
-   "id": "id1000001872340090|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Preston North End v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-11-28T12:30:00Z",
-   "price": 1.02,
-   "p_win": 0.9566,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Norwich"
    },
    "source": "sharp",
    "result": null,
@@ -71620,28 +71164,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 2974,
-    "wins": 2205,
-    "p_sum": 2153.8419,
-    "implied_sum": 2366.4539,
-    "claimed_sum": -266.7982,
-    "return_sum": -203.729
+    "n": 2989,
+    "wins": 2216,
+    "p_sum": 2165.2359,
+    "implied_sum": 2378.3505,
+    "claimed_sum": -267.4468,
+    "return_sum": -205.119
    },
    "flat": {
-    "n": 3147,
-    "wins": 2564,
-    "p_sum": 2598.7951,
-    "implied_sum": 2641.5058,
-    "claimed_sum": -50.7694,
-    "return_sum": -85.604
+    "n": 3153,
+    "wins": 2568,
+    "p_sum": 2603.8151,
+    "implied_sum": 2646.643,
+    "claimed_sum": -50.9046,
+    "return_sum": -86.624
    },
    "some": {
-    "n": 127,
+    "n": 128,
     "wins": 93,
-    "p_sum": 102.5597,
-    "implied_sum": 100.2432,
-    "claimed_sum": 2.9366,
-    "return_sum": -9.544
+    "p_sum": 103.1995,
+    "implied_sum": 100.8761,
+    "claimed_sum": 2.9475,
+    "return_sum": -10.544
    },
    "big": {
     "n": 42,
@@ -71662,12 +71206,12 @@
     "return_sum": 2.73
    },
    "sharp": {
-    "n": 881,
-    "wins": 669,
-    "p_sum": 657.2548,
-    "implied_sum": 681.0186,
-    "claimed_sum": -30.344,
-    "return_sum": -13.69
+    "n": 903,
+    "wins": 684,
+    "p_sum": 674.3086,
+    "implied_sum": 698.6853,
+    "claimed_sum": -31.1168,
+    "return_sum": -17.1
    },
    "unknown": {
     "n": 43,
@@ -71712,12 +71256,12 @@
   },
   "market": {
    "ou": {
-    "n": 485,
-    "wins": 403,
-    "p_sum": 396.1618,
-    "implied_sum": 405.7783,
-    "claimed_sum": -11.2018,
-    "return_sum": -3.002
+    "n": 497,
+    "wins": 412,
+    "p_sum": 405.9797,
+    "implied_sum": 415.9187,
+    "claimed_sum": -11.5858,
+    "return_sum": -4.172
    },
    "dnb": {
     "n": 45,
@@ -71728,28 +71272,28 @@
     "return_sum": -1.734
    },
    "ah": {
-    "n": 134,
-    "wins": 110,
-    "p_sum": 105.2842,
-    "implied_sum": 109.1661,
-    "claimed_sum": -4.8511,
-    "return_sum": 1.013
+    "n": 137,
+    "wins": 113,
+    "p_sum": 107.3742,
+    "implied_sum": 111.3895,
+    "claimed_sum": -5.0355,
+    "return_sum": 2.073
    },
    "ts": {
-    "n": 231,
-    "wins": 175,
-    "p_sum": 179.6789,
-    "implied_sum": 185.6449,
-    "claimed_sum": -7.6017,
-    "return_sum": -12.38
+    "n": 237,
+    "wins": 178,
+    "p_sum": 184.185,
+    "implied_sum": 190.3149,
+    "claimed_sum": -7.817,
+    "return_sum": -14.68
    },
    "1x2": {
-    "n": 35,
+    "n": 36,
     "wins": 27,
-    "p_sum": 25.1042,
-    "implied_sum": 25.3383,
-    "claimed_sum": -0.3352,
-    "return_sum": 2.14
+    "p_sum": 25.744,
+    "implied_sum": 25.9712,
+    "claimed_sum": -0.3243,
+    "return_sum": 1.14
    },
    "btts": {
     "n": 2,
