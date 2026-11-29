@@ -4219,8 +4219,8 @@
       "away": "Liverpool"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-1"
     }
    ],
    "status": "pending",
@@ -5146,22 +5146,22 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 837,
-   "wins": 724,
-   "p_sum": 732.327,
-   "price_sum": 929.034
+   "n": 841,
+   "wins": 728,
+   "p_sum": 735.7979,
+   "price_sum": 933.644
   },
   "0.75": {
-   "n": 891,
-   "wins": 678,
-   "p_sum": 690.0066,
-   "price_sum": 1087.824
+   "n": 893,
+   "wins": 679,
+   "p_sum": 691.5512,
+   "price_sum": 1090.294
   },
   "0.70": {
-   "n": 834,
-   "wins": 618,
-   "p_sum": 605.34,
-   "price_sum": 1089.822
+   "n": 835,
+   "wins": 619,
+   "p_sum": 606.0642,
+   "price_sum": 1090.992
   },
   "0.90": {
    "n": 746,
@@ -5170,10 +5170,10 @@
    "price_sum": 791.319
   },
   "0.65": {
-   "n": 744,
-   "wins": 511,
-   "p_sum": 502.5222,
-   "price_sum": 1030.126
+   "n": 746,
+   "wins": 513,
+   "p_sum": 503.8805,
+   "price_sum": 1032.926
   },
   "0.80": {
    "n": 896,
@@ -5182,10 +5182,10 @@
    "price_sum": 1043.949
   },
   "0.95": {
-   "n": 320,
-   "wins": 301,
-   "p_sum": 307.4289,
-   "price_sum": 330.321
+   "n": 321,
+   "wins": 302,
+   "p_sum": 308.3851,
+   "price_sum": 331.346
   },
   "0.55": {
    "n": 287,
@@ -5194,10 +5194,10 @@
    "price_sum": 430.665
   },
   "0.60": {
-   "n": 757,
-   "wins": 489,
-   "p_sum": 473.8658,
-   "price_sum": 1116.827
+   "n": 759,
+   "wins": 490,
+   "p_sum": 475.1262,
+   "price_sum": 1119.647
   }
  },
  "legs_pending": {
@@ -35588,253 +35588,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|ah:1:+1.5": {
-   "id": "id1000001772221418|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Everton FC +1.5 (handicap)",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6709,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|dnb:2": {
-   "id": "id1000001772221418|dnb:2",
-   "key": "dnb:2",
-   "label": "Liverpool FC (draw no bet)",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.3,
-   "p_win": 0.5737,
-   "p_void": 0.2352,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|ou:0.5:over": {
-   "id": "id1000001772221418|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.025,
-   "p_win": 0.9562,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|ou:1.5:over": {
-   "id": "id1000001772221418|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.17,
-   "p_win": 0.7242,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|ou:3.5:under": {
-   "id": "id1000001772221418|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.58,
-   "p_win": 0.6211,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|ou:4.5:under": {
-   "id": "id1000001772221418|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.22,
-   "p_win": 0.8903,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|ts:1:yes": {
-   "id": "id1000001772221418|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Everton FC to score",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6874,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221418|ts:2:yes": {
-   "id": "id1000001772221418|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Liverpool FC to score",
-   "match": "Everton FC v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8746,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340096|ah:2:+1.5": {
-   "id": "id1000001872340096|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Cardiff City +1.5 (handicap)",
-   "match": "Swansea City v Cardiff City",
-   "league": "Championship",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.24,
-   "p_win": 0.6393,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Swansea",
-    "away": "Cardiff"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340096|ou:1.5:over": {
-   "id": "id1000001872340096|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Swansea City v Cardiff City",
-   "league": "Championship",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8511,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Swansea",
-    "away": "Cardiff"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340096|ou:4.5:under": {
-   "id": "id1000001872340096|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Swansea City v Cardiff City",
-   "league": "Championship",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.25,
-   "p_win": 0.765,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Swansea",
-    "away": "Cardiff"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340096|ts:1:yes": {
-   "id": "id1000001872340096|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Swansea City to score",
-   "match": "Swansea City v Cardiff City",
-   "league": "Championship",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8549,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Swansea",
-    "away": "Cardiff"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340096|ts:2:yes": {
-   "id": "id1000001872340096|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Cardiff City to score",
-   "match": "Swansea City v Cardiff City",
-   "league": "Championship",
-   "kickoff": "2026-11-29T12:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7796,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Swansea",
-    "away": "Cardiff"
-   },
-   "source": "sharp",
    "result": null,
    "score": null
   },
@@ -71164,20 +70917,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 2989,
-    "wins": 2216,
-    "p_sum": 2165.2359,
-    "implied_sum": 2378.3505,
-    "claimed_sum": -267.4468,
-    "return_sum": -205.119
+    "n": 2995,
+    "wins": 2220,
+    "p_sum": 2169.5023,
+    "implied_sum": 2383.06,
+    "claimed_sum": -267.9977,
+    "return_sum": -205.899
    },
    "flat": {
-    "n": 3153,
-    "wins": 2568,
-    "p_sum": 2603.8151,
-    "implied_sum": 2646.643,
-    "claimed_sum": -50.9046,
-    "return_sum": -86.624
+    "n": 3158,
+    "wins": 2573,
+    "p_sum": 2607.973,
+    "implied_sum": 2650.9068,
+    "claimed_sum": -51.0275,
+    "return_sum": -85.629
    },
    "some": {
     "n": 128,
@@ -71188,30 +70941,30 @@
     "return_sum": -10.544
    },
    "big": {
-    "n": 42,
-    "wins": 37,
-    "p_sum": 36.5365,
-    "implied_sum": 32.7269,
-    "claimed_sum": 5.0472,
-    "return_sum": 5.293
+    "n": 43,
+    "wins": 38,
+    "p_sum": 37.4268,
+    "implied_sum": 33.5466,
+    "claimed_sum": 5.1334,
+    "return_sum": 5.513
    }
   },
   "source": {
    "model": {
-    "n": 183,
-    "wins": 165,
-    "p_sum": 158.4471,
-    "implied_sum": 162.9351,
-    "claimed_sum": -4.5137,
-    "return_sum": 2.73
+    "n": 186,
+    "wins": 167,
+    "p_sum": 160.7009,
+    "implied_sum": 165.416,
+    "claimed_sum": -4.7875,
+    "return_sum": 2.12
    },
    "sharp": {
-    "n": 903,
-    "wins": 684,
-    "p_sum": 674.3086,
-    "implied_sum": 698.6853,
-    "claimed_sum": -31.1168,
-    "return_sum": -17.1
+    "n": 912,
+    "wins": 692,
+    "p_sum": 681.3694,
+    "implied_sum": 705.9974,
+    "claimed_sum": -31.4306,
+    "return_sum": -16.055
    },
    "unknown": {
     "n": 43,
@@ -71256,12 +71009,12 @@
   },
   "market": {
    "ou": {
-    "n": 497,
-    "wins": 412,
-    "p_sum": 405.9797,
-    "implied_sum": 415.9187,
-    "claimed_sum": -11.5858,
-    "return_sum": -4.172
+    "n": 503,
+    "wins": 418,
+    "p_sum": 410.7876,
+    "implied_sum": 420.8788,
+    "claimed_sum": -11.7643,
+    "return_sum": -2.787
    },
    "dnb": {
     "n": 45,
@@ -71272,20 +71025,20 @@
     "return_sum": -1.734
    },
    "ah": {
-    "n": 137,
-    "wins": 113,
-    "p_sum": 107.3742,
-    "implied_sum": 111.3895,
-    "claimed_sum": -5.0355,
-    "return_sum": 2.073
+    "n": 139,
+    "wins": 114,
+    "p_sum": 108.6844,
+    "implied_sum": 112.9103,
+    "claimed_sum": -5.3035,
+    "return_sum": 1.473
    },
    "ts": {
-    "n": 237,
-    "wins": 178,
-    "p_sum": 184.185,
-    "implied_sum": 190.3149,
-    "claimed_sum": -7.817,
-    "return_sum": -14.68
+    "n": 241,
+    "wins": 181,
+    "p_sum": 187.3815,
+    "implied_sum": 193.627,
+    "claimed_sum": -7.9581,
+    "return_sum": -15.03
    },
    "1x2": {
     "n": 36,
