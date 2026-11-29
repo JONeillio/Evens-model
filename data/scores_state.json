@@ -722,28 +722,28 @@
    "at": "2026-11-29T11:41:57Z"
   },
   "id1000001872340096": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 3,
-   "a": 0,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-11-29T13:48:37Z"
+   "at": "2026-11-29T13:58:43Z"
   },
   "id1000001772221418": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 1,
-   "a": 1,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-11-29T12:39:49Z"
+   "at": "2026-11-29T13:58:43Z"
   },
   "id1000003772041274": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 0,
-   "a": 0,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-11-29T13:48:37Z"
+   "at": "2026-11-29T13:58:43Z"
   }
  },
  "budget": {
@@ -760,10 +760,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-11-29T13:53:40Z"
+   "at": "2026-11-29T13:58:43Z"
   }
  },
- "last_called_at": "2026-11-29T13:53:40Z",
+ "last_called_at": "2026-11-29T13:58:43Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1311,11 +1311,23 @@
   "id1000003772041274": {
    "fd": "558821"
   },
-  "id1000005373093178": {}
+  "id1000005373093178": {},
+  "id1000001772221414": {
+   "fd": "560659"
+  },
+  "id1000001772221416": {
+   "fd": "560661"
+  },
+  "id1000001772221420": {
+   "fd": "560657"
+  },
+  "id1000001772221430": {
+   "fd": "560660"
+  }
  },
  "last_log": {
-  "at": "2026-11-29T13:53:40Z",
-  "want": 31,
+  "at": "2026-11-29T13:58:43Z",
+  "want": 35,
   "live": true,
   "called": true,
   "calls": [
@@ -1329,11 +1341,11 @@
     "results": 82
    }
   ],
-  "changed": 0,
+  "changed": 3,
   "coverage": {
-   "checked": 31,
+   "checked": 35,
    "api_football": 0,
-   "football_data": 3,
+   "football_data": 7,
    "unmatched": [
     "Pittsburgh Steelers v Denver Broncos (NFL)",
     "New York Knicks v Miami Heat (NBA)",
