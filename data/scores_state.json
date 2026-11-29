@@ -746,36 +746,36 @@
    "at": "2026-11-29T15:41:19Z"
   },
   "id1000001772221414": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 0,
-   "a": 1,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-11-29T15:41:19Z"
+   "at": "2026-11-29T15:46:23Z"
   },
   "id1000001772221416": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 0,
-   "a": 2,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-11-29T15:41:19Z"
+   "at": "2026-11-29T15:46:23Z"
   },
   "id1000001772221420": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 1,
-   "a": 2,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-11-29T15:41:19Z"
+   "at": "2026-11-29T15:46:23Z"
   },
   "id1000001772221430": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 0,
-   "a": 1,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-11-29T15:41:19Z"
+   "at": "2026-11-29T15:46:23Z"
   }
  },
  "budget": {
@@ -792,10 +792,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-11-29T15:41:19Z"
+   "at": "2026-11-29T15:46:23Z"
   }
  },
- "last_called_at": "2026-11-29T15:41:19Z",
+ "last_called_at": "2026-11-29T15:46:23Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1359,8 +1359,8 @@
   "id1000003672201734": {}
  },
  "last_log": {
-  "at": "2026-11-29T15:41:19Z",
-  "want": 34,
+  "at": "2026-11-29T15:46:23Z",
+  "want": 33,
   "live": true,
   "called": true,
   "calls": [
@@ -1374,11 +1374,11 @@
     "results": 82
    }
   ],
-  "changed": 5,
+  "changed": 4,
   "coverage": {
-   "checked": 34,
+   "checked": 33,
    "api_football": 0,
-   "football_data": 5,
+   "football_data": 4,
    "unmatched": [
     "Pittsburgh Steelers v Denver Broncos (NFL)",
     "New York Knicks v Miami Heat (NBA)",
@@ -1410,8 +1410,7 @@
     "FC Sudtirol Bolzano v Mantova 1911 (Serie B)",
     "Heart of Midlothian FC v Celtic Glasgow (Premiership)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-11-29T00:01:52Z"
 }
