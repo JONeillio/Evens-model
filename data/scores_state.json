@@ -752,10 +752,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-11-29T12:49:58Z"
+   "at": "2026-11-29T12:55:01Z"
   }
  },
- "last_called_at": "2026-11-29T12:49:58Z",
+ "last_called_at": "2026-11-29T12:55:01Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1298,11 +1298,12 @@
   },
   "id1000004472514006": {},
   "id1000004472514008": {},
-  "id1000004472514010": {}
+  "id1000004472514010": {},
+  "id1000005272723342": {}
  },
  "last_log": {
-  "at": "2026-11-29T12:49:58Z",
-  "want": 28,
+  "at": "2026-11-29T12:55:01Z",
+  "want": 29,
   "live": true,
   "called": true,
   "calls": [
@@ -1318,7 +1319,7 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 28,
+   "checked": 29,
    "api_football": 0,
    "football_data": 2,
    "unmatched": [
@@ -1347,7 +1348,8 @@
     "Houston Rockets v Philadelphia 76ers (NBA)",
     "1. FC Magdeburg v Energie Cottbus (2. Bundesliga)",
     "Eintracht Braunschweig v VFL Wolfsburg (2. Bundesliga)",
-    "Greuther Furth v Arminia Bielefeld (2. Bundesliga)"
+    "Greuther Furth v Arminia Bielefeld (2. Bundesliga)",
+    "Eyupspor v Istanbul Basaksehir (Super Lig)"
    ]
   }
  },
