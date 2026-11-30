@@ -1,51 +1,32 @@
 {
- "started_at": "2026-11-29T08:20:19Z",
+ "started_at": "2026-11-30T08:51:21Z",
  "mode": "scheduled",
  "errors": [],
- "notes": [],
+ "notes": [
+  "Saving requests for the rest of the month; showing the last odds.",
+  "Reused odds snapshot from 2026-11-29T08:20:19Z."
+ ],
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 228,
-  "remaining": 22
+  "used": 245,
+  "remaining": 5
  },
  "plan": {
-  "allowance": 17,
-  "remaining": 22,
-  "share": 17.0,
-  "weekday_weight": 1.9,
-  "fetch": true,
-  "leagues_with_games": 13,
-  "chunks_needed": 3,
-  "chunks_fetched": 3,
-  "matches_priced": 7,
-  "planned_calls": 17
+  "allowance": 0,
+  "remaining": 5,
+  "share": 0.0,
+  "weekday_weight": 0,
+  "fetch": false
  },
- "core": {
-  "competitions": [
-   "Premier League",
-   "NFL",
-   "Championship",
-   "NBA"
-  ],
-  "books": [
-   "pinnacle",
-   "bet365",
-   "paddypower",
-   "williamhill",
-   "unibet",
-   "ladbrokes"
-  ]
- },
- "priority_picks": 0,
  "nfl": {
-  "prop_legs": 541,
-  "projections": 303
+  "prop_legs": 39,
+  "projections": 24
  },
- "builder_seconds": 0.23,
- "fixtures": 36,
- "legs": 1909,
- "slips": 64,
+ "builder_seconds": 0.0,
+ "fixtures": 2,
+ "legs": 115,
+ "slips": 0,
  "books": [
   "bet365",
   "williamhill",
@@ -67,207 +48,17 @@
   "betfair-ex",
   "matchbook"
  ],
- "model_fixtures": 13,
+ "model_fixtures": 1,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.39,
+   "seconds": 0.45,
    "billable": false,
-   "note": ""
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "sportId": 10,
-    "from": "2026-11-29T08:20:19Z",
-    "to": "2026-12-01T07:20:19Z"
-   },
-   "status": 200,
-   "seconds": 0.72,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17,31,18,132",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 1.04,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17,31,18,132",
-    "bookmaker": "bet365",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 1.35,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17,31,18,132",
-    "bookmaker": "paddypower",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 1.15,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17,31,18,132",
-    "bookmaker": "williamhill",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.91,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17,31,18,132",
-    "bookmaker": "unibet",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.96,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17,31,18,132",
-    "bookmaker": "ladbrokes",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 1.07,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "36,23,8,34,35",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.79,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "37,238,52,38,185",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.71,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "44,54,53",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.64,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000004472514006"
-   },
-   "status": 200,
-   "seconds": 1.73,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000004472514008"
-   },
-   "status": 200,
-   "seconds": 1.36,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000004472514010"
-   },
-   "status": 200,
-   "seconds": 1.34,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000005373093178"
-   },
-   "status": 200,
-   "seconds": 1.38,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000003672201734"
-   },
-   "status": 200,
-   "seconds": 1.8,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000005272723342"
-   },
-   "status": 200,
-   "seconds": 1.38,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000003772041274"
-   },
-   "status": 200,
-   "seconds": 1.76,
-   "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-11-29T08:21:34Z"
+ "finished_at": "2026-11-30T08:51:35Z"
 }
