@@ -740,10 +740,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-11-30T00:56:08Z"
+   "at": "2026-11-30T01:01:10Z"
   }
  },
- "last_called_at": "2026-11-30T00:56:08Z",
+ "last_called_at": "2026-11-30T01:01:10Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1327,8 +1327,8 @@
   "id1100013273719792": {}
  },
  "last_log": {
-  "at": "2026-11-30T00:56:08Z",
-  "want": 41,
+  "at": "2026-11-30T01:01:10Z",
+  "want": 40,
   "live": true,
   "called": true,
   "calls": [
@@ -1344,11 +1344,10 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 41,
+   "checked": 40,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
-    "Boston Celtics v Atlanta Hawks (NBA)",
     "Minnesota Timberwolves v Memphis Grizzlies (NBA)",
     "Phoenix Suns v Dallas Mavericks (NBA)",
     "San Antonio Spurs v Los Angeles Lakers (NBA)",
