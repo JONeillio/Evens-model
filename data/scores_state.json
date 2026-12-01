@@ -731,12 +731,12 @@
    "at": "2026-11-29T18:37:16Z"
   },
   "id1000001772221444": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 1,
+   "h": 2,
    "a": 0,
    "src": "fd",
-   "at": "2026-12-01T21:00:49Z"
+   "at": "2026-12-01T22:45:10Z"
   }
  },
  "budget": {
@@ -753,10 +753,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-01T21:46:19Z"
+   "at": "2026-12-01T22:45:10Z"
   }
  },
- "last_called_at": "2026-12-01T21:46:19Z",
+ "last_called_at": "2026-12-01T22:45:10Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1347,9 +1347,9 @@
   }
  },
  "last_log": {
-  "at": "2026-12-01T21:46:19Z",
-  "want": 10,
-  "live": true,
+  "at": "2026-12-01T22:45:10Z",
+  "want": 9,
+  "live": false,
   "called": true,
   "calls": [
    {
@@ -1362,15 +1362,14 @@
     "results": 41
    }
   ],
-  "changed": 0,
+  "changed": 1,
   "coverage": {
-   "checked": 10,
+   "checked": 9,
    "api_football": 0,
    "football_data": 1,
    "unmatched": [
     "Cleveland Browns v Las Vegas Raiders (NFL)",
     "Tampa Bay Buccaneers v Carolina Panthers (NFL)",
-    "Utah Jazz v Phoenix Suns (NBA)",
     "Detroit Pistons v Orlando Magic (NBA)",
     "New York Knicks v Atlanta Hawks (NBA)",
     "Toronto Raptors v Denver Nuggets (NBA)",
@@ -1378,7 +1377,8 @@
     "Golden State Warriors v LA Clippers (NBA)",
     "Sacramento Kings v Minnesota Timberwolves (NBA)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-01T00:33:40Z"
 }

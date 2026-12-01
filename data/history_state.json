@@ -5355,10 +5355,10 @@
    "price_sum": 1130.367
   },
   "0.75": {
-   "n": 1088,
-   "wins": 843,
-   "p_sum": 842.5837,
-   "price_sum": 1330.164
+   "n": 1091,
+   "wins": 844,
+   "p_sum": 844.9225,
+   "price_sum": 1333.704
   },
   "0.70": {
    "n": 1019,
@@ -5367,22 +5367,22 @@
    "price_sum": 1333.029
   },
   "0.90": {
-   "n": 914,
-   "wins": 825,
-   "p_sum": 846.9211,
-   "price_sum": 969.628
+   "n": 916,
+   "wins": 827,
+   "p_sum": 848.7777,
+   "price_sum": 971.86
   },
   "0.65": {
-   "n": 917,
-   "wins": 647,
-   "p_sum": 619.6076,
-   "price_sum": 1268.842
+   "n": 918,
+   "wins": 648,
+   "p_sum": 620.2647,
+   "price_sum": 1270.302
   },
   "0.80": {
-   "n": 1065,
-   "wins": 898,
-   "p_sum": 879.8425,
-   "price_sum": 1241.597
+   "n": 1066,
+   "wins": 899,
+   "p_sum": 880.6474,
+   "price_sum": 1242.797
   },
   "0.95": {
    "n": 401,
@@ -5397,10 +5397,10 @@
    "price_sum": 535.676
   },
   "0.60": {
-   "n": 918,
-   "wins": 599,
-   "p_sum": 574.8075,
-   "price_sum": 1352.428
+   "n": 919,
+   "wins": 600,
+   "p_sum": 575.4455,
+   "price_sum": 1353.598
   }
  },
  "legs_pending": {
@@ -40189,139 +40189,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221444|ah:2:+1.5": {
-   "id": "id1000001772221444|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Ipswich Town +1.5 (handicap)",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.17,
-   "p_win": 0.7756,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221444|ou:0.5:over": {
-   "id": "id1000001772221444|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.032,
-   "p_win": 0.9466,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221444|ou:1.5:over": {
-   "id": "id1000001772221444|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.2,
-   "p_win": 0.91,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221444|ou:3.5:under": {
-   "id": "id1000001772221444|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.46,
-   "p_win": 0.6571,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221444|ou:4.5:under": {
-   "id": "id1000001772221444|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.17,
-   "p_win": 0.638,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221444|ts:1:yes": {
-   "id": "id1000001772221444|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Coventry City to score",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8049,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221444|ts:2:yes": {
-   "id": "id1000001772221444|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Ipswich Town to score",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7715,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000003672201734|ah:1:+1.5": {
    "id": "id1000003672201734|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -40544,25 +40411,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221444|ah:1:+1.5": {
-   "id": "id1000001772221444|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Coventry City +1.5 (handicap)",
-   "match": "Coventry City v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-01T20:00:00Z",
-   "price": 1.12,
-   "p_win": 0.7917,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Ipswich"
-   },
-   "source": "model",
    "result": null,
    "score": null
   },
@@ -41824,20 +41672,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3566,
-    "wins": 2676,
-    "p_sum": 2574.2735,
-    "implied_sum": 2831.1026,
-    "claimed_sum": -323.0241,
-    "return_sum": -194.548
+    "n": 3572,
+    "wins": 2680,
+    "p_sum": 2578.7123,
+    "implied_sum": 2836.0231,
+    "claimed_sum": -323.5937,
+    "return_sum": -195.598
    },
    "flat": {
-    "n": 3907,
-    "wins": 3208,
-    "p_sum": 3227.0631,
-    "implied_sum": 3279.8353,
-    "claimed_sum": -62.7359,
-    "return_sum": -75.066
+    "n": 3908,
+    "wins": 3209,
+    "p_sum": 3228.0097,
+    "implied_sum": 3280.8043,
+    "claimed_sum": -62.759,
+    "return_sum": -75.034
    },
    "some": {
     "n": 168,
@@ -41848,30 +41696,30 @@
     "return_sum": -6.88
    },
    "big": {
-    "n": 55,
-    "wins": 47,
-    "p_sum": 47.206,
-    "implied_sum": 42.6902,
-    "claimed_sum": 5.973,
-    "return_sum": 5.582
+    "n": 56,
+    "wins": 48,
+    "p_sum": 48.116,
+    "implied_sum": 43.5235,
+    "claimed_sum": 6.065,
+    "return_sum": 5.782
    }
   },
   "source": {
    "model": {
-    "n": 217,
-    "wins": 192,
-    "p_sum": 187.0676,
-    "implied_sum": 192.4096,
-    "claimed_sum": -5.5267,
-    "return_sum": -0.17
+    "n": 221,
+    "wins": 195,
+    "p_sum": 190.1829,
+    "implied_sum": 195.8452,
+    "claimed_sum": -5.894,
+    "return_sum": -0.68
    },
    "sharp": {
-    "n": 1060,
-    "wins": 805,
-    "p_sum": 793.9777,
-    "implied_sum": 820.7964,
-    "claimed_sum": -34.3168,
-    "return_sum": -17.86
+    "n": 1064,
+    "wins": 808,
+    "p_sum": 797.1578,
+    "implied_sum": 824.0836,
+    "claimed_sum": -34.4502,
+    "return_sum": -18.168
    },
    "unknown": {
     "n": 43,
@@ -41916,12 +41764,12 @@
   },
   "market": {
    "ou": {
-    "n": 563,
-    "wins": 468,
-    "p_sum": 460.2462,
-    "implied_sum": 470.9952,
-    "claimed_sum": -12.5986,
-    "return_sum": -2.592
+    "n": 567,
+    "wins": 472,
+    "p_sum": 463.3979,
+    "implied_sum": 474.3371,
+    "claimed_sum": -12.8238,
+    "return_sum": -1.73
    },
    "dnb": {
     "n": 48,
@@ -41932,20 +41780,20 @@
     "return_sum": -3.484
    },
    "ah": {
-    "n": 166,
-    "wins": 136,
-    "p_sum": 130.9959,
-    "implied_sum": 135.6365,
-    "claimed_sum": -5.799,
-    "return_sum": 0.853
+    "n": 168,
+    "wins": 137,
+    "p_sum": 132.5632,
+    "implied_sum": 137.3841,
+    "claimed_sum": -6.0048,
+    "return_sum": -0.027
    },
    "ts": {
-    "n": 273,
-    "wins": 204,
-    "p_sum": 212.2041,
-    "implied_sum": 219.0321,
-    "claimed_sum": -8.6998,
-    "return_sum": -17.822
+    "n": 275,
+    "wins": 205,
+    "p_sum": 213.7805,
+    "implied_sum": 220.6654,
+    "claimed_sum": -8.7695,
+    "return_sum": -18.622
    },
    "1x2": {
     "n": 39,
