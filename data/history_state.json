@@ -5170,8 +5170,8 @@
       "away": "Nott'm Forest"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-1"
     },
     {
      "id": "id1000001772221442|ou:1.5:over",
@@ -5355,34 +5355,34 @@
    "price_sum": 1133.907
   },
   "0.75": {
-   "n": 1094,
-   "wins": 847,
-   "p_sum": 847.1836,
-   "price_sum": 1337.294
+   "n": 1096,
+   "wins": 849,
+   "p_sum": 848.6993,
+   "price_sum": 1339.854
   },
   "0.70": {
-   "n": 1020,
-   "wins": 765,
-   "p_sum": 740.3201,
-   "price_sum": 1334.179
+   "n": 1021,
+   "wins": 766,
+   "p_sum": 741.0382,
+   "price_sum": 1335.519
   },
   "0.90": {
-   "n": 919,
-   "wins": 830,
-   "p_sum": 851.5162,
-   "price_sum": 975.13
+   "n": 921,
+   "wins": 832,
+   "p_sum": 853.3856,
+   "price_sum": 977.28
   },
   "0.65": {
-   "n": 921,
-   "wins": 649,
-   "p_sum": 622.2856,
-   "price_sum": 1274.612
+   "n": 922,
+   "wins": 650,
+   "p_sum": 622.9589,
+   "price_sum": 1276.052
   },
   "0.80": {
-   "n": 1066,
-   "wins": 899,
-   "p_sum": 880.6474,
-   "price_sum": 1242.797
+   "n": 1067,
+   "wins": 900,
+   "p_sum": 881.4657,
+   "price_sum": 1243.997
   },
   "0.95": {
    "n": 402,
@@ -34984,139 +34984,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221446|ah:1:+1.5": {
-   "id": "id1000001772221446|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Hull City +1.5 (handicap)",
-   "match": "Hull City v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.28,
-   "p_win": 0.7533,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221446|ou:0.5:over": {
-   "id": "id1000001772221446|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Hull City v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9388,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221446|ou:1.5:over": {
-   "id": "id1000001772221446|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Hull City v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.28,
-   "p_win": 0.7624,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221446|ou:3.5:under": {
-   "id": "id1000001772221446|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Hull City v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.34,
-   "p_win": 0.7181,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221446|ou:4.5:under": {
-   "id": "id1000001772221446|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Hull City v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.11,
-   "p_win": 0.9306,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Nott'm Forest"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221446|ts:1:yes": {
-   "id": "id1000001772221446|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Hull City to score",
-   "match": "Hull City v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.44,
-   "p_win": 0.6733,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221446|ts:2:yes": {
-   "id": "id1000001772221446|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Nottingham Forest to score",
-   "match": "Hull City v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.2,
-   "p_win": 0.8183,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221432|ah:1:+1.5": {
    "id": "id1000001772221432|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -35824,28 +35691,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3583,
-    "wins": 2690,
-    "p_sum": 2585.9349,
-    "implied_sum": 2844.6934,
-    "claimed_sum": -325.3186,
-    "return_sum": -193.898
+    "n": 3586,
+    "wins": 2693,
+    "p_sum": 2588.0796,
+    "implied_sum": 2846.9154,
+    "claimed_sum": -325.4225,
+    "return_sum": -192.838
    },
    "flat": {
-    "n": 3916,
-    "wins": 3216,
-    "p_sum": 3234.3498,
-    "implied_sum": 3287.2591,
-    "claimed_sum": -62.8973,
-    "return_sum": -74.254
+    "n": 3919,
+    "wins": 3219,
+    "p_sum": 3236.8693,
+    "implied_sum": 3289.8352,
+    "claimed_sum": -62.963,
+    "return_sum": -73.734
    },
    "some": {
-    "n": 170,
-    "wins": 130,
-    "p_sum": 137.8076,
-    "implied_sum": 134.6796,
-    "claimed_sum": 3.9395,
-    "return_sum": -6.55
+    "n": 171,
+    "wins": 131,
+    "p_sum": 138.7382,
+    "implied_sum": 135.5805,
+    "claimed_sum": 3.9725,
+    "return_sum": -6.44
    },
    "big": {
     "n": 57,
@@ -35858,20 +35725,20 @@
   },
   "source": {
    "model": {
-    "n": 227,
-    "wins": 201,
-    "p_sum": 194.9595,
-    "implied_sum": 200.8945,
-    "claimed_sum": -6.2198,
-    "return_sum": 0.46
+    "n": 228,
+    "wins": 202,
+    "p_sum": 195.8901,
+    "implied_sum": 201.7954,
+    "claimed_sum": -6.1868,
+    "return_sum": 0.57
    },
    "sharp": {
-    "n": 1080,
-    "wins": 822,
-    "p_sum": 808.6137,
-    "implied_sum": 836.6908,
-    "claimed_sum": -35.821,
-    "return_sum": -16.268
+    "n": 1086,
+    "wins": 828,
+    "p_sum": 813.2779,
+    "implied_sum": 841.4887,
+    "claimed_sum": -35.9906,
+    "return_sum": -14.688
    },
    "unknown": {
     "n": 43,
@@ -35916,12 +35783,12 @@
   },
   "market": {
    "ou": {
-    "n": 576,
-    "wins": 481,
-    "p_sum": 470.3777,
-    "implied_sum": 481.6533,
-    "claimed_sum": -13.2382,
-    "return_sum": 0.54
+    "n": 580,
+    "wins": 485,
+    "p_sum": 473.7276,
+    "implied_sum": 485.0433,
+    "claimed_sum": -13.2906,
+    "return_sum": 1.31
    },
    "dnb": {
     "n": 51,
@@ -35932,20 +35799,20 @@
     "return_sum": -2.884
    },
    "ah": {
-    "n": 170,
-    "wins": 138,
-    "p_sum": 133.837,
-    "implied_sum": 138.7223,
-    "claimed_sum": -6.1016,
-    "return_sum": -0.507
+    "n": 171,
+    "wins": 139,
+    "p_sum": 134.5903,
+    "implied_sum": 139.5035,
+    "claimed_sum": -6.1374,
+    "return_sum": -0.227
    },
    "ts": {
-    "n": 280,
-    "wins": 209,
-    "p_sum": 217.8526,
-    "implied_sum": 224.8443,
-    "claimed_sum": -8.9008,
-    "return_sum": -18.972
+    "n": 282,
+    "wins": 211,
+    "p_sum": 219.3442,
+    "implied_sum": 226.372,
+    "claimed_sum": -8.9492,
+    "return_sum": -18.332
    },
    "1x2": {
     "n": 41,
