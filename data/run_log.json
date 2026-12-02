@@ -1,49 +1,31 @@
 {
- "started_at": "2026-12-01T09:46:56Z",
+ "started_at": "2026-12-02T09:39:13Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not covered today (saving requests): League One, League Two, Premiership, LaLiga, Championship"
+  "Saving requests for the rest of the month; showing the last odds.",
+  "Reused odds snapshot from 2026-12-01T09:46:56Z."
  ],
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 0,
-  "remaining": 250
+  "used": 7,
+  "remaining": 243
  },
  "plan": {
-  "allowance": 8,
-  "remaining": 250,
-  "share": 8.2,
-  "weekday_weight": 1,
-  "fetch": true,
-  "leagues_with_games": 5,
-  "chunks_needed": 1,
-  "chunks_fetched": 0,
-  "matches_priced": 0,
-  "planned_calls": 7
+  "allowance": 0,
+  "remaining": 243,
+  "share": 0.0,
+  "weekday_weight": 0,
+  "fetch": false
  },
- "core": {
-  "competitions": [
-   "Premier League"
-  ],
-  "books": [
-   "pinnacle",
-   "bet365",
-   "paddypower",
-   "williamhill",
-   "unibet",
-   "ladbrokes"
-  ]
- },
- "priority_picks": 0,
  "nfl": {
   "prop_legs": 0,
   "projections": 0
  },
  "builder_seconds": 0.01,
- "fixtures": 10,
- "legs": 74,
+ "fixtures": 9,
+ "legs": 66,
  "slips": 8,
  "books": [
   "bet365",
@@ -51,101 +33,17 @@
   "ladbrokes",
   "unibet"
  ],
- "model_fixtures": 10,
+ "model_fixtures": 9,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.43,
+   "seconds": 0.38,
    "billable": false,
-   "note": ""
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "sportId": 10,
-    "from": "2026-12-01T09:46:56Z",
-    "to": "2026-12-03T08:46:56Z"
-   },
-   "status": 200,
-   "seconds": 0.64,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.73,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17",
-    "bookmaker": "bet365",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.95,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17",
-    "bookmaker": "paddypower",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.91,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17",
-    "bookmaker": "williamhill",
-    "oddsFormat": "decimal"
-   },
-   "status": 404,
-   "seconds": 0.22,
-   "billable": true,
-   "note": "{\"error\":{\"message\":\"No fixtures found for the specified tournament IDs and bookmaker.\",\"code\":\"FIXTURE_NOT_FOUND\",\"details\":\"Please check the provided tournament IDs and try again.\"}}"
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17",
-    "bookmaker": "unibet",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 1.02,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "17",
-    "bookmaker": "ladbrokes",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 1.16,
-   "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-01T09:47:25Z"
+ "finished_at": "2026-12-02T09:39:20Z"
 }
