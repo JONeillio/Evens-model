@@ -5189,8 +5189,8 @@
       "away": "Crystal Palace"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-1"
     },
     {
      "id": "id1000001772221436|ou:4.5:under",
@@ -5246,8 +5246,8 @@
       "away": "Sunderland"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-1"
     }
    ],
    "status": "pending",
@@ -5349,34 +5349,34 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1019,
-   "wins": 889,
-   "p_sum": 891.4414,
-   "price_sum": 1132.677
+   "n": 1020,
+   "wins": 890,
+   "p_sum": 892.3306,
+   "price_sum": 1133.907
   },
   "0.75": {
-   "n": 1092,
-   "wins": 845,
-   "p_sum": 845.6731,
-   "price_sum": 1334.874
+   "n": 1094,
+   "wins": 847,
+   "p_sum": 847.1836,
+   "price_sum": 1337.294
   },
   "0.70": {
-   "n": 1019,
-   "wins": 764,
-   "p_sum": 739.5976,
-   "price_sum": 1333.029
+   "n": 1020,
+   "wins": 765,
+   "p_sum": 740.3201,
+   "price_sum": 1334.179
   },
   "0.90": {
-   "n": 916,
-   "wins": 827,
-   "p_sum": 848.7777,
-   "price_sum": 971.86
+   "n": 919,
+   "wins": 830,
+   "p_sum": 851.5162,
+   "price_sum": 975.13
   },
   "0.65": {
-   "n": 920,
-   "wins": 648,
-   "p_sum": 621.5979,
-   "price_sum": 1273.212
+   "n": 921,
+   "wins": 649,
+   "p_sum": 622.2856,
+   "price_sum": 1274.612
   },
   "0.80": {
    "n": 1066,
@@ -5391,16 +5391,16 @@
    "price_sum": 414.78
   },
   "0.55": {
-   "n": 358,
-   "wins": 222,
-   "p_sum": 206.9691,
-   "price_sum": 536.956
+   "n": 359,
+   "wins": 223,
+   "p_sum": 207.5209,
+   "price_sum": 538.026
   },
   "0.60": {
-   "n": 920,
-   "wins": 601,
-   "p_sum": 576.0666,
-   "price_sum": 1355.128
+   "n": 925,
+   "wins": 606,
+   "p_sum": 579.1841,
+   "price_sum": 1362.318
   }
  },
  "legs_pending": {
@@ -34984,139 +34984,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221442|1x2:1": {
-   "id": "id1000001772221442|1x2:1",
-   "key": "1x2:1",
-   "label": "Chelsea FC to win",
-   "match": "Chelsea FC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.6,
-   "p_win": 0.6215,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221442|ah:2:+1.5": {
-   "id": "id1000001772221442|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Crystal Palace +1.5 (handicap)",
-   "match": "Chelsea FC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.52,
-   "p_win": 0.615,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221442|dnb:1": {
-   "id": "id1000001772221442|dnb:1",
-   "key": "dnb:1",
-   "label": "Chelsea FC (draw no bet)",
-   "match": "Chelsea FC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.23,
-   "p_win": 0.6269,
-   "p_void": 0.2032,
-   "fd": {
-    "div": "E0",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221442|ou:1.5:over": {
-   "id": "id1000001772221442|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Chelsea FC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.13,
-   "p_win": 0.9109,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221442|ou:4.5:under": {
-   "id": "id1000001772221442|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Chelsea FC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.26,
-   "p_win": 0.6337,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221442|ts:1:yes": {
-   "id": "id1000001772221442|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Chelsea FC to score",
-   "match": "Chelsea FC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.08,
-   "p_win": 0.904,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221442|ts:2:yes": {
-   "id": "id1000001772221442|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Crystal Palace to score",
-   "match": "Chelsea FC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.4,
-   "p_win": 0.6877,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Chelsea",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221446|ah:1:+1.5": {
    "id": "id1000001772221446|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -35245,139 +35112,6 @@
     "div": "E0",
     "home": "Hull",
     "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221448|1x2:1": {
-   "id": "id1000001772221448|1x2:1",
-   "key": "1x2:1",
-   "label": "Liverpool FC to win",
-   "match": "Liverpool FC v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.33,
-   "p_win": 0.7521,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221448|dc:1X": {
-   "id": "id1000001772221448|dc:1X",
-   "key": "dc:1X",
-   "label": "Liverpool FC or draw",
-   "match": "Liverpool FC v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.07,
-   "p_win": 0.5518,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221448|dnb:1": {
-   "id": "id1000001772221448|dnb:1",
-   "key": "dnb:1",
-   "label": "Liverpool FC (draw no bet)",
-   "match": "Liverpool FC v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.09,
-   "p_win": 0.7584,
-   "p_void": 0.1593,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221448|ou:1.5:over": {
-   "id": "id1000001772221448|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Liverpool FC v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.15,
-   "p_win": 0.7225,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Sunderland"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221448|ou:3.5:under": {
-   "id": "id1000001772221448|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Liverpool FC v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.58,
-   "p_win": 0.6204,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221448|ou:4.5:under": {
-   "id": "id1000001772221448|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Liverpool FC v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.23,
-   "p_win": 0.8892,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Sunderland"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221448|ts:1:yes": {
-   "id": "id1000001772221448|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Liverpool FC to score",
-   "match": "Liverpool FC v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-02T19:30:00Z",
-   "price": 1.06,
-   "p_win": 0.9236,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Sunderland"
    },
    "source": "sharp",
    "result": null,
@@ -36090,54 +35824,54 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3576,
-    "wins": 2683,
-    "p_sum": 2581.3389,
-    "implied_sum": 2838.9929,
-    "claimed_sum": -324.0338,
-    "return_sum": -195.618
+    "n": 3583,
+    "wins": 2690,
+    "p_sum": 2585.9349,
+    "implied_sum": 2844.6934,
+    "claimed_sum": -325.3186,
+    "return_sum": -193.898
    },
    "flat": {
-    "n": 3911,
-    "wins": 3211,
-    "p_sum": 3230.5282,
-    "implied_sum": 3283.38,
-    "claimed_sum": -62.8275,
-    "return_sum": -75.904
+    "n": 3916,
+    "wins": 3216,
+    "p_sum": 3234.3498,
+    "implied_sum": 3287.2591,
+    "claimed_sum": -62.8973,
+    "return_sum": -74.254
    },
    "some": {
-    "n": 169,
-    "wins": 129,
-    "p_sum": 136.8967,
-    "implied_sum": 133.7946,
-    "claimed_sum": 3.9102,
-    "return_sum": -6.68
+    "n": 170,
+    "wins": 130,
+    "p_sum": 137.8076,
+    "implied_sum": 134.6796,
+    "claimed_sum": 3.9395,
+    "return_sum": -6.55
    },
    "big": {
-    "n": 56,
-    "wins": 48,
-    "p_sum": 48.116,
-    "implied_sum": 43.5235,
-    "claimed_sum": 6.065,
-    "return_sum": 5.782
+    "n": 57,
+    "wins": 49,
+    "p_sum": 49.0052,
+    "implied_sum": 44.3365,
+    "claimed_sum": 6.1587,
+    "return_sum": 6.012
    }
   },
   "source": {
    "model": {
-    "n": 223,
-    "wins": 197,
-    "p_sum": 191.8032,
-    "implied_sum": 197.5332,
-    "claimed_sum": -5.9722,
-    "return_sum": -0.31
+    "n": 227,
+    "wins": 201,
+    "p_sum": 194.9595,
+    "implied_sum": 200.8945,
+    "claimed_sum": -6.2198,
+    "return_sum": 0.46
    },
    "sharp": {
-    "n": 1070,
-    "wins": 812,
-    "p_sum": 801.5523,
-    "implied_sum": 828.7745,
-    "claimed_sum": -34.837,
-    "return_sum": -19.228
+    "n": 1080,
+    "wins": 822,
+    "p_sum": 808.6137,
+    "implied_sum": 836.6908,
+    "claimed_sum": -35.821,
+    "return_sum": -16.268
    },
    "unknown": {
     "n": 43,
@@ -36182,44 +35916,44 @@
   },
   "market": {
    "ou": {
-    "n": 571,
-    "wins": 476,
-    "p_sum": 466.601,
-    "implied_sum": 477.6591,
-    "claimed_sum": -12.9708,
-    "return_sum": -0.81
+    "n": 576,
+    "wins": 481,
+    "p_sum": 470.3777,
+    "implied_sum": 481.6533,
+    "claimed_sum": -13.2382,
+    "return_sum": 0.54
    },
    "dnb": {
-    "n": 49,
-    "wins": 39,
-    "p_sum": 33.6294,
-    "implied_sum": 41.6071,
-    "claimed_sum": -9.5447,
-    "return_sum": -3.204
+    "n": 51,
+    "wins": 41,
+    "p_sum": 35.0147,
+    "implied_sum": 43.3375,
+    "claimed_sum": -9.9469,
+    "return_sum": -2.884
    },
    "ah": {
-    "n": 169,
-    "wins": 137,
-    "p_sum": 133.222,
-    "implied_sum": 138.0644,
-    "claimed_sum": -6.0364,
-    "return_sum": -1.027
+    "n": 170,
+    "wins": 138,
+    "p_sum": 133.837,
+    "implied_sum": 138.7223,
+    "claimed_sum": -6.1016,
+    "return_sum": -0.507
    },
    "ts": {
-    "n": 277,
-    "wins": 206,
-    "p_sum": 215.3373,
-    "implied_sum": 222.2607,
-    "claimed_sum": -8.8189,
-    "return_sum": -19.512
+    "n": 280,
+    "wins": 209,
+    "p_sum": 217.8526,
+    "implied_sum": 224.8443,
+    "claimed_sum": -8.9008,
+    "return_sum": -18.972
    },
    "1x2": {
-    "n": 39,
-    "wins": 28,
-    "p_sum": 27.6954,
-    "implied_sum": 27.916,
-    "claimed_sum": -0.3143,
-    "return_sum": -0.28
+    "n": 41,
+    "wins": 30,
+    "p_sum": 29.069,
+    "implied_sum": 29.2929,
+    "claimed_sum": -0.3196,
+    "return_sum": 0.65
    },
    "btts": {
     "n": 2,
@@ -36230,12 +35964,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 9,
-    "wins": 7,
-    "p_sum": 7.2716,
-    "implied_sum": 7.3887,
-    "claimed_sum": -0.1374,
-    "return_sum": -0.58
+    "n": 10,
+    "wins": 8,
+    "p_sum": 7.8234,
+    "implied_sum": 8.3233,
+    "claimed_sum": -0.547,
+    "return_sum": -0.51
    },
    "nfl-ml": {
     "n": 43,
