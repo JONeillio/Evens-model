@@ -423,6 +423,70 @@
    "a": 0,
    "src": "fd",
    "at": "2026-12-01T22:45:10Z"
+  },
+  "id1000001772221442": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
+  },
+  "id1000001772221446": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
+  },
+  "id1000001772221448": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
+  },
+  "id1000001772221450": {
+   "s": "LIVE",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
+  },
+  "id1000001772221432": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
+  },
+  "id1000001772221434": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
+  },
+  "id1000001772221436": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
+  },
+  "id1000001772221452": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-02T21:21:05Z"
   }
  },
  "budget": {
@@ -439,10 +503,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-02T19:16:44Z"
+   "at": "2026-12-02T21:21:05Z"
   }
  },
- "last_called_at": "2026-12-02T19:16:44Z",
+ "last_called_at": "2026-12-02T21:21:05Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1030,33 +1094,58 @@
   "id1400003171516082": {},
   "id1000001772221444": {
    "fd": "560668"
+  },
+  "id1000001772221442": {
+   "fd": "560665"
+  },
+  "id1000001772221446": {
+   "fd": "560664"
+  },
+  "id1000001772221448": {
+   "fd": "560663"
+  },
+  "id1000001772221450": {
+   "fd": "560669"
+  },
+  "id1000001772221432": {
+   "fd": "560666"
+  },
+  "id1000001772221434": {
+   "fd": "560671"
+  },
+  "id1000001772221436": {
+   "fd": "560667"
+  },
+  "id1000001772221452": {
+   "fd": "560670"
   }
  },
  "last_log": {
-  "at": "2026-12-02T19:16:44Z",
-  "want": 1,
-  "live": false,
+  "at": "2026-12-02T21:21:05Z",
+  "want": 9,
+  "live": true,
   "called": true,
   "calls": [
    {
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-01",
-    "to": "2026-12-02",
+    "to": "2026-12-03",
     "status": 200,
     "error": "",
-    "results": 1
+    "results": 11
    }
   ],
-  "changed": 0,
+  "changed": 8,
   "coverage": {
-   "checked": 1,
+   "checked": 9,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 8,
    "unmatched": [
     "Tampa Bay Buccaneers v Carolina Panthers (NFL)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-02T00:21:21Z"
 }
