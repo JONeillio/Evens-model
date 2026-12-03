@@ -1,19 +1,5 @@
 {
  "fixtures": {
-  "id1000001872340096": {
-   "home": "Swansea City",
-   "away": "Cardiff City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-11-29T12:00:00Z"
-  },
-  "id1000001772221418": {
-   "home": "Everton FC",
-   "away": "Liverpool FC",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-11-29T12:00:00Z"
-  },
   "id1000001772221414": {
    "home": "Brighton & Hove Albion",
    "away": "Newcastle United",
@@ -48,13 +34,6 @@
    "league": "Premier League",
    "country": "England",
    "kickoff": "2026-11-29T16:30:00Z"
-  },
-  "id1100013273719776": {
-   "home": "Houston Rockets",
-   "away": "Philadelphia 76ers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-11-29T01:30:00Z"
   },
   "id1400003171516062": {
    "home": "Cincinnati Bengals",
@@ -132,34 +111,6 @@
    "league": "NFL",
    "country": "USA",
    "kickoff": "2026-12-01T01:15:00Z"
-  },
-  "id1000004472514006": {
-   "home": "1. FC Magdeburg",
-   "away": "Energie Cottbus",
-   "league": "2. Bundesliga",
-   "country": "Germany",
-   "kickoff": "2026-11-29T12:30:00Z"
-  },
-  "id1000004472514008": {
-   "home": "Eintracht Braunschweig",
-   "away": "VFL Wolfsburg",
-   "league": "2. Bundesliga",
-   "country": "Germany",
-   "kickoff": "2026-11-29T12:30:00Z"
-  },
-  "id1000004472514010": {
-   "home": "Greuther Furth",
-   "away": "Arminia Bielefeld",
-   "league": "2. Bundesliga",
-   "country": "Germany",
-   "kickoff": "2026-11-29T12:30:00Z"
-  },
-  "id1000005272723342": {
-   "home": "Eyupspor",
-   "away": "Istanbul Basaksehir",
-   "league": "Super Lig",
-   "country": "Turkey",
-   "kickoff": "2026-11-29T13:00:00Z"
   },
   "id1000003772041274": {
    "home": "Fortuna Sittard",
@@ -321,25 +272,142 @@
    "league": "Premier League",
    "country": "England",
    "kickoff": "2026-12-03T20:00:00Z"
+  },
+  "id1400003171516084": {
+   "home": "Los Angeles Rams",
+   "away": "Kansas City Chiefs",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-04T01:15:00Z"
+  },
+  "id1000001872340120": {
+   "home": "Sheffield United",
+   "away": "West Ham United",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-04T20:00:00Z"
+  },
+  "id1000001872340104": {
+   "home": "Bolton Wanderers",
+   "away": "Blackburn Rovers",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T12:30:00Z"
+  },
+  "id1000001872340106": {
+   "home": "Bristol City",
+   "away": "Swansea City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T12:30:00Z"
+  },
+  "id1000001872340114": {
+   "home": "Middlesbrough FC",
+   "away": "Derby County",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T12:30:00Z"
+  },
+  "id1000001872340124": {
+   "home": "Watford FC",
+   "away": "Millwall FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T12:30:00Z"
+  },
+  "id1000001772221462": {
+   "home": "Chelsea FC",
+   "away": "Liverpool FC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-05T12:30:00Z"
+  },
+  "id1000001872340110": {
+   "home": "Cardiff City",
+   "away": "Lincoln City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001872340112": {
+   "home": "Charlton Athletic",
+   "away": "Birmingham City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001872340116": {
+   "home": "Norwich City",
+   "away": "Wrexham AFC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001872340118": {
+   "home": "Portsmouth FC",
+   "away": "West Bromwich Albion",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001872340122": {
+   "home": "Stoke City",
+   "away": "Queens Park Rangers",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001872340126": {
+   "home": "Wolverhampton Wanderers",
+   "away": "Southampton FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001772221456": {
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001772221458": {
+   "home": "AFC Bournemouth",
+   "away": "Hull City",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001772221466": {
+   "home": "Leeds United",
+   "away": "Ipswich Town",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001772221468": {
+   "home": "Manchester United",
+   "away": "Coventry City",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001772221472": {
+   "home": "Nottingham Forest",
+   "away": "Brighton & Hove Albion",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-05T17:30:00Z"
+  },
+  "id1000001772221460": {
+   "home": "Brentford FC",
+   "away": "Manchester City",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-05T20:00:00Z"
   }
  },
  "scores": {
-  "id1000001872340096": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-11-29T14:03:45Z"
-  },
-  "id1000001772221418": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-11-29T14:03:45Z"
-  },
   "id1000003772041274": {
    "s": "FT",
    "min": null,
