@@ -341,12 +341,12 @@
    "at": "2026-12-02T23:16:15Z"
   },
   "id1000001772221454": {
-   "s": "NS",
+   "s": "LIVE",
    "min": null,
-   "h": null,
-   "a": null,
+   "h": 1,
+   "a": 1,
    "src": "fd",
-   "at": "2026-12-03T21:43:59Z"
+   "at": "2026-12-03T21:49:01Z"
   }
  },
  "budget": {
@@ -363,10 +363,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-03T21:43:59Z"
+   "at": "2026-12-03T21:49:01Z"
   }
  },
- "last_called_at": "2026-12-03T21:43:59Z",
+ "last_called_at": "2026-12-03T21:49:01Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -984,7 +984,7 @@
   }
  },
  "last_log": {
-  "at": "2026-12-03T21:43:59Z",
+  "at": "2026-12-03T21:49:01Z",
   "want": 1,
   "live": true,
   "called": true,
