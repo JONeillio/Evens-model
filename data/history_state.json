@@ -5577,22 +5577,22 @@
    "price_sum": 1138.507
   },
   "0.75": {
-   "n": 1098,
-   "wins": 850,
-   "p_sum": 850.2028,
-   "price_sum": 1342.334
+   "n": 1099,
+   "wins": 851,
+   "p_sum": 850.962,
+   "price_sum": 1343.604
   },
   "0.70": {
-   "n": 1027,
-   "wins": 771,
-   "p_sum": 745.4476,
-   "price_sum": 1343.079
+   "n": 1029,
+   "wins": 773,
+   "p_sum": 746.8687,
+   "price_sum": 1345.769
   },
   "0.90": {
-   "n": 926,
-   "wins": 836,
-   "p_sum": 858.0481,
-   "price_sum": 982.55
+   "n": 927,
+   "wins": 837,
+   "p_sum": 858.9847,
+   "price_sum": 983.602
   },
   "0.65": {
    "n": 926,
@@ -5601,16 +5601,16 @@
    "price_sum": 1281.542
   },
   "0.80": {
-   "n": 1074,
-   "wins": 906,
-   "p_sum": 887.2807,
-   "price_sum": 1252.157
+   "n": 1075,
+   "wins": 907,
+   "p_sum": 888.1164,
+   "price_sum": 1253.327
   },
   "0.95": {
-   "n": 402,
-   "wins": 376,
-   "p_sum": 386.109,
-   "price_sum": 414.78
+   "n": 403,
+   "wins": 377,
+   "p_sum": 387.0623,
+   "price_sum": 415.89
   },
   "0.55": {
    "n": 359,
@@ -5619,10 +5619,10 @@
    "price_sum": 538.026
   },
   "0.60": {
-   "n": 926,
-   "wins": 607,
-   "p_sum": 579.8337,
-   "price_sum": 1363.768
+   "n": 927,
+   "wins": 608,
+   "p_sum": 580.4627,
+   "price_sum": 1365.298
   }
  },
  "legs_pending": {
@@ -29656,158 +29656,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221454|ah:2:+1.5": {
-   "id": "id1000001772221454|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Fulham FC +1.5 (handicap)",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7036,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221454|dnb:1": {
-   "id": "id1000001772221454|dnb:1",
-   "key": "dnb:1",
-   "label": "Tottenham Hotspur (draw no bet)",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.3,
-   "p_win": 0.5548,
-   "p_void": 0.2514,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221454|ou:0.5:over": {
-   "id": "id1000001772221454|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.052,
-   "p_win": 0.9366,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221454|ou:1.5:over": {
-   "id": "id1000001772221454|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.27,
-   "p_win": 0.7592,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221454|ou:3.5:under": {
-   "id": "id1000001772221454|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.34,
-   "p_win": 0.7175,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221454|ou:4.5:under": {
-   "id": "id1000001772221454|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.11,
-   "p_win": 0.9533,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221454|ts:1:yes": {
-   "id": "id1000001772221454|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Tottenham Hotspur to score",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8357,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221454|ts:2:yes": {
-   "id": "id1000001772221454|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Fulham FC to score",
-   "match": "Tottenham Hotspur v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00Z",
-   "price": 1.53,
-   "p_win": 0.629,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Tottenham",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1400003171516084|nfl-sp:1:+10.5": {
    "id": "id1400003171516084|nfl-sp:1:+10.5",
    "key": "nfl-sp:1:+10.5",
@@ -34027,20 +33875,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3603,
-    "wins": 2708,
-    "p_sum": 2601.193,
-    "implied_sum": 2860.9596,
-    "claimed_sum": -326.5503,
-    "return_sum": -191.568
+    "n": 3607,
+    "wins": 2712,
+    "p_sum": 2604.0023,
+    "implied_sum": 2863.8876,
+    "claimed_sum": -326.7123,
+    "return_sum": -190.078
    },
    "flat": {
-    "n": 3927,
-    "wins": 3225,
-    "p_sum": 3243.4919,
-    "implied_sum": 3296.627,
-    "claimed_sum": -63.162,
-    "return_sum": -74.384
+    "n": 3929,
+    "wins": 3227,
+    "p_sum": 3245.2642,
+    "implied_sum": 3298.4323,
+    "claimed_sum": -63.1989,
+    "return_sum": -74.162
    },
    "some": {
     "n": 175,
@@ -34051,30 +33899,30 @@
     "return_sum": -5.74
    },
    "big": {
-    "n": 57,
-    "wins": 49,
-    "p_sum": 49.0052,
-    "implied_sum": 44.3365,
-    "claimed_sum": 6.1587,
-    "return_sum": 6.012
+    "n": 58,
+    "wins": 50,
+    "p_sum": 49.9585,
+    "implied_sum": 45.2374,
+    "claimed_sum": 6.2169,
+    "return_sum": 6.122
    }
   },
   "source": {
    "model": {
-    "n": 241,
-    "wins": 214,
-    "p_sum": 206.4924,
-    "implied_sum": 212.9481,
-    "claimed_sum": -6.8377,
-    "return_sum": 1.56
+    "n": 242,
+    "wins": 215,
+    "p_sum": 207.4457,
+    "implied_sum": 213.849,
+    "claimed_sum": -6.7795,
+    "return_sum": 1.67
    },
    "sharp": {
-    "n": 1102,
-    "wins": 841,
-    "p_sum": 825.9098,
-    "implied_sum": 854.5785,
-    "claimed_sum": -36.559,
-    "return_sum": -14.358
+    "n": 1108,
+    "wins": 847,
+    "p_sum": 830.4914,
+    "implied_sum": 859.3118,
+    "claimed_sum": -36.7579,
+    "return_sum": -12.646
    },
    "unknown": {
     "n": 43,
@@ -34119,12 +33967,12 @@
   },
   "market": {
    "ou": {
-    "n": 594,
-    "wins": 497,
-    "p_sum": 485.0195,
-    "implied_sum": 496.7993,
-    "claimed_sum": -13.8601,
-    "return_sum": 1.97
+    "n": 598,
+    "wins": 501,
+    "p_sum": 488.3861,
+    "implied_sum": 500.1845,
+    "claimed_sum": -13.8909,
+    "return_sum": 2.742
    },
    "dnb": {
     "n": 51,
@@ -34135,20 +33983,20 @@
     "return_sum": -2.884
    },
    "ah": {
-    "n": 178,
-    "wins": 146,
-    "p_sum": 140.2419,
-    "implied_sum": 145.4677,
-    "claimed_sum": -6.5,
-    "return_sum": 1.033
+    "n": 179,
+    "wins": 147,
+    "p_sum": 140.9455,
+    "implied_sum": 146.2084,
+    "claimed_sum": -6.5501,
+    "return_sum": 1.383
    },
    "ts": {
-    "n": 290,
-    "wins": 217,
-    "p_sum": 225.6349,
-    "implied_sum": 232.8942,
-    "claimed_sum": -9.2364,
-    "return_sum": -18.932
+    "n": 292,
+    "wins": 219,
+    "p_sum": 227.0996,
+    "implied_sum": 234.4025,
+    "claimed_sum": -9.2962,
+    "return_sum": -18.232
    },
    "1x2": {
     "n": 41,
