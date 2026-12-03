@@ -1,12 +1,5 @@
 {
  "fixtures": {
-  "id1000001772221412": {
-   "home": "Arsenal FC",
-   "away": "Manchester City",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-11-29T16:30:00Z"
-  },
   "id1400003171516062": {
    "home": "Cincinnati Bengals",
    "away": "New Orleans Saints",
@@ -359,14 +352,6 @@
   }
  },
  "scores": {
-  "id1000001772221412": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-11-29T18:37:16Z"
-  },
   "id1000001772221444": {
    "s": "FT",
    "min": null,
