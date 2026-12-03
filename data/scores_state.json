@@ -1,33 +1,5 @@
 {
  "fixtures": {
-  "id1000001772221414": {
-   "home": "Brighton & Hove Albion",
-   "away": "Newcastle United",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-11-29T14:05:00Z"
-  },
-  "id1000001772221416": {
-   "home": "Crystal Palace",
-   "away": "Hull City",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-11-29T14:05:00Z"
-  },
-  "id1000001772221420": {
-   "home": "Fulham FC",
-   "away": "AFC Bournemouth",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-11-29T14:05:00Z"
-  },
-  "id1000001772221430": {
-   "home": "Sunderland AFC",
-   "away": "Tottenham Hotspur",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-11-29T14:05:00Z"
-  },
   "id1000001772221412": {
    "home": "Arsenal FC",
    "away": "Manchester City",
@@ -111,27 +83,6 @@
    "league": "NFL",
    "country": "USA",
    "kickoff": "2026-12-01T01:15:00Z"
-  },
-  "id1000003772041274": {
-   "home": "Fortuna Sittard",
-   "away": "SC Heerenveen",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "kickoff": "2026-11-29T13:30:00Z"
-  },
-  "id1000005373093178": {
-   "home": "FC Sudtirol Bolzano",
-   "away": "Mantova 1911",
-   "league": "Serie B",
-   "country": "Italy",
-   "kickoff": "2026-11-29T14:00:00Z"
-  },
-  "id1000003672201734": {
-   "home": "Heart of Midlothian FC",
-   "away": "Celtic Glasgow",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-11-29T15:00:00Z"
   },
   "id1100013273719784": {
    "home": "Cleveland Cavaliers",
@@ -408,46 +359,6 @@
   }
  },
  "scores": {
-  "id1000003772041274": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-11-29T15:41:19Z"
-  },
-  "id1000001772221414": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-11-29T16:15:40Z"
-  },
-  "id1000001772221416": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 3,
-   "src": "fd",
-   "at": "2026-11-29T16:15:40Z"
-  },
-  "id1000001772221420": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-11-29T16:15:40Z"
-  },
-  "id1000001772221430": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-11-29T16:15:40Z"
-  },
   "id1000001772221412": {
    "s": "FT",
    "min": null,
