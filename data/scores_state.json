@@ -1,47 +1,5 @@
 {
  "fixtures": {
-  "id1400003171516062": {
-   "home": "Cincinnati Bengals",
-   "away": "New Orleans Saints",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-11-29T18:00:00Z"
-  },
-  "id1400003171516066": {
-   "home": "Houston Texans",
-   "away": "Baltimore Ravens",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-11-29T18:00:00Z"
-  },
-  "id1400003171516068": {
-   "home": "Indianapolis Colts",
-   "away": "New York Giants",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-11-29T18:00:00Z"
-  },
-  "id1400003171516070": {
-   "home": "Miami Dolphins",
-   "away": "New York Jets",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-11-29T18:00:00Z"
-  },
-  "id1400003171516072": {
-   "home": "Minnesota Vikings",
-   "away": "Atlanta Falcons",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-11-29T18:00:00Z"
-  },
-  "id1400003171516074": {
-   "home": "Jacksonville Jaguars",
-   "away": "Tennessee Titans",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-11-29T18:00:00Z"
-  },
   "id1400003171516080": {
    "home": "Los Angeles Chargers",
    "away": "New England Patriots",
