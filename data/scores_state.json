@@ -209,6 +209,195 @@
    "league": "Premier League",
    "country": "England",
    "kickoff": "2026-12-05T20:00:00Z"
+  },
+  "id1000001976511440": {
+   "home": "Wimborne Town",
+   "away": "Bradford City FC",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-04T19:30:00Z"
+  },
+  "id1000001976511446": {
+   "home": "Wycombe Wanderers",
+   "away": "Milton Keynes Dons",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-04T19:45:00Z"
+  },
+  "id1100013277258498": {
+   "home": "Atlanta Hawks",
+   "away": "Philadelphia 76ers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-05T00:00:00Z"
+  },
+  "id1100013277258500": {
+   "home": "Dallas Mavericks",
+   "away": "San Antonio Spurs",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-05T02:30:00Z"
+  },
+  "id1000001976511408": {
+   "home": "Chesterfield FC",
+   "away": "Cheltenham Town",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511412": {
+   "home": "Wigan Athletic",
+   "away": "Barnsley FC",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511414": {
+   "home": "Exeter City",
+   "away": "Stevenage FC",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511418": {
+   "home": "York City FC",
+   "away": "Carlisle United",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511426": {
+   "home": "Colchester United",
+   "away": "Mansfield Town",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511428": {
+   "home": "Rochdale AFC",
+   "away": "Newport County",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511432": {
+   "home": "Port Vale",
+   "away": "Leyton Orient London",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511434": {
+   "home": "Grimsby Town",
+   "away": "Oldham Athletic",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511436": {
+   "home": "Shrewsbury Town",
+   "away": "Burton Albion",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511442": {
+   "home": "Rotherham United",
+   "away": "Bristol Rovers",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511444": {
+   "home": "Reading FC",
+   "away": "Stockport County FC",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T15:00:00Z"
+  },
+  "id1000001976511430": {
+   "home": "Dover Athletic FC",
+   "away": "Leicester City",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T17:15:00Z"
+  },
+  "id1000001976511424": {
+   "home": "Barrow AFC",
+   "away": "Kidderminster Harriers FC",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-05T20:00:00Z"
+  },
+  "id1100013277258502": {
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-06T00:30:00Z"
+  },
+  "id1100013277258504": {
+   "home": "Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-06T03:00:00Z"
+  },
+  "id1000001872340108": {
+   "home": "Burnley FC",
+   "away": "Preston North End",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-06T12:00:00Z"
+  },
+  "id1000001976511438": {
+   "home": "Salisbury FC",
+   "away": "Blackpool FC",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-06T12:15:00Z"
+  },
+  "id1000001772221464": {
+   "home": "Everton FC",
+   "away": "Fulham FC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-06T14:00:00Z"
+  },
+  "id1000001772221470": {
+   "home": "Newcastle United",
+   "away": "Sunderland AFC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-06T14:00:00Z"
+  },
+  "id1000001976511422": {
+   "home": "AFC Fylde",
+   "away": "Luton Town",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-06T14:30:00Z"
+  },
+  "id1000001976511420": {
+   "home": "Crewe Alexandra",
+   "away": "Plymouth Argyle",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-06T15:15:00Z"
+  },
+  "id1000001772221474": {
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal FC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-06T16:30:00Z"
+  },
+  "id1000001976511416": {
+   "home": "Plymouth Parkway",
+   "away": "Barnet FC",
+   "league": "FA Cup",
+   "country": "England",
+   "kickoff": "2026-12-06T17:30:00Z"
   }
  },
  "scores": {
@@ -307,10 +496,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-04T02:11:34Z"
+   "at": "2026-12-04T11:54:01Z"
   }
  },
- "last_called_at": "2026-12-04T02:11:34Z",
+ "last_called_at": "2026-12-04T11:54:01Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -929,9 +1118,9 @@
   "id1400003171516084": {}
  },
  "last_log": {
-  "at": "2026-12-04T02:11:34Z",
+  "at": "2026-12-04T11:54:01Z",
   "want": 1,
-  "live": true,
+  "live": false,
   "called": true,
   "calls": [
    {
