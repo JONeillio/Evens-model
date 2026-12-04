@@ -1,24 +1,24 @@
 {
- "started_at": "2026-12-03T09:49:14Z",
+ "started_at": "2026-12-04T08:36:49Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not covered today (saving requests): FA Cup, Bundesliga, Serie A, Ligue 1, National League, LaLiga, Eredivisie, Liga Portugal, 2. Bundesliga, Super Lig, Championship, Ligue 2, Serie B, League Two"
+  "Not covered today (saving requests): Premiership, League Two, League One, National League, Bundesliga, Ligue 1, LaLiga, Serie A, Eredivisie, Liga Portugal, 2. Bundesliga, Championship, Super Lig, Ligue 2, Serie B, League Two, League One, LaLiga 2"
  ],
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 7,
-  "remaining": 243
+  "used": 14,
+  "remaining": 236
  },
  "plan": {
-  "allowance": 8,
-  "remaining": 243,
-  "share": 8.3,
-  "weekday_weight": 1,
+  "allowance": 9,
+  "remaining": 236,
+  "share": 9.6,
+  "weekday_weight": 1.15,
   "fetch": true,
-  "leagues_with_games": 14,
-  "chunks_needed": 3,
+  "leagues_with_games": 18,
+  "chunks_needed": 4,
   "chunks_fetched": 0,
   "matches_priced": 0,
   "planned_calls": 7
@@ -26,8 +26,9 @@
  "core": {
   "competitions": [
    "Premier League",
-   "NFL",
-   "Championship"
+   "Championship",
+   "NBA",
+   "FA Cup"
   ],
   "books": [
    "pinnacle",
@@ -40,13 +41,13 @@
  },
  "priority_picks": 0,
  "nfl": {
-  "prop_legs": 62,
-  "projections": 26
+  "prop_legs": 0,
+  "projections": 0
  },
- "builder_seconds": 0.07,
- "fixtures": 20,
- "legs": 257,
- "slips": 15,
+ "builder_seconds": 0.63,
+ "fixtures": 45,
+ "legs": 522,
+ "slips": 23,
  "books": [
   "bet365",
   "williamhill",
@@ -54,14 +55,14 @@
   "ladbrokes",
   "unibet"
  ],
- "model_fixtures": 19,
+ "model_fixtures": 22,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.5,
+   "seconds": 0.33,
    "billable": false,
    "note": ""
   },
@@ -69,86 +70,86 @@
    "endpoint": "fixtures",
    "params": {
     "sportId": 10,
-    "from": "2026-12-03T09:49:14Z",
-    "to": "2026-12-05T08:49:14Z"
+    "from": "2026-12-04T08:36:49Z",
+    "to": "2026-12-06T07:36:49Z"
    },
    "status": 200,
-   "seconds": 0.59,
+   "seconds": 0.73,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,31,18",
+    "tournamentIds": "17,18,132,19",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.76,
+   "seconds": 0.84,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,31,18",
+    "tournamentIds": "17,18,132,19",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.95,
+   "seconds": 1.16,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,31,18",
+    "tournamentIds": "17,18,132,19",
     "bookmaker": "paddypower",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.89,
+   "seconds": 1.2,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,31,18",
+    "tournamentIds": "17,18,132,19",
     "bookmaker": "williamhill",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.71,
+   "seconds": 0.53,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,31,18",
+    "tournamentIds": "17,18,132,19",
     "bookmaker": "unibet",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.86,
+   "seconds": 1.03,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,31,18",
+    "tournamentIds": "17,18,132,19",
     "bookmaker": "ladbrokes",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.72,
+   "seconds": 1.09,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-03T09:49:40Z"
+ "finished_at": "2026-12-04T08:37:21Z"
 }
