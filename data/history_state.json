@@ -5827,28 +5827,28 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1038,
-   "wins": 906,
-   "p_sum": 908.0318,
-   "price_sum": 1153.991
+   "n": 1039,
+   "wins": 907,
+   "p_sum": 908.9094,
+   "price_sum": 1155.111
   },
   "0.75": {
-   "n": 1120,
-   "wins": 867,
-   "p_sum": 867.273,
-   "price_sum": 1368.81
+   "n": 1123,
+   "wins": 870,
+   "p_sum": 869.5856,
+   "price_sum": 1372.45
   },
   "0.70": {
-   "n": 1047,
-   "wins": 784,
-   "p_sum": 759.9172,
-   "price_sum": 1369.006
+   "n": 1049,
+   "wins": 786,
+   "p_sum": 761.3661,
+   "price_sum": 1371.696
   },
   "0.90": {
-   "n": 946,
-   "wins": 854,
-   "p_sum": 876.5788,
-   "price_sum": 1003.694
+   "n": 947,
+   "wins": 855,
+   "p_sum": 877.5091,
+   "price_sum": 1004.756
   },
   "0.65": {
    "n": 939,
@@ -5857,10 +5857,10 @@
    "price_sum": 1299.131
   },
   "0.80": {
-   "n": 1089,
-   "wins": 916,
-   "p_sum": 899.716,
-   "price_sum": 1269.688
+   "n": 1090,
+   "wins": 917,
+   "p_sum": 900.5191,
+   "price_sum": 1270.888
   },
   "0.95": {
    "n": 410,
@@ -29912,139 +29912,6 @@
    "result": null,
    "score": null
   },
-  "id1000001872340120|ah:1:+1.5": {
-   "id": "id1000001872340120|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Sheffield United +1.5 (handicap)",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8031,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340120|ou:0.5:over": {
-   "id": "id1000001872340120|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9303,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340120|ou:1.5:over": {
-   "id": "id1000001872340120|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7544,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340120|ou:3.5:under": {
-   "id": "id1000001872340120|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7283,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340120|ou:4.5:under": {
-   "id": "id1000001872340120|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8776,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340120|ts:1:yes": {
-   "id": "id1000001872340120|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Sheffield United to score",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7206,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340120|ts:2:yes": {
-   "id": "id1000001872340120|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "West Ham United to score",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7681,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221462|ah:1:+1.5": {
    "id": "id1000001772221462|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -32414,25 +32281,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340120|ah:2:+1.5": {
-   "id": "id1000001872340120|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "West Ham United +1.5 (handicap)",
-   "match": "Sheffield United v West Ham United",
-   "league": "Championship",
-   "kickoff": "2026-12-04T20:00:00Z",
-   "price": 1.11,
-   "p_win": 0.7901,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "West Ham"
-   },
-   "source": "model",
    "result": null,
    "score": null
   },
@@ -38453,20 +38301,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3668,
-    "wins": 2753,
-    "p_sum": 2647.5461,
-    "implied_sum": 2912.3987,
-    "claimed_sum": -332.9941,
-    "return_sum": -199.214
+    "n": 3673,
+    "wins": 2758,
+    "p_sum": 2651.3824,
+    "implied_sum": 2916.466,
+    "claimed_sum": -333.2693,
+    "return_sum": -198.044
    },
    "flat": {
-    "n": 3997,
-    "wins": 3281,
-    "p_sum": 3302.1102,
-    "implied_sum": 3356.2659,
-    "claimed_sum": -64.3528,
-    "return_sum": -79.003
+    "n": 4000,
+    "wins": 3284,
+    "p_sum": 3304.6464,
+    "implied_sum": 3358.8357,
+    "claimed_sum": -64.3914,
+    "return_sum": -78.461
    },
    "some": {
     "n": 175,
@@ -38487,20 +38335,20 @@
   },
   "source": {
    "model": {
-    "n": 242,
-    "wins": 215,
-    "p_sum": 207.4457,
-    "implied_sum": 213.849,
-    "claimed_sum": -6.7795,
-    "return_sum": 1.67
+    "n": 244,
+    "wins": 217,
+    "p_sum": 209.0389,
+    "implied_sum": 215.5832,
+    "claimed_sum": -6.9388,
+    "return_sum": 1.98
    },
    "sharp": {
-    "n": 1113,
-    "wins": 850,
-    "p_sum": 833.9986,
-    "implied_sum": 862.8775,
-    "claimed_sum": -36.839,
-    "return_sum": -13.474
+    "n": 1119,
+    "wins": 856,
+    "p_sum": 838.7779,
+    "implied_sum": 867.7805,
+    "claimed_sum": -36.9935,
+    "return_sum": -12.072
    },
    "unknown": {
     "n": 43,
@@ -38545,12 +38393,12 @@
   },
   "market": {
    "ou": {
-    "n": 598,
-    "wins": 501,
-    "p_sum": 488.3861,
-    "implied_sum": 500.1845,
-    "claimed_sum": -13.8909,
-    "return_sum": 2.742
+    "n": 602,
+    "wins": 505,
+    "p_sum": 491.6767,
+    "implied_sum": 503.5356,
+    "claimed_sum": -13.9639,
+    "return_sum": 3.564
    },
    "dnb": {
     "n": 51,
@@ -38561,20 +38409,20 @@
     "return_sum": -2.884
    },
    "ah": {
-    "n": 179,
-    "wins": 147,
-    "p_sum": 140.9455,
-    "implied_sum": 146.2084,
-    "claimed_sum": -6.5501,
-    "return_sum": 1.383
+    "n": 181,
+    "wins": 149,
+    "p_sum": 142.5387,
+    "implied_sum": 147.9426,
+    "claimed_sum": -6.7094,
+    "return_sum": 1.693
    },
    "ts": {
-    "n": 292,
-    "wins": 219,
-    "p_sum": 227.0996,
-    "implied_sum": 234.4025,
-    "claimed_sum": -9.2962,
-    "return_sum": -18.232
+    "n": 294,
+    "wins": 221,
+    "p_sum": 228.5883,
+    "implied_sum": 235.9544,
+    "claimed_sum": -9.3777,
+    "return_sum": -17.652
    },
    "1x2": {
     "n": 41,
