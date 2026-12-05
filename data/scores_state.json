@@ -726,10 +726,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-05T14:45:15Z"
+   "at": "2026-12-05T14:50:17Z"
   }
  },
- "last_called_at": "2026-12-05T14:45:15Z",
+ "last_called_at": "2026-12-05T14:50:17Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1368,11 +1368,57 @@
   "id1000001772221462": {
    "fd": "560676"
   },
-  "id1000003572513356": {}
+  "id1000003572513356": {},
+  "id1000001872340110": {
+   "fd": "561978"
+  },
+  "id1000001872340112": {
+   "fd": "561981"
+  },
+  "id1000001872340116": {
+   "fd": "561980"
+  },
+  "id1000001872340118": {
+   "fd": "561985"
+  },
+  "id1000001872340122": {
+   "fd": "561986"
+  },
+  "id1000001872340126": {
+   "fd": "561982"
+  },
+  "id1000001772221456": {
+   "fd": "560679"
+  },
+  "id1000001772221458": {
+   "fd": "560678"
+  },
+  "id1000001772221466": {
+   "fd": "560674"
+  },
+  "id1000001772221468": {
+   "fd": "560673"
+  },
+  "id1000001976511408": {},
+  "id1000001976511412": {},
+  "id1000001976511414": {},
+  "id1000001976511418": {},
+  "id1000001976511426": {},
+  "id1000001976511428": {},
+  "id1000001976511432": {},
+  "id1000001976511434": {},
+  "id1000001976511436": {},
+  "id1000001976511442": {},
+  "id1000001976511444": {},
+  "id1000002576714880": {},
+  "id1000017372740892": {},
+  "id1000003672201756": {},
+  "id1000003672201758": {},
+  "id1000003672201762": {}
  },
  "last_log": {
-  "at": "2026-12-05T14:45:15Z",
-  "want": 6,
+  "at": "2026-12-05T14:50:17Z",
+  "want": 32,
   "live": true,
   "called": true,
   "calls": [
@@ -1388,16 +1434,32 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 6,
+   "checked": 32,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 10,
    "unmatched": [
     "Los Angeles Rams v Kansas City Chiefs (NFL)",
     "Wimborne Town v Bradford City FC (FA Cup)",
     "Wycombe Wanderers v Milton Keynes Dons (FA Cup)",
     "Atlanta Hawks v Philadelphia 76ers (NBA)",
     "Dallas Mavericks v San Antonio Spurs (NBA)",
-    "FC Augsburg v 1. FC Cologne (Bundesliga)"
+    "Chesterfield FC v Cheltenham Town (FA Cup)",
+    "Wigan Athletic v Barnsley FC (FA Cup)",
+    "Exeter City v Stevenage FC (FA Cup)",
+    "York City FC v Carlisle United (FA Cup)",
+    "Colchester United v Mansfield Town (FA Cup)",
+    "Rochdale AFC v Newport County (FA Cup)",
+    "Port Vale v Leyton Orient London (FA Cup)",
+    "Grimsby Town v Oldham Athletic (FA Cup)",
+    "Shrewsbury Town v Burton Albion (FA Cup)",
+    "Rotherham United v Bristol Rovers (FA Cup)",
+    "Reading FC v Stockport County FC (FA Cup)",
+    "FC Augsburg v 1. FC Cologne (Bundesliga)",
+    "Tranmere Rovers FC v Salford City (League Two)",
+    "Aldershot Town FC v Forest Green Rovers (National League)",
+    "Celtic Glasgow v St. Johnstone FC (Premiership)",
+    "Dundee FC v Falkirk FC (Premiership)",
+    "Motherwell FC v Kilmarnock FC (Premiership)"
    ]
   }
  },
