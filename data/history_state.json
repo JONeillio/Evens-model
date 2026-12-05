@@ -6322,16 +6322,16 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1057,
-   "wins": 922,
-   "p_sum": 924.6098,
-   "price_sum": 1175.477
+   "n": 1058,
+   "wins": 923,
+   "p_sum": 925.4613,
+   "price_sum": 1176.617
   },
   "0.75": {
-   "n": 1142,
-   "wins": 885,
-   "p_sum": 884.3266,
-   "price_sum": 1396.15
+   "n": 1145,
+   "wins": 888,
+   "p_sum": 886.6546,
+   "price_sum": 1399.8
   },
   "0.70": {
    "n": 1067,
@@ -6352,16 +6352,16 @@
    "price_sum": 1324.631
   },
   "0.80": {
-   "n": 1106,
-   "wins": 929,
-   "p_sum": 913.6755,
-   "price_sum": 1289.61
+   "n": 1108,
+   "wins": 931,
+   "p_sum": 915.3043,
+   "price_sum": 1292.01
   },
   "0.95": {
-   "n": 418,
-   "wins": 392,
-   "p_sum": 401.4646,
-   "price_sum": 431.339
+   "n": 419,
+   "wins": 393,
+   "p_sum": 402.4247,
+   "price_sum": 432.364
   },
   "0.55": {
    "n": 369,
@@ -30407,120 +30407,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221460|ah:1:+1.5": {
-   "id": "id1000001772221460|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Brentford FC +1.5 (handicap)",
-   "match": "Brentford FC v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "price": 1.29,
-   "p_win": 0.7581,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brentford",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221460|ah:2:+1.5": {
-   "id": "id1000001772221460|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Manchester City +1.5 (handicap)",
-   "match": "Brentford FC v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "price": 1.1,
-   "p_win": 0.7991,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brentford",
-    "away": "Man City"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221460|ou:1.5:over": {
-   "id": "id1000001772221460|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Brentford FC v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8081,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brentford",
-    "away": "Man City"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221460|ou:4.5:under": {
-   "id": "id1000001772221460|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Brentford FC v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "price": 1.24,
-   "p_win": 0.8207,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brentford",
-    "away": "Man City"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221460|ts:1:yes": {
-   "id": "id1000001772221460|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Brentford FC to score",
-   "match": "Brentford FC v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7708,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brentford",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221460|ts:2:yes": {
-   "id": "id1000001772221460|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Manchester City to score",
-   "match": "Brentford FC v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8515,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brentford",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001976511440|1x2:2": {
    "id": "id1000001976511440|1x2:2",
    "key": "1x2:2",
@@ -34162,25 +34048,6 @@
    "p_win": 0.968,
    "p_void": 0.0,
    "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221460|ou:0.5:over": {
-   "id": "id1000001772221460|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Brentford FC v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "price": 1.025,
-   "p_win": 0.9601,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brentford",
-    "away": "Man City"
-   },
    "source": "sharp",
    "result": null,
    "score": null
@@ -62470,28 +62337,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3720,
-    "wins": 2791,
-    "p_sum": 2686.1511,
-    "implied_sum": 2954.294,
-    "claimed_sum": -336.9829,
-    "return_sum": -203.776
+    "n": 3722,
+    "wins": 2793,
+    "p_sum": 2687.7583,
+    "implied_sum": 2956.0652,
+    "claimed_sum": -337.1665,
+    "return_sum": -203.516
    },
    "flat": {
-    "n": 4072,
-    "wins": 3345,
-    "p_sum": 3364.1806,
-    "implied_sum": 3419.2999,
-    "claimed_sum": -65.5138,
-    "return_sum": -77.688
+    "n": 4076,
+    "wins": 3349,
+    "p_sum": 3367.5211,
+    "implied_sum": 3422.7216,
+    "claimed_sum": -65.6099,
+    "return_sum": -76.973
    },
    "some": {
-    "n": 179,
-    "wins": 138,
-    "p_sum": 145.8469,
-    "implied_sum": 142.508,
-    "claimed_sum": 4.183,
-    "return_sum": -6.407
+    "n": 180,
+    "wins": 139,
+    "p_sum": 146.6676,
+    "implied_sum": 143.3145,
+    "claimed_sum": 4.2007,
+    "return_sum": -6.167
    },
    "big": {
     "n": 60,
@@ -62504,20 +62371,20 @@
   },
   "source": {
    "model": {
-    "n": 276,
-    "wins": 244,
-    "p_sum": 236.0428,
-    "implied_sum": 243.4957,
-    "claimed_sum": -7.9909,
-    "return_sum": 0.934
+    "n": 279,
+    "wins": 247,
+    "p_sum": 238.4707,
+    "implied_sum": 246.0734,
+    "claimed_sum": -8.1568,
+    "return_sum": 1.434
    },
    "sharp": {
-    "n": 1212,
-    "wins": 928,
-    "p_sum": 911.4704,
-    "implied_sum": 943.3622,
-    "claimed_sum": -40.5529,
-    "return_sum": -16.272
+    "n": 1216,
+    "wins": 932,
+    "p_sum": 914.8109,
+    "implied_sum": 946.7839,
+    "claimed_sum": -40.649,
+    "return_sum": -15.557
    },
    "unknown": {
     "n": 43,
@@ -62562,12 +62429,12 @@
   },
   "market": {
    "ou": {
-    "n": 662,
-    "wins": 554,
-    "p_sum": 541.1974,
-    "implied_sum": 554.1165,
-    "claimed_sum": -15.268,
-    "return_sum": 1.334
+    "n": 665,
+    "wins": 557,
+    "p_sum": 543.7863,
+    "implied_sum": 556.7607,
+    "claimed_sum": -15.3288,
+    "return_sum": 1.759
    },
    "dnb": {
     "n": 56,
@@ -62578,20 +62445,20 @@
     "return_sum": -2.844
    },
    "ah": {
-    "n": 207,
-    "wins": 169,
-    "p_sum": 163.4763,
-    "implied_sum": 169.6892,
-    "claimed_sum": -7.6664,
-    "return_sum": -0.359
+    "n": 209,
+    "wins": 171,
+    "p_sum": 165.0335,
+    "implied_sum": 171.3735,
+    "claimed_sum": -7.8095,
+    "return_sum": 0.031
    },
    "ts": {
-    "n": 323,
-    "wins": 245,
-    "p_sum": 251.296,
-    "implied_sum": 259.2418,
-    "claimed_sum": -10.1071,
-    "return_sum": -16.676
+    "n": 325,
+    "wins": 247,
+    "p_sum": 252.9183,
+    "implied_sum": 260.9127,
+    "claimed_sum": -10.1652,
+    "return_sum": -16.276
    },
    "1x2": {
     "n": 45,
