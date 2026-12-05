@@ -6328,22 +6328,22 @@
    "price_sum": 1175.477
   },
   "0.75": {
-   "n": 1139,
-   "wins": 884,
-   "p_sum": 882.0089,
-   "price_sum": 1392.41
+   "n": 1142,
+   "wins": 885,
+   "p_sum": 884.3266,
+   "price_sum": 1396.15
   },
   "0.70": {
-   "n": 1065,
-   "wins": 797,
-   "p_sum": 772.8729,
-   "price_sum": 1392.726
+   "n": 1067,
+   "wins": 798,
+   "p_sum": 774.3136,
+   "price_sum": 1395.426
   },
   "0.90": {
-   "n": 964,
-   "wins": 872,
-   "p_sum": 893.2637,
-   "price_sum": 1022.942
+   "n": 967,
+   "wins": 874,
+   "p_sum": 896.0211,
+   "price_sum": 1026.224
   },
   "0.65": {
    "n": 957,
@@ -30403,158 +30403,6 @@
    "p_win": 0.9101,
    "p_void": 0.0,
    "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ah:1:+1.5": {
-   "id": "id1000001772221472|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Nottingham Forest +1.5 (handicap)",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.2,
-   "p_win": 0.7882,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ah:2:+1.5": {
-   "id": "id1000001772221472|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Brighton & Hove Albion +1.5 (handicap)",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.11,
-   "p_win": 0.9081,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ou:0.5:over": {
-   "id": "id1000001772221472|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.062,
-   "p_win": 0.9273,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ou:1.5:over": {
-   "id": "id1000001772221472|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.29,
-   "p_win": 0.7503,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ou:3.5:under": {
-   "id": "id1000001772221472|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.35,
-   "p_win": 0.7317,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ou:4.5:under": {
-   "id": "id1000001772221472|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.11,
-   "p_win": 0.922,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ts:1:yes": {
-   "id": "id1000001772221472|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Nottingham Forest to score",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.35,
-   "p_win": 0.709,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221472|ts:2:yes": {
-   "id": "id1000001772221472|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Brighton & Hove Albion to score",
-   "match": "Nottingham Forest v Brighton & Hove Albion",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "price": 1.25,
-   "p_win": 0.7792,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Brighton"
-   },
    "source": "sharp",
    "result": null,
    "score": null
@@ -62622,28 +62470,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3717,
-    "wins": 2790,
-    "p_sum": 2683.9036,
-    "implied_sum": 2951.9448,
-    "claimed_sum": -336.8538,
-    "return_sum": -201.976
+    "n": 3720,
+    "wins": 2791,
+    "p_sum": 2686.1511,
+    "implied_sum": 2954.294,
+    "claimed_sum": -336.9829,
+    "return_sum": -203.776
    },
    "flat": {
-    "n": 4068,
-    "wins": 3343,
-    "p_sum": 3360.8343,
-    "implied_sum": 3415.9167,
-    "claimed_sum": -65.4684,
-    "return_sum": -76.148
+    "n": 4072,
+    "wins": 3345,
+    "p_sum": 3364.1806,
+    "implied_sum": 3419.2999,
+    "claimed_sum": -65.5138,
+    "return_sum": -77.688
    },
    "some": {
-    "n": 178,
-    "wins": 137,
-    "p_sum": 144.9249,
-    "implied_sum": 141.6071,
-    "claimed_sum": 4.1596,
-    "return_sum": -6.517
+    "n": 179,
+    "wins": 138,
+    "p_sum": 145.8469,
+    "implied_sum": 142.508,
+    "claimed_sum": 4.183,
+    "return_sum": -6.407
    },
    "big": {
     "n": 60,
@@ -62656,20 +62504,20 @@
   },
   "source": {
    "model": {
-    "n": 273,
-    "wins": 241,
-    "p_sum": 233.4245,
-    "implied_sum": 240.8606,
-    "claimed_sum": -7.9681,
-    "return_sum": 0.514
+    "n": 276,
+    "wins": 244,
+    "p_sum": 236.0428,
+    "implied_sum": 243.4957,
+    "claimed_sum": -7.9909,
+    "return_sum": 0.934
    },
    "sharp": {
-    "n": 1207,
-    "wins": 927,
-    "p_sum": 907.5729,
-    "implied_sum": 939.364,
-    "claimed_sum": -40.4246,
-    "return_sum": -12.622
+    "n": 1212,
+    "wins": 928,
+    "p_sum": 911.4704,
+    "implied_sum": 943.3622,
+    "claimed_sum": -40.5529,
+    "return_sum": -16.272
    },
    "unknown": {
     "n": 43,
@@ -62714,12 +62562,12 @@
   },
   "market": {
    "ou": {
-    "n": 658,
-    "wins": 552,
-    "p_sum": 537.8661,
-    "implied_sum": 550.7581,
-    "claimed_sum": -15.2319,
-    "return_sum": 2.874
+    "n": 662,
+    "wins": 554,
+    "p_sum": 541.1974,
+    "implied_sum": 554.1165,
+    "claimed_sum": -15.268,
+    "return_sum": 1.334
    },
    "dnb": {
     "n": 56,
@@ -62730,20 +62578,20 @@
     "return_sum": -2.844
    },
    "ah": {
-    "n": 205,
-    "wins": 167,
-    "p_sum": 161.78,
-    "implied_sum": 167.955,
-    "claimed_sum": -7.6202,
-    "return_sum": -0.669
+    "n": 207,
+    "wins": 169,
+    "p_sum": 163.4763,
+    "implied_sum": 169.6892,
+    "claimed_sum": -7.6664,
+    "return_sum": -0.359
    },
    "ts": {
-    "n": 321,
+    "n": 323,
     "wins": 245,
-    "p_sum": 249.8078,
-    "implied_sum": 257.7011,
-    "claimed_sum": -10.0383,
-    "return_sum": -14.676
+    "p_sum": 251.296,
+    "implied_sum": 259.2418,
+    "claimed_sum": -10.1071,
+    "return_sum": -16.676
    },
    "1x2": {
     "n": 45,
