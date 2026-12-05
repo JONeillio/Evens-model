@@ -814,10 +814,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-05T18:13:30Z"
+   "at": "2026-12-05T18:18:32Z"
   }
  },
- "last_called_at": "2026-12-05T18:13:30Z",
+ "last_called_at": "2026-12-05T18:18:32Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1509,7 +1509,7 @@
   }
  },
  "last_log": {
-  "at": "2026-12-05T18:13:30Z",
+  "at": "2026-12-05T18:18:32Z",
   "want": 25,
   "live": true,
   "called": true,
