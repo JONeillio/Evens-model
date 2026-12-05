@@ -670,6 +670,46 @@
    "a": 1,
    "src": "fd",
    "at": "2026-12-04T22:03:21Z"
+  },
+  "id1000001872340104": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-05T12:41:51Z"
+  },
+  "id1000001872340106": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-05T12:41:51Z"
+  },
+  "id1000001872340114": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-05T12:41:51Z"
+  },
+  "id1000001872340124": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-05T12:41:51Z"
+  },
+  "id1000001772221462": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-05T12:41:51Z"
   }
  },
  "budget": {
@@ -686,10 +726,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-05T11:43:36Z"
+   "at": "2026-12-05T12:41:51Z"
   }
  },
- "last_called_at": "2026-12-05T11:43:36Z",
+ "last_called_at": "2026-12-05T12:41:51Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1312,12 +1352,27 @@
    "fd": "561979"
   },
   "id1100013277258498": {},
-  "id1100013277258500": {}
+  "id1100013277258500": {},
+  "id1000001872340104": {
+   "fd": "561983"
+  },
+  "id1000001872340106": {
+   "fd": "561977"
+  },
+  "id1000001872340114": {
+   "fd": "561988"
+  },
+  "id1000001872340124": {
+   "fd": "561984"
+  },
+  "id1000001772221462": {
+   "fd": "560676"
+  }
  },
  "last_log": {
-  "at": "2026-12-05T11:43:36Z",
-  "want": 5,
-  "live": false,
+  "at": "2026-12-05T12:41:51Z",
+  "want": 10,
+  "live": true,
   "called": true,
   "calls": [
    {
@@ -1330,11 +1385,11 @@
     "results": 49
    }
   ],
-  "changed": 0,
+  "changed": 5,
   "coverage": {
-   "checked": 5,
+   "checked": 10,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 5,
    "unmatched": [
     "Los Angeles Rams v Kansas City Chiefs (NFL)",
     "Wimborne Town v Bradford City FC (FA Cup)",
