@@ -6322,10 +6322,10 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1056,
-   "wins": 921,
-   "p_sum": 923.7142,
-   "price_sum": 1174.337
+   "n": 1057,
+   "wins": 922,
+   "p_sum": 924.6098,
+   "price_sum": 1175.477
   },
   "0.75": {
    "n": 1139,
@@ -6340,16 +6340,16 @@
    "price_sum": 1392.726
   },
   "0.90": {
-   "n": 963,
-   "wins": 871,
-   "p_sum": 892.3597,
-   "price_sum": 1021.859
+   "n": 964,
+   "wins": 872,
+   "p_sum": 893.2637,
+   "price_sum": 1022.942
   },
   "0.65": {
-   "n": 955,
-   "wins": 673,
-   "p_sum": 645.3079,
-   "price_sum": 1321.901
+   "n": 957,
+   "wins": 675,
+   "p_sum": 646.6821,
+   "price_sum": 1324.631
   },
   "0.80": {
    "n": 1106,
@@ -6358,10 +6358,10 @@
    "price_sum": 1289.61
   },
   "0.95": {
-   "n": 417,
-   "wins": 391,
-   "p_sum": 400.4963,
-   "price_sum": 430.319
+   "n": 418,
+   "wins": 392,
+   "p_sum": 401.4646,
+   "price_sum": 431.339
   },
   "0.55": {
    "n": 369,
@@ -6370,10 +6370,10 @@
    "price_sum": 552.56
   },
   "0.60": {
-   "n": 945,
-   "wins": 617,
-   "p_sum": 591.7318,
-   "price_sum": 1391.44
+   "n": 948,
+   "wins": 619,
+   "p_sum": 593.5993,
+   "price_sum": 1395.83
   }
  },
  "legs_pending": {
@@ -30407,120 +30407,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221468|1x2:1": {
-   "id": "id1000001772221468|1x2:1",
-   "key": "1x2:1",
-   "label": "Manchester United to win",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.57,
-   "p_win": 0.6257,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221468|dnb:1": {
-   "id": "id1000001772221468|dnb:1",
-   "key": "dnb:1",
-   "label": "Manchester United (draw no bet)",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.6239,
-   "p_void": 0.2064,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221468|ou:1.5:over": {
-   "id": "id1000001772221468|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8956,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221468|ou:4.5:under": {
-   "id": "id1000001772221468|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.3,
-   "p_win": 0.6795,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221468|ts:1:yes": {
-   "id": "id1000001772221468|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Manchester United to score",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.083,
-   "p_win": 0.904,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221468|ts:2:yes": {
-   "id": "id1000001772221468|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Coventry City to score",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.43,
-   "p_win": 0.6947,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221472|ah:1:+1.5": {
    "id": "id1000001772221472|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -33049,25 +32935,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221468|ou:0.5:over": {
-   "id": "id1000001772221468|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9683,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "sharp",
    "result": null,
    "score": null
   },
@@ -36699,25 +36566,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221468|ah:2:+1.5": {
-   "id": "id1000001772221468|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Coventry City +1.5 (handicap)",
-   "match": "Manchester United v Coventry City",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T15:00:00Z",
-   "price": 1.6,
-   "p_win": 0.6179,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Coventry"
-   },
-   "source": "sharp",
    "result": null,
    "score": null
   },
@@ -62774,28 +62622,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3715,
-    "wins": 2788,
-    "p_sum": 2682.6002,
-    "implied_sum": 2950.3559,
-    "claimed_sum": -336.4984,
-    "return_sum": -202.496
+    "n": 3717,
+    "wins": 2790,
+    "p_sum": 2683.9036,
+    "implied_sum": 2951.9448,
+    "claimed_sum": -336.8538,
+    "return_sum": -201.976
    },
    "flat": {
-    "n": 4063,
-    "wins": 3339,
-    "p_sum": 3357.0237,
-    "implied_sum": 3412.0517,
-    "claimed_sum": -65.3994,
-    "return_sum": -76.251
+    "n": 4068,
+    "wins": 3343,
+    "p_sum": 3360.8343,
+    "implied_sum": 3415.9167,
+    "claimed_sum": -65.4684,
+    "return_sum": -76.148
    },
    "some": {
-    "n": 177,
-    "wins": 136,
-    "p_sum": 144.0293,
-    "implied_sum": 140.7299,
-    "claimed_sum": 4.1386,
-    "return_sum": -6.657
+    "n": 178,
+    "wins": 137,
+    "p_sum": 144.9249,
+    "implied_sum": 141.6071,
+    "claimed_sum": 4.1596,
+    "return_sum": -6.517
    },
    "big": {
     "n": 60,
@@ -62808,20 +62656,20 @@
   },
   "source": {
    "model": {
-    "n": 271,
-    "wins": 239,
-    "p_sum": 231.8494,
-    "implied_sum": 239.2142,
-    "claimed_sum": -7.8725,
-    "return_sum": 0.074
+    "n": 273,
+    "wins": 241,
+    "p_sum": 233.4245,
+    "implied_sum": 240.8606,
+    "claimed_sum": -7.9681,
+    "return_sum": 0.514
    },
    "sharp": {
-    "n": 1201,
-    "wins": 922,
-    "p_sum": 903.1384,
-    "implied_sum": 934.6793,
-    "claimed_sum": -40.1168,
-    "return_sum": -12.945
+    "n": 1207,
+    "wins": 927,
+    "p_sum": 907.5729,
+    "implied_sum": 939.364,
+    "claimed_sum": -40.4246,
+    "return_sum": -12.622
    },
    "unknown": {
     "n": 43,
@@ -62866,44 +62714,44 @@
   },
   "market": {
    "ou": {
-    "n": 655,
-    "wins": 549,
-    "p_sum": 535.3227,
-    "implied_sum": 548.1313,
-    "claimed_sum": -15.124,
-    "return_sum": 2.414
+    "n": 658,
+    "wins": 552,
+    "p_sum": 537.8661,
+    "implied_sum": 550.7581,
+    "claimed_sum": -15.2319,
+    "return_sum": 2.874
    },
    "dnb": {
-    "n": 55,
-    "wins": 44,
-    "p_sum": 37.5401,
-    "implied_sum": 46.5982,
-    "claimed_sum": -10.855,
-    "return_sum": -3.064
+    "n": 56,
+    "wins": 45,
+    "p_sum": 38.164,
+    "implied_sum": 47.4179,
+    "claimed_sum": -11.0938,
+    "return_sum": -2.844
    },
    "ah": {
-    "n": 204,
+    "n": 205,
     "wins": 167,
-    "p_sum": 161.1621,
-    "implied_sum": 167.33,
-    "claimed_sum": -7.6088,
-    "return_sum": 0.331
+    "p_sum": 161.78,
+    "implied_sum": 167.955,
+    "claimed_sum": -7.6202,
+    "return_sum": -0.669
    },
    "ts": {
-    "n": 319,
-    "wins": 243,
-    "p_sum": 248.2091,
-    "implied_sum": 256.0784,
-    "claimed_sum": -10.0107,
-    "return_sum": -15.189
+    "n": 321,
+    "wins": 245,
+    "p_sum": 249.8078,
+    "implied_sum": 257.7011,
+    "claimed_sum": -10.0383,
+    "return_sum": -14.676
    },
    "1x2": {
-    "n": 44,
-    "wins": 31,
-    "p_sum": 31.2682,
-    "implied_sum": 31.5376,
-    "claimed_sum": -0.3822,
-    "return_sum": -0.9
+    "n": 45,
+    "wins": 32,
+    "p_sum": 31.8939,
+    "implied_sum": 32.1745,
+    "claimed_sum": -0.3999,
+    "return_sum": -0.33
    },
    "btts": {
     "n": 2,
