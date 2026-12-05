@@ -672,12 +672,12 @@
    "at": "2026-12-04T22:03:21Z"
   },
   "id1000001872340104": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 3,
    "a": 1,
    "src": "fd",
-   "at": "2026-12-05T14:29:47Z"
+   "at": "2026-12-05T14:34:49Z"
   },
   "id1000001872340106": {
    "s": "FT",
@@ -688,12 +688,12 @@
    "at": "2026-12-05T14:29:47Z"
   },
   "id1000001872340114": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 1,
    "a": 1,
    "src": "fd",
-   "at": "2026-12-05T14:29:47Z"
+   "at": "2026-12-05T14:34:49Z"
   },
   "id1000001872340124": {
    "s": "FT",
@@ -704,12 +704,12 @@
    "at": "2026-12-05T14:29:47Z"
   },
   "id1000001772221462": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 3,
    "a": 0,
    "src": "fd",
-   "at": "2026-12-05T14:29:47Z"
+   "at": "2026-12-05T14:34:49Z"
   }
  },
  "budget": {
@@ -726,10 +726,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-05T14:29:47Z"
+   "at": "2026-12-05T14:34:49Z"
   }
  },
- "last_called_at": "2026-12-05T14:29:47Z",
+ "last_called_at": "2026-12-05T14:34:49Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1371,8 +1371,8 @@
   "id1000003572513356": {}
  },
  "last_log": {
-  "at": "2026-12-05T14:29:47Z",
-  "want": 11,
+  "at": "2026-12-05T14:34:49Z",
+  "want": 9,
   "live": true,
   "called": true,
   "calls": [
@@ -1386,11 +1386,11 @@
     "results": 49
    }
   ],
-  "changed": 5,
+  "changed": 3,
   "coverage": {
-   "checked": 11,
+   "checked": 9,
    "api_football": 0,
-   "football_data": 5,
+   "football_data": 3,
    "unmatched": [
     "Los Angeles Rams v Kansas City Chiefs (NFL)",
     "Wimborne Town v Bradford City FC (FA Cup)",
@@ -1399,7 +1399,8 @@
     "Dallas Mavericks v San Antonio Spurs (NBA)",
     "FC Augsburg v 1. FC Cologne (Bundesliga)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-05T00:21:42Z"
 }
