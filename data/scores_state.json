@@ -814,10 +814,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-05T19:48:41Z"
+   "at": "2026-12-05T19:53:43Z"
   }
  },
- "last_called_at": "2026-12-05T19:48:41Z",
+ "last_called_at": "2026-12-05T19:53:43Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1506,11 +1506,15 @@
   "id1000001976511430": {},
   "id1000001772221472": {
    "fd": "560680"
-  }
+  },
+  "id1000001772221460": {
+   "fd": "560677"
+  },
+  "id1000001976511424": {}
  },
  "last_log": {
-  "at": "2026-12-05T19:48:41Z",
-  "want": 23,
+  "at": "2026-12-05T19:53:43Z",
+  "want": 25,
   "live": true,
   "called": true,
   "calls": [
@@ -1526,9 +1530,9 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 23,
+   "checked": 25,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 1,
    "unmatched": [
     "Los Angeles Rams v Kansas City Chiefs (NFL)",
     "Wimborne Town v Bradford City FC (FA Cup)",
@@ -1547,6 +1551,7 @@
     "Rotherham United v Bristol Rovers (FA Cup)",
     "Reading FC v Stockport County FC (FA Cup)",
     "Dover Athletic FC v Leicester City (FA Cup)",
+    "Barrow AFC v Kidderminster Harriers FC (FA Cup)",
     "FC Augsburg v 1. FC Cologne (Bundesliga)",
     "Tranmere Rovers FC v Salford City (League Two)",
     "Aldershot Town FC v Forest Green Rovers (National League)",
