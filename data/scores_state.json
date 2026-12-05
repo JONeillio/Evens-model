@@ -1,12 +1,5 @@
 {
  "fixtures": {
-  "id1000001772221444": {
-   "home": "Coventry City",
-   "away": "Ipswich Town",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-01T20:00:00Z"
-  },
   "id1000001772221442": {
    "home": "Chelsea FC",
    "away": "Crystal Palace",
@@ -583,14 +576,6 @@
   }
  },
  "scores": {
-  "id1000001772221444": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-01T22:45:10Z"
-  },
   "id1000001772221442": {
    "s": "FT",
    "min": null,
@@ -814,10 +799,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-05T19:58:46Z"
+   "at": "2026-12-05T20:03:48Z"
   }
  },
- "last_called_at": "2026-12-05T19:58:46Z",
+ "last_called_at": "2026-12-05T20:03:48Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1513,7 +1498,7 @@
   "id1000001976511424": {}
  },
  "last_log": {
-  "at": "2026-12-05T19:58:46Z",
+  "at": "2026-12-05T20:03:48Z",
   "want": 25,
   "live": true,
   "called": true,
