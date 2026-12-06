@@ -5790,8 +5790,8 @@
       "away": "Gil Vicente"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221474|ou:4.5:under",
@@ -6407,8 +6407,8 @@
       "away": "Gil Vicente"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000023872531048|ts:2:yes",
@@ -6583,8 +6583,8 @@
       "away": "Gil Vicente"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221474|ou:4.5:under",
@@ -6656,8 +6656,8 @@
       "away": "Gil Vicente"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221474|ou:4.5:under",
@@ -7207,28 +7207,28 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1062,
-   "wins": 927,
-   "p_sum": 928.9922,
-   "price_sum": 1181.098
+   "n": 1063,
+   "wins": 928,
+   "p_sum": 929.8844,
+   "price_sum": 1182.218
   },
   "0.75": {
-   "n": 1149,
-   "wins": 891,
-   "p_sum": 889.7244,
-   "price_sum": 1404.88
+   "n": 1151,
+   "wins": 892,
+   "p_sum": 891.2395,
+   "price_sum": 1407.5
   },
   "0.70": {
-   "n": 1076,
-   "wins": 805,
-   "p_sum": 780.8295,
-   "price_sum": 1407.596
+   "n": 1079,
+   "wins": 807,
+   "p_sum": 783.0141,
+   "price_sum": 1411.53
   },
   "0.90": {
-   "n": 974,
-   "wins": 881,
-   "p_sum": 902.5218,
-   "price_sum": 1033.728
+   "n": 976,
+   "wins": 883,
+   "p_sum": 904.3461,
+   "price_sum": 1035.938
   },
   "0.65": {
    "n": 959,
@@ -73424,158 +73424,6 @@
    "result": null,
    "score": null
   },
-  "id1000023872531038|ah:1:+1.5": {
-   "id": "id1000023872531038|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Estrela Amadora +1.5 (handicap)",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.2,
-   "p_win": 0.7407,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531038|ah:2:+1.5": {
-   "id": "id1000023872531038|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Gil Vicente Barcelos +1.5 (handicap)",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.13,
-   "p_win": 0.9024,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531038|ou:0.5:over": {
-   "id": "id1000023872531038|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.08,
-   "p_win": 0.9219,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531038|ou:1.5:over": {
-   "id": "id1000023872531038|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.37,
-   "p_win": 0.7362,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531038|ou:3.5:under": {
-   "id": "id1000023872531038|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.32,
-   "p_win": 0.754,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531038|ou:4.5:under": {
-   "id": "id1000023872531038|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.12,
-   "p_win": 0.8922,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531038|ts:1:yes": {
-   "id": "id1000023872531038|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Estrela Amadora to score",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.364,
-   "p_win": 0.7077,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531038|ts:2:yes": {
-   "id": "id1000023872531038|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Gil Vicente Barcelos to score",
-   "match": "Estrela Amadora v Gil Vicente Barcelos",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7611,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estrela",
-    "away": "Gil Vicente"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1400003171516086|nfl-prop:rush_yds:00-0039364:9.5:over": {
    "id": "id1400003171516086|nfl-prop:rush_yds:00-0039364:9.5:over",
    "key": "nfl-prop:rush_yds:00-0039364:9.5:over",
@@ -73940,28 +73788,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3731,
-    "wins": 2801,
-    "p_sum": 2694.262,
-    "implied_sum": 2963.0934,
-    "claimed_sum": -337.8262,
-    "return_sum": -202.136
+    "n": 3733,
+    "wins": 2803,
+    "p_sum": 2695.7104,
+    "implied_sum": 2964.6598,
+    "claimed_sum": -337.9721,
+    "return_sum": -201.572
    },
    "flat": {
-    "n": 4099,
-    "wins": 3368,
-    "p_sum": 3386.3839,
-    "implied_sum": 3441.8167,
-    "claimed_sum": -65.8918,
-    "return_sum": -77.088
+    "n": 4104,
+    "wins": 3371,
+    "p_sum": 3390.4493,
+    "implied_sum": 3445.8922,
+    "claimed_sum": -65.9035,
+    "return_sum": -78.568
    },
    "some": {
-    "n": 181,
-    "wins": 140,
-    "p_sum": 147.6138,
-    "implied_sum": 144.2236,
-    "claimed_sum": 4.2415,
-    "return_sum": -6.067
+    "n": 182,
+    "wins": 141,
+    "p_sum": 148.5162,
+    "implied_sum": 145.1086,
+    "claimed_sum": 4.2612,
+    "return_sum": -5.937
    },
    "big": {
     "n": 60,
@@ -73974,20 +73822,20 @@
   },
   "source": {
    "model": {
-    "n": 287,
-    "wins": 255,
-    "p_sum": 245.5515,
-    "implied_sum": 253.2549,
-    "claimed_sum": -8.2621,
-    "return_sum": 2.364
+    "n": 289,
+    "wins": 257,
+    "p_sum": 247.1946,
+    "implied_sum": 254.9732,
+    "claimed_sum": -8.3536,
+    "return_sum": 2.694
    },
    "sharp": {
-    "n": 1241,
-    "wins": 952,
-    "p_sum": 934.0428,
-    "implied_sum": 966.6348,
-    "claimed_sum": -41.4445,
-    "return_sum": -15.122
+    "n": 1247,
+    "wins": 956,
+    "p_sum": 938.8159,
+    "implied_sum": 971.4434,
+    "claimed_sum": -41.4909,
+    "return_sum": -16.238
    },
    "unknown": {
     "n": 43,
@@ -74032,12 +73880,12 @@
   },
   "market": {
    "ou": {
-    "n": 681,
-    "wins": 570,
-    "p_sum": 557.0067,
-    "implied_sum": 570.1142,
-    "claimed_sum": -15.4941,
-    "return_sum": 1.204
+    "n": 685,
+    "wins": 573,
+    "p_sum": 560.311,
+    "implied_sum": 573.4205,
+    "claimed_sum": -15.4952,
+    "return_sum": 0.724
    },
    "dnb": {
     "n": 57,
@@ -74048,20 +73896,20 @@
     "return_sum": -3.844
    },
    "ah": {
-    "n": 217,
-    "wins": 179,
-    "p_sum": 171.6833,
-    "implied_sum": 178.1946,
-    "claimed_sum": -8.0028,
-    "return_sum": 1.511
+    "n": 219,
+    "wins": 181,
+    "p_sum": 173.3264,
+    "implied_sum": 179.9129,
+    "claimed_sum": -8.0943,
+    "return_sum": 1.841
    },
    "ts": {
-    "n": 333,
-    "wins": 254,
-    "p_sum": 258.8091,
-    "implied_sum": 267.0013,
-    "claimed_sum": -10.4246,
-    "return_sum": -14.836
+    "n": 335,
+    "wins": 255,
+    "p_sum": 260.2779,
+    "implied_sum": 268.5036,
+    "claimed_sum": -10.4699,
+    "return_sum": -15.472
    },
    "1x2": {
     "n": 45,
