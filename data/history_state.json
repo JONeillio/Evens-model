@@ -5648,8 +5648,8 @@
       "away": "Preston"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-1"
     }
    ],
    "status": "pending",
@@ -7207,40 +7207,40 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1058,
-   "wins": 923,
-   "p_sum": 925.4613,
-   "price_sum": 1176.617
+   "n": 1059,
+   "wins": 924,
+   "p_sum": 926.3115,
+   "price_sum": 1177.747
   },
   "0.75": {
-   "n": 1145,
-   "wins": 888,
-   "p_sum": 886.6546,
-   "price_sum": 1399.8
+   "n": 1146,
+   "wins": 889,
+   "p_sum": 887.4479,
+   "price_sum": 1401.02
   },
   "0.70": {
-   "n": 1067,
-   "wins": 798,
-   "p_sum": 774.3136,
-   "price_sum": 1395.426
+   "n": 1068,
+   "wins": 799,
+   "p_sum": 775.0155,
+   "price_sum": 1396.826
   },
   "0.90": {
-   "n": 967,
-   "wins": 874,
-   "p_sum": 896.0211,
-   "price_sum": 1026.224
+   "n": 968,
+   "wins": 875,
+   "p_sum": 896.9696,
+   "price_sum": 1027.264
   },
   "0.65": {
-   "n": 957,
-   "wins": 675,
-   "p_sum": 646.6821,
-   "price_sum": 1324.631
+   "n": 959,
+   "wins": 677,
+   "p_sum": 648.0255,
+   "price_sum": 1327.541
   },
   "0.80": {
-   "n": 1108,
-   "wins": 931,
-   "p_sum": 915.3043,
-   "price_sum": 1292.01
+   "n": 1110,
+   "wins": 933,
+   "p_sum": 916.9953,
+   "price_sum": 1294.23
   },
   "0.95": {
    "n": 419,
@@ -35053,177 +35053,6 @@
    "p_win": 0.6844,
    "p_void": 0.0,
    "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ah:1:+1.5": {
-   "id": "id1000001872340108|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Burnley FC +1.5 (handicap)",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.05,
-   "p_win": 0.8492,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ah:2:+1.5": {
-   "id": "id1000001872340108|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Preston North End +1.5 (handicap)",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.4,
-   "p_win": 0.7019,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|dnb:1": {
-   "id": "id1000001872340108|dnb:1",
-   "key": "dnb:1",
-   "label": "Burnley FC (draw no bet)",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.3,
-   "p_win": 0.5501,
-   "p_void": 0.2436,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ou:0.5:over": {
-   "id": "id1000001872340108|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.04,
-   "p_win": 0.9485,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ou:1.5:over": {
-   "id": "id1000001872340108|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7933,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ou:3.5:under": {
-   "id": "id1000001872340108|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.47,
-   "p_win": 0.6739,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ou:4.5:under": {
-   "id": "id1000001872340108|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8418,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ts:1:yes": {
-   "id": "id1000001872340108|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Burnley FC to score",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.13,
-   "p_win": 0.8502,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340108|ts:2:yes": {
-   "id": "id1000001872340108|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Preston North End to score",
-   "match": "Burnley FC v Preston North End",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "price": 1.44,
-   "p_win": 0.6695,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Preston"
-   },
    "source": "sharp",
    "result": null,
    "score": null
@@ -74586,20 +74415,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3722,
-    "wins": 2793,
-    "p_sum": 2687.7583,
-    "implied_sum": 2956.0652,
-    "claimed_sum": -337.1665,
-    "return_sum": -203.516
+    "n": 3726,
+    "wins": 2797,
+    "p_sum": 2690.9205,
+    "implied_sum": 2959.4167,
+    "claimed_sum": -337.3822,
+    "return_sum": -202.676
    },
    "flat": {
-    "n": 4076,
-    "wins": 3349,
-    "p_sum": 3367.5211,
-    "implied_sum": 3422.7216,
-    "claimed_sum": -65.6099,
-    "return_sum": -76.973
+    "n": 4080,
+    "wins": 3353,
+    "p_sum": 3370.6872,
+    "implied_sum": 3425.9324,
+    "claimed_sum": -65.6653,
+    "return_sum": -75.893
    },
    "some": {
     "n": 180,
@@ -74620,20 +74449,20 @@
   },
   "source": {
    "model": {
-    "n": 279,
-    "wins": 247,
-    "p_sum": 238.4707,
-    "implied_sum": 246.0734,
-    "claimed_sum": -8.1568,
-    "return_sum": 1.434
+    "n": 280,
+    "wins": 248,
+    "p_sum": 239.3199,
+    "implied_sum": 247.0258,
+    "claimed_sum": -8.2651,
+    "return_sum": 1.484
    },
    "sharp": {
-    "n": 1216,
-    "wins": 932,
-    "p_sum": 914.8109,
-    "implied_sum": 946.7839,
-    "claimed_sum": -40.649,
-    "return_sum": -15.557
+    "n": 1223,
+    "wins": 939,
+    "p_sum": 920.29,
+    "implied_sum": 952.3938,
+    "claimed_sum": -40.8118,
+    "return_sum": -13.687
    },
    "unknown": {
     "n": 43,
@@ -74678,12 +74507,12 @@
   },
   "market": {
    "ou": {
-    "n": 665,
-    "wins": 557,
-    "p_sum": 543.7863,
-    "implied_sum": 556.7607,
-    "claimed_sum": -15.3288,
-    "return_sum": 1.759
+    "n": 669,
+    "wins": 561,
+    "p_sum": 547.0438,
+    "implied_sum": 560.0769,
+    "claimed_sum": -15.3991,
+    "return_sum": 2.659
    },
    "dnb": {
     "n": 56,
@@ -74694,20 +74523,20 @@
     "return_sum": -2.844
    },
    "ah": {
-    "n": 209,
-    "wins": 171,
-    "p_sum": 165.0335,
-    "implied_sum": 171.3735,
-    "claimed_sum": -7.8095,
-    "return_sum": 0.031
+    "n": 211,
+    "wins": 173,
+    "p_sum": 166.5846,
+    "implied_sum": 173.0402,
+    "claimed_sum": -7.9351,
+    "return_sum": 0.481
    },
    "ts": {
-    "n": 325,
-    "wins": 247,
-    "p_sum": 252.9183,
-    "implied_sum": 260.9127,
-    "claimed_sum": -10.1652,
-    "return_sum": -16.276
+    "n": 327,
+    "wins": 249,
+    "p_sum": 254.438,
+    "implied_sum": 262.4921,
+    "claimed_sum": -10.2404,
+    "return_sum": -15.706
    },
    "1x2": {
     "n": 45,
