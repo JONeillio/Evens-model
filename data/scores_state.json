@@ -847,10 +847,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-06T23:47:39Z"
+   "at": "2026-12-06T23:52:42Z"
   }
  },
- "last_called_at": "2026-12-06T23:47:39Z",
+ "last_called_at": "2026-12-06T23:52:42Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1586,11 +1586,13 @@
   "id1400003171516106": {},
   "id1100013277265442": {},
   "id1100013277265444": {},
-  "id1100013277265446": {}
+  "id1100013277265446": {},
+  "id1100013277265448": {},
+  "id1100013277265450": {}
  },
  "last_log": {
-  "at": "2026-12-06T23:47:39Z",
-  "want": 46,
+  "at": "2026-12-06T23:52:42Z",
+  "want": 48,
   "live": true,
   "called": true,
   "calls": [
@@ -1598,15 +1600,15 @@
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-05",
-    "to": "2026-12-07",
+    "to": "2026-12-08",
     "status": 200,
     "error": "",
-    "results": 67
+    "results": 71
    }
   ],
   "changed": 0,
   "coverage": {
-   "checked": 46,
+   "checked": 48,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
@@ -1652,6 +1654,8 @@
     "Utah Jazz v Milwaukee Bucks (NBA)",
     "Cleveland Cavaliers v Orlando Magic (NBA)",
     "New York Knicks v Washington Wizards (NBA)",
+    "Minnesota Timberwolves v LA Clippers (NBA)",
+    "Oklahoma City Thunder v Los Angeles Lakers (NBA)",
     "PAE PS Kalamata v APO Levadiakos FC (Super League)",
     "Besiktas Istanbul v Samsunspor (Super Lig)",
     "Go Ahead Eagles v FC Twente Enschede (Eredivisie)",
