@@ -5828,8 +5828,8 @@
       "away": "Casa Pia"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     }
    ],
    "status": "pending",
@@ -6426,8 +6426,8 @@
       "away": "Casa Pia"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     }
    ],
    "status": "pending",
@@ -6621,8 +6621,8 @@
       "away": "Casa Pia"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     }
    ],
    "status": "pending",
@@ -7207,28 +7207,28 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1060,
-   "wins": 925,
-   "p_sum": 927.2073,
-   "price_sum": 1178.857
+   "n": 1062,
+   "wins": 927,
+   "p_sum": 928.9922,
+   "price_sum": 1181.098
   },
   "0.75": {
-   "n": 1147,
-   "wins": 890,
-   "p_sum": 888.2126,
-   "price_sum": 1402.27
+   "n": 1149,
+   "wins": 891,
+   "p_sum": 889.7244,
+   "price_sum": 1404.88
   },
   "0.70": {
-   "n": 1074,
-   "wins": 803,
-   "p_sum": 779.3918,
-   "price_sum": 1404.826
+   "n": 1076,
+   "wins": 805,
+   "p_sum": 780.8295,
+   "price_sum": 1407.596
   },
   "0.90": {
-   "n": 973,
-   "wins": 880,
-   "p_sum": 901.5989,
-   "price_sum": 1032.648
+   "n": 974,
+   "wins": 881,
+   "p_sum": 902.5218,
+   "price_sum": 1033.728
   },
   "0.65": {
    "n": 959,
@@ -7237,10 +7237,10 @@
    "price_sum": 1327.541
   },
   "0.80": {
-   "n": 1112,
-   "wins": 934,
-   "p_sum": 918.6545,
-   "price_sum": 1296.59
+   "n": 1113,
+   "wins": 935,
+   "p_sum": 919.4917,
+   "price_sum": 1297.79
   },
   "0.95": {
    "n": 419,
@@ -73576,158 +73576,6 @@
    "result": null,
    "score": null
   },
-  "id1000023872531048|ah:1:+1.5": {
-   "id": "id1000023872531048|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Rio Ave FC +1.5 (handicap)",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.13,
-   "p_win": 0.8886,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531048|ah:2:+1.5": {
-   "id": "id1000023872531048|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Casa Pia Lisbon +1.5 (handicap)",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.2,
-   "p_win": 0.8372,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531048|ou:0.5:over": {
-   "id": "id1000023872531048|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.08,
-   "p_win": 0.9229,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531048|ou:1.5:over": {
-   "id": "id1000023872531048|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.37,
-   "p_win": 0.73,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531048|ou:3.5:under": {
-   "id": "id1000023872531048|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.32,
-   "p_win": 0.7574,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531048|ou:4.5:under": {
-   "id": "id1000023872531048|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.111,
-   "p_win": 0.8963,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531048|ts:1:yes": {
-   "id": "id1000023872531048|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Rio Ave FC to score",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.29,
-   "p_win": 0.7544,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531048|ts:2:yes": {
-   "id": "id1000023872531048|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Casa Pia Lisbon to score",
-   "match": "Rio Ave FC v Casa Pia Lisbon",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-06T15:30:00Z",
-   "price": 1.4,
-   "p_win": 0.7077,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Rio Ave",
-    "away": "Casa Pia"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1400003171516086|nfl-prop:rush_yds:00-0039364:9.5:over": {
    "id": "id1400003171516086|nfl-prop:rush_yds:00-0039364:9.5:over",
    "key": "nfl-prop:rush_yds:00-0039364:9.5:over",
@@ -74100,12 +73948,12 @@
     "return_sum": -202.136
    },
    "flat": {
-    "n": 4091,
-    "wins": 3361,
-    "p_sum": 3379.8894,
-    "implied_sum": 3435.2954,
-    "claimed_sum": -65.8569,
-    "return_sum": -77.669
+    "n": 4099,
+    "wins": 3368,
+    "p_sum": 3386.3839,
+    "implied_sum": 3441.8167,
+    "claimed_sum": -65.8918,
+    "return_sum": -77.088
    },
    "some": {
     "n": 181,
@@ -74126,20 +73974,20 @@
   },
   "source": {
    "model": {
-    "n": 285,
-    "wins": 253,
-    "p_sum": 243.8257,
-    "implied_sum": 251.5366,
-    "claimed_sum": -8.2708,
-    "return_sum": 2.034
+    "n": 287,
+    "wins": 255,
+    "p_sum": 245.5515,
+    "implied_sum": 253.2549,
+    "claimed_sum": -8.2621,
+    "return_sum": 2.364
    },
    "sharp": {
-    "n": 1235,
-    "wins": 947,
-    "p_sum": 929.2741,
-    "implied_sum": 961.8318,
-    "claimed_sum": -41.4009,
-    "return_sum": -15.373
+    "n": 1241,
+    "wins": 952,
+    "p_sum": 934.0428,
+    "implied_sum": 966.6348,
+    "claimed_sum": -41.4445,
+    "return_sum": -15.122
    },
    "unknown": {
     "n": 43,
@@ -74184,12 +74032,12 @@
   },
   "market": {
    "ou": {
-    "n": 677,
-    "wins": 567,
-    "p_sum": 553.7001,
-    "implied_sum": 566.8007,
-    "claimed_sum": -15.4865,
-    "return_sum": 1.643
+    "n": 681,
+    "wins": 570,
+    "p_sum": 557.0067,
+    "implied_sum": 570.1142,
+    "claimed_sum": -15.4941,
+    "return_sum": 1.204
    },
    "dnb": {
     "n": 57,
@@ -74200,20 +74048,20 @@
     "return_sum": -3.844
    },
    "ah": {
-    "n": 215,
-    "wins": 177,
-    "p_sum": 169.9575,
-    "implied_sum": 176.4763,
-    "claimed_sum": -8.0115,
-    "return_sum": 1.181
+    "n": 217,
+    "wins": 179,
+    "p_sum": 171.6833,
+    "implied_sum": 178.1946,
+    "claimed_sum": -8.0028,
+    "return_sum": 1.511
    },
    "ts": {
-    "n": 331,
-    "wins": 252,
-    "p_sum": 257.347,
-    "implied_sum": 265.5118,
-    "claimed_sum": -10.3886,
-    "return_sum": -15.526
+    "n": 333,
+    "wins": 254,
+    "p_sum": 258.8091,
+    "implied_sum": 267.0013,
+    "claimed_sum": -10.4246,
+    "return_sum": -14.836
    },
    "1x2": {
     "n": 45,
