@@ -905,12 +905,12 @@
    "at": "2026-12-05T22:03:42Z"
   },
   "id1000001872340108": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 1,
-   "a": 0,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-12-06T13:13:23Z"
+   "at": "2026-12-06T13:23:28Z"
   }
  },
  "budget": {
@@ -927,10 +927,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-06T13:18:26Z"
+   "at": "2026-12-06T13:23:28Z"
   }
  },
- "last_called_at": "2026-12-06T13:18:26Z",
+ "last_called_at": "2026-12-06T13:23:28Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1631,11 +1631,12 @@
   },
   "id1000001976511438": {},
   "id1000018572936164": {},
-  "id1000005272723372": {}
+  "id1000005272723372": {},
+  "id1000003772041292": {}
  },
  "last_log": {
-  "at": "2026-12-06T13:18:26Z",
-  "want": 29,
+  "at": "2026-12-06T13:23:28Z",
+  "want": 30,
   "live": true,
   "called": true,
   "calls": [
@@ -1649,9 +1650,9 @@
     "results": 74
    }
   ],
-  "changed": 0,
+  "changed": 1,
   "coverage": {
-   "checked": 29,
+   "checked": 30,
    "api_football": 0,
    "football_data": 1,
    "unmatched": [
@@ -1682,7 +1683,8 @@
     "Dundee FC v Falkirk FC (Premiership)",
     "Motherwell FC v Kilmarnock FC (Premiership)",
     "PAE PS Kalamata v APO Levadiakos FC (Super League)",
-    "Besiktas Istanbul v Samsunspor (Super Lig)"
+    "Besiktas Istanbul v Samsunspor (Super Lig)",
+    "Go Ahead Eagles v FC Twente Enschede (Eredivisie)"
    ]
   }
  },
