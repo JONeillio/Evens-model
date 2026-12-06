@@ -967,10 +967,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-06T18:31:47Z"
+   "at": "2026-12-06T18:36:50Z"
   }
  },
- "last_called_at": "2026-12-06T18:31:47Z",
+ "last_called_at": "2026-12-06T18:36:50Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1701,8 +1701,8 @@
   "id1400003171516098": {}
  },
  "last_log": {
-  "at": "2026-12-06T18:31:47Z",
-  "want": 41,
+  "at": "2026-12-06T18:36:50Z",
+  "want": 40,
   "live": true,
   "called": true,
   "calls": [
@@ -1716,11 +1716,11 @@
     "results": 74
    }
   ],
-  "changed": 1,
+  "changed": 0,
   "coverage": {
-   "checked": 41,
+   "checked": 40,
    "api_football": 0,
-   "football_data": 1,
+   "football_data": 0,
    "unmatched": [
     "Wimborne Town v Bradford City FC (FA Cup)",
     "Wycombe Wanderers v Milton Keynes Dons (FA Cup)",
@@ -1763,8 +1763,7 @@
     "Go Ahead Eagles v FC Twente Enschede (Eredivisie)",
     "Panathinaikos Athens v Aris Thessaloniki (Super League)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-06T00:14:19Z"
 }
