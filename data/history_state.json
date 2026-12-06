@@ -5595,8 +5595,8 @@
       "away": "Fulham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     },
     {
      "id": "id1000001976511422|ou:1.5:over",
@@ -5683,8 +5683,8 @@
       "away": "Fulham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     },
     {
      "id": "id1000001772221470|ts:1:yes",
@@ -5771,8 +5771,8 @@
       "away": "Fulham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     },
     {
      "id": "id1000023872531038|ah:2:+1.5",
@@ -6373,8 +6373,8 @@
       "away": "Fulham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     },
     {
      "id": "id1000001976511422|ou:1.5:over",
@@ -6480,8 +6480,8 @@
       "away": "Fulham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     },
     {
      "id": "id1000001976511422|ou:1.5:over",
@@ -7213,22 +7213,22 @@
    "price_sum": 1177.747
   },
   "0.75": {
-   "n": 1146,
-   "wins": 889,
-   "p_sum": 887.4479,
-   "price_sum": 1401.02
+   "n": 1147,
+   "wins": 890,
+   "p_sum": 888.2126,
+   "price_sum": 1402.27
   },
   "0.70": {
-   "n": 1068,
-   "wins": 799,
-   "p_sum": 775.0155,
-   "price_sum": 1396.826
+   "n": 1071,
+   "wins": 801,
+   "p_sum": 777.203,
+   "price_sum": 1400.816
   },
   "0.90": {
-   "n": 968,
-   "wins": 875,
-   "p_sum": 896.9696,
-   "price_sum": 1027.264
+   "n": 971,
+   "wins": 878,
+   "p_sum": 899.739,
+   "price_sum": 1030.536
   },
   "0.65": {
    "n": 959,
@@ -7237,10 +7237,10 @@
    "price_sum": 1327.541
   },
   "0.80": {
-   "n": 1110,
-   "wins": 933,
-   "p_sum": 916.9953,
-   "price_sum": 1294.23
+   "n": 1111,
+   "wins": 934,
+   "p_sum": 917.8262,
+   "price_sum": 1295.41
   },
   "0.95": {
    "n": 419,
@@ -35173,158 +35173,6 @@
    "p_win": 0.8739,
    "p_void": 0.0,
    "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ah:1:+1.5": {
-   "id": "id1000001772221464|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Everton FC +1.5 (handicap)",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.11,
-   "p_win": 0.9014,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ah:2:+1.5": {
-   "id": "id1000001772221464|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Fulham FC +1.5 (handicap)",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.18,
-   "p_win": 0.8309,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ou:0.5:over": {
-   "id": "id1000001772221464|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9218,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ou:1.5:over": {
-   "id": "id1000001772221464|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7354,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ou:3.5:under": {
-   "id": "id1000001772221464|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.3,
-   "p_win": 0.749,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ou:4.5:under": {
-   "id": "id1000001772221464|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.1,
-   "p_win": 0.9462,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ts:1:yes": {
-   "id": "id1000001772221464|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Everton FC to score",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7647,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221464|ts:2:yes": {
-   "id": "id1000001772221464|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Fulham FC to score",
-   "match": "Everton FC v Fulham FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7031,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Everton",
-    "away": "Fulham"
-   },
    "source": "sharp",
    "result": null,
    "score": null
@@ -74415,28 +74263,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 3726,
-    "wins": 2797,
-    "p_sum": 2690.9205,
-    "implied_sum": 2959.4167,
-    "claimed_sum": -337.3822,
-    "return_sum": -202.676
+    "n": 3728,
+    "wins": 2799,
+    "p_sum": 2692.3883,
+    "implied_sum": 2960.952,
+    "claimed_sum": -337.4701,
+    "return_sum": -202.066
    },
    "flat": {
-    "n": 4080,
-    "wins": 3353,
-    "p_sum": 3370.6872,
-    "implied_sum": 3425.9324,
-    "claimed_sum": -65.6653,
-    "return_sum": -75.893
+    "n": 4085,
+    "wins": 3357,
+    "p_sum": 3374.8257,
+    "implied_sum": 3430.1435,
+    "claimed_sum": -65.7534,
+    "return_sum": -76.211
    },
    "some": {
-    "n": 180,
-    "wins": 139,
-    "p_sum": 146.6676,
-    "implied_sum": 143.3145,
-    "claimed_sum": 4.2007,
-    "return_sum": -6.167
+    "n": 181,
+    "wins": 140,
+    "p_sum": 147.6138,
+    "implied_sum": 144.2236,
+    "claimed_sum": 4.2415,
+    "return_sum": -6.067
    },
    "big": {
     "n": 60,
@@ -74449,20 +74297,20 @@
   },
   "source": {
    "model": {
-    "n": 280,
-    "wins": 248,
-    "p_sum": 239.3199,
-    "implied_sum": 247.0258,
-    "claimed_sum": -8.2651,
-    "return_sum": 1.484
+    "n": 283,
+    "wins": 251,
+    "p_sum": 241.9984,
+    "implied_sum": 249.6833,
+    "claimed_sum": -8.2432,
+    "return_sum": 1.874
    },
    "sharp": {
-    "n": 1223,
-    "wins": 939,
-    "p_sum": 920.29,
-    "implied_sum": 952.3938,
-    "claimed_sum": -40.8118,
-    "return_sum": -13.687
+    "n": 1228,
+    "wins": 943,
+    "p_sum": 924.164,
+    "implied_sum": 956.3918,
+    "claimed_sum": -40.9689,
+    "return_sum": -13.685
    },
    "unknown": {
     "n": 43,
@@ -74507,12 +74355,12 @@
   },
   "market": {
    "ou": {
-    "n": 669,
-    "wins": 561,
-    "p_sum": 547.0438,
-    "implied_sum": 560.0769,
-    "claimed_sum": -15.3991,
-    "return_sum": 2.659
+    "n": 673,
+    "wins": 564,
+    "p_sum": 550.3962,
+    "implied_sum": 563.4487,
+    "claimed_sum": -15.4275,
+    "return_sum": 2.151
    },
    "dnb": {
     "n": 56,
@@ -74523,20 +74371,20 @@
     "return_sum": -2.844
    },
    "ah": {
-    "n": 211,
-    "wins": 173,
-    "p_sum": 166.5846,
-    "implied_sum": 173.0402,
-    "claimed_sum": -7.9351,
-    "return_sum": 0.481
+    "n": 213,
+    "wins": 175,
+    "p_sum": 168.3169,
+    "implied_sum": 174.7886,
+    "claimed_sum": -7.954,
+    "return_sum": 0.771
    },
    "ts": {
-    "n": 327,
-    "wins": 249,
-    "p_sum": 254.438,
-    "implied_sum": 262.4921,
-    "claimed_sum": -10.2404,
-    "return_sum": -15.706
+    "n": 329,
+    "wins": 251,
+    "p_sum": 255.9058,
+    "implied_sum": 264.0274,
+    "claimed_sum": -10.3283,
+    "return_sum": -15.096
    },
    "1x2": {
     "n": 45,
