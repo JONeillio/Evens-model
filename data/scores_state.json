@@ -1,19 +1,5 @@
 {
  "fixtures": {
-  "id1400003171516084": {
-   "home": "Los Angeles Rams",
-   "away": "Kansas City Chiefs",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-04T01:15:00Z"
-  },
-  "id1000001872340120": {
-   "home": "Sheffield United",
-   "away": "West Ham United",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-04T20:00:00Z"
-  },
   "id1000001872340104": {
    "home": "Bolton Wanderers",
    "away": "Blackburn Rovers",
@@ -132,20 +118,6 @@
    "league": "Premier League",
    "country": "England",
    "kickoff": "2026-12-05T20:00:00Z"
-  },
-  "id1000001976511440": {
-   "home": "Wimborne Town",
-   "away": "Bradford City FC",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-04T19:30:00Z"
-  },
-  "id1000001976511446": {
-   "home": "Wycombe Wanderers",
-   "away": "Milton Keynes Dons",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-04T19:45:00Z"
   },
   "id1100013277258498": {
    "home": "Atlanta Hawks",
@@ -622,17 +594,37 @@
    "league": "NBA",
    "country": "USA",
    "kickoff": "2026-12-09T02:30:00Z"
+  },
+  "id1000001872340144": {
+   "home": "Derby County",
+   "away": "Bristol City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-09T19:45:00Z"
+  },
+  "id1000001872340146": {
+   "home": "Lincoln City",
+   "away": "Stoke City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-09T19:45:00Z"
+  },
+  "id1000001872340148": {
+   "home": "Preston North End",
+   "away": "Portsmouth FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-09T19:45:00Z"
+  },
+  "id1000001872340150": {
+   "home": "Southampton FC",
+   "away": "Burnley FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-09T20:00:00Z"
   }
  },
  "scores": {
-  "id1000001872340120": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-04T22:03:21Z"
-  },
   "id1000001872340104": {
    "s": "FT",
    "min": null,
@@ -816,6 +808,70 @@
    "a": 1,
    "src": "fd",
    "at": "2026-12-06T18:31:47Z"
+  },
+  "id1000001872340130": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340132": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340134": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340136": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340138": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340142": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340128": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 3,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340140": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-08T22:11:35Z"
   }
  },
  "budget": {
@@ -832,10 +888,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-08T00:50:32Z"
+   "at": "2026-12-08T22:11:35Z"
   }
  },
- "last_called_at": "2026-12-08T00:50:32Z",
+ "last_called_at": "2026-12-08T22:11:35Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1576,62 +1632,55 @@
   "id1100013277265450": {},
   "id1400003171516108": {},
   "id1100013277265452": {},
-  "id1000001976511410": {}
+  "id1000001976511410": {},
+  "id1400003171516110": {},
+  "id1000001872340130": {
+   "fd": "561990"
+  },
+  "id1000001872340132": {
+   "fd": "561993"
+  },
+  "id1000001872340134": {
+   "fd": "561995"
+  },
+  "id1000001872340136": {
+   "fd": "561994"
+  },
+  "id1000001872340138": {
+   "fd": "561991"
+  },
+  "id1000001872340142": {
+   "fd": "561992"
+  },
+  "id1000001872340128": {
+   "fd": "561996"
+  },
+  "id1000001872340140": {
+   "fd": "561989"
+  }
  },
  "last_log": {
-  "at": "2026-12-08T00:50:32Z",
-  "want": 29,
-  "live": false,
+  "at": "2026-12-08T22:11:35Z",
+  "want": 16,
+  "live": true,
   "called": true,
   "calls": [
-   {
-    "feed": "api_football",
-    "endpoint": "status",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
-   },
-   {
-    "feed": "api_football",
-    "endpoint": "fixtures",
-    "date": "2026-12-06",
-    "status": 200,
-    "error": "plan: Free plans do not have access to this date, try from 2026-12-07 to 2026-12-09.",
-    "results": 0
-   },
    {
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-06",
-    "to": "2026-12-08",
+    "to": "2026-12-09",
     "status": 200,
     "error": "",
-    "results": 29
+    "results": 46
    }
   ],
-  "changed": 0,
+  "changed": 8,
   "coverage": {
-   "checked": 29,
+   "checked": 16,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 8,
    "unmatched": [
-    "Portland Trail Blazers v Memphis Grizzlies (NBA)",
-    "Salisbury FC v Blackpool FC (FA Cup)",
-    "AFC Fylde v Luton Town (FA Cup)",
-    "Crewe Alexandra v Plymouth Argyle (FA Cup)",
-    "Plymouth Parkway v Barnet FC (FA Cup)",
-    "Atlanta Falcons v Detroit Lions (NFL)",
-    "Chicago Bears v Jacksonville Jaguars (NFL)",
-    "Cleveland Browns v Cincinnati Bengals (NFL)",
-    "New Orleans Saints v Green Bay Packers (NFL)",
-    "New York Giants v San Francisco 49ers (NFL)",
-    "Tampa Bay Buccaneers v Los Angeles Chargers (NFL)",
-    "Tennessee Titans v Washington Commanders (NFL)",
-    "Houston Rockets v Phoenix Suns (NBA)",
-    "Arizona Cardinals v Philadelphia Eagles (NFL)",
-    "Denver Broncos v Miami Dolphins (NFL)",
-    "Minnesota Vikings v Carolina Panthers (NFL)",
-    "New England Patriots v Buffalo Bills (NFL)",
-    "Utah Jazz v Milwaukee Bucks (NBA)",
     "Cleveland Cavaliers v Orlando Magic (NBA)",
     "New York Knicks v Washington Wizards (NBA)",
     "Minnesota Timberwolves v LA Clippers (NBA)",
@@ -1639,12 +1688,10 @@
     "Pittsburgh Steelers v Houston Texans (NFL)",
     "Denver Nuggets v Sacramento Kings (NBA)",
     "Guiseley FC v Notts County (FA Cup)",
-    "PAE PS Kalamata v APO Levadiakos FC (Super League)",
-    "Besiktas Istanbul v Samsunspor (Super Lig)",
-    "Go Ahead Eagles v FC Twente Enschede (Eredivisie)",
-    "Panathinaikos Athens v Aris Thessaloniki (Super League)"
+    "Seattle Seahawks v Dallas Cowboys (NFL)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-08T00:50:32Z"
 }
