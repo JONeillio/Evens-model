@@ -119,20 +119,6 @@
    "country": "England",
    "kickoff": "2026-12-05T20:00:00Z"
   },
-  "id1100013277258498": {
-   "home": "Atlanta Hawks",
-   "away": "Philadelphia 76ers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-05T00:00:00Z"
-  },
-  "id1100013277258500": {
-   "home": "Dallas Mavericks",
-   "away": "San Antonio Spurs",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-05T02:30:00Z"
-  },
   "id1000001976511408": {
    "home": "Chesterfield FC",
    "away": "Cheltenham Town",
@@ -875,28 +861,28 @@
   }
  },
  "budget": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "api_football": 1,
-  "af_blocked": "plan: Free plans do not have access to this date, try from 2026-12-07 to 2026-12-09."
+  "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
  "feeds": {
   "api_football": {
    "ok": false,
-   "note": "plan: Free plans do not have access to this date, try from 2026-12-07 to 2026-12-09.",
-   "at": "2026-12-08T00:50:32Z"
+   "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+   "at": "2026-12-09T06:48:12Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-08T22:11:35Z"
+   "at": "2026-12-09T06:48:12Z"
   }
  },
- "last_called_at": "2026-12-08T22:11:35Z",
+ "last_called_at": "2026-12-09T06:48:12Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-08",
+ "af_status_date": "2026-12-09",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1657,41 +1643,52 @@
   },
   "id1000001872340140": {
    "fd": "561989"
-  }
+  },
+  "id1100013277536118": {},
+  "id1100013277539210": {}
  },
  "last_log": {
-  "at": "2026-12-08T22:11:35Z",
-  "want": 16,
-  "live": true,
+  "at": "2026-12-09T06:48:12Z",
+  "want": 4,
+  "live": false,
   "called": true,
   "calls": [
    {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-08",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "results": 0
+   },
+   {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-06",
-    "to": "2026-12-09",
+    "from": "2026-12-07",
+    "to": "2026-12-10",
     "status": 200,
     "error": "",
-    "results": 46
+    "results": 35
    }
   ],
-  "changed": 8,
+  "changed": 0,
   "coverage": {
-   "checked": 16,
+   "checked": 4,
    "api_football": 0,
-   "football_data": 8,
+   "football_data": 0,
    "unmatched": [
-    "Cleveland Cavaliers v Orlando Magic (NBA)",
-    "New York Knicks v Washington Wizards (NBA)",
-    "Minnesota Timberwolves v LA Clippers (NBA)",
-    "Oklahoma City Thunder v Los Angeles Lakers (NBA)",
-    "Pittsburgh Steelers v Houston Texans (NFL)",
-    "Denver Nuggets v Sacramento Kings (NBA)",
     "Guiseley FC v Notts County (FA Cup)",
-    "Seattle Seahawks v Dallas Cowboys (NFL)"
+    "Seattle Seahawks v Dallas Cowboys (NFL)",
+    "Atlanta Hawks v Boston Celtics (NBA)",
+    "Memphis Grizzlies v San Antonio Spurs (NBA)"
    ]
-  },
-  "history_updated": true
+  }
  },
- "af_last_at": "2026-12-08T00:50:32Z"
+ "af_last_at": "2026-12-09T06:48:12Z"
 }
