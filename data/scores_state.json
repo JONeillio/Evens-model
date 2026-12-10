@@ -1,222 +1,5 @@
 {
  "fixtures": {
-  "id1000001872340104": {
-   "home": "Bolton Wanderers",
-   "away": "Blackburn Rovers",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T12:30:00Z"
-  },
-  "id1000001872340106": {
-   "home": "Bristol City",
-   "away": "Swansea City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T12:30:00Z"
-  },
-  "id1000001872340114": {
-   "home": "Middlesbrough FC",
-   "away": "Derby County",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T12:30:00Z"
-  },
-  "id1000001872340124": {
-   "home": "Watford FC",
-   "away": "Millwall FC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T12:30:00Z"
-  },
-  "id1000001772221462": {
-   "home": "Chelsea FC",
-   "away": "Liverpool FC",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-05T12:30:00Z"
-  },
-  "id1000001872340110": {
-   "home": "Cardiff City",
-   "away": "Lincoln City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001872340112": {
-   "home": "Charlton Athletic",
-   "away": "Birmingham City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001872340116": {
-   "home": "Norwich City",
-   "away": "Wrexham AFC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001872340118": {
-   "home": "Portsmouth FC",
-   "away": "West Bromwich Albion",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001872340122": {
-   "home": "Stoke City",
-   "away": "Queens Park Rangers",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001872340126": {
-   "home": "Wolverhampton Wanderers",
-   "away": "Southampton FC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001772221456": {
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001772221458": {
-   "home": "AFC Bournemouth",
-   "away": "Hull City",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001772221466": {
-   "home": "Leeds United",
-   "away": "Ipswich Town",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001772221468": {
-   "home": "Manchester United",
-   "away": "Coventry City",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001772221472": {
-   "home": "Nottingham Forest",
-   "away": "Brighton & Hove Albion",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-05T17:30:00Z"
-  },
-  "id1000001772221460": {
-   "home": "Brentford FC",
-   "away": "Manchester City",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-05T20:00:00Z"
-  },
-  "id1000001976511408": {
-   "home": "Chesterfield FC",
-   "away": "Cheltenham Town",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511412": {
-   "home": "Wigan Athletic",
-   "away": "Barnsley FC",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511414": {
-   "home": "Exeter City",
-   "away": "Stevenage FC",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511418": {
-   "home": "York City FC",
-   "away": "Carlisle United",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511426": {
-   "home": "Colchester United",
-   "away": "Mansfield Town",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511428": {
-   "home": "Rochdale AFC",
-   "away": "Newport County",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511432": {
-   "home": "Port Vale",
-   "away": "Leyton Orient London",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511434": {
-   "home": "Grimsby Town",
-   "away": "Oldham Athletic",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511436": {
-   "home": "Shrewsbury Town",
-   "away": "Burton Albion",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511442": {
-   "home": "Rotherham United",
-   "away": "Bristol Rovers",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511444": {
-   "home": "Reading FC",
-   "away": "Stockport County FC",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000001976511430": {
-   "home": "Dover Athletic FC",
-   "away": "Leicester City",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T17:15:00Z"
-  },
-  "id1000001976511424": {
-   "home": "Barrow AFC",
-   "away": "Kidderminster Harriers FC",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-05T20:00:00Z"
-  },
-  "id1100013277258502": {
-   "home": "Detroit Pistons",
-   "away": "Boston Celtics",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-06T00:30:00Z"
-  },
   "id1100013277258504": {
    "home": "Portland Trail Blazers",
    "away": "Memphis Grizzlies",
@@ -279,48 +62,6 @@
    "league": "FA Cup",
    "country": "England",
    "kickoff": "2026-12-06T17:30:00Z"
-  },
-  "id1000003572513356": {
-   "home": "FC Augsburg",
-   "away": "1. FC Cologne",
-   "league": "Bundesliga",
-   "country": "Germany",
-   "kickoff": "2026-12-05T14:30:00Z"
-  },
-  "id1000002576714880": {
-   "home": "Tranmere Rovers FC",
-   "away": "Salford City",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000017372740892": {
-   "home": "Aldershot Town FC",
-   "away": "Forest Green Rovers",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000003672201756": {
-   "home": "Celtic Glasgow",
-   "away": "St. Johnstone FC",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000003672201758": {
-   "home": "Dundee FC",
-   "away": "Falkirk FC",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-05T15:00:00Z"
-  },
-  "id1000003672201762": {
-   "home": "Motherwell FC",
-   "away": "Kilmarnock FC",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-05T15:00:00Z"
   },
   "id1400003171516086": {
    "home": "Atlanta Falcons",
@@ -611,142 +352,6 @@
   }
  },
  "scores": {
-  "id1000001872340104": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T14:34:49Z"
-  },
-  "id1000001872340106": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 4,
-   "src": "fd",
-   "at": "2026-12-05T14:29:47Z"
-  },
-  "id1000001872340114": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T14:34:49Z"
-  },
-  "id1000001872340124": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-05T14:29:47Z"
-  },
-  "id1000001772221462": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-05T14:34:49Z"
-  },
-  "id1000001772221456": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 3,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001772221458": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001772221466": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001772221468": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T18:40:03Z"
-  },
-  "id1000001872340110": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001872340112": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001872340116": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001872340118": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001872340122": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001872340126": {
-   "s": "FT",
-   "min": null,
-   "h": 4,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T17:07:19Z"
-  },
-  "id1000001772221472": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-05T19:38:35Z"
-  },
-  "id1000001772221460": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-05T22:03:42Z"
-  },
   "id1000001872340108": {
    "s": "FT",
    "min": null,
@@ -858,10 +463,42 @@
    "a": 2,
    "src": "fd",
    "at": "2026-12-08T22:11:35Z"
+  },
+  "id1000001872340144": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-10T01:15:03Z"
+  },
+  "id1000001872340146": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-10T01:15:03Z"
+  },
+  "id1000001872340148": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-10T01:15:03Z"
+  },
+  "id1000001872340150": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-10T01:15:03Z"
   }
  },
  "budget": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "api_football": 1,
   "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
@@ -869,20 +506,20 @@
   "api_football": {
    "ok": false,
    "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-09T06:48:12Z"
+   "at": "2026-12-10T01:15:03Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-09T06:48:12Z"
+   "at": "2026-12-10T01:15:03Z"
   }
  },
- "last_called_at": "2026-12-09T06:48:12Z",
+ "last_called_at": "2026-12-10T01:15:03Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-09",
+ "af_status_date": "2026-12-10",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1645,11 +1282,23 @@
    "fd": "561989"
   },
   "id1100013277536118": {},
-  "id1100013277539210": {}
+  "id1100013277539210": {},
+  "id1000001872340144": {
+   "fd": "562000"
+  },
+  "id1000001872340146": {
+   "fd": "561999"
+  },
+  "id1000001872340148": {
+   "fd": "561998"
+  },
+  "id1000001872340150": {
+   "fd": "561997"
+  }
  },
  "last_log": {
-  "at": "2026-12-09T06:48:12Z",
-  "want": 4,
+  "at": "2026-12-10T01:15:03Z",
+  "want": 6,
   "live": false,
   "called": true,
   "calls": [
@@ -1662,7 +1311,7 @@
    {
     "feed": "api_football",
     "endpoint": "fixtures",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "status": 200,
     "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
     "results": 0
@@ -1670,25 +1319,24 @@
    {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-07",
+    "from": "2026-12-09",
     "to": "2026-12-10",
     "status": 200,
     "error": "",
-    "results": 35
+    "results": 14
    }
   ],
-  "changed": 0,
+  "changed": 4,
   "coverage": {
-   "checked": 4,
+   "checked": 6,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 4,
    "unmatched": [
-    "Guiseley FC v Notts County (FA Cup)",
-    "Seattle Seahawks v Dallas Cowboys (NFL)",
     "Atlanta Hawks v Boston Celtics (NBA)",
     "Memphis Grizzlies v San Antonio Spurs (NBA)"
    ]
-  }
+  },
+  "history_updated": true
  },
- "af_last_at": "2026-12-09T06:48:12Z"
+ "af_last_at": "2026-12-10T01:15:03Z"
 }
