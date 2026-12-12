@@ -1,18 +1,4 @@
 {
- "id1400003171516032": {
-  "game_id": "2026_10_LAC_BAL",
-  "season": 2026,
-  "week": 10,
-  "flip": false,
-  "seen": "2026-11-16T09:44:27Z"
- },
- "id1400003171516034": {
-  "game_id": "2026_11_IND_HOU",
-  "season": 2026,
-  "week": 11,
-  "flip": false,
-  "seen": "2026-11-19T08:27:56Z"
- },
  "id1400003171516036": {
   "game_id": "2026_11_MIA_BUF",
   "season": 2026,
@@ -299,5 +285,96 @@
   "week": 13,
   "flip": false,
   "seen": "2026-12-07T08:51:34Z"
+ },
+ "id1400003171516114": {
+  "game_id": "2026_14_TB_BAL",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516116": {
+  "game_id": "2026_14_NO_CAR",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516118": {
+  "game_id": "2026_14_ATL_CLE",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516120": {
+  "game_id": "2026_14_TEN_DET",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516122": {
+  "game_id": "2026_14_CHI_MIA",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516124": {
+  "game_id": "2026_14_DEN_NYJ",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516126": {
+  "game_id": "2026_14_IND_PHI",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516128": {
+  "game_id": "2026_14_HOU_WAS",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516132": {
+  "game_id": "2026_14_KC_CIN",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516130": {
+  "game_id": "2026_14_LAC_LV",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516134": {
+  "game_id": "2026_14_NYG_SEA",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516136": {
+  "game_id": "2026_14_LA_SF",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
+ },
+ "id1400003171516138": {
+  "game_id": "2026_14_BUF_GB",
+  "season": 2026,
+  "week": 14,
+  "flip": false,
+  "seen": "2026-12-12T00:25:14Z"
  }
 }
