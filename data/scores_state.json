@@ -1,19 +1,5 @@
 {
  "fixtures": {
-  "id1000001976511410": {
-   "home": "Guiseley FC",
-   "away": "Notts County",
-   "league": "FA Cup",
-   "country": "England",
-   "kickoff": "2026-12-07T19:30:00Z"
-  },
-  "id1400003171516110": {
-   "home": "Seattle Seahawks",
-   "away": "Dallas Cowboys",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-08T01:15:00Z"
-  },
   "id1000001872340130": {
    "home": "Blackburn Rovers",
    "away": "Norwich City",
@@ -321,6 +307,202 @@
    "league": "Premier League",
    "country": "England",
    "kickoff": "2026-12-13T19:00:00Z"
+  },
+  "id1000005272723380": {
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
+   "league": "Super Lig",
+   "country": "Turkey",
+   "kickoff": "2026-12-12T13:00:00Z"
+  },
+  "id1000002472341468": {
+   "home": "Milton Keynes Dons",
+   "away": "Cambridge United",
+   "league": "League One",
+   "country": "England",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  "id1000002472341470": {
+   "home": "Notts County",
+   "away": "Plymouth Argyle",
+   "league": "League One",
+   "country": "England",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  "id1000002572342462": {
+   "home": "Crawley Town",
+   "away": "Newport County",
+   "league": "League Two",
+   "country": "England",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  "id1000003672201770": {
+   "home": "Falkirk FC",
+   "away": "Aberdeen FC",
+   "league": "Premiership",
+   "country": "Scotland",
+   "kickoff": "2026-12-12T15:00:00Z"
+  },
+  "id1000023872531058": {
+   "home": "Estoril Praia",
+   "away": "Santa Clara Azores",
+   "league": "Liga Portugal",
+   "country": "Portugal",
+   "kickoff": "2026-12-12T15:30:00Z"
+  },
+  "id1100013273719856": {
+   "home": "Memphis Grizzlies",
+   "away": "Milwaukee Bucks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-12T22:00:00Z"
+  },
+  "id1100013273719858": {
+   "home": "Washington Wizards",
+   "away": "Charlotte Hornets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-13T00:00:00Z"
+  },
+  "id1100013273719860": {
+   "home": "Philadelphia 76ers",
+   "away": "Orlando Magic",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-13T00:30:00Z"
+  },
+  "id1100013273719862": {
+   "home": "Cleveland Cavaliers",
+   "away": "Golden State Warriors",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-13T01:00:00Z"
+  },
+  "id1100013273719864": {
+   "home": "Miami Heat",
+   "away": "New York Knicks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-13T01:30:00Z"
+  },
+  "id1100013273719866": {
+   "home": "Phoenix Suns",
+   "away": "Minnesota Timberwolves",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-13T02:00:00Z"
+  },
+  "id1100013273719868": {
+   "home": "Utah Jazz",
+   "away": "Denver Nuggets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-13T02:30:00Z"
+  },
+  "id1100013273719870": {
+   "home": "Portland Trail Blazers",
+   "away": "Atlanta Hawks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-13T03:00:00Z"
+  },
+  "id1400003171516114": {
+   "home": "Baltimore Ravens",
+   "away": "Tampa Bay Buccaneers",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516116": {
+   "home": "Carolina Panthers",
+   "away": "New Orleans Saints",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516118": {
+   "home": "Cleveland Browns",
+   "away": "Atlanta Falcons",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516120": {
+   "home": "Detroit Lions",
+   "away": "Tennessee Titans",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516122": {
+   "home": "Miami Dolphins",
+   "away": "Chicago Bears",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516124": {
+   "home": "New York Jets",
+   "away": "Denver Broncos",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516126": {
+   "home": "Philadelphia Eagles",
+   "away": "Indianapolis Colts",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516128": {
+   "home": "Washington Commanders",
+   "away": "Houston Texans",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516132": {
+   "home": "Cincinnati Bengals",
+   "away": "Kansas City Chiefs",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T18:00:00Z"
+  },
+  "id1400003171516130": {
+   "home": "Las Vegas Raiders",
+   "away": "Los Angeles Chargers",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T21:05:00Z"
+  },
+  "id1400003171516134": {
+   "home": "Seattle Seahawks",
+   "away": "New York Giants",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T21:25:00Z"
+  },
+  "id1400003171516136": {
+   "home": "San Francisco 49ers",
+   "away": "Los Angeles Rams",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-13T21:25:00Z"
+  },
+  "id1400003171516138": {
+   "home": "Green Bay Packers",
+   "away": "Buffalo Bills",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-14T01:20:00Z"
+  },
+  "id1000001775807060": {
+   "home": "Hull City",
+   "away": "Tottenham Hotspur",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-14T20:00:00Z"
   }
  },
  "scores": {
@@ -422,7 +604,7 @@
   }
  },
  "budget": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "api_football": 1,
   "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
@@ -430,20 +612,20 @@
   "api_football": {
    "ok": false,
    "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-11T04:04:33Z"
+   "at": "2026-12-12T03:55:54Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-11T04:49:56Z"
+   "at": "2026-12-12T03:55:54Z"
   }
  },
- "last_called_at": "2026-12-11T04:49:56Z",
+ "last_called_at": "2026-12-12T03:55:54Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-11",
+ "af_status_date": "2026-12-12",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1227,14 +1409,31 @@
   "id1100013277265476": {},
   "id1100013277265478": {},
   "id1100013277265480": {},
-  "id1100013277265482": {}
+  "id1100013277265482": {},
+  "id1000001872340154": {
+   "fd": "562006"
+  }
  },
  "last_log": {
-  "at": "2026-12-11T04:49:56Z",
-  "want": 9,
-  "live": true,
+  "at": "2026-12-12T03:55:54Z",
+  "want": 10,
+  "live": false,
   "called": true,
   "calls": [
+   {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-11",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "results": 0
+   },
    {
     "feed": "football_data",
     "endpoint": "matches",
@@ -1247,9 +1446,9 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 9,
+   "checked": 10,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 1,
    "unmatched": [
     "Brooklyn Nets v New Orleans Pelicans (NBA)",
     "Miami Heat v Cleveland Cavaliers (NBA)",
@@ -1263,5 +1462,5 @@
    ]
   }
  },
- "af_last_at": "2026-12-11T04:04:33Z"
+ "af_last_at": "2026-12-12T03:55:54Z"
 }
