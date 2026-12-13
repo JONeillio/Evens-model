@@ -660,10 +660,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-13T03:02:41Z"
+   "at": "2026-12-13T03:07:44Z"
   }
  },
- "last_called_at": "2026-12-13T03:02:41Z",
+ "last_called_at": "2026-12-13T03:07:44Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1516,7 +1516,7 @@
   "id1100013273719870": {}
  },
  "last_log": {
-  "at": "2026-12-13T03:02:41Z",
+  "at": "2026-12-13T03:07:44Z",
   "want": 14,
   "live": true,
   "called": true,
