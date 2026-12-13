@@ -7582,8 +7582,8 @@
       "away": "West Brom"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221484|ou:4.5:under",
@@ -7601,8 +7601,8 @@
       "away": "Brentford"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001872340156|ah:2:+1.5",
@@ -7620,8 +7620,8 @@
       "away": "Southampton"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "4-1"
     },
     {
      "id": "id1000001772221490|ou:4.5:under",
@@ -7639,8 +7639,8 @@
       "away": "Leeds"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-0"
     },
     {
      "id": "id1000001772221488|ou:1.5:over",
@@ -7658,13 +7658,13 @@
       "away": "Newcastle"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-3"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-12T15:00:00Z",
@@ -7693,8 +7693,8 @@
       "away": "Santa Clara"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "2-0"
     },
     {
      "id": "id1000001772221484|ou:4.5:under",
@@ -7712,8 +7712,8 @@
       "away": "Brentford"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001872340156|ah:2:+1.5",
@@ -7731,8 +7731,8 @@
       "away": "Southampton"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "4-1"
     },
     {
      "id": "id1000001772221490|ou:4.5:under",
@@ -7750,8 +7750,8 @@
       "away": "Leeds"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-0"
     },
     {
      "id": "id1000001772221488|ou:1.5:over",
@@ -7769,13 +7769,13 @@
       "away": "Newcastle"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-3"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-13T14:00:00Z",
@@ -7915,8 +7915,8 @@
       "away": "Brentford"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-2"
     },
     {
      "id": "id1000001772221490|ou:4.5:under",
@@ -7934,8 +7934,8 @@
       "away": "Leeds"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-0"
     },
     {
      "id": "id1000001772221488|ou:1.5:over",
@@ -7953,8 +7953,8 @@
       "away": "Newcastle"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-3"
     },
     {
      "id": "id1000005272723380|ts:1:yes",
@@ -8848,58 +8848,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1320,
-   "wins": 1147,
-   "p_sum": 1154.7911,
-   "price_sum": 1468.328
+   "n": 1338,
+   "wins": 1165,
+   "p_sum": 1170.7071,
+   "price_sum": 1488.325
   },
   "0.75": {
-   "n": 1407,
-   "wins": 1087,
-   "p_sum": 1089.4743,
-   "price_sum": 1722.661
+   "n": 1422,
+   "wins": 1098,
+   "p_sum": 1101.1488,
+   "price_sum": 1741.311
   },
   "0.70": {
-   "n": 1308,
-   "wins": 969,
-   "p_sum": 949.4771,
-   "price_sum": 1714.646
+   "n": 1332,
+   "wins": 982,
+   "p_sum": 966.9032,
+   "price_sum": 1746.27
   },
   "0.90": {
-   "n": 1238,
-   "wins": 1128,
-   "p_sum": 1146.6256,
-   "price_sum": 1315.108
+   "n": 1257,
+   "wins": 1144,
+   "p_sum": 1164.2188,
+   "price_sum": 1335.587
   },
   "0.65": {
-   "n": 1151,
-   "wins": 801,
-   "p_sum": 777.6572,
-   "price_sum": 1595.863
+   "n": 1169,
+   "wins": 813,
+   "p_sum": 789.8734,
+   "price_sum": 1620.913
   },
   "0.80": {
-   "n": 1373,
-   "wins": 1146,
-   "p_sum": 1134.3549,
-   "price_sum": 1601.337
+   "n": 1390,
+   "wins": 1161,
+   "p_sum": 1148.3947,
+   "price_sum": 1621.31
   },
   "0.95": {
-   "n": 492,
-   "wins": 463,
-   "p_sum": 472.5672,
-   "price_sum": 507.66
+   "n": 498,
+   "wins": 469,
+   "p_sum": 478.3394,
+   "price_sum": 513.84
   },
   "0.55": {
-   "n": 431,
+   "n": 432,
    "wins": 272,
-   "p_sum": 249.0171,
-   "price_sum": 645.358
+   "p_sum": 249.6082,
+   "price_sum": 646.928
   },
   "0.60": {
-   "n": 1142,
-   "wins": 739,
-   "p_sum": 714.9848,
-   "price_sum": 1683.841
+   "n": 1153,
+   "wins": 747,
+   "p_sum": 721.8568,
+   "price_sum": 1700.211
   }
  },
  "legs_pending": {
@@ -33278,2324 +33278,6 @@
    "result": null,
    "score": null
   },
-  "id1000001872340154|ah:1:+1.5": {
-   "id": "id1000001872340154|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Bolton Wanderers +1.5 (handicap)",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8098,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340154|ah:2:+1.5": {
-   "id": "id1000001872340154|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Wrexham AFC +1.5 (handicap)",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8077,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340154|ou:0.5:over": {
-   "id": "id1000001872340154|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9304,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340154|ou:1.5:over": {
-   "id": "id1000001872340154|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7476,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340154|ou:3.5:under": {
-   "id": "id1000001872340154|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.34,
-   "p_win": 0.7367,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340154|ou:4.5:under": {
-   "id": "id1000001872340154|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8806,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340154|ts:1:yes": {
-   "id": "id1000001872340154|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Bolton Wanderers to score",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.28,
-   "p_win": 0.737,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340154|ts:2:yes": {
-   "id": "id1000001872340154|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Wrexham AFC to score",
-   "match": "Bolton Wanderers v Wrexham AFC",
-   "league": "Championship",
-   "kickoff": "2026-12-11T20:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7477,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Bolton",
-    "away": "Wrexham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|1x2:2": {
-   "id": "id1000001872340164|1x2:2",
-   "key": "1x2:2",
-   "label": "Middlesbrough FC to win",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6553,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|dnb:2": {
-   "id": "id1000001872340164|dnb:2",
-   "key": "dnb:2",
-   "label": "Middlesbrough FC (draw no bet)",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.17,
-   "p_win": 0.6619,
-   "p_void": 0.1976,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|ou:0.5:over": {
-   "id": "id1000001872340164|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.03,
-   "p_win": 0.962,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|ou:1.5:over": {
-   "id": "id1000001872340164|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.17,
-   "p_win": 0.827,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|ou:4.5:under": {
-   "id": "id1000001872340164|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.22,
-   "p_win": 0.8028,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|ts:1:yes": {
-   "id": "id1000001872340164|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Preston North End to score",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.53,
-   "p_win": 0.6255,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|ts:2:yes": {
-   "id": "id1000001872340164|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Middlesbrough FC to score",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.083,
-   "p_win": 0.8985,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|1x2:1": {
-   "id": "id1000001872340166|1x2:1",
-   "key": "1x2:1",
-   "label": "Queens Park Rangers to win",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.54,
-   "p_win": 0.6366,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|ah:2:+1.5": {
-   "id": "id1000001872340166|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Watford FC +1.5 (handicap)",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.53,
-   "p_win": 0.6218,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|dnb:1": {
-   "id": "id1000001872340166|dnb:1",
-   "key": "dnb:1",
-   "label": "Queens Park Rangers (draw no bet)",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.2,
-   "p_win": 0.6445,
-   "p_void": 0.2109,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|ou:0.5:over": {
-   "id": "id1000001872340166|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9528,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|ou:1.5:over": {
-   "id": "id1000001872340166|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.22,
-   "p_win": 0.7978,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|ou:3.5:under": {
-   "id": "id1000001872340166|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.47,
-   "p_win": 0.6646,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|ou:4.5:under": {
-   "id": "id1000001872340166|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.17,
-   "p_win": 0.839,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|ts:1:yes": {
-   "id": "id1000001872340166|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Queens Park Rangers to score",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8828,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340166|ts:2:yes": {
-   "id": "id1000001872340166|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Watford FC to score",
-   "match": "Queens Park Rangers v Watford FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.57,
-   "p_win": 0.6059,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "QPR",
-    "away": "Watford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ah:1:+1.5": {
-   "id": "id1000001872340170|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Stoke City +1.5 (handicap)",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.14,
-   "p_win": 0.863,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ah:2:+1.5": {
-   "id": "id1000001872340170|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "West Bromwich Albion +1.5 (handicap)",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8683,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ou:0.5:over": {
-   "id": "id1000001872340170|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.083,
-   "p_win": 0.9118,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ou:1.5:over": {
-   "id": "id1000001872340170|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.4,
-   "p_win": 0.7081,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ou:3.5:under": {
-   "id": "id1000001872340170|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.26,
-   "p_win": 0.7817,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ou:4.5:under": {
-   "id": "id1000001872340170|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.083,
-   "p_win": 0.9414,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ts:1:yes": {
-   "id": "id1000001872340170|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Stoke City to score",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.4,
-   "p_win": 0.6947,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340170|ts:2:yes": {
-   "id": "id1000001872340170|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "West Bromwich Albion to score",
-   "match": "Stoke City v West Bromwich Albion",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.33,
-   "p_win": 0.7401,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Stoke",
-    "away": "West Brom"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ah:1:+1.5": {
-   "id": "id1000001772221484|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Fulham FC +1.5 (handicap)",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7817,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ah:2:+1.5": {
-   "id": "id1000001772221484|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Brentford FC +1.5 (handicap)",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.11,
-   "p_win": 0.9008,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ou:0.5:over": {
-   "id": "id1000001772221484|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.04,
-   "p_win": 0.9379,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ou:1.5:over": {
-   "id": "id1000001772221484|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7036,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ou:3.5:under": {
-   "id": "id1000001772221484|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6963,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ou:4.5:under": {
-   "id": "id1000001772221484|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.14,
-   "p_win": 0.9059,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ts:1:yes": {
-   "id": "id1000001772221484|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Fulham FC to score",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7296,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221484|ts:2:yes": {
-   "id": "id1000001772221484|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Brentford FC to score",
-   "match": "Fulham FC v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.2,
-   "p_win": 0.7981,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ah:1:+1.5": {
-   "id": "id1000001772221488|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Ipswich Town +1.5 (handicap)",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7565,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ah:2:+1.5": {
-   "id": "id1000001772221488|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Newcastle United +1.5 (handicap)",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.083,
-   "p_win": 0.8367,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ou:0.5:over": {
-   "id": "id1000001772221488|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.04,
-   "p_win": 0.9426,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ou:1.5:over": {
-   "id": "id1000001772221488|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.8395,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ou:3.5:under": {
-   "id": "id1000001772221488|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.46,
-   "p_win": 0.6654,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ou:4.5:under": {
-   "id": "id1000001772221488|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.17,
-   "p_win": 0.7829,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ts:1:yes": {
-   "id": "id1000001772221488|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Ipswich Town to score",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7185,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221488|ts:2:yes": {
-   "id": "id1000001772221488|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Newcastle United to score",
-   "match": "Ipswich Town v Newcastle United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8314,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Ipswich",
-    "away": "Newcastle"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ah:1:+1.5": {
-   "id": "id1000001772221490|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Liverpool FC +1.5 (handicap)",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.071,
-   "p_win": 0.8986,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ah:2:+1.5": {
-   "id": "id1000001772221490|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Leeds United +1.5 (handicap)",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7492,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ou:0.5:over": {
-   "id": "id1000001772221490|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9457,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ou:1.5:over": {
-   "id": "id1000001772221490|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7212,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ou:3.5:under": {
-   "id": "id1000001772221490|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.44,
-   "p_win": 0.684,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ou:4.5:under": {
-   "id": "id1000001772221490|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8953,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ts:1:yes": {
-   "id": "id1000001772221490|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Liverpool FC to score",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8276,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221490|ts:2:yes": {
-   "id": "id1000001772221490|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Leeds United to score",
-   "match": "Liverpool FC v Leeds United",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.37,
-   "p_win": 0.6972,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Leeds"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ah:1:+1.5": {
-   "id": "id1000001872340152|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Blackburn Rovers +1.5 (handicap)",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8969,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ah:2:+1.5": {
-   "id": "id1000001872340152|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Derby County +1.5 (handicap)",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.21,
-   "p_win": 0.7723,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ou:0.5:over": {
-   "id": "id1000001872340152|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9313,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ou:1.5:over": {
-   "id": "id1000001872340152|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7472,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ou:3.5:under": {
-   "id": "id1000001872340152|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7354,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ou:4.5:under": {
-   "id": "id1000001872340152|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8815,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ts:1:yes": {
-   "id": "id1000001872340152|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Blackburn Rovers to score",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7879,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340152|ts:2:yes": {
-   "id": "id1000001872340152|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Derby County to score",
-   "match": "Blackburn Rovers v Derby County",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.36,
-   "p_win": 0.6979,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Blackburn",
-    "away": "Derby"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340156|ah:1:+1.5": {
-   "id": "id1000001872340156|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Cardiff City +1.5 (handicap)",
-   "match": "Cardiff City v Southampton FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.25,
-   "p_win": 0.6262,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Cardiff",
-    "away": "Southampton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340156|ah:2:+1.5": {
-   "id": "id1000001872340156|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Southampton FC +1.5 (handicap)",
-   "match": "Cardiff City v Southampton FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.14,
-   "p_win": 0.9043,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Cardiff",
-    "away": "Southampton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340156|ou:0.5:over": {
-   "id": "id1000001872340156|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Cardiff City v Southampton FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9695,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Cardiff",
-    "away": "Southampton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340156|ou:1.5:over": {
-   "id": "id1000001872340156|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Cardiff City v Southampton FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.12,
-   "p_win": 0.879,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Cardiff",
-    "away": "Southampton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340156|ou:4.5:under": {
-   "id": "id1000001872340156|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Cardiff City v Southampton FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.33,
-   "p_win": 0.723,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Cardiff",
-    "away": "Southampton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340156|ts:1:yes": {
-   "id": "id1000001872340156|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Cardiff City to score",
-   "match": "Cardiff City v Southampton FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8248,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Cardiff",
-    "away": "Southampton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340156|ts:2:yes": {
-   "id": "id1000001872340156|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Southampton FC to score",
-   "match": "Cardiff City v Southampton FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8632,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Cardiff",
-    "away": "Southampton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ah:1:+1.5": {
-   "id": "id1000001872340158|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Charlton Athletic +1.5 (handicap)",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7944,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ah:2:+1.5": {
-   "id": "id1000001872340158|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Swansea City +1.5 (handicap)",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.1,
-   "p_win": 0.89,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ou:0.5:over": {
-   "id": "id1000001872340158|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.05,
-   "p_win": 0.937,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ou:1.5:over": {
-   "id": "id1000001872340158|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7595,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ou:3.5:under": {
-   "id": "id1000001872340158|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.36,
-   "p_win": 0.723,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ou:4.5:under": {
-   "id": "id1000001872340158|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8739,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ts:1:yes": {
-   "id": "id1000001872340158|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Charlton Athletic to score",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7114,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340158|ts:2:yes": {
-   "id": "id1000001872340158|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Swansea City to score",
-   "match": "Charlton Athletic v Swansea City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7885,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Charlton",
-    "away": "Swansea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ah:1:+1.5": {
-   "id": "id1000001872340162|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Portsmouth FC +1.5 (handicap)",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.16,
-   "p_win": 0.838,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ah:2:+1.5": {
-   "id": "id1000001872340162|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Birmingham City +1.5 (handicap)",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8634,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|dc:12": {
-   "id": "id1000001872340162|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7126,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp-derived",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|dc:1X": {
-   "id": "id1000001872340162|dc:1X",
-   "key": "dc:1X",
-   "label": "Portsmouth FC or draw",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.55,
-   "p_win": 0.606,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp-derived",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|dc:2X": {
-   "id": "id1000001872340162|dc:2X",
-   "key": "dc:2X",
-   "label": "Birmingham City or draw",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6814,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp-derived",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ou:0.5:over": {
-   "id": "id1000001872340162|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9182,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ou:1.5:over": {
-   "id": "id1000001872340162|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7155,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ou:3.5:under": {
-   "id": "id1000001872340162|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7715,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ou:4.5:under": {
-   "id": "id1000001872340162|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.083,
-   "p_win": 0.9138,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ts:1:yes": {
-   "id": "id1000001872340162|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Portsmouth FC to score",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.36,
-   "p_win": 0.6986,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340162|ts:2:yes": {
-   "id": "id1000001872340162|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Birmingham City to score",
-   "match": "Portsmouth FC v Birmingham City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7446,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Portsmouth",
-    "away": "Birmingham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ah:1:+1.5": {
-   "id": "id1000001872340168|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Sheffield United +1.5 (handicap)",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9261,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ah:2:+1.5": {
-   "id": "id1000001872340168|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Burnley FC +1.5 (handicap)",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7189,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ou:0.5:over": {
-   "id": "id1000001872340168|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9449,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ou:1.5:over": {
-   "id": "id1000001872340168|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7852,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ou:3.5:under": {
-   "id": "id1000001872340168|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6848,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ou:4.5:under": {
-   "id": "id1000001872340168|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8482,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ts:1:yes": {
-   "id": "id1000001872340168|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Sheffield United to score",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8398,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340168|ts:2:yes": {
-   "id": "id1000001872340168|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Burnley FC to score",
-   "match": "Sheffield United v Burnley FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6734,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Sheffield United",
-    "away": "Burnley"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|1x2:1": {
-   "id": "id1000001872340172|1x2:1",
-   "key": "1x2:1",
-   "label": "West Ham United to win",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.47,
-   "p_win": 0.6788,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|dnb:1": {
-   "id": "id1000001872340172|dnb:1",
-   "key": "dnb:1",
-   "label": "West Ham United (draw no bet)",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.15,
-   "p_win": 0.6858,
-   "p_void": 0.1904,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|ou:0.5:over": {
-   "id": "id1000001872340172|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.03,
-   "p_win": 0.959,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|ou:1.5:over": {
-   "id": "id1000001872340172|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8133,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|ou:3.5:under": {
-   "id": "id1000001872340172|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.53,
-   "p_win": 0.6401,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|ou:4.5:under": {
-   "id": "id1000001872340172|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.8184,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|ts:1:yes": {
-   "id": "id1000001872340172|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "West Ham United to score",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.083,
-   "p_win": 0.9003,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340172|ts:2:yes": {
-   "id": "id1000001872340172|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Bristol City to score",
-   "match": "West Ham United v Bristol City",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.57,
-   "p_win": 0.5911,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "West Ham",
-    "away": "Bristol City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340174|1x2:1": {
-   "id": "id1000001872340174|1x2:1",
-   "key": "1x2:1",
-   "label": "Wolverhampton Wanderers to win",
-   "match": "Wolverhampton Wanderers v Millwall FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.5,
-   "p_win": 0.6608,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Wolves",
-    "away": "Millwall"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340174|dnb:1": {
-   "id": "id1000001872340174|dnb:1",
-   "key": "dnb:1",
-   "label": "Wolverhampton Wanderers (draw no bet)",
-   "match": "Wolverhampton Wanderers v Millwall FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.18,
-   "p_win": 0.6675,
-   "p_void": 0.1994,
-   "fd": {
-    "div": "E1",
-    "home": "Wolves",
-    "away": "Millwall"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340174|ou:0.5:over": {
-   "id": "id1000001872340174|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Wolverhampton Wanderers v Millwall FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.04,
-   "p_win": 0.957,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Wolves",
-    "away": "Millwall"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340174|ou:1.5:over": {
-   "id": "id1000001872340174|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Wolverhampton Wanderers v Millwall FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8082,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Wolves",
-    "away": "Millwall"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340174|ou:3.5:under": {
-   "id": "id1000001872340174|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Wolverhampton Wanderers v Millwall FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.5,
-   "p_win": 0.6517,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Wolves",
-    "away": "Millwall"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340174|ou:4.5:under": {
-   "id": "id1000001872340174|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Wolverhampton Wanderers v Millwall FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8276,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Wolves",
-    "away": "Millwall"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340174|ts:1:yes": {
-   "id": "id1000001872340174|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Wolverhampton Wanderers to score",
-   "match": "Wolverhampton Wanderers v Millwall FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T15:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8923,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Wolves",
-    "away": "Millwall"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|1x2:1": {
-   "id": "id1000001772221492|1x2:1",
-   "key": "1x2:1",
-   "label": "Manchester City to win",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.6,
-   "p_win": 0.6106,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|ah:1:+1.5": {
-   "id": "id1000001772221492|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Manchester City +1.5 (handicap)",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.05,
-   "p_win": 0.9418,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|ah:2:+1.5": {
-   "id": "id1000001772221492|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Chelsea FC +1.5 (handicap)",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6345,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|dnb:1": {
-   "id": "id1000001772221492|dnb:1",
-   "key": "dnb:1",
-   "label": "Manchester City (draw no bet)",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.28,
-   "p_win": 0.6036,
-   "p_void": 0.2096,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|ou:0.5:over": {
-   "id": "id1000001772221492|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.02,
-   "p_win": 0.9719,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|ou:1.5:over": {
-   "id": "id1000001772221492|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.14,
-   "p_win": 0.8941,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|ou:4.5:under": {
-   "id": "id1000001772221492|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.28,
-   "p_win": 0.6836,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|ts:1:yes": {
-   "id": "id1000001772221492|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Manchester City to score",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.083,
-   "p_win": 0.8985,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221492|ts:2:yes": {
-   "id": "id1000001772221492|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Chelsea FC to score",
-   "match": "Manchester City v Chelsea FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-12T17:30:00Z",
-   "price": 1.36,
-   "p_win": 0.7109,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man City",
-    "away": "Chelsea"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221476|ah:1:+1.5": {
    "id": "id1000001772221476|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -36560,25 +34242,6 @@
     "div": "E0",
     "home": "Crystal Palace",
     "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340164|ou:3.5:under": {
-   "id": "id1000001872340164|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Preston North End v Middlesbrough FC",
-   "league": "Championship",
-   "kickoff": "2026-12-12T12:30:00Z",
-   "price": 1.57,
-   "p_win": 0.6203,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Preston",
-    "away": "Middlesbrough"
    },
    "source": "sharp",
    "result": null,
@@ -55734,158 +53397,6 @@
    "result": null,
    "score": null
   },
-  "id1000023872531058|ah:1:+1.5": {
-   "id": "id1000023872531058|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Estoril Praia +1.5 (handicap)",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.19,
-   "p_win": 0.706,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531058|ah:2:+1.5": {
-   "id": "id1000023872531058|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Santa Clara Azores +1.5 (handicap)",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.14,
-   "p_win": 0.937,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531058|ou:0.5:over": {
-   "id": "id1000023872531058|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.08,
-   "p_win": 0.922,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531058|ou:1.5:over": {
-   "id": "id1000023872531058|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.37,
-   "p_win": 0.7308,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531058|ou:3.5:under": {
-   "id": "id1000023872531058|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.32,
-   "p_win": 0.7599,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531058|ou:4.5:under": {
-   "id": "id1000023872531058|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8961,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531058|ts:1:yes": {
-   "id": "id1000023872531058|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Estoril Praia to score",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.364,
-   "p_win": 0.7075,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000023872531058|ts:2:yes": {
-   "id": "id1000023872531058|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Santa Clara Azores to score",
-   "match": "Estoril Praia v Santa Clara Azores",
-   "league": "Liga Portugal",
-   "kickoff": "2026-12-12T15:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7566,
-   "p_void": 0.0,
-   "fd": {
-    "div": "P1",
-    "home": "Estoril",
-    "away": "Santa Clara"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000005272723380|ah:1:+1.5": {
    "id": "id1000005272723380|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -73789,54 +71300,54 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 4422,
-    "wins": 3292,
-    "p_sum": 3193.8532,
-    "implied_sum": 3511.1642,
-    "claimed_sum": -398.761,
-    "return_sum": -272.464
+    "n": 4472,
+    "wins": 3328,
+    "p_sum": 3230.5666,
+    "implied_sum": 3550.5617,
+    "claimed_sum": -402.1095,
+    "return_sum": -277.076
    },
    "flat": {
-    "n": 5130,
-    "wins": 4217,
-    "p_sum": 4241.0398,
-    "implied_sum": 4309.6225,
-    "claimed_sum": -81.5853,
-    "return_sum": -100.818
+    "n": 5202,
+    "wins": 4275,
+    "p_sum": 4300.11,
+    "implied_sum": 4369.6836,
+    "claimed_sum": -82.7886,
+    "return_sum": -103.956
    },
    "some": {
-    "n": 239,
-    "wins": 183,
-    "p_sum": 193.5606,
-    "implied_sum": 189.187,
-    "claimed_sum": 5.5075,
-    "return_sum": -8.633
+    "n": 245,
+    "wins": 188,
+    "p_sum": 198.9411,
+    "implied_sum": 194.4238,
+    "claimed_sum": 5.6726,
+    "return_sum": -8.89
    },
    "big": {
-    "n": 71,
+    "n": 72,
     "wins": 60,
-    "p_sum": 60.4957,
-    "implied_sum": 54.8989,
-    "claimed_sum": 7.4292,
-    "return_sum": 6.383
+    "p_sum": 61.4327,
+    "implied_sum": 55.7761,
+    "claimed_sum": 7.4974,
+    "return_sum": 5.383
    }
   },
   "source": {
    "model": {
-    "n": 332,
-    "wins": 293,
-    "p_sum": 283.6609,
-    "implied_sum": 292.8829,
-    "claimed_sum": -10.0488,
-    "return_sum": 0.448
+    "n": 362,
+    "wins": 318,
+    "p_sum": 308.8052,
+    "implied_sum": 319.0327,
+    "claimed_sum": -11.2505,
+    "return_sum": -1.04
    },
    "sharp": {
-    "n": 1437,
-    "wins": 1098,
-    "p_sum": 1083.8759,
-    "implied_sum": 1119.4816,
-    "claimed_sum": -45.3112,
-    "return_sum": -25.001
+    "n": 1533,
+    "wins": 1170,
+    "p_sum": 1158.8327,
+    "implied_sum": 1196.7932,
+    "claimed_sum": -48.2693,
+    "return_sum": -32.25
    },
    "unknown": {
     "n": 43,
@@ -73855,12 +71366,12 @@
     "return_sum": -114.372
    },
    "sharp-derived": {
-    "n": 16,
-    "wins": 13,
-    "p_sum": 12.8162,
-    "implied_sum": 13.2042,
-    "claimed_sum": -0.4574,
-    "return_sum": -0.29
+    "n": 19,
+    "wins": 15,
+    "p_sum": 14.8162,
+    "implied_sum": 15.3156,
+    "claimed_sum": -0.6163,
+    "return_sum": -0.56
    },
    "sharp+model": {
     "n": 3661,
@@ -73881,44 +71392,44 @@
   },
   "market": {
    "ou": {
-    "n": 763,
-    "wins": 638,
-    "p_sum": 624.9317,
-    "implied_sum": 638.9104,
-    "claimed_sum": -16.5587,
-    "return_sum": -0.326
+    "n": 825,
+    "wins": 689,
+    "p_sum": 675.8327,
+    "implied_sum": 690.8111,
+    "claimed_sum": -17.7969,
+    "return_sum": -1.692
    },
    "dnb": {
-    "n": 62,
-    "wins": 48,
-    "p_sum": 42.1975,
-    "implied_sum": 52.4083,
-    "claimed_sum": -12.2731,
-    "return_sum": -5.384
+    "n": 65,
+    "wins": 51,
+    "p_sum": 44.1897,
+    "implied_sum": 54.9659,
+    "claimed_sum": -12.9366,
+    "return_sum": -4.864
    },
    "ah": {
-    "n": 256,
-    "wins": 212,
-    "p_sum": 203.6391,
-    "implied_sum": 211.2995,
-    "claimed_sum": -9.3743,
-    "return_sum": 1.838
+    "n": 281,
+    "wins": 232,
+    "p_sum": 223.983,
+    "implied_sum": 232.5453,
+    "claimed_sum": -10.4637,
+    "return_sum": 0.414
    },
    "ts": {
-    "n": 374,
-    "wins": 287,
-    "p_sum": 290.5114,
-    "implied_sum": 299.5768,
-    "claimed_sum": -11.5426,
-    "return_sum": -13.965
+    "n": 405,
+    "wins": 307,
+    "p_sum": 314.1333,
+    "implied_sum": 324.0459,
+    "claimed_sum": -12.6406,
+    "return_sum": -19.942
    },
    "1x2": {
-    "n": 50,
-    "wins": 34,
-    "p_sum": 35.4496,
-    "implied_sum": 35.7347,
-    "claimed_sum": -0.4091,
-    "return_sum": -2.86
+    "n": 55,
+    "wins": 37,
+    "p_sum": 38.6917,
+    "implied_sum": 39.0228,
+    "claimed_sum": -0.4798,
+    "return_sum": -3.35
    },
    "btts": {
     "n": 2,
@@ -73929,12 +71440,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 19,
-    "wins": 15,
-    "p_sum": 14.3583,
-    "implied_sum": 15.5631,
-    "claimed_sum": -1.3798,
-    "return_sum": -0.55
+    "n": 22,
+    "wins": 17,
+    "p_sum": 16.3583,
+    "implied_sum": 17.6745,
+    "claimed_sum": -1.5387,
+    "return_sum": -0.82
    },
    "nfl-ml": {
     "n": 54,
