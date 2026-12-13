@@ -660,10 +660,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-13T02:32:23Z"
+   "at": "2026-12-13T02:37:26Z"
   }
  },
- "last_called_at": "2026-12-13T02:32:23Z",
+ "last_called_at": "2026-12-13T02:37:26Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1515,25 +1515,11 @@
   "id1100013273719868": {}
  },
  "last_log": {
-  "at": "2026-12-13T02:32:23Z",
-  "want": 32,
+  "at": "2026-12-13T02:37:26Z",
+  "want": 16,
   "live": true,
   "called": true,
   "calls": [
-   {
-    "feed": "api_football",
-    "endpoint": "status",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
-   },
-   {
-    "feed": "api_football",
-    "endpoint": "fixtures",
-    "date": "2026-12-12",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-    "results": 0
-   },
    {
     "feed": "football_data",
     "endpoint": "matches",
@@ -1544,11 +1530,11 @@
     "results": 72
    }
   ],
-  "changed": 16,
+  "changed": 0,
   "coverage": {
-   "checked": 32,
+   "checked": 16,
    "api_football": 0,
-   "football_data": 16,
+   "football_data": 0,
    "unmatched": [
     "Golden State Warriors v Denver Nuggets (NBA)",
     "Los Angeles Lakers v Utah Jazz (NBA)",
@@ -1567,8 +1553,7 @@
     "Phoenix Suns v Minnesota Timberwolves (NBA)",
     "Utah Jazz v Denver Nuggets (NBA)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-13T02:32:23Z"
 }
