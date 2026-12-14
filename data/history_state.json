@@ -7804,8 +7804,8 @@
       "away": "Bayern Munich"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "3-1"
     },
     {
      "id": "id1000001772221476|ou:4.5:under",
@@ -7823,8 +7823,8 @@
       "away": "Bournemouth"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "4-1"
     },
     {
      "id": "id1000001772221478|ou:4.5:under",
@@ -7842,8 +7842,8 @@
       "away": "Everton"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-1"
     },
     {
      "id": "id1000001772221480|ou:1.5:over",
@@ -7861,8 +7861,8 @@
       "away": "Aston Villa"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-6"
     },
     {
      "id": "id1000001772221494|ou:3.5:under",
@@ -7880,13 +7880,13 @@
       "away": "Nott'm Forest"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "2-2"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-12T13:00:00Z",
@@ -8186,8 +8186,8 @@
       "away": "Man United"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-1"
     },
     {
      "id": "id1400003171516136|nfl-sp:1:+3.5",
@@ -8631,8 +8631,8 @@
       "away": "Ath Bilbao"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-1"
     },
     {
      "id": "id1000003872366504|ou:4.5:under",
@@ -8700,8 +8700,8 @@
       "away": "Bayern Munich"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "3-1"
     },
     {
      "id": "id1000001772221480|ou:1.5:over",
@@ -8719,8 +8719,8 @@
       "away": "Aston Villa"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "0-6"
     },
     {
      "id": "id1000003872366504|ou:4.5:under",
@@ -8757,13 +8757,13 @@
       "away": "Ath Bilbao"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-1"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-13T17:00:00Z",
@@ -8807,8 +8807,8 @@
       "away": "Man United"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-1"
     },
     {
      "id": "id1400003171516122|nfl-sp:1:+25.5",
@@ -8951,58 +8951,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1490,
-   "wins": 1296,
-   "p_sum": 1303.7159,
-   "price_sum": 1658.269
+   "n": 1505,
+   "wins": 1309,
+   "p_sum": 1316.7866,
+   "price_sum": 1675.297
   },
   "0.75": {
-   "n": 1579,
-   "wins": 1223,
-   "p_sum": 1222.6072,
-   "price_sum": 1932.852
+   "n": 1587,
+   "wins": 1231,
+   "p_sum": 1228.8098,
+   "price_sum": 1942.88
   },
   "0.70": {
-   "n": 1458,
-   "wins": 1079,
-   "p_sum": 1058.247,
-   "price_sum": 1912.034
+   "n": 1467,
+   "wins": 1084,
+   "p_sum": 1064.7371,
+   "price_sum": 1923.784
   },
   "0.90": {
-   "n": 1422,
-   "wins": 1295,
-   "p_sum": 1317.0799,
-   "price_sum": 1512.281
+   "n": 1431,
+   "wins": 1303,
+   "p_sum": 1325.4314,
+   "price_sum": 1522.074
   },
   "0.65": {
-   "n": 1278,
-   "wins": 895,
-   "p_sum": 863.6632,
-   "price_sum": 1772.211
+   "n": 1289,
+   "wins": 904,
+   "p_sum": 871.1436,
+   "price_sum": 1787.621
   },
   "0.80": {
-   "n": 1538,
-   "wins": 1286,
-   "p_sum": 1270.8195,
-   "price_sum": 1794.401
+   "n": 1541,
+   "wins": 1289,
+   "p_sum": 1273.2589,
+   "price_sum": 1798.001
   },
   "0.95": {
-   "n": 578,
-   "wins": 543,
-   "p_sum": 555.3428,
-   "price_sum": 596.426
+   "n": 584,
+   "wins": 549,
+   "p_sum": 561.1089,
+   "price_sum": 602.653
   },
   "0.55": {
-   "n": 483,
-   "wins": 308,
-   "p_sum": 279.2525,
-   "price_sum": 723.078
+   "n": 485,
+   "wins": 310,
+   "p_sum": 280.4069,
+   "price_sum": 725.598
   },
   "0.60": {
-   "n": 1288,
-   "wins": 846,
-   "p_sum": 806.4387,
-   "price_sum": 1900.879
+   "n": 1291,
+   "wins": 848,
+   "p_sum": 808.2924,
+   "price_sum": 1905.559
   }
  },
  "legs_pending": {
@@ -33381,975 +33381,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221476|ah:1:+1.5": {
-   "id": "id1000001772221476|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Arsenal FC +1.5 (handicap)",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.04,
-   "p_win": 0.9581,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|ah:2:+1.5": {
-   "id": "id1000001772221476|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "AFC Bournemouth +1.5 (handicap)",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6727,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|dnb:1": {
-   "id": "id1000001772221476|dnb:1",
-   "key": "dnb:1",
-   "label": "Arsenal FC (draw no bet)",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.22,
-   "p_win": 0.5946,
-   "p_void": 0.2325,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|ou:0.5:over": {
-   "id": "id1000001772221476|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9447,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|ou:1.5:over": {
-   "id": "id1000001772221476|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7159,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|ou:3.5:under": {
-   "id": "id1000001772221476|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6945,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|ou:4.5:under": {
-   "id": "id1000001772221476|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8972,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|ts:1:yes": {
-   "id": "id1000001772221476|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Arsenal FC to score",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8565,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221476|ts:2:yes": {
-   "id": "id1000001772221476|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "AFC Bournemouth to score",
-   "match": "Arsenal FC v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.58,
-   "p_win": 0.6196,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ah:1:+1.5": {
-   "id": "id1000001772221478|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Brighton & Hove Albion +1.5 (handicap)",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9611,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ah:2:+1.5": {
-   "id": "id1000001772221478|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Everton FC +1.5 (handicap)",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6957,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|dc:12": {
-   "id": "id1000001772221478|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7583,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp-derived",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|dc:1X": {
-   "id": "id1000001772221478|dc:1X",
-   "key": "dc:1X",
-   "label": "Brighton & Hove Albion or draw",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.2,
-   "p_win": 0.7962,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp-derived",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|dnb:1": {
-   "id": "id1000001772221478|dnb:1",
-   "key": "dnb:1",
-   "label": "Brighton & Hove Albion (draw no bet)",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.3,
-   "p_win": 0.5598,
-   "p_void": 0.2417,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ou:0.5:over": {
-   "id": "id1000001772221478|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.04,
-   "p_win": 0.9476,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ou:1.5:over": {
-   "id": "id1000001772221478|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7033,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ou:3.5:under": {
-   "id": "id1000001772221478|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.44,
-   "p_win": 0.6794,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ou:4.5:under": {
-   "id": "id1000001772221478|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.16,
-   "p_win": 0.9047,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ts:1:yes": {
-   "id": "id1000001772221478|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Brighton & Hove Albion to score",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.14,
-   "p_win": 0.854,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221478|ts:2:yes": {
-   "id": "id1000001772221478|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Everton FC to score",
-   "match": "Brighton & Hove Albion v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.46,
-   "p_win": 0.659,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ah:1:+1.5": {
-   "id": "id1000001772221494|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Sunderland AFC +1.5 (handicap)",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.2,
-   "p_win": 0.865,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ah:2:+1.5": {
-   "id": "id1000001772221494|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Nottingham Forest +1.5 (handicap)",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.062,
-   "p_win": 0.8797,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ou:0.5:over": {
-   "id": "id1000001772221494|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8941,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ou:1.5:over": {
-   "id": "id1000001772221494|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.44,
-   "p_win": 0.6612,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ou:3.5:under": {
-   "id": "id1000001772221494|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8657,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ou:4.5:under": {
-   "id": "id1000001772221494|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9516,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ts:1:yes": {
-   "id": "id1000001772221494|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Sunderland AFC to score",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.57,
-   "p_win": 0.6114,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221494|ts:2:yes": {
-   "id": "id1000001772221494|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Nottingham Forest to score",
-   "match": "Sunderland AFC v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.3,
-   "p_win": 0.743,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ah:1:+1.5": {
-   "id": "id1000001872340160|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Lincoln City +1.5 (handicap)",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.23,
-   "p_win": 0.6652,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ah:2:+1.5": {
-   "id": "id1000001872340160|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Norwich City +1.5 (handicap)",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.1,
-   "p_win": 0.9263,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ou:0.5:over": {
-   "id": "id1000001872340160|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9381,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ou:1.5:over": {
-   "id": "id1000001872340160|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.286,
-   "p_win": 0.7588,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ou:3.5:under": {
-   "id": "id1000001872340160|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7226,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ou:4.5:under": {
-   "id": "id1000001872340160|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8731,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ts:1:yes": {
-   "id": "id1000001872340160|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Lincoln City to score",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.36,
-   "p_win": 0.6961,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340160|ts:2:yes": {
-   "id": "id1000001872340160|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Norwich City to score",
-   "match": "Lincoln City v Norwich City",
-   "league": "Championship",
-   "kickoff": "2026-12-13T14:00:00Z",
-   "price": 1.222,
-   "p_win": 0.793,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Lincoln",
-    "away": "Norwich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ah:1:+1.5": {
-   "id": "id1000001772221480|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Coventry City +1.5 (handicap)",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7248,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ah:2:+1.5": {
-   "id": "id1000001772221480|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Aston Villa +1.5 (handicap)",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.083,
-   "p_win": 0.8651,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ou:0.5:over": {
-   "id": "id1000001772221480|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.03,
-   "p_win": 0.9535,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ou:1.5:over": {
-   "id": "id1000001772221480|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.18,
-   "p_win": 0.8747,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ou:3.5:under": {
-   "id": "id1000001772221480|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.53,
-   "p_win": 0.6227,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ou:4.5:under": {
-   "id": "id1000001772221480|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.2,
-   "p_win": 0.7257,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ts:1:yes": {
-   "id": "id1000001772221480|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Coventry City to score",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.33,
-   "p_win": 0.7283,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221480|ts:2:yes": {
-   "id": "id1000001772221480|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Aston Villa to score",
-   "match": "Coventry City v Aston Villa",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.14,
-   "p_win": 0.8604,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Aston Villa"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221482|ah:1:+1.5": {
-   "id": "id1000001772221482|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Crystal Palace +1.5 (handicap)",
-   "match": "Crystal Palace v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T19:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7547,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Man United"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221482|ah:2:+1.5": {
-   "id": "id1000001772221482|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Manchester United +1.5 (handicap)",
-   "match": "Crystal Palace v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T19:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8249,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Man United"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221482|ou:0.5:over": {
-   "id": "id1000001772221482|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Crystal Palace v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T19:00:00Z",
-   "price": 1.025,
-   "p_win": 0.9646,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221482|ou:1.5:over": {
-   "id": "id1000001772221482|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Crystal Palace v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T19:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8951,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Man United"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221482|ou:4.5:under": {
-   "id": "id1000001772221482|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Crystal Palace v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T19:00:00Z",
-   "price": 1.25,
-   "p_win": 0.6842,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Man United"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221482|ts:1:yes": {
-   "id": "id1000001772221482|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Crystal Palace to score",
-   "match": "Crystal Palace v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T19:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7846,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221482|ts:2:yes": {
-   "id": "id1000001772221482|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Manchester United to score",
-   "match": "Crystal Palace v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-13T19:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8556,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1100013273719856|nba-ml:1": {
    "id": "id1100013273719856|nba-ml:1",
    "key": "nba-ml:1",
@@ -52137,291 +51168,6 @@
    "result": null,
    "score": null
   },
-  "id1000000872478770|ah:1:+1.5": {
-   "id": "id1000000872478770|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "RC Deportivo de A Coruna +1.5 (handicap)",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.25,
-   "p_win": 0.8117,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478770|ah:2:+1.5": {
-   "id": "id1000000872478770|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Athletic Bilbao +1.5 (handicap)",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.11,
-   "p_win": 0.8586,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478770|ou:0.5:over": {
-   "id": "id1000000872478770|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.07,
-   "p_win": 0.9351,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478770|ou:1.5:over": {
-   "id": "id1000000872478770|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.32,
-   "p_win": 0.7624,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478770|ou:3.5:under": {
-   "id": "id1000000872478770|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.38,
-   "p_win": 0.7195,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478770|ou:4.5:under": {
-   "id": "id1000000872478770|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.143,
-   "p_win": 0.8759,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478770|ts:1:yes": {
-   "id": "id1000000872478770|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "RC Deportivo de A Coruna to score",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.41,
-   "p_win": 0.707,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478770|ts:2:yes": {
-   "id": "id1000000872478770|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Athletic Bilbao to score",
-   "match": "RC Deportivo de A Coruna v Athletic Bilbao",
-   "league": "LaLiga",
-   "kickoff": "2026-12-13T15:15:00Z",
-   "price": 1.25,
-   "p_win": 0.7946,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "La Coruna",
-    "away": "Ath Bilbao"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003572513368|ah:1:+1.5": {
-   "id": "id1000003572513368|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "TSG Hoffenheim +1.5 (handicap)",
-   "match": "TSG Hoffenheim v Bayern Munich",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6939,
-   "p_void": 0.0,
-   "fd": {
-    "div": "D1",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003572513368|ah:2:+1.5": {
-   "id": "id1000003572513368|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Bayern Munich +1.5 (handicap)",
-   "match": "TSG Hoffenheim v Bayern Munich",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.13,
-   "p_win": 0.9466,
-   "p_void": 0.0,
-   "fd": {
-    "div": "D1",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000003572513368|ou:0.5:over": {
-   "id": "id1000003572513368|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "TSG Hoffenheim v Bayern Munich",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.02,
-   "p_win": 0.9772,
-   "p_void": 0.0,
-   "fd": {
-    "div": "D1",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003572513368|ou:1.5:over": {
-   "id": "id1000003572513368|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "TSG Hoffenheim v Bayern Munich",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.11,
-   "p_win": 0.9062,
-   "p_void": 0.0,
-   "fd": {
-    "div": "D1",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000003572513368|ou:4.5:under": {
-   "id": "id1000003572513368|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "TSG Hoffenheim v Bayern Munich",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.47,
-   "p_win": 0.6785,
-   "p_void": 0.0,
-   "fd": {
-    "div": "D1",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003572513368|ts:1:yes": {
-   "id": "id1000003572513368|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "TSG Hoffenheim to score",
-   "match": "TSG Hoffenheim v Bayern Munich",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.24,
-   "p_win": 0.8028,
-   "p_void": 0.0,
-   "fd": {
-    "div": "D1",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003572513368|ts:2:yes": {
-   "id": "id1000003572513368|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Bayern Munich to score",
-   "match": "TSG Hoffenheim v Bayern Munich",
-   "league": "Bundesliga",
-   "kickoff": "2026-12-13T16:30:00Z",
-   "price": 1.083,
-   "p_win": 0.9022,
-   "p_void": 0.0,
-   "fd": {
-    "div": "D1",
-    "home": "Hoffenheim",
-    "away": "Bayern Munich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000018572936178|1x2:2": {
    "id": "id1000018572936178|1x2:2",
    "key": "1x2:2",
@@ -57927,54 +56673,54 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 4901,
-    "wins": 3670,
-    "p_sum": 3535.343,
-    "implied_sum": 3887.3003,
-    "claimed_sum": -442.5757,
-    "return_sum": -268.614
+    "n": 4925,
+    "wins": 3690,
+    "p_sum": 3552.8252,
+    "implied_sum": 3906.4619,
+    "claimed_sum": -444.6605,
+    "return_sum": -267.607
    },
    "flat": {
-    "n": 5871,
-    "wins": 4837,
-    "p_sum": 4862.2041,
-    "implied_sum": 4937.9971,
-    "claimed_sum": -90.3643,
-    "return_sum": -109.067
+    "n": 5902,
+    "wins": 4865,
+    "p_sum": 4887.8983,
+    "implied_sum": 4964.0032,
+    "claimed_sum": -90.7451,
+    "return_sum": -106.68
    },
    "some": {
-    "n": 267,
-    "wins": 202,
-    "p_sum": 215.957,
-    "implied_sum": 211.1198,
-    "claimed_sum": 6.0988,
-    "return_sum": -12.212
+    "n": 277,
+    "wins": 210,
+    "p_sum": 224.6429,
+    "implied_sum": 219.5602,
+    "claimed_sum": 6.3944,
+    "return_sum": -12.61
    },
    "big": {
-    "n": 75,
+    "n": 76,
     "wins": 62,
-    "p_sum": 63.6626,
-    "implied_sum": 57.8449,
-    "claimed_sum": 7.7331,
-    "return_sum": 5.183
+    "p_sum": 64.6092,
+    "implied_sum": 58.7299,
+    "claimed_sum": 7.8028,
+    "return_sum": 4.183
    }
   },
   "source": {
    "model": {
-    "n": 362,
-    "wins": 318,
-    "p_sum": 308.8052,
-    "implied_sum": 319.0327,
-    "claimed_sum": -11.2505,
-    "return_sum": -1.04
+    "n": 386,
+    "wins": 338,
+    "p_sum": 329.1224,
+    "implied_sum": 339.9139,
+    "claimed_sum": -11.9332,
+    "return_sum": -2.03
    },
    "sharp": {
-    "n": 1579,
-    "wins": 1207,
-    "p_sum": 1191.2926,
-    "implied_sum": 1229.9245,
-    "claimed_sum": -49.2269,
-    "return_sum": -26.477
+    "n": 1619,
+    "wins": 1241,
+    "p_sum": 1222.2298,
+    "implied_sum": 1261.9031,
+    "claimed_sum": -50.548,
+    "return_sum": -23.941
    },
    "unknown": {
     "n": 43,
@@ -57993,12 +56739,12 @@
     "return_sum": -121.333
    },
    "sharp-derived": {
-    "n": 19,
-    "wins": 15,
-    "p_sum": 14.8162,
-    "implied_sum": 15.3156,
-    "claimed_sum": -0.6163,
-    "return_sum": -0.56
+    "n": 21,
+    "wins": 17,
+    "p_sum": 16.3707,
+    "implied_sum": 16.9489,
+    "claimed_sum": -0.713,
+    "return_sum": -0.11
    },
    "sharp+model": {
     "n": 4104,
@@ -58019,36 +56765,36 @@
   },
   "market": {
    "ou": {
-    "n": 825,
-    "wins": 689,
-    "p_sum": 675.8327,
-    "implied_sum": 690.8111,
-    "claimed_sum": -17.7969,
-    "return_sum": -1.692
+    "n": 855,
+    "wins": 713,
+    "p_sum": 700.5605,
+    "implied_sum": 716.0331,
+    "claimed_sum": -18.4251,
+    "return_sum": -3.326
    },
    "dnb": {
-    "n": 65,
-    "wins": 51,
-    "p_sum": 44.1897,
-    "implied_sum": 54.9659,
-    "claimed_sum": -12.9366,
-    "return_sum": -4.864
+    "n": 67,
+    "wins": 53,
+    "p_sum": 45.3441,
+    "implied_sum": 56.5548,
+    "claimed_sum": -13.4835,
+    "return_sum": -4.344
    },
    "ah": {
-    "n": 281,
-    "wins": 232,
-    "p_sum": 223.983,
-    "implied_sum": 232.5453,
-    "claimed_sum": -10.4637,
-    "return_sum": 0.414
+    "n": 297,
+    "wins": 245,
+    "p_sum": 237.0871,
+    "implied_sum": 246.0012,
+    "claimed_sum": -10.8762,
+    "return_sum": -0.191
    },
    "ts": {
-    "n": 405,
-    "wins": 307,
-    "p_sum": 314.1333,
-    "implied_sum": 324.0459,
-    "claimed_sum": -12.6406,
-    "return_sum": -19.942
+    "n": 421,
+    "wins": 322,
+    "p_sum": 326.4014,
+    "implied_sum": 336.6389,
+    "claimed_sum": -13.0567,
+    "return_sum": -16.677
    },
    "1x2": {
     "n": 55,
@@ -58067,12 +56813,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 22,
-    "wins": 17,
-    "p_sum": 16.3583,
-    "implied_sum": 17.6745,
-    "claimed_sum": -1.5387,
-    "return_sum": -0.82
+    "n": 24,
+    "wins": 19,
+    "p_sum": 17.9128,
+    "implied_sum": 19.3078,
+    "claimed_sum": -1.6354,
+    "return_sum": -0.37
    },
    "nfl-ml": {
     "n": 58,
@@ -58125,438 +56871,6 @@
   }
  },
  "leg_results": {
-  "id1400003171489040|nfl-sp:1:+0.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:+1.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:+2.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:+3.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:+4.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:+5.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:+6.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:+7.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:1:-0.5": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+10.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+11.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+12.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+13.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+14.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+15.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+16.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+6.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+7.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+8.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-sp:2:+9.5": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:32.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:33.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:34.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:35.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:36.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:37.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:38.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:39.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:40.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:41.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:42.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:50.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:51.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:52.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:53.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:54.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:55.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:56.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:57.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:58.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:59.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:60.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-tot:61.5:under": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:174.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:199.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:149.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:189.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:209.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:159.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:179.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0029604:169.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0030279:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0031408:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0031408:29.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0031408:39.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0031408:24.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0033280:19.5:over": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0033280:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033280:39.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033280:24.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033280:29.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033280:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0033288:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0033288:29.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0033288:39.5:over": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0033288:24.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0033288:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033293:14.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033293:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033293:24.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0033293:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0035229:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0035229:29.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0035719:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0035719:14.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0035719:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036259:4.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036259:14.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036259:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036322:59.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036322:29.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036322:49.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036322:69.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0036322:39.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0037525:19.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0037525:24.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0037525:29.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0037525:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0037834:9.5:over": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:174.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:224.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:199.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:189.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:209.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:159.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:229.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:179.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:219.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:pass_yds:00-0037834:169.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0040154:4.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0040154:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0040506:4.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0041052:14.5:over": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0041052:19.5:over": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rush_yds:00-0041052:9.5:over": {
-   "r": "lost",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0030279:14.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0030279:9.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
-  "id1400003171489040|nfl-prop:rec_yds:00-0035229:24.5:over": {
-   "r": "won",
-   "k": "2026-11-23T01:20:00Z"
-  },
   "id1400003171516056|nfl-ml:2": {
    "r": "lost",
    "k": "2026-11-24T01:15:00Z"
