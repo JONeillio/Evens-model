@@ -1,12 +1,5 @@
 {
  "fixtures": {
-  "id1000001872340154": {
-   "home": "Bolton Wanderers",
-   "away": "Wrexham AFC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-11T20:00:00Z"
-  },
   "id1000001872340164": {
    "home": "Preston North End",
    "away": "Middlesbrough FC",
@@ -464,14 +457,6 @@
   }
  },
  "scores": {
-  "id1000001872340154": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-13T02:32:23Z"
-  },
   "id1000001872340164": {
    "s": "FT",
    "min": null,
@@ -655,31 +640,39 @@
    "a": 1,
    "src": "fd",
    "at": "2026-12-14T02:19:14Z"
+  },
+  "id1000001775807060": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-16T04:55:17Z"
   }
  },
  "budget": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "api_football": 1,
-  "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
+  "af_blocked": "plan: Free plans do not have access to this date, try from 2026-12-15 to 2026-12-17."
  },
  "feeds": {
   "api_football": {
    "ok": false,
-   "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-15T08:12:53Z"
+   "note": "plan: Free plans do not have access to this date, try from 2026-12-15 to 2026-12-17.",
+   "at": "2026-12-16T04:55:17Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-15T08:12:53Z"
+   "at": "2026-12-16T04:55:17Z"
   }
  },
- "last_called_at": "2026-12-15T08:12:53Z",
+ "last_called_at": "2026-12-16T04:55:17Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-15",
+ "af_status_date": "2026-12-16",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1572,11 +1565,18 @@
   "id1000001775807060": {
    "fd": "560684"
   },
-  "id1400003171516140": {}
+  "id1400003171516140": {},
+  "id1000020677191758": {},
+  "id1000002474821030": {},
+  "id1000002476166926": {},
+  "id1000002476234264": {},
+  "id1000002575465106": {},
+  "id1000002176166268": {},
+  "id1000017376196794": {}
  },
  "last_log": {
-  "at": "2026-12-15T08:12:53Z",
-  "want": 22,
+  "at": "2026-12-16T04:55:17Z",
+  "want": 9,
   "live": false,
   "called": true,
   "calls": [
@@ -1591,48 +1591,36 @@
     "endpoint": "fixtures",
     "date": "2026-12-14",
     "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "error": "plan: Free plans do not have access to this date, try from 2026-12-15 to 2026-12-17.",
     "results": 0
    },
    {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-13",
+    "from": "2026-12-14",
     "to": "2026-12-16",
     "status": 200,
     "error": "",
-    "results": 34
+    "results": 5
    }
   ],
-  "changed": 0,
+  "changed": 1,
   "coverage": {
-   "checked": 22,
+   "checked": 9,
    "api_football": 0,
    "football_data": 1,
    "unmatched": [
-    "Baltimore Ravens v Tampa Bay Buccaneers (NFL)",
-    "Carolina Panthers v New Orleans Saints (NFL)",
-    "Cleveland Browns v Atlanta Falcons (NFL)",
-    "Detroit Lions v Tennessee Titans (NFL)",
-    "Miami Dolphins v Chicago Bears (NFL)",
-    "New York Jets v Denver Broncos (NFL)",
-    "Philadelphia Eagles v Indianapolis Colts (NFL)",
-    "Washington Commanders v Houston Texans (NFL)",
-    "Cincinnati Bengals v Kansas City Chiefs (NFL)",
-    "Las Vegas Raiders v Los Angeles Chargers (NFL)",
-    "Seattle Seahawks v New York Giants (NFL)",
-    "San Francisco 49ers v Los Angeles Rams (NFL)",
-    "Green Bay Packers v Buffalo Bills (NFL)",
-    "Atromitos Athinon v Olympiacos Piraeus (Super League)",
-    "AEK Athens v Volos NPS (Super League)",
-    "Yellow-Red KV Mechelen v Union Saint-Gilloise (Pro League)",
-    "PAOK Thessaloniki v Panathinaikos Athens (Super League)",
     "Jacksonville Jaguars v Pittsburgh Steelers (NFL)",
-    "Chicago Bulls v Houston Rockets (NBA)",
-    "San Antonio Spurs v LA Clippers (NBA)",
-    "Sacramento Kings v New Orleans Pelicans (NBA)"
+    "Dunfermline Athletic FC v Greenock Morton FC (Championship)",
+    "Doncaster Rovers v Oxford United (League One)",
+    "Barnsley FC v Milton Keynes Dons (League One)",
+    "Peterborough United v Notts County (League One)",
+    "Colchester United v Port Vale (League Two)",
+    "Manchester City v Bradford City FC (EFL Cup)",
+    "Barrow AFC v Forest Green Rovers (National League)"
    ]
-  }
+  },
+  "history_updated": true
  },
- "af_last_at": "2026-12-15T08:12:53Z"
+ "af_last_at": "2026-12-16T04:55:17Z"
 }
