@@ -1,37 +1,32 @@
 {
- "started_at": "2026-12-15T03:31:49Z",
+ "started_at": "2026-12-16T02:54:57Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not covered today (saving requests): Super League, League One, League Two"
+  "Saving requests for the rest of the month; showing the last odds.",
+  "Reused odds snapshot from 2026-12-15T03:31:49Z."
  ],
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 113,
-  "remaining": 137
+  "used": 121,
+  "remaining": 129
  },
  "plan": {
-  "allowance": 8,
-  "remaining": 137,
-  "share": 8.3,
-  "weekday_weight": 1,
-  "fetch": true,
-  "leagues_with_games": 8,
-  "chunks_needed": 2,
-  "chunks_fetched": 1,
-  "matches_priced": 6,
-  "planned_calls": 8
+  "allowance": 0,
+  "remaining": 129,
+  "share": 0.0,
+  "weekday_weight": 0,
+  "fetch": false
  },
- "priority_picks": 0,
  "nfl": {
   "prop_legs": 0,
   "projections": 0
  },
- "builder_seconds": 0.01,
- "fixtures": 6,
- "legs": 51,
- "slips": 7,
+ "builder_seconds": 0.0,
+ "fixtures": 0,
+ "legs": 0,
+ "slips": 0,
  "books": [
   "bet365",
   "paddypower",
@@ -51,101 +46,17 @@
   "betfair-ex",
   "matchbook"
  ],
- "model_fixtures": 5,
+ "model_fixtures": 0,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.26,
-   "billable": false,
-   "note": ""
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "sportId": 10,
-    "from": "2026-12-15T03:31:49Z",
-    "to": "2026-12-17T02:31:49Z"
-   },
-   "status": 200,
    "seconds": 0.39,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "24,25,21,173,206",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.47,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000002474821030"
-   },
-   "status": 200,
-   "seconds": 0.89,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000002476166926"
-   },
-   "status": 200,
-   "seconds": 0.74,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000002476234264"
-   },
-   "status": 200,
-   "seconds": 0.84,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000002575465106"
-   },
-   "status": 200,
-   "seconds": 0.74,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000017376196794"
-   },
-   "status": 200,
-   "seconds": 0.77,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000020677191758"
-   },
-   "status": 200,
-   "seconds": 0.85,
-   "billable": true,
+   "billable": false,
    "note": ""
   }
  ],
- "finished_at": "2026-12-15T03:32:21Z"
+ "finished_at": "2026-12-16T02:55:04Z"
 }
