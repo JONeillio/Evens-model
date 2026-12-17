@@ -42,34 +42,6 @@
    "country": "England",
    "kickoff": "2026-12-13T19:00:00Z"
   },
-  "id1100013273719856": {
-   "home": "Memphis Grizzlies",
-   "away": "Milwaukee Bucks",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-12T22:00:00Z"
-  },
-  "id1100013273719858": {
-   "home": "Washington Wizards",
-   "away": "Charlotte Hornets",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-13T00:00:00Z"
-  },
-  "id1100013273719860": {
-   "home": "Philadelphia 76ers",
-   "away": "Orlando Magic",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-13T00:30:00Z"
-  },
-  "id1100013273719862": {
-   "home": "Cleveland Cavaliers",
-   "away": "Golden State Warriors",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-13T01:00:00Z"
-  },
   "id1100013273719864": {
    "home": "Miami Heat",
    "away": "New York Knicks",
@@ -391,28 +363,28 @@
   }
  },
  "budget": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "api_football": 1,
-  "af_blocked": "plan: Free plans do not have access to this date, try from 2026-12-15 to 2026-12-17."
+  "af_blocked": "plan: Free plans do not have access to this date, try from 2026-12-16 to 2026-12-18."
  },
  "feeds": {
   "api_football": {
    "ok": false,
-   "note": "plan: Free plans do not have access to this date, try from 2026-12-15 to 2026-12-17.",
-   "at": "2026-12-16T04:55:17Z"
+   "note": "plan: Free plans do not have access to this date, try from 2026-12-16 to 2026-12-18.",
+   "at": "2026-12-17T01:24:11Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-16T20:07:42Z"
+   "at": "2026-12-17T01:24:11Z"
   }
  },
- "last_called_at": "2026-12-16T20:07:42Z",
+ "last_called_at": "2026-12-17T01:24:11Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-16",
+ "af_status_date": "2026-12-17",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1315,11 +1287,25 @@
   "id1000017376196794": {}
  },
  "last_log": {
-  "at": "2026-12-16T20:07:42Z",
-  "want": 8,
+  "at": "2026-12-17T01:24:11Z",
+  "want": 7,
   "live": false,
   "called": true,
   "calls": [
+   {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-15",
+    "status": 200,
+    "error": "plan: Free plans do not have access to this date, try from 2026-12-16 to 2026-12-18.",
+    "results": 0
+   },
    {
     "feed": "football_data",
     "endpoint": "matches",
@@ -1332,11 +1318,10 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 8,
+   "checked": 7,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
-    "Jacksonville Jaguars v Pittsburgh Steelers (NFL)",
     "Dunfermline Athletic FC v Greenock Morton FC (Championship)",
     "Doncaster Rovers v Oxford United (League One)",
     "Barnsley FC v Milton Keynes Dons (League One)",
@@ -1347,5 +1332,5 @@
    ]
   }
  },
- "af_last_at": "2026-12-16T04:55:17Z"
+ "af_last_at": "2026-12-17T01:24:11Z"
 }
