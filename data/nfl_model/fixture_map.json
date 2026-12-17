@@ -1,39 +1,4 @@
 {
- "id1400003171516056": {
-  "game_id": "2026_11_CIN_WAS",
-  "season": 2026,
-  "week": 11,
-  "flip": false,
-  "seen": "2026-11-23T08:41:22Z"
- },
- "id1400003171506882": {
-  "game_id": "2026_12_CHI_DET",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-26T08:34:53Z"
- },
- "id1400003171451906": {
-  "game_id": "2026_12_PHI_DAL",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-26T08:34:53Z"
- },
- "id1400003171516058": {
-  "game_id": "2026_12_KC_BUF",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-26T08:34:53Z"
- },
- "id1400003171516060": {
-  "game_id": "2026_12_DEN_PIT",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-26T08:34:53Z"
- },
  "id1400003171516062": {
   "game_id": "2026_12_NO_CIN",
   "season": 2026,
@@ -306,5 +271,26 @@
   "week": 14,
   "flip": false,
   "seen": "2026-12-13T22:47:21Z"
+ },
+ "id1400003171516142": {
+  "game_id": "2026_15_SF_LAC",
+  "season": 2026,
+  "week": 15,
+  "flip": false,
+  "seen": "2026-12-17T14:15:44Z"
+ },
+ "id1400003171516144": {
+  "game_id": "2026_15_SEA_PHI",
+  "season": 2026,
+  "week": 15,
+  "flip": false,
+  "seen": "2026-12-17T14:15:44Z"
+ },
+ "id1400003171516146": {
+  "game_id": "2026_15_CHI_BUF",
+  "season": 2026,
+  "week": 15,
+  "flip": false,
+  "seen": "2026-12-17T14:15:44Z"
  }
 }
