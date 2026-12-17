@@ -1,82 +1,5 @@
 {
  "fixtures": {
-  "id1000001772221482": {
-   "home": "Crystal Palace",
-   "away": "Manchester United",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-13T19:00:00Z"
-  },
-  "id1400003171516114": {
-   "home": "Baltimore Ravens",
-   "away": "Tampa Bay Buccaneers",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516116": {
-   "home": "Carolina Panthers",
-   "away": "New Orleans Saints",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516118": {
-   "home": "Cleveland Browns",
-   "away": "Atlanta Falcons",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516120": {
-   "home": "Detroit Lions",
-   "away": "Tennessee Titans",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516122": {
-   "home": "Miami Dolphins",
-   "away": "Chicago Bears",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516124": {
-   "home": "New York Jets",
-   "away": "Denver Broncos",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516126": {
-   "home": "Philadelphia Eagles",
-   "away": "Indianapolis Colts",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516128": {
-   "home": "Washington Commanders",
-   "away": "Houston Texans",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516132": {
-   "home": "Cincinnati Bengals",
-   "away": "Kansas City Chiefs",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T18:00:00Z"
-  },
-  "id1400003171516130": {
-   "home": "Las Vegas Raiders",
-   "away": "Los Angeles Chargers",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T21:05:00Z"
-  },
   "id1400003171516134": {
    "home": "Seattle Seahawks",
    "away": "New York Giants",
@@ -104,20 +27,6 @@
    "league": "Premier League",
    "country": "England",
    "kickoff": "2026-12-14T20:00:00Z"
-  },
-  "id1000003872366504": {
-   "home": "Yellow-Red KV Mechelen",
-   "away": "Union Saint-Gilloise",
-   "league": "Pro League",
-   "country": "Belgium",
-   "kickoff": "2026-12-13T17:30:00Z"
-  },
-  "id1000018572936186": {
-   "home": "PAOK Thessaloniki",
-   "away": "Panathinaikos Athens",
-   "league": "Super League",
-   "country": "Greece",
-   "kickoff": "2026-12-13T17:30:00Z"
   },
   "id1400003171516140": {
    "home": "Jacksonville Jaguars",
@@ -359,14 +268,6 @@
   }
  },
  "scores": {
-  "id1000001772221482": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-14T02:19:14Z"
-  },
   "id1000001775807060": {
    "s": "FT",
    "min": null,
