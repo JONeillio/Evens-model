@@ -311,12 +311,12 @@
  },
  "scores": {
   "id1000001872340196": {
-   "s": "LIVE",
+   "s": "NS",
    "min": null,
-   "h": 2,
-   "a": 0,
+   "h": null,
+   "a": null,
    "src": "fd",
-   "at": "2026-12-18T21:32:28Z"
+   "at": "2026-12-18T23:56:35Z"
   }
  },
  "budget": {
@@ -333,10 +333,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-18T21:32:28Z"
+   "at": "2026-12-18T23:56:35Z"
   }
  },
- "last_called_at": "2026-12-18T21:32:28Z",
+ "last_called_at": "2026-12-18T23:56:35Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1245,11 +1245,14 @@
   "id1400003171516142": {},
   "id1000001872340196": {
    "fd": "562021"
-  }
+  },
+  "id1100013273719948": {},
+  "id1100013273719952": {},
+  "id1100013273719960": {}
  },
  "last_log": {
-  "at": "2026-12-18T21:32:28Z",
-  "want": 2,
+  "at": "2026-12-18T23:56:35Z",
+  "want": 5,
   "live": true,
   "called": true,
   "calls": [
@@ -1257,19 +1260,22 @@
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-18",
-    "to": "2026-12-19",
+    "to": "2026-12-20",
     "status": 200,
     "error": "",
-    "results": 5
+    "results": 38
    }
   ],
   "changed": 1,
   "coverage": {
-   "checked": 2,
+   "checked": 5,
    "api_football": 0,
    "football_data": 1,
    "unmatched": [
-    "Los Angeles Chargers v San Francisco 49ers (NFL)"
+    "Los Angeles Chargers v San Francisco 49ers (NFL)",
+    "Charlotte Hornets v Oklahoma City Thunder (NBA)",
+    "Washington Wizards v New York Knicks (NBA)",
+    "Toronto Raptors v Golden State Warriors (NBA)"
    ]
   }
  },
