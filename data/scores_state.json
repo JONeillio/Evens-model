@@ -1,19 +1,5 @@
 {
  "fixtures": {
-  "id1400003171516134": {
-   "home": "Seattle Seahawks",
-   "away": "New York Giants",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T21:25:00Z"
-  },
-  "id1400003171516136": {
-   "home": "San Francisco 49ers",
-   "away": "Los Angeles Rams",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-13T21:25:00Z"
-  },
   "id1400003171516138": {
    "home": "Green Bay Packers",
    "away": "Buffalo Bills",
@@ -34,20 +20,6 @@
    "league": "NFL",
    "country": "USA",
    "kickoff": "2026-12-15T01:15:00Z"
-  },
-  "id1100013273719878": {
-   "home": "Chicago Bulls",
-   "away": "Houston Rockets",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-13T23:00:00Z"
-  },
-  "id1100013273719880": {
-   "home": "San Antonio Spurs",
-   "away": "LA Clippers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-14T00:00:00Z"
   },
   "id1100013273719882": {
    "home": "Sacramento Kings",
