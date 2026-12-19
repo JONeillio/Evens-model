@@ -9128,8 +9128,8 @@
       "away": "Tottenham"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-1"
     },
     {
      "id": "id1000001772221510|ou:4.5:under",
@@ -9151,9 +9151,9 @@
      "score": "2-1"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.192,
+   "profit_per_10": 11.92
   },
   {
    "key": "2026-12-19T00:00:00Z",
@@ -9928,28 +9928,28 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1644,
-   "wins": 1428,
-   "p_sum": 1438.3249,
-   "price_sum": 1831.498
+   "n": 1645,
+   "wins": 1429,
+   "p_sum": 1439.1994,
+   "price_sum": 1832.631
   },
   "0.75": {
-   "n": 1739,
-   "wins": 1348,
-   "p_sum": 1346.4852,
-   "price_sum": 2130.202
+   "n": 1740,
+   "wins": 1349,
+   "p_sum": 1347.2419,
+   "price_sum": 2131.502
   },
   "0.70": {
-   "n": 1597,
-   "wins": 1190,
-   "p_sum": 1158.7772,
-   "price_sum": 2095.551
+   "n": 1599,
+   "wins": 1192,
+   "p_sum": 1160.1966,
+   "price_sum": 2098.031
   },
   "0.90": {
-   "n": 1565,
-   "wins": 1424,
-   "p_sum": 1449.5628,
-   "price_sum": 1665.869
+   "n": 1567,
+   "wins": 1426,
+   "p_sum": 1451.4027,
+   "price_sum": 1668.232
   },
   "0.65": {
    "n": 1395,
@@ -9964,10 +9964,10 @@
    "price_sum": 1951.185
   },
   "0.95": {
-   "n": 659,
-   "wins": 619,
-   "p_sum": 633.2565,
-   "price_sum": 680.116
+   "n": 660,
+   "wins": 620,
+   "p_sum": 634.2198,
+   "price_sum": 681.141
   },
   "0.55": {
    "n": 521,
@@ -9976,10 +9976,10 @@
    "price_sum": 779.231
   },
   "0.60": {
-   "n": 1399,
-   "wins": 921,
-   "p_sum": 875.7838,
-   "price_sum": 2064.858
+   "n": 1400,
+   "wins": 922,
+   "p_sum": 876.4212,
+   "price_sum": 2066.358
   }
  },
  "legs_pending": {
@@ -30680,158 +30680,6 @@
     "div": "EC",
     "home": "Barrow",
     "away": "Forest Green"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ah:1:+1.5": {
-   "id": "id1000001772221508|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Liverpool FC +1.5 (handicap)",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.083,
-   "p_win": 0.9333,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ah:2:+1.5": {
-   "id": "id1000001772221508|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Tottenham Hotspur +1.5 (handicap)",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.33,
-   "p_win": 0.717,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ou:0.5:over": {
-   "id": "id1000001772221508|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.025,
-   "p_win": 0.9633,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ou:1.5:over": {
-   "id": "id1000001772221508|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.15,
-   "p_win": 0.7024,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ou:3.5:under": {
-   "id": "id1000001772221508|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6374,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ou:4.5:under": {
-   "id": "id1000001772221508|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.28,
-   "p_win": 0.9066,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ts:1:yes": {
-   "id": "id1000001772221508|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Liverpool FC to score",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.133,
-   "p_win": 0.8745,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221508|ts:2:yes": {
-   "id": "id1000001772221508|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Tottenham Hotspur to score",
-   "match": "Liverpool FC v Tottenham Hotspur",
-   "league": "Premier League",
-   "kickoff": "2026-12-19T17:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7567,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Liverpool",
-    "away": "Tottenham"
    },
    "source": "sharp",
    "result": null,
@@ -76494,54 +76342,54 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 5313,
-    "wins": 4005,
-    "p_sum": 3831.5853,
-    "implied_sum": 4213.6334,
-    "claimed_sum": -480.3135,
-    "return_sum": -256.513
+    "n": 5316,
+    "wins": 4008,
+    "p_sum": 3833.6421,
+    "implied_sum": 4215.9216,
+    "claimed_sum": -480.596,
+    "return_sum": -255.533
    },
    "flat": {
-    "n": 6490,
-    "wins": 5340,
-    "p_sum": 5377.7685,
-    "implied_sum": 5459.3778,
-    "claimed_sum": -97.4771,
-    "return_sum": -130.926
+    "n": 6493,
+    "wins": 5343,
+    "p_sum": 5380.363,
+    "implied_sum": 5462.0052,
+    "claimed_sum": -97.5152,
+    "return_sum": -130.468
    },
    "some": {
-    "n": 302,
-    "wins": 231,
-    "p_sum": 245.4103,
-    "implied_sum": 239.8287,
-    "claimed_sum": 7.0067,
-    "return_sum": -11.302
+    "n": 303,
+    "wins": 232,
+    "p_sum": 246.3436,
+    "implied_sum": 240.7521,
+    "claimed_sum": 7.0175,
+    "return_sum": -11.219
    },
    "big": {
-    "n": 86,
-    "wins": 72,
-    "p_sum": 72.8554,
-    "implied_sum": 66.255,
-    "claimed_sum": 8.7884,
-    "return_sum": 7.693
+    "n": 87,
+    "wins": 73,
+    "p_sum": 73.762,
+    "implied_sum": 67.0362,
+    "claimed_sum": 8.9488,
+    "return_sum": 7.973
    }
   },
   "source": {
    "model": {
-    "n": 434,
-    "wins": 379,
-    "p_sum": 369.4852,
-    "implied_sum": 381.6083,
-    "claimed_sum": -13.4458,
-    "return_sum": -2.638
+    "n": 437,
+    "wins": 382,
+    "p_sum": 372.0275,
+    "implied_sum": 384.1825,
+    "claimed_sum": -13.4668,
+    "return_sum": -2.125
    },
    "sharp": {
-    "n": 1814,
-    "wins": 1396,
-    "p_sum": 1373.6043,
-    "implied_sum": 1417.103,
-    "claimed_sum": -55.2701,
-    "return_sum": -24.036
+    "n": 1819,
+    "wins": 1401,
+    "p_sum": 1377.5532,
+    "implied_sum": 1421.149,
+    "claimed_sum": -55.3985,
+    "return_sum": -22.748
    },
    "unknown": {
     "n": 43,
@@ -76586,12 +76434,12 @@
   },
   "market": {
    "ou": {
-    "n": 959,
-    "wins": 797,
-    "p_sum": 785.9722,
-    "implied_sum": 802.3729,
-    "claimed_sum": -19.5516,
-    "return_sum": -6.585
+    "n": 963,
+    "wins": 801,
+    "p_sum": 789.1819,
+    "implied_sum": 805.6661,
+    "claimed_sum": -19.6399,
+    "return_sum": -5.63
    },
    "dnb": {
     "n": 72,
@@ -76602,20 +76450,20 @@
     "return_sum": -3.613
    },
    "ah": {
-    "n": 341,
-    "wins": 281,
-    "p_sum": 272.9882,
-    "implied_sum": 283.3522,
-    "claimed_sum": -12.5989,
-    "return_sum": -1.429
+    "n": 343,
+    "wins": 283,
+    "p_sum": 274.6385,
+    "implied_sum": 285.0275,
+    "claimed_sum": -12.6345,
+    "return_sum": -1.016
    },
    "ts": {
-    "n": 471,
-    "wins": 364,
-    "p_sum": 365.0355,
-    "implied_sum": 376.1662,
-    "claimed_sum": -14.2163,
-    "return_sum": -13.423
+    "n": 473,
+    "wins": 366,
+    "p_sum": 366.6667,
+    "implied_sum": 377.818,
+    "claimed_sum": -14.2418,
+    "return_sum": -12.99
    },
    "1x2": {
     "n": 62,
