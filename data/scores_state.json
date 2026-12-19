@@ -1,54 +1,5 @@
 {
  "fixtures": {
-  "id1000020677191758": {
-   "home": "Dunfermline Athletic FC",
-   "away": "Greenock Morton FC",
-   "league": "Championship",
-   "country": "Scotland",
-   "kickoff": "2026-12-15T19:45:00Z"
-  },
-  "id1000002474821030": {
-   "home": "Doncaster Rovers",
-   "away": "Oxford United",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-15T19:45:00Z"
-  },
-  "id1000002476166926": {
-   "home": "Barnsley FC",
-   "away": "Milton Keynes Dons",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-15T19:45:00Z"
-  },
-  "id1000002476234264": {
-   "home": "Peterborough United",
-   "away": "Notts County",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-15T19:45:00Z"
-  },
-  "id1000002575465106": {
-   "home": "Colchester United",
-   "away": "Port Vale",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-15T19:45:00Z"
-  },
-  "id1000002176166268": {
-   "home": "Manchester City",
-   "away": "Bradford City FC",
-   "league": "EFL Cup",
-   "country": "England",
-   "kickoff": "2026-12-15T20:00:00Z"
-  },
-  "id1000017376196794": {
-   "home": "Barrow AFC",
-   "away": "Forest Green Rovers",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-15T19:45:00Z"
-  },
   "id1400003171516142": {
    "home": "Los Angeles Chargers",
    "away": "San Francisco 49ers",
@@ -622,10 +573,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T19:33:20Z"
+   "at": "2026-12-19T22:18:35Z"
   }
  },
- "last_called_at": "2026-12-19T19:33:20Z",
+ "last_called_at": "2026-12-19T22:18:35Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1600,10 +1551,11 @@
   "id1000005373093248": {},
   "id1000001772221508": {
    "fd": "560700"
-  }
+  },
+  "id1400003171516144": {}
  },
  "last_log": {
-  "at": "2026-12-19T19:33:20Z",
+  "at": "2026-12-19T22:18:35Z",
   "want": 20,
   "live": true,
   "called": true,
@@ -1618,13 +1570,14 @@
     "results": 38
    }
   ],
-  "changed": 1,
+  "changed": 0,
   "coverage": {
    "checked": 20,
    "api_football": 0,
-   "football_data": 1,
+   "football_data": 0,
    "unmatched": [
     "Los Angeles Chargers v San Francisco 49ers (NFL)",
+    "Philadelphia Eagles v Seattle Seahawks (NFL)",
     "Charlotte Hornets v Oklahoma City Thunder (NBA)",
     "Washington Wizards v New York Knicks (NBA)",
     "Toronto Raptors v Golden State Warriors (NBA)",
@@ -1644,8 +1597,7 @@
     "Newport County v Oldham Athletic (League Two)",
     "Empoli FC v Sampdoria Genoa (Serie B)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-19T00:01:38Z"
 }
