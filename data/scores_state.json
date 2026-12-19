@@ -333,10 +333,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T00:16:48Z"
+   "at": "2026-12-19T00:21:50Z"
   }
  },
- "last_called_at": "2026-12-19T00:16:48Z",
+ "last_called_at": "2026-12-19T00:21:50Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1248,11 +1248,14 @@
   },
   "id1100013273719948": {},
   "id1100013273719952": {},
-  "id1100013273719960": {}
+  "id1100013273719960": {},
+  "id1100013273719954": {},
+  "id1100013273719956": {},
+  "id1100013273719958": {}
  },
  "last_log": {
-  "at": "2026-12-19T00:16:48Z",
-  "want": 4,
+  "at": "2026-12-19T00:21:50Z",
+  "want": 7,
   "live": true,
   "called": true,
   "calls": [
@@ -1268,14 +1271,17 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 4,
+   "checked": 7,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
     "Los Angeles Chargers v San Francisco 49ers (NFL)",
     "Charlotte Hornets v Oklahoma City Thunder (NBA)",
     "Washington Wizards v New York Knicks (NBA)",
-    "Toronto Raptors v Golden State Warriors (NBA)"
+    "Toronto Raptors v Golden State Warriors (NBA)",
+    "Boston Celtics v Utah Jazz (NBA)",
+    "Brooklyn Nets v Orlando Magic (NBA)",
+    "Detroit Pistons v Cleveland Cavaliers (NBA)"
    ]
   }
  },
