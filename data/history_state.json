@@ -9410,8 +9410,8 @@
       "away": "Crystal Palace"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     },
     {
      "id": "id1000003872366508|dnb:1",
@@ -10896,34 +10896,34 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1682,
-   "wins": 1465,
-   "p_sum": 1471.6937,
-   "price_sum": 1873.99
+   "n": 1684,
+   "wins": 1467,
+   "p_sum": 1473.459,
+   "price_sum": 1876.171
   },
   "0.75": {
-   "n": 1781,
-   "wins": 1388,
-   "p_sum": 1378.9389,
-   "price_sum": 2181.542
+   "n": 1782,
+   "wins": 1389,
+   "p_sum": 1379.6989,
+   "price_sum": 2182.702
   },
   "0.70": {
-   "n": 1630,
-   "wins": 1221,
-   "p_sum": 1182.658,
-   "price_sum": 2138.706
+   "n": 1632,
+   "wins": 1222,
+   "p_sum": 1184.0982,
+   "price_sum": 2141.271
   },
   "0.90": {
-   "n": 1602,
-   "wins": 1461,
-   "p_sum": 1483.8077,
-   "price_sum": 1705.892
+   "n": 1603,
+   "wins": 1462,
+   "p_sum": 1484.7134,
+   "price_sum": 1706.975
   },
   "0.65": {
-   "n": 1423,
-   "wins": 1002,
-   "p_sum": 961.6751,
-   "price_sum": 1974.452
+   "n": 1425,
+   "wins": 1004,
+   "p_sum": 963.0578,
+   "price_sum": 1977.212
   },
   "0.80": {
    "n": 1711,
@@ -31800,158 +31800,6 @@
     "div": "E0",
     "home": "Nott'm Forest",
     "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ah:1:+1.5": {
-   "id": "id1000001772221514|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Sunderland AFC +1.5 (handicap)",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8942,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ah:2:+1.5": {
-   "id": "id1000001772221514|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Crystal Palace +1.5 (handicap)",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.16,
-   "p_win": 0.76,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ou:0.5:over": {
-   "id": "id1000001772221514|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.083,
-   "p_win": 0.9057,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ou:1.5:over": {
-   "id": "id1000001772221514|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6904,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ou:3.5:under": {
-   "id": "id1000001772221514|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7264,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ou:4.5:under": {
-   "id": "id1000001772221514|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.071,
-   "p_win": 0.8711,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ts:1:yes": {
-   "id": "id1000001772221514|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Sunderland AFC to score",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.345,
-   "p_win": 0.7138,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221514|ts:2:yes": {
-   "id": "id1000001772221514|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Crystal Palace to score",
-   "match": "Sunderland AFC v Crystal Palace",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.36,
-   "p_win": 0.6923,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Sunderland",
-    "away": "Crystal Palace"
    },
    "source": "sharp",
    "result": null,
@@ -84484,20 +84332,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 5444,
-    "wins": 4116,
-    "p_sum": 3924.6992,
-    "implied_sum": 4317.1818,
-    "claimed_sum": -493.4848,
-    "return_sum": -246.453
+    "n": 5450,
+    "wins": 4121,
+    "p_sum": 3929.1532,
+    "implied_sum": 4321.9904,
+    "claimed_sum": -493.9159,
+    "return_sum": -246.117
    },
    "flat": {
-    "n": 6622,
-    "wins": 5470,
-    "p_sum": 5488.221,
-    "implied_sum": 5570.5802,
-    "claimed_sum": -98.4038,
-    "return_sum": -106.267
+    "n": 6624,
+    "wins": 5472,
+    "p_sum": 5490.0209,
+    "implied_sum": 5572.4045,
+    "claimed_sum": -98.4303,
+    "return_sum": -106.074
    },
    "some": {
     "n": 332,
@@ -84518,20 +84366,20 @@
   },
   "source": {
    "model": {
-    "n": 439,
-    "wins": 384,
-    "p_sum": 373.6393,
-    "implied_sum": 385.8446,
-    "claimed_sum": -13.5285,
-    "return_sum": -1.715
+    "n": 443,
+    "wins": 387,
+    "p_sum": 376.891,
+    "implied_sum": 389.361,
+    "claimed_sum": -13.8352,
+    "return_sum": -2.374
    },
    "sharp": {
-    "n": 1835,
-    "wins": 1414,
-    "p_sum": 1389.3279,
-    "implied_sum": 1433.2053,
-    "claimed_sum": -55.7457,
-    "return_sum": -21.793
+    "n": 1839,
+    "wins": 1418,
+    "p_sum": 1392.3301,
+    "implied_sum": 1436.3218,
+    "claimed_sum": -55.8966,
+    "return_sum": -20.605
    },
    "unknown": {
     "n": 43,
@@ -84576,12 +84424,12 @@
   },
   "market": {
    "ou": {
-    "n": 967,
-    "wins": 804,
-    "p_sum": 792.3609,
-    "implied_sum": 808.9288,
-    "claimed_sum": -19.7497,
-    "return_sum": -6.195
+    "n": 971,
+    "wins": 807,
+    "p_sum": 795.5545,
+    "implied_sum": 812.3199,
+    "claimed_sum": -19.9831,
+    "return_sum": -6.641
    },
    "dnb": {
     "n": 73,
@@ -84592,20 +84440,20 @@
     "return_sum": -3.513
    },
    "ah": {
-    "n": 343,
-    "wins": 283,
-    "p_sum": 274.6385,
-    "implied_sum": 285.0275,
-    "claimed_sum": -12.6345,
-    "return_sum": -1.016
+    "n": 345,
+    "wins": 285,
+    "p_sum": 276.2927,
+    "implied_sum": 286.7905,
+    "claimed_sum": -12.7603,
+    "return_sum": -0.746
    },
    "ts": {
-    "n": 474,
-    "wins": 367,
-    "p_sum": 367.5951,
-    "implied_sum": 378.7439,
-    "claimed_sum": -14.2391,
-    "return_sum": -12.91
+    "n": 476,
+    "wins": 369,
+    "p_sum": 369.0012,
+    "implied_sum": 380.2227,
+    "claimed_sum": -14.3375,
+    "return_sum": -12.205
    },
    "1x2": {
     "n": 63,
