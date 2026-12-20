@@ -9467,13 +9467,13 @@
       "away": "Man United"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "3-2"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-19T14:00:00Z",
@@ -9826,8 +9826,8 @@
       "away": "Levante"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221496|ou:4.5:under",
@@ -9845,13 +9845,13 @@
       "away": "Man United"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "3-2"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-20T18:00:00Z",
@@ -9994,8 +9994,8 @@
       "away": "Levante"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221496|ou:4.5:under",
@@ -10013,13 +10013,13 @@
       "away": "Man United"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "3-2"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-20T15:45:00Z",
@@ -10044,8 +10044,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "0-0"
     },
     {
      "id": "id1000003872366512|ah:1:+1.5",
@@ -10082,8 +10082,8 @@
       "away": "Levante"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221496|ou:4.5:under",
@@ -10101,13 +10101,13 @@
       "away": "Man United"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "3-2"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-20T16:00:00Z",
@@ -10174,8 +10174,8 @@
       "away": "Levante"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     },
     {
      "id": "id1000001772221496|ou:4.5:under",
@@ -10193,13 +10193,13 @@
       "away": "Man United"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "3-2"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-20T17:30:00Z",
@@ -10277,8 +10277,8 @@
       "away": "Levante"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-0"
     }
    ],
    "status": "pending",
@@ -10896,46 +10896,46 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1684,
-   "wins": 1467,
-   "p_sum": 1473.459,
-   "price_sum": 1876.171
+   "n": 1686,
+   "wins": 1468,
+   "p_sum": 1475.2327,
+   "price_sum": 1878.611
   },
   "0.75": {
-   "n": 1785,
-   "wins": 1392,
-   "p_sum": 1382.0457,
-   "price_sum": 2186.442
+   "n": 1787,
+   "wins": 1393,
+   "p_sum": 1383.5901,
+   "price_sum": 2189.052
   },
   "0.70": {
-   "n": 1633,
-   "wins": 1223,
-   "p_sum": 1184.8182,
-   "price_sum": 2142.611
+   "n": 1638,
+   "wins": 1225,
+   "p_sum": 1188.4096,
+   "price_sum": 2149.267
   },
   "0.90": {
-   "n": 1606,
-   "wins": 1465,
-   "p_sum": 1487.4454,
-   "price_sum": 1710.229
+   "n": 1611,
+   "wins": 1469,
+   "p_sum": 1492.0627,
+   "price_sum": 1715.74
   },
   "0.65": {
-   "n": 1426,
-   "wins": 1005,
-   "p_sum": 963.7467,
-   "price_sum": 1978.622
+   "n": 1428,
+   "wins": 1006,
+   "p_sum": 965.0804,
+   "price_sum": 1981.606
   },
   "0.80": {
-   "n": 1711,
-   "wins": 1439,
-   "p_sum": 1413.7815,
-   "price_sum": 1996.797
+   "n": 1713,
+   "wins": 1441,
+   "p_sum": 1415.4643,
+   "price_sum": 1999.057
   },
   "0.95": {
-   "n": 678,
-   "wins": 638,
-   "p_sum": 651.5848,
-   "price_sum": 699.653
+   "n": 681,
+   "wins": 640,
+   "p_sum": 654.5017,
+   "price_sum": 702.813
   },
   "0.55": {
    "n": 540,
@@ -10944,10 +10944,10 @@
    "price_sum": 807.23
   },
   "0.60": {
-   "n": 1438,
-   "wins": 953,
-   "p_sum": 900.1088,
-   "price_sum": 2122.942
+   "n": 1439,
+   "wins": 954,
+   "p_sum": 900.7217,
+   "price_sum": 2124.542
   }
  },
  "legs_pending": {
@@ -43560,139 +43560,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221496|1x2:1": {
-   "id": "id1000001772221496|1x2:1",
-   "key": "1x2:1",
-   "label": "Arsenal FC to win",
-   "match": "Arsenal FC v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T16:30:00Z",
-   "price": 1.4,
-   "p_win": 0.7098,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221496|dnb:1": {
-   "id": "id1000001772221496|dnb:1",
-   "key": "dnb:1",
-   "label": "Arsenal FC (draw no bet)",
-   "match": "Arsenal FC v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T16:30:00Z",
-   "price": 1.143,
-   "p_win": 0.7134,
-   "p_void": 0.1683,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221496|ou:0.5:over": {
-   "id": "id1000001772221496|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Arsenal FC v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T16:30:00Z",
-   "price": 1.02,
-   "p_win": 0.974,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221496|ou:1.5:over": {
-   "id": "id1000001772221496|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Arsenal FC v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T16:30:00Z",
-   "price": 1.14,
-   "p_win": 0.8383,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Man United"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221496|ou:4.5:under": {
-   "id": "id1000001772221496|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Arsenal FC v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T16:30:00Z",
-   "price": 1.29,
-   "p_win": 0.7803,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Man United"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221496|ts:1:yes": {
-   "id": "id1000001772221496|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Arsenal FC to score",
-   "match": "Arsenal FC v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T16:30:00Z",
-   "price": 1.08,
-   "p_win": 0.921,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Man United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221496|ts:2:yes": {
-   "id": "id1000001772221496|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Manchester United to score",
-   "match": "Arsenal FC v Manchester United",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T16:30:00Z",
-   "price": 1.6,
-   "p_win": 0.6129,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Arsenal",
-    "away": "Man United"
-   },
-   "source": "sharp",
    "result": null,
    "score": null
   },
@@ -83017,158 +82884,6 @@
    "result": null,
    "score": null
   },
-  "id1000000872478796|ah:1:+1.5": {
-   "id": "id1000000872478796|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Getafe CF +1.5 (handicap)",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.12,
-   "p_win": 0.8445,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478796|ah:2:+1.5": {
-   "id": "id1000000872478796|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Levante UD +1.5 (handicap)",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.21,
-   "p_win": 0.9042,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478796|ou:0.5:over": {
-   "id": "id1000000872478796|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.09,
-   "p_win": 0.921,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478796|ou:1.5:over": {
-   "id": "id1000000872478796|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.37,
-   "p_win": 0.7368,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478796|ou:3.5:under": {
-   "id": "id1000000872478796|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.32,
-   "p_win": 0.8763,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478796|ou:4.5:under": {
-   "id": "id1000000872478796|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.12,
-   "p_win": 0.9567,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478796|ts:1:yes": {
-   "id": "id1000000872478796|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Getafe CF to score",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.32,
-   "p_win": 0.7641,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000000872478796|ts:2:yes": {
-   "id": "id1000000872478796|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Levante UD to score",
-   "match": "Getafe CF v Levante UD",
-   "league": "LaLiga",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.41,
-   "p_win": 0.7066,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SP1",
-    "home": "Getafe",
-    "away": "Levante"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000003872366508|1x2:1": {
    "id": "id1000003872366508|1x2:1",
    "key": "1x2:1",
@@ -83317,126 +83032,6 @@
     "home": "St Truiden",
     "away": "Kortrijk"
    },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|1x2:2": {
-   "id": "id1000003772041328|1x2:2",
-   "key": "1x2:2",
-   "label": "Ajax Amsterdam to win",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.54,
-   "p_win": 0.6527,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|ah:2:+1.5": {
-   "id": "id1000003772041328|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Ajax Amsterdam +1.5 (handicap)",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.06,
-   "p_win": 0.9399,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|dnb:2": {
-   "id": "id1000003772041328|dnb:2",
-   "key": "dnb:2",
-   "label": "Ajax Amsterdam (draw no bet)",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.24,
-   "p_win": 0.6585,
-   "p_void": 0.1867,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|ou:0.5:over": {
-   "id": "id1000003772041328|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.02,
-   "p_win": 0.9862,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|ou:1.5:over": {
-   "id": "id1000003772041328|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.12,
-   "p_win": 0.8974,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|ou:4.5:under": {
-   "id": "id1000003772041328|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.444,
-   "p_win": 0.681,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|ts:1:yes": {
-   "id": "id1000003772041328|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Go Ahead Eagles to score",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.333,
-   "p_win": 0.7248,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003772041328|ts:2:yes": {
-   "id": "id1000003772041328|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Ajax Amsterdam to score",
-   "match": "Go Ahead Eagles v Ajax Amsterdam",
-   "league": "Eredivisie",
-   "kickoff": "2026-12-20T15:45:00Z",
-   "price": 1.071,
-   "p_win": 0.9312,
-   "p_void": 0.0,
-   "fd": null,
    "source": "sharp",
    "result": null,
    "score": null
@@ -84180,20 +83775,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 5453,
-    "wins": 4124,
-    "p_sum": 3931.4226,
-    "implied_sum": 4324.3655,
-    "claimed_sum": -494.0471,
-    "return_sum": -245.317
+    "n": 5457,
+    "wins": 4127,
+    "p_sum": 3934.5436,
+    "implied_sum": 4327.7607,
+    "claimed_sum": -494.364,
+    "return_sum": -245.914
    },
    "flat": {
-    "n": 6628,
-    "wins": 5476,
-    "p_sum": 5493.4418,
-    "implied_sum": 5575.8799,
-    "claimed_sum": -98.4957,
-    "return_sum": -105.41
+    "n": 6643,
+    "wins": 5484,
+    "p_sum": 5505.6567,
+    "implied_sum": 5588.1071,
+    "claimed_sum": -98.5152,
+    "return_sum": -110.396
    },
    "some": {
     "n": 333,
@@ -84204,30 +83799,30 @@
     "return_sum": -4.596
    },
    "big": {
-    "n": 87,
-    "wins": 73,
-    "p_sum": 73.762,
-    "implied_sum": 67.0362,
-    "claimed_sum": 8.9488,
-    "return_sum": 7.973
+    "n": 90,
+    "wins": 76,
+    "p_sum": 76.4992,
+    "implied_sum": 69.5131,
+    "claimed_sum": 9.2711,
+    "return_sum": 8.623
    }
   },
   "source": {
    "model": {
-    "n": 447,
-    "wins": 391,
-    "p_sum": 380.296,
-    "implied_sum": 392.8222,
-    "claimed_sum": -13.8981,
-    "return_sum": -1.731
+    "n": 453,
+    "wins": 396,
+    "p_sum": 385.4963,
+    "implied_sum": 397.8444,
+    "claimed_sum": -13.6677,
+    "return_sum": -1.821
    },
    "sharp": {
-    "n": 1843,
-    "wins": 1422,
-    "p_sum": 1395.4128,
-    "implied_sum": 1439.4923,
-    "claimed_sum": -56.0096,
-    "return_sum": -19.504
+    "n": 1857,
+    "wins": 1430,
+    "p_sum": 1406.3595,
+    "implied_sum": 1450.6456,
+    "claimed_sum": -56.2563,
+    "return_sum": -23.407
    },
    "unknown": {
     "n": 43,
@@ -84238,12 +83833,12 @@
     "return_sum": 3.41
    },
    "consensus": {
-    "n": 5447,
-    "wins": 4464,
-    "p_sum": 4497.4912,
-    "implied_sum": 4570.5053,
-    "claimed_sum": -88.951,
-    "return_sum": -114.334
+    "n": 5449,
+    "wins": 4465,
+    "p_sum": 4499.4173,
+    "implied_sum": 4572.4291,
+    "claimed_sum": -88.9488,
+    "return_sum": -115.274
    },
    "sharp-derived": {
     "n": 27,
@@ -84272,44 +83867,44 @@
   },
   "market": {
    "ou": {
-    "n": 975,
-    "wins": 811,
-    "p_sum": 798.9035,
-    "implied_sum": 815.6903,
-    "claimed_sum": -20.0094,
-    "return_sum": -5.85
+    "n": 985,
+    "wins": 817,
+    "p_sum": 807.5515,
+    "implied_sum": 824.1867,
+    "claimed_sum": -19.8177,
+    "return_sum": -8.716
    },
    "dnb": {
-    "n": 73,
-    "wins": 59,
-    "p_sum": 49.7424,
-    "implied_sum": 61.8403,
-    "claimed_sum": -14.4994,
-    "return_sum": -3.513
+    "n": 74,
+    "wins": 60,
+    "p_sum": 50.4558,
+    "implied_sum": 62.7152,
+    "claimed_sum": -14.684,
+    "return_sum": -3.37
    },
    "ah": {
-    "n": 347,
-    "wins": 287,
-    "p_sum": 277.9852,
-    "implied_sum": 288.5614,
-    "claimed_sum": -12.8505,
-    "return_sum": -0.483
+    "n": 350,
+    "wins": 290,
+    "p_sum": 280.6738,
+    "implied_sum": 291.2241,
+    "claimed_sum": -12.8143,
+    "return_sum": -0.093
    },
    "ts": {
-    "n": 478,
-    "wins": 371,
-    "p_sum": 370.4474,
-    "implied_sum": 381.7131,
-    "claimed_sum": -14.3969,
-    "return_sum": -11.515
+    "n": 484,
+    "wins": 374,
+    "p_sum": 375.108,
+    "implied_sum": 386.4147,
+    "claimed_sum": -14.4532,
+    "return_sum": -13.515
    },
    "1x2": {
-    "n": 63,
-    "wins": 43,
-    "p_sum": 44.3624,
-    "implied_sum": 44.7415,
-    "claimed_sum": -0.5512,
-    "return_sum": -3.07
+    "n": 65,
+    "wins": 44,
+    "p_sum": 45.7249,
+    "implied_sum": 46.1052,
+    "claimed_sum": -0.5523,
+    "return_sum": -3.67
    },
    "btts": {
     "n": 2,
