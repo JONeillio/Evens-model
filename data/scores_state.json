@@ -560,7 +560,7 @@
   }
  },
  "budget": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "api_football": 1,
   "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
@@ -568,20 +568,20 @@
   "api_football": {
    "ok": false,
    "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-19T00:01:38Z"
+   "at": "2026-12-20T01:08:07Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-19T23:03:55Z"
+   "at": "2026-12-20T01:08:07Z"
   }
  },
- "last_called_at": "2026-12-19T23:03:55Z",
+ "last_called_at": "2026-12-20T01:08:07Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-19",
+ "af_status_date": "2026-12-20",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1553,27 +1553,43 @@
    "fd": "560700"
   },
   "id1400003171516144": {},
-  "id1100013273719972": {}
+  "id1100013273719972": {},
+  "id1100013273719974": {},
+  "id1100013273719976": {}
  },
  "last_log": {
-  "at": "2026-12-19T23:03:55Z",
-  "want": 21,
+  "at": "2026-12-20T01:08:07Z",
+  "want": 23,
   "live": true,
   "called": true,
   "calls": [
    {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-19",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "results": 0
+   },
+   {
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-18",
-    "to": "2026-12-20",
+    "to": "2026-12-21",
     "status": 200,
     "error": "",
-    "results": 38
+    "results": 63
    }
   ],
   "changed": 0,
   "coverage": {
-   "checked": 21,
+   "checked": 23,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
@@ -1597,9 +1613,11 @@
     "Wigan Athletic v Peterborough United (League One)",
     "Newport County v Oldham Athletic (League Two)",
     "Empoli FC v Sampdoria Genoa (Serie B)",
-    "Charlotte Hornets v Portland Trail Blazers (NBA)"
+    "Charlotte Hornets v Portland Trail Blazers (NBA)",
+    "Atlanta Hawks v Orlando Magic (NBA)",
+    "Dallas Mavericks v Chicago Bulls (NBA)"
    ]
   }
  },
- "af_last_at": "2026-12-19T00:01:38Z"
+ "af_last_at": "2026-12-20T01:08:07Z"
 }
