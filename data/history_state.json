@@ -9448,8 +9448,8 @@
       "away": "Everton"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-1"
     },
     {
      "id": "id1000001772221496|ou:4.5:under",
@@ -10902,28 +10902,28 @@
    "price_sum": 1876.171
   },
   "0.75": {
-   "n": 1782,
-   "wins": 1389,
-   "p_sum": 1379.6989,
-   "price_sum": 2182.702
+   "n": 1785,
+   "wins": 1392,
+   "p_sum": 1382.0457,
+   "price_sum": 2186.442
   },
   "0.70": {
-   "n": 1632,
-   "wins": 1222,
-   "p_sum": 1184.0982,
-   "price_sum": 2141.271
+   "n": 1633,
+   "wins": 1223,
+   "p_sum": 1184.8182,
+   "price_sum": 2142.611
   },
   "0.90": {
-   "n": 1603,
-   "wins": 1462,
-   "p_sum": 1484.7134,
-   "price_sum": 1706.975
+   "n": 1606,
+   "wins": 1465,
+   "p_sum": 1487.4454,
+   "price_sum": 1710.229
   },
   "0.65": {
-   "n": 1425,
-   "wins": 1004,
-   "p_sum": 963.0578,
-   "price_sum": 1977.212
+   "n": 1426,
+   "wins": 1005,
+   "p_sum": 963.7467,
+   "price_sum": 1978.622
   },
   "0.80": {
    "n": 1711,
@@ -31648,158 +31648,6 @@
     "div": "EC",
     "home": "Barrow",
     "away": "Forest Green"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ah:1:+1.5": {
-   "id": "id1000001772221512|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Nottingham Forest +1.5 (handicap)",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.083,
-   "p_win": 0.9004,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ah:2:+1.5": {
-   "id": "id1000001772221512|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Everton FC +1.5 (handicap)",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.18,
-   "p_win": 0.7921,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ou:0.5:over": {
-   "id": "id1000001772221512|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9165,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ou:1.5:over": {
-   "id": "id1000001772221512|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.34,
-   "p_win": 0.72,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ou:3.5:under": {
-   "id": "id1000001772221512|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7974,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ou:4.5:under": {
-   "id": "id1000001772221512|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.1,
-   "p_win": 0.9151,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ts:1:yes": {
-   "id": "id1000001772221512|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Nottingham Forest to score",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7573,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221512|ts:2:yes": {
-   "id": "id1000001772221512|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Everton FC to score",
-   "match": "Nottingham Forest v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6889,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Nott'm Forest",
-    "away": "Everton"
    },
    "source": "sharp",
    "result": null,
@@ -84332,28 +84180,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 5450,
-    "wins": 4121,
-    "p_sum": 3929.1532,
-    "implied_sum": 4321.9904,
-    "claimed_sum": -493.9159,
-    "return_sum": -246.117
+    "n": 5453,
+    "wins": 4124,
+    "p_sum": 3931.4226,
+    "implied_sum": 4324.3655,
+    "claimed_sum": -494.0471,
+    "return_sum": -245.317
    },
    "flat": {
-    "n": 6624,
-    "wins": 5472,
-    "p_sum": 5490.0209,
-    "implied_sum": 5572.4045,
-    "claimed_sum": -98.4303,
-    "return_sum": -106.074
+    "n": 6628,
+    "wins": 5476,
+    "p_sum": 5493.4418,
+    "implied_sum": 5575.8799,
+    "claimed_sum": -98.4957,
+    "return_sum": -105.41
    },
    "some": {
-    "n": 332,
-    "wins": 260,
-    "p_sum": 269.7104,
-    "implied_sum": 263.7254,
-    "claimed_sum": 7.519,
-    "return_sum": -4.876
+    "n": 333,
+    "wins": 261,
+    "p_sum": 270.5078,
+    "implied_sum": 264.5066,
+    "claimed_sum": 7.5397,
+    "return_sum": -4.596
    },
    "big": {
     "n": 87,
@@ -84366,20 +84214,20 @@
   },
   "source": {
    "model": {
-    "n": 443,
-    "wins": 387,
-    "p_sum": 376.891,
-    "implied_sum": 389.361,
-    "claimed_sum": -13.8352,
-    "return_sum": -2.374
+    "n": 447,
+    "wins": 391,
+    "p_sum": 380.296,
+    "implied_sum": 392.8222,
+    "claimed_sum": -13.8981,
+    "return_sum": -1.731
    },
    "sharp": {
-    "n": 1839,
-    "wins": 1418,
-    "p_sum": 1392.3301,
-    "implied_sum": 1436.3218,
-    "claimed_sum": -55.8966,
-    "return_sum": -20.605
+    "n": 1843,
+    "wins": 1422,
+    "p_sum": 1395.4128,
+    "implied_sum": 1439.4923,
+    "claimed_sum": -56.0096,
+    "return_sum": -19.504
    },
    "unknown": {
     "n": 43,
@@ -84424,12 +84272,12 @@
   },
   "market": {
    "ou": {
-    "n": 971,
-    "wins": 807,
-    "p_sum": 795.5545,
-    "implied_sum": 812.3199,
-    "claimed_sum": -19.9831,
-    "return_sum": -6.641
+    "n": 975,
+    "wins": 811,
+    "p_sum": 798.9035,
+    "implied_sum": 815.6903,
+    "claimed_sum": -20.0094,
+    "return_sum": -5.85
    },
    "dnb": {
     "n": 73,
@@ -84440,20 +84288,20 @@
     "return_sum": -3.513
    },
    "ah": {
-    "n": 345,
-    "wins": 285,
-    "p_sum": 276.2927,
-    "implied_sum": 286.7905,
-    "claimed_sum": -12.7603,
-    "return_sum": -0.746
+    "n": 347,
+    "wins": 287,
+    "p_sum": 277.9852,
+    "implied_sum": 288.5614,
+    "claimed_sum": -12.8505,
+    "return_sum": -0.483
    },
    "ts": {
-    "n": 476,
-    "wins": 369,
-    "p_sum": 369.0012,
-    "implied_sum": 380.2227,
-    "claimed_sum": -14.3375,
-    "return_sum": -12.205
+    "n": 478,
+    "wins": 371,
+    "p_sum": 370.4474,
+    "implied_sum": 381.7131,
+    "claimed_sum": -14.3969,
+    "return_sum": -11.515
    },
    "1x2": {
     "n": 63,
