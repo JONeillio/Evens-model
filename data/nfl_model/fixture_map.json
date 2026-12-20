@@ -1,74 +1,4 @@
 {
- "id1400003171516062": {
-  "game_id": "2026_12_NO_CIN",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516066": {
-  "game_id": "2026_12_BAL_HOU",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516068": {
-  "game_id": "2026_12_NYG_IND",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516070": {
-  "game_id": "2026_12_NYJ_MIA",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516072": {
-  "game_id": "2026_12_ATL_MIN",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516074": {
-  "game_id": "2026_12_TEN_JAX",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516080": {
-  "game_id": "2026_12_NE_LAC",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516076": {
-  "game_id": "2026_12_WAS_ARI",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516078": {
-  "game_id": "2026_12_SEA_SF",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
- "id1400003171516064": {
-  "game_id": "2026_12_LV_CLE",
-  "season": 2026,
-  "week": 12,
-  "flip": false,
-  "seen": "2026-11-29T08:20:19Z"
- },
  "id1400003171516082": {
   "game_id": "2026_12_CAR_TB",
   "season": 2026,
@@ -298,90 +228,90 @@
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516150": {
   "game_id": "2026_15_MIA_GB",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516152": {
   "game_id": "2026_15_JAX_HOU",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516154": {
   "game_id": "2026_15_CLE_NYG",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516156": {
   "game_id": "2026_15_BAL_PIT",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516158": {
   "game_id": "2026_15_NO_TB",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516160": {
   "game_id": "2026_15_IND_TEN",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516162": {
   "game_id": "2026_15_ATL_WAS",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516164": {
   "game_id": "2026_15_NYJ_ARI",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516166": {
   "game_id": "2026_15_DAL_LA",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516168": {
   "game_id": "2026_15_DEN_LV",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516170": {
   "game_id": "2026_15_DET_MIN",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  },
  "id1400003171516172": {
   "game_id": "2026_15_NE_KC",
   "season": 2026,
   "week": 15,
   "flip": false,
-  "seen": "2026-12-19T13:10:28Z"
+  "seen": "2026-12-20T13:14:09Z"
  }
 }
