@@ -419,6 +419,118 @@
    "league": "NFL",
    "country": "USA",
    "kickoff": "2026-12-22T01:15:00Z"
+  },
+  "id1000003872366508": {
+   "home": "St. Truidense VV",
+   "away": "KV Kortrijk",
+   "league": "Pro League",
+   "country": "Belgium",
+   "kickoff": "2026-12-20T15:00:00Z"
+  },
+  "id1000003772041328": {
+   "home": "Go Ahead Eagles",
+   "away": "Ajax Amsterdam",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "kickoff": "2026-12-20T15:45:00Z"
+  },
+  "id1000017372740956": {
+   "home": "Carlisle United",
+   "away": "Aldershot Town FC",
+   "league": "National League",
+   "country": "England",
+   "kickoff": "2026-12-20T16:00:00Z"
+  },
+  "id1000005272723408": {
+   "home": "Besiktas Istanbul",
+   "away": "Caykur Rizespor",
+   "league": "Super Lig",
+   "country": "Turkey",
+   "kickoff": "2026-12-20T16:00:00Z"
+  },
+  "id1000000872478796": {
+   "home": "Getafe CF",
+   "away": "Levante UD",
+   "league": "LaLiga",
+   "country": "Spain",
+   "kickoff": "2026-12-20T17:30:00Z"
+  },
+  "id1000003872366512": {
+   "home": "Union Saint-Gilloise",
+   "away": "Club Brugge",
+   "league": "Pro League",
+   "country": "Belgium",
+   "kickoff": "2026-12-20T17:30:00Z"
+  },
+  "id1100013273719980": {
+   "home": "Brooklyn Nets",
+   "away": "Washington Wizards",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-20T20:00:00Z"
+  },
+  "id1100013273719982": {
+   "home": "Toronto Raptors",
+   "away": "Houston Rockets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-20T20:30:00Z"
+  },
+  "id1100013273719984": {
+   "home": "Memphis Grizzlies",
+   "away": "Phoenix Suns",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-20T21:00:00Z"
+  },
+  "id1100013273719986": {
+   "home": "Cleveland Cavaliers",
+   "away": "Utah Jazz",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-20T23:00:00Z"
+  },
+  "id1100013273719988": {
+   "home": "Miami Heat",
+   "away": "Sacramento Kings",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-20T23:00:00Z"
+  },
+  "id1100013273719992": {
+   "home": "Atlanta Hawks",
+   "away": "Oklahoma City Thunder",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-21T00:00:00Z"
+  },
+  "id1100013273719994": {
+   "home": "New Orleans Pelicans",
+   "away": "San Antonio Spurs",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-21T00:00:00Z"
+  },
+  "id1100013273719996": {
+   "home": "Boston Celtics",
+   "away": "Detroit Pistons",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-21T01:00:00Z"
+  },
+  "id1100013273719998": {
+   "home": "Milwaukee Bucks",
+   "away": "Golden State Warriors",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-21T01:00:00Z"
+  },
+  "id1100013273720000": {
+   "home": "LA Clippers",
+   "away": "Indiana Pacers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-21T03:00:00Z"
   }
  },
  "scores": {
@@ -573,10 +685,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-20T01:53:28Z"
+   "at": "2026-12-20T15:55:57Z"
   }
  },
- "last_called_at": "2026-12-20T01:53:28Z",
+ "last_called_at": "2026-12-20T15:55:57Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1557,11 +1669,26 @@
   "id1100013273719974": {},
   "id1100013273719976": {},
   "id1400003171516146": {},
-  "id1100013273719978": {}
+  "id1100013273719978": {},
+  "id1000001772221502": {
+   "fd": "560693"
+  },
+  "id1000001772221512": {
+   "fd": "560694"
+  },
+  "id1000001772221514": {
+   "fd": "560697"
+  },
+  "id1000003872366508": {},
+  "id1000003772041328": {
+   "fd": "558796"
+  },
+  "id1000017372740956": {},
+  "id1000005272723408": {}
  },
  "last_log": {
-  "at": "2026-12-20T01:53:28Z",
-  "want": 24,
+  "at": "2026-12-20T15:55:57Z",
+  "want": 31,
   "live": true,
   "called": true,
   "calls": [
@@ -1577,9 +1704,9 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 24,
+   "checked": 31,
    "api_football": 0,
-   "football_data": 0,
+   "football_data": 4,
    "unmatched": [
     "Philadelphia Eagles v Seattle Seahawks (NFL)",
     "Buffalo Bills v Chicago Bears (NFL)",
@@ -1604,7 +1731,10 @@
     "Charlotte Hornets v Portland Trail Blazers (NBA)",
     "Atlanta Hawks v Orlando Magic (NBA)",
     "Dallas Mavericks v Chicago Bulls (NBA)",
-    "Denver Nuggets v Los Angeles Lakers (NBA)"
+    "Denver Nuggets v Los Angeles Lakers (NBA)",
+    "St. Truidense VV v KV Kortrijk (Pro League)",
+    "Carlisle United v Aldershot Town FC (National League)",
+    "Besiktas Istanbul v Caykur Rizespor (Super Lig)"
    ]
   }
  },
