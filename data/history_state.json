@@ -10896,16 +10896,16 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1681,
-   "wins": 1464,
-   "p_sum": 1470.8433,
-   "price_sum": 1872.83
+   "n": 1682,
+   "wins": 1465,
+   "p_sum": 1471.6937,
+   "price_sum": 1873.99
   },
   "0.75": {
-   "n": 1778,
-   "wins": 1385,
-   "p_sum": 1376.6401,
-   "price_sum": 2177.892
+   "n": 1781,
+   "wins": 1388,
+   "p_sum": 1378.9389,
+   "price_sum": 2181.542
   },
   "0.70": {
    "n": 1630,
@@ -10914,10 +10914,10 @@
    "price_sum": 2138.706
   },
   "0.90": {
-   "n": 1601,
-   "wins": 1460,
-   "p_sum": 1482.8793,
-   "price_sum": 1704.812
+   "n": 1602,
+   "wins": 1461,
+   "p_sum": 1483.8077,
+   "price_sum": 1705.892
   },
   "0.65": {
    "n": 1423,
@@ -10932,10 +10932,10 @@
    "price_sum": 1996.797
   },
   "0.95": {
-   "n": 677,
-   "wins": 637,
-   "p_sum": 650.6185,
-   "price_sum": 698.628
+   "n": 678,
+   "wins": 638,
+   "p_sum": 651.5848,
+   "price_sum": 699.653
   },
   "0.55": {
    "n": 540,
@@ -10944,10 +10944,10 @@
    "price_sum": 807.23
   },
   "0.60": {
-   "n": 1437,
+   "n": 1438,
    "wins": 953,
-   "p_sum": 899.5079,
-   "price_sum": 2121.342
+   "p_sum": 900.1088,
+   "price_sum": 2122.942
   }
  },
  "legs_pending": {
@@ -31648,139 +31648,6 @@
     "div": "EC",
     "home": "Barrow",
     "away": "Forest Green"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221502|1x2:1": {
-   "id": "id1000001772221502|1x2:1",
-   "key": "1x2:1",
-   "label": "Brighton & Hove Albion to win",
-   "match": "Brighton & Hove Albion v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7671,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221502|dnb:1": {
-   "id": "id1000001772221502|dnb:1",
-   "key": "dnb:1",
-   "label": "Brighton & Hove Albion (draw no bet)",
-   "match": "Brighton & Hove Albion v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.1,
-   "p_win": 0.7703,
-   "p_void": 0.1512,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221502|ou:0.5:over": {
-   "id": "id1000001772221502|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Brighton & Hove Albion v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.025,
-   "p_win": 0.9663,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221502|ou:1.5:over": {
-   "id": "id1000001772221502|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Brighton & Hove Albion v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8504,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Ipswich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221502|ou:3.5:under": {
-   "id": "id1000001772221502|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Brighton & Hove Albion v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.6,
-   "p_win": 0.6009,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Ipswich"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221502|ou:4.5:under": {
-   "id": "id1000001772221502|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Brighton & Hove Albion v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7614,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Ipswich"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221502|ts:1:yes": {
-   "id": "id1000001772221502|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Brighton & Hove Albion to score",
-   "match": "Brighton & Hove Albion v Ipswich Town",
-   "league": "Premier League",
-   "kickoff": "2026-12-20T14:00:00Z",
-   "price": 1.08,
-   "p_win": 0.9284,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Brighton",
-    "away": "Ipswich"
    },
    "source": "sharp",
    "result": null,
@@ -84617,20 +84484,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 5441,
-    "wins": 4114,
-    "p_sum": 3922.5666,
-    "implied_sum": 4314.8477,
-    "claimed_sum": -493.2452,
-    "return_sum": -245.803
+    "n": 5444,
+    "wins": 4116,
+    "p_sum": 3924.6992,
+    "implied_sum": 4317.1818,
+    "claimed_sum": -493.4848,
+    "return_sum": -246.453
    },
    "flat": {
-    "n": 6618,
-    "wins": 5466,
-    "p_sum": 5484.7088,
-    "implied_sum": 5567.0474,
-    "claimed_sum": -98.3807,
-    "return_sum": -106.832
+    "n": 6622,
+    "wins": 5470,
+    "p_sum": 5488.221,
+    "implied_sum": 5570.5802,
+    "claimed_sum": -98.4038,
+    "return_sum": -106.267
    },
    "some": {
     "n": 332,
@@ -84651,20 +84518,20 @@
   },
   "source": {
    "model": {
-    "n": 437,
-    "wins": 382,
-    "p_sum": 372.0275,
-    "implied_sum": 384.1825,
-    "claimed_sum": -13.4668,
-    "return_sum": -2.125
+    "n": 439,
+    "wins": 384,
+    "p_sum": 373.6393,
+    "implied_sum": 385.8446,
+    "claimed_sum": -13.5285,
+    "return_sum": -1.715
    },
    "sharp": {
-    "n": 1830,
-    "wins": 1410,
-    "p_sum": 1385.2949,
-    "implied_sum": 1429.0005,
-    "claimed_sum": -55.5448,
-    "return_sum": -21.298
+    "n": 1835,
+    "wins": 1414,
+    "p_sum": 1389.3279,
+    "implied_sum": 1433.2053,
+    "claimed_sum": -55.7457,
+    "return_sum": -21.793
    },
    "unknown": {
     "n": 43,
@@ -84709,20 +84576,20 @@
   },
   "market": {
    "ou": {
-    "n": 963,
-    "wins": 801,
-    "p_sum": 789.1819,
-    "implied_sum": 805.6661,
-    "claimed_sum": -19.6399,
-    "return_sum": -5.63
+    "n": 967,
+    "wins": 804,
+    "p_sum": 792.3609,
+    "implied_sum": 808.9288,
+    "claimed_sum": -19.7497,
+    "return_sum": -6.195
    },
    "dnb": {
-    "n": 72,
-    "wins": 58,
-    "p_sum": 48.9721,
-    "implied_sum": 60.9312,
-    "claimed_sum": -14.3467,
-    "return_sum": -3.613
+    "n": 73,
+    "wins": 59,
+    "p_sum": 49.7424,
+    "implied_sum": 61.8403,
+    "claimed_sum": -14.4994,
+    "return_sum": -3.513
    },
    "ah": {
     "n": 343,
@@ -84733,20 +84600,20 @@
     "return_sum": -1.016
    },
    "ts": {
-    "n": 473,
-    "wins": 366,
-    "p_sum": 366.6667,
-    "implied_sum": 377.818,
-    "claimed_sum": -14.2418,
-    "return_sum": -12.99
+    "n": 474,
+    "wins": 367,
+    "p_sum": 367.5951,
+    "implied_sum": 378.7439,
+    "claimed_sum": -14.2391,
+    "return_sum": -12.91
    },
    "1x2": {
-    "n": 62,
-    "wins": 42,
-    "p_sum": 43.5953,
-    "implied_sum": 43.9723,
-    "claimed_sum": -0.5484,
-    "return_sum": -3.37
+    "n": 63,
+    "wins": 43,
+    "p_sum": 44.3624,
+    "implied_sum": 44.7415,
+    "claimed_sum": -0.5512,
+    "return_sum": -3.07
    },
    "btts": {
     "n": 2,
