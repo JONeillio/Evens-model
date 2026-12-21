@@ -720,7 +720,7 @@
   }
  },
  "budget": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "api_football": 1,
   "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
@@ -728,20 +728,20 @@
   "api_football": {
    "ok": false,
    "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-20T01:08:07Z"
+   "at": "2026-12-21T01:47:02Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-20T23:38:52Z"
+   "at": "2026-12-21T01:47:02Z"
   }
  },
- "last_called_at": "2026-12-20T23:38:52Z",
+ "last_called_at": "2026-12-21T01:47:02Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-20",
+ "af_status_date": "2026-12-21",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1755,44 +1755,51 @@
   "id1400003171516168": {},
   "id1100013273719984": {},
   "id1100013273719986": {},
-  "id1100013273719988": {}
+  "id1100013273719988": {},
+  "id1400003171516170": {},
+  "id1100013273719992": {},
+  "id1100013273719994": {},
+  "id1100013273719996": {},
+  "id1100013273719998": {}
  },
  "last_log": {
-  "at": "2026-12-20T23:38:52Z",
-  "want": 44,
+  "at": "2026-12-21T01:47:02Z",
+  "want": 37,
   "live": true,
   "called": true,
   "calls": [
    {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-20",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "results": 0
+   },
+   {
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-19",
-    "to": "2026-12-21",
+    "to": "2026-12-22",
     "status": 200,
     "error": "",
-    "results": 58
+    "results": 62
    }
   ],
   "changed": 0,
   "coverage": {
-   "checked": 44,
+   "checked": 37,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
     "Philadelphia Eagles v Seattle Seahawks (NFL)",
     "Buffalo Bills v Chicago Bears (NFL)",
-    "Charlotte Hornets v Oklahoma City Thunder (NBA)",
-    "Washington Wizards v New York Knicks (NBA)",
-    "Toronto Raptors v Golden State Warriors (NBA)",
-    "Boston Celtics v Utah Jazz (NBA)",
-    "Brooklyn Nets v Orlando Magic (NBA)",
-    "Detroit Pistons v Cleveland Cavaliers (NBA)",
-    "Miami Heat v LA Clippers (NBA)",
-    "Memphis Grizzlies v Houston Rockets (NBA)",
-    "Milwaukee Bucks v Phoenix Suns (NBA)",
-    "Minnesota Timberwolves v Los Angeles Lakers (NBA)",
-    "New Orleans Pelicans v Sacramento Kings (NBA)",
-    "San Antonio Spurs v Chicago Bulls (NBA)",
     "Calcio Padova v Cesena FC (Serie B)",
     "Greenock Morton FC v Arbroath FC (Championship)",
     "Leyton Orient London v Notts County (League One)",
@@ -1814,6 +1821,7 @@
     "Arizona Cardinals v New York Jets (NFL)",
     "Los Angeles Rams v Dallas Cowboys (NFL)",
     "Las Vegas Raiders v Denver Broncos (NFL)",
+    "Minnesota Vikings v Detroit Lions (NFL)",
     "St. Truidense VV v KV Kortrijk (Pro League)",
     "Carlisle United v Aldershot Town FC (National League)",
     "Besiktas Istanbul v Caykur Rizespor (Super Lig)",
@@ -1822,9 +1830,13 @@
     "Toronto Raptors v Houston Rockets (NBA)",
     "Memphis Grizzlies v Phoenix Suns (NBA)",
     "Cleveland Cavaliers v Utah Jazz (NBA)",
-    "Miami Heat v Sacramento Kings (NBA)"
+    "Miami Heat v Sacramento Kings (NBA)",
+    "Atlanta Hawks v Oklahoma City Thunder (NBA)",
+    "New Orleans Pelicans v San Antonio Spurs (NBA)",
+    "Boston Celtics v Detroit Pistons (NBA)",
+    "Milwaukee Bucks v Golden State Warriors (NBA)"
    ]
   }
  },
- "af_last_at": "2026-12-20T01:08:07Z"
+ "af_last_at": "2026-12-21T01:47:02Z"
 }
