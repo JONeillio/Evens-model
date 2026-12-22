@@ -9559,8 +9559,8 @@
       "away": "Cesena"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-0"
     },
     {
      "id": "id1000001772221510|ou:4.5:under",
@@ -9582,9 +9582,9 @@
      "score": "2-1"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.263,
+   "profit_per_10": 12.63
   },
   {
    "key": "2026-12-19T23:00:00Z",
@@ -10228,8 +10228,8 @@
       "away": "Club Brugge"
      },
      "source": "model",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     },
     {
      "id": "id1400003171516162|nfl-sp:1:+3.5",
@@ -10281,9 +10281,9 @@
      "score": "1-0"
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.28,
+   "profit_per_10": 12.8
   },
   {
    "key": "2026-12-20T20:00:00Z",
@@ -10892,62 +10892,314 @@
    "status": "pending",
    "settled_odds": null,
    "profit_per_10": null
+  },
+  {
+   "key": "2026-12-23T18:00:00Z",
+   "slip_id": "794208a376a4",
+   "published_at": "2026-12-22T14:56:51Z",
+   "label": "Wed 18:00–19:45",
+   "start": "2026-12-23T18:00:00Z",
+   "book": "888sport",
+   "odds": 2.163,
+   "hit_p": 0.521,
+   "ev": 0.1271,
+   "legs": [
+    {
+     "id": "id1000020772204034|ou:1.5:over",
+     "key": "ou:1.5:over",
+     "label": "Over 1.5 goals",
+     "match": "Ross County FC v Montrose FC",
+     "league": "League One",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.062,
+     "p_win": 0.9696,
+     "p_void": 0.0,
+     "fd": {
+      "div": "SC2",
+      "home": "Ross County",
+      "away": "Montrose"
+     },
+     "source": "model",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020672202780|ou:4.5:under",
+     "key": "ou:4.5:under",
+     "label": "Under 4.5 goals",
+     "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+     "league": "Championship",
+     "kickoff": "2026-12-23T19:30:00Z",
+     "price": 1.143,
+     "p_win": 0.8775,
+     "p_void": 0.0,
+     "fd": null,
+     "source": "sharp",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020672202782|ou:4.5:under",
+     "key": "ou:4.5:under",
+     "label": "Under 4.5 goals",
+     "match": "Ayr United FC v Greenock Morton FC",
+     "league": "Championship",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.143,
+     "p_win": 0.8757,
+     "p_void": 0.0,
+     "fd": null,
+     "source": "sharp",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000018577501824|ou:4.5:under",
+     "key": "ou:4.5:under",
+     "label": "Under 4.5 goals",
+     "match": "Olympiacos Piraeus v AEK Athens",
+     "league": "Super League",
+     "kickoff": "2026-12-23T18:00:00Z",
+     "price": 1.143,
+     "p_win": 0.8748,
+     "p_void": 0.0,
+     "fd": null,
+     "source": "sharp",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020772204026|ou:3.5:under",
+     "key": "ou:3.5:under",
+     "label": "Under 3.5 goals",
+     "match": "Alloa Athletic FC v East Fife FC",
+     "league": "League One",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.364,
+     "p_win": 0.7994,
+     "p_void": 0.0,
+     "fd": {
+      "div": "SC2",
+      "home": "Alloa",
+      "away": "East Fife"
+     },
+     "source": "model",
+     "result": null,
+     "score": null
+    }
+   ],
+   "status": "pending",
+   "settled_odds": null,
+   "profit_per_10": null
+  },
+  {
+   "key": "2026-12-23T19:30:00Z",
+   "slip_id": "d76be63edaf4",
+   "published_at": "2026-12-22T14:56:51Z",
+   "label": "Wed 19:30–19:45",
+   "start": "2026-12-23T19:30:00Z",
+   "book": "888sport",
+   "odds": 1.892,
+   "hit_p": 0.5956,
+   "ev": 0.1272,
+   "legs": [
+    {
+     "id": "id1000020772204034|ou:1.5:over",
+     "key": "ou:1.5:over",
+     "label": "Over 1.5 goals",
+     "match": "Ross County FC v Montrose FC",
+     "league": "League One",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.062,
+     "p_win": 0.9696,
+     "p_void": 0.0,
+     "fd": {
+      "div": "SC2",
+      "home": "Ross County",
+      "away": "Montrose"
+     },
+     "source": "model",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020672202780|ou:4.5:under",
+     "key": "ou:4.5:under",
+     "label": "Under 4.5 goals",
+     "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+     "league": "Championship",
+     "kickoff": "2026-12-23T19:30:00Z",
+     "price": 1.143,
+     "p_win": 0.8775,
+     "p_void": 0.0,
+     "fd": null,
+     "source": "sharp",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020672202782|ou:4.5:under",
+     "key": "ou:4.5:under",
+     "label": "Under 4.5 goals",
+     "match": "Ayr United FC v Greenock Morton FC",
+     "league": "Championship",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.143,
+     "p_win": 0.8757,
+     "p_void": 0.0,
+     "fd": null,
+     "source": "sharp",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020772204026|ou:3.5:under",
+     "key": "ou:3.5:under",
+     "label": "Under 3.5 goals",
+     "match": "Alloa Athletic FC v East Fife FC",
+     "league": "League One",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.364,
+     "p_win": 0.7994,
+     "p_void": 0.0,
+     "fd": {
+      "div": "SC2",
+      "home": "Alloa",
+      "away": "East Fife"
+     },
+     "source": "model",
+     "result": null,
+     "score": null
+    }
+   ],
+   "status": "pending",
+   "settled_odds": null,
+   "profit_per_10": null
+  },
+  {
+   "key": "2026-12-23T19:45:00Z",
+   "slip_id": "608bd04064d8",
+   "published_at": "2026-12-22T14:56:51Z",
+   "label": "Wed 19:45",
+   "start": "2026-12-23T19:45:00Z",
+   "book": "unibet",
+   "odds": 2.041,
+   "hit_p": 0.4986,
+   "ev": 0.0175,
+   "legs": [
+    {
+     "id": "id1000020772204034|1x2:1",
+     "key": "1x2:1",
+     "label": "Ross County FC to win",
+     "match": "Ross County FC v Montrose FC",
+     "league": "League One",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.13,
+     "p_win": 0.8957,
+     "p_void": 0.0,
+     "fd": {
+      "div": "SC2",
+      "home": "Ross County",
+      "away": "Montrose"
+     },
+     "source": "sharp",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020772204026|ou:3.5:under",
+     "key": "ou:3.5:under",
+     "label": "Under 3.5 goals",
+     "match": "Alloa Athletic FC v East Fife FC",
+     "league": "League One",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.29,
+     "p_win": 0.7994,
+     "p_void": 0.0,
+     "fd": {
+      "div": "SC2",
+      "home": "Alloa",
+      "away": "East Fife"
+     },
+     "source": "model",
+     "result": null,
+     "score": null
+    },
+    {
+     "id": "id1000020672202782|ah:2:+1.5",
+     "key": "ah:2:+1.5",
+     "label": "Greenock Morton FC +1.5 (handicap)",
+     "match": "Ayr United FC v Greenock Morton FC",
+     "league": "Championship",
+     "kickoff": "2026-12-23T19:45:00Z",
+     "price": 1.4,
+     "p_win": 0.6963,
+     "p_void": 0.0,
+     "fd": null,
+     "source": "sharp",
+     "result": null,
+     "score": null
+    }
+   ],
+   "status": "pending",
+   "settled_odds": null,
+   "profit_per_10": null
   }
  ],
  "calibration": {
   "0.85": {
-   "n": 1886,
-   "wins": 1650,
-   "p_sum": 1650.5916,
-   "price_sum": 2104.805
+   "n": 1916,
+   "wins": 1674,
+   "p_sum": 1676.7914,
+   "price_sum": 2138.927
   },
   "0.75": {
-   "n": 1990,
-   "wins": 1557,
-   "p_sum": 1540.4062,
-   "price_sum": 2441.927
+   "n": 2023,
+   "wins": 1578,
+   "p_sum": 1565.8744,
+   "price_sum": 2483.025
   },
   "0.70": {
-   "n": 1822,
-   "wins": 1358,
-   "p_sum": 1322.008,
-   "price_sum": 2392.758
+   "n": 1852,
+   "wins": 1381,
+   "p_sum": 1343.8688,
+   "price_sum": 2432.779
   },
   "0.90": {
-   "n": 1815,
-   "wins": 1661,
-   "p_sum": 1680.9642,
-   "price_sum": 1935.803
+   "n": 1841,
+   "wins": 1686,
+   "p_sum": 1705.0883,
+   "price_sum": 1963.865
   },
   "0.65": {
-   "n": 1600,
-   "wins": 1114,
-   "p_sum": 1081.1568,
-   "price_sum": 2222.475
+   "n": 1618,
+   "wins": 1126,
+   "p_sum": 1093.3199,
+   "price_sum": 2247.049
   },
   "0.80": {
-   "n": 1939,
-   "wins": 1633,
-   "p_sum": 1602.0925,
-   "price_sum": 2266.725
+   "n": 1963,
+   "wins": 1649,
+   "p_sum": 1621.9871,
+   "price_sum": 2294.912
   },
   "0.95": {
-   "n": 768,
-   "wins": 725,
-   "p_sum": 738.2768,
-   "price_sum": 792.534
+   "n": 784,
+   "wins": 741,
+   "p_sum": 753.6894,
+   "price_sum": 809.03
   },
   "0.55": {
-   "n": 605,
-   "wins": 382,
-   "p_sum": 349.6735,
-   "price_sum": 905.282
+   "n": 611,
+   "wins": 386,
+   "p_sum": 353.0866,
+   "price_sum": 914.68
   },
   "0.60": {
-   "n": 1618,
-   "wins": 1069,
-   "p_sum": 1012.62,
-   "price_sum": 2388.709
+   "n": 1636,
+   "wins": 1078,
+   "p_sum": 1023.9343,
+   "price_sum": 2415.455
   }
  },
  "legs_pending": {
@@ -38568,1223 +38820,6 @@
    "result": null,
    "score": null
   },
-  "id1400003171516172|nfl-ml:1": {
-   "id": "id1400003171516172|nfl-ml:1",
-   "key": "nfl-ml:1",
-   "label": "Kansas City Chiefs to win",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.17,
-   "p_win": 0.8523,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+0.5": {
-   "id": "id1400003171516172|nfl-sp:1:+0.5",
-   "key": "nfl-sp:1:+0.5",
-   "label": "Kansas City Chiefs +0.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.16,
-   "p_win": 0.8399,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+1.5": {
-   "id": "id1400003171516172|nfl-sp:1:+1.5",
-   "key": "nfl-sp:1:+1.5",
-   "label": "Kansas City Chiefs +1.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.14,
-   "p_win": 0.8716,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+2.5": {
-   "id": "id1400003171516172|nfl-sp:1:+2.5",
-   "key": "nfl-sp:1:+2.5",
-   "label": "Kansas City Chiefs +2.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.12,
-   "p_win": 0.8855,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+3.5": {
-   "id": "id1400003171516172|nfl-sp:1:+3.5",
-   "key": "nfl-sp:1:+3.5",
-   "label": "Kansas City Chiefs +3.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.087,
-   "p_win": 0.921,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+4.5": {
-   "id": "id1400003171516172|nfl-sp:1:+4.5",
-   "key": "nfl-sp:1:+4.5",
-   "label": "Kansas City Chiefs +4.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.065,
-   "p_win": 0.9367,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+5.5": {
-   "id": "id1400003171516172|nfl-sp:1:+5.5",
-   "key": "nfl-sp:1:+5.5",
-   "label": "Kansas City Chiefs +5.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.059,
-   "p_win": 0.9455,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+6.5": {
-   "id": "id1400003171516172|nfl-sp:1:+6.5",
-   "key": "nfl-sp:1:+6.5",
-   "label": "Kansas City Chiefs +6.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.048,
-   "p_win": 0.9557,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+7.5": {
-   "id": "id1400003171516172|nfl-sp:1:+7.5",
-   "key": "nfl-sp:1:+7.5",
-   "label": "Kansas City Chiefs +7.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.033,
-   "p_win": 0.9563,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+8.5": {
-   "id": "id1400003171516172|nfl-sp:1:+8.5",
-   "key": "nfl-sp:1:+8.5",
-   "label": "Kansas City Chiefs +8.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.026,
-   "p_win": 0.9642,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:+9.5": {
-   "id": "id1400003171516172|nfl-sp:1:+9.5",
-   "key": "nfl-sp:1:+9.5",
-   "label": "Kansas City Chiefs +9.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.023,
-   "p_win": 0.9675,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:-0.5": {
-   "id": "id1400003171516172|nfl-sp:1:-0.5",
-   "key": "nfl-sp:1:-0.5",
-   "label": "Kansas City Chiefs -0.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.16,
-   "p_win": 0.8392,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:-1.5": {
-   "id": "id1400003171516172|nfl-sp:1:-1.5",
-   "key": "nfl-sp:1:-1.5",
-   "label": "Kansas City Chiefs -1.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.19,
-   "p_win": 0.8309,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:-2.5": {
-   "id": "id1400003171516172|nfl-sp:1:-2.5",
-   "key": "nfl-sp:1:-2.5",
-   "label": "Kansas City Chiefs -2.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.22,
-   "p_win": 0.8119,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:-3.5": {
-   "id": "id1400003171516172|nfl-sp:1:-3.5",
-   "key": "nfl-sp:1:-3.5",
-   "label": "Kansas City Chiefs -3.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.33,
-   "p_win": 0.7384,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:-4.5": {
-   "id": "id1400003171516172|nfl-sp:1:-4.5",
-   "key": "nfl-sp:1:-4.5",
-   "label": "Kansas City Chiefs -4.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.38,
-   "p_win": 0.716,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:-5.5": {
-   "id": "id1400003171516172|nfl-sp:1:-5.5",
-   "key": "nfl-sp:1:-5.5",
-   "label": "Kansas City Chiefs -5.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.43,
-   "p_win": 0.6962,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:1:-6.5": {
-   "id": "id1400003171516172|nfl-sp:1:-6.5",
-   "key": "nfl-sp:1:-6.5",
-   "label": "Kansas City Chiefs -6.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.52,
-   "p_win": 0.6588,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+14.5": {
-   "id": "id1400003171516172|nfl-sp:2:+14.5",
-   "key": "nfl-sp:2:+14.5",
-   "label": "New England Patriots +14.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.549,
-   "p_win": 0.6279,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+15.5": {
-   "id": "id1400003171516172|nfl-sp:2:+15.5",
-   "key": "nfl-sp:2:+15.5",
-   "label": "New England Patriots +15.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.518,
-   "p_win": 0.6457,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+16.5": {
-   "id": "id1400003171516172|nfl-sp:2:+16.5",
-   "key": "nfl-sp:2:+16.5",
-   "label": "New England Patriots +16.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.459,
-   "p_win": 0.6718,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+17.5": {
-   "id": "id1400003171516172|nfl-sp:2:+17.5",
-   "key": "nfl-sp:2:+17.5",
-   "label": "New England Patriots +17.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.36,
-   "p_win": 0.7093,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+18.5": {
-   "id": "id1400003171516172|nfl-sp:2:+18.5",
-   "key": "nfl-sp:2:+18.5",
-   "label": "New England Patriots +18.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.33,
-   "p_win": 0.7453,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+19.5": {
-   "id": "id1400003171516172|nfl-sp:2:+19.5",
-   "key": "nfl-sp:2:+19.5",
-   "label": "New England Patriots +19.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.3,
-   "p_win": 0.7616,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+20.5": {
-   "id": "id1400003171516172|nfl-sp:2:+20.5",
-   "key": "nfl-sp:2:+20.5",
-   "label": "New England Patriots +20.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.7972,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+21.5": {
-   "id": "id1400003171516172|nfl-sp:2:+21.5",
-   "key": "nfl-sp:2:+21.5",
-   "label": "New England Patriots +21.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.189,
-   "p_win": 0.8361,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+22.5": {
-   "id": "id1400003171516172|nfl-sp:2:+22.5",
-   "key": "nfl-sp:2:+22.5",
-   "label": "New England Patriots +22.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.17,
-   "p_win": 0.8475,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+23.5": {
-   "id": "id1400003171516172|nfl-sp:2:+23.5",
-   "key": "nfl-sp:2:+23.5",
-   "label": "New England Patriots +23.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.148,
-   "p_win": 0.8623,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+24.5": {
-   "id": "id1400003171516172|nfl-sp:2:+24.5",
-   "key": "nfl-sp:2:+24.5",
-   "label": "New England Patriots +24.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.105,
-   "p_win": 0.8948,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+25.5": {
-   "id": "id1400003171516172|nfl-sp:2:+25.5",
-   "key": "nfl-sp:2:+25.5",
-   "label": "New England Patriots +25.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.083,
-   "p_win": 0.9091,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+26.5": {
-   "id": "id1400003171516172|nfl-sp:2:+26.5",
-   "key": "nfl-sp:2:+26.5",
-   "label": "New England Patriots +26.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.08,
-   "p_win": 0.9153,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+27.5": {
-   "id": "id1400003171516172|nfl-sp:2:+27.5",
-   "key": "nfl-sp:2:+27.5",
-   "label": "New England Patriots +27.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.059,
-   "p_win": 0.9325,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+28.5": {
-   "id": "id1400003171516172|nfl-sp:2:+28.5",
-   "key": "nfl-sp:2:+28.5",
-   "label": "New England Patriots +28.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.05,
-   "p_win": 0.9435,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+29.5": {
-   "id": "id1400003171516172|nfl-sp:2:+29.5",
-   "key": "nfl-sp:2:+29.5",
-   "label": "New England Patriots +29.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.04,
-   "p_win": 0.9506,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+30.5": {
-   "id": "id1400003171516172|nfl-sp:2:+30.5",
-   "key": "nfl-sp:2:+30.5",
-   "label": "New England Patriots +30.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.03,
-   "p_win": 0.9607,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-sp:2:+31.5": {
-   "id": "id1400003171516172|nfl-sp:2:+31.5",
-   "key": "nfl-sp:2:+31.5",
-   "label": "New England Patriots +31.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.02,
-   "p_win": 0.9719,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:17.5:over": {
-   "id": "id1400003171516172|nfl-tot:17.5:over",
-   "key": "nfl-tot:17.5:over",
-   "label": "Over 17.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.038,
-   "p_win": 0.9507,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:18.5:over": {
-   "id": "id1400003171516172|nfl-tot:18.5:over",
-   "key": "nfl-tot:18.5:over",
-   "label": "Over 18.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.04,
-   "p_win": 0.9484,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:19.5:over": {
-   "id": "id1400003171516172|nfl-tot:19.5:over",
-   "key": "nfl-tot:19.5:over",
-   "label": "Over 19.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.058,
-   "p_win": 0.9513,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:20.5:over": {
-   "id": "id1400003171516172|nfl-tot:20.5:over",
-   "key": "nfl-tot:20.5:over",
-   "label": "Over 20.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.078,
-   "p_win": 0.9365,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:21.5:over": {
-   "id": "id1400003171516172|nfl-tot:21.5:over",
-   "key": "nfl-tot:21.5:over",
-   "label": "Over 21.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.083,
-   "p_win": 0.9283,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:22.5:over": {
-   "id": "id1400003171516172|nfl-tot:22.5:over",
-   "key": "nfl-tot:22.5:over",
-   "label": "Over 22.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.1,
-   "p_win": 0.9155,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:23.5:over": {
-   "id": "id1400003171516172|nfl-tot:23.5:over",
-   "key": "nfl-tot:23.5:over",
-   "label": "Over 23.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.14,
-   "p_win": 0.882,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:24.5:over": {
-   "id": "id1400003171516172|nfl-tot:24.5:over",
-   "key": "nfl-tot:24.5:over",
-   "label": "Over 24.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.15,
-   "p_win": 0.8677,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:25.5:over": {
-   "id": "id1400003171516172|nfl-tot:25.5:over",
-   "key": "nfl-tot:25.5:over",
-   "label": "Over 25.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.17,
-   "p_win": 0.8529,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:26.5:over": {
-   "id": "id1400003171516172|nfl-tot:26.5:over",
-   "key": "nfl-tot:26.5:over",
-   "label": "Over 26.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.21,
-   "p_win": 0.8338,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:27.5:over": {
-   "id": "id1400003171516172|nfl-tot:27.5:over",
-   "key": "nfl-tot:27.5:over",
-   "label": "Over 27.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.8073,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:28.5:over": {
-   "id": "id1400003171516172|nfl-tot:28.5:over",
-   "key": "nfl-tot:28.5:over",
-   "label": "Over 28.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.27,
-   "p_win": 0.7937,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:29.5:over": {
-   "id": "id1400003171516172|nfl-tot:29.5:over",
-   "key": "nfl-tot:29.5:over",
-   "label": "Over 29.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.32,
-   "p_win": 0.761,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:30.5:over": {
-   "id": "id1400003171516172|nfl-tot:30.5:over",
-   "key": "nfl-tot:30.5:over",
-   "label": "Over 30.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.4,
-   "p_win": 0.743,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:31.5:over": {
-   "id": "id1400003171516172|nfl-tot:31.5:over",
-   "key": "nfl-tot:31.5:over",
-   "label": "Over 31.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.43,
-   "p_win": 0.6982,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:32.5:over": {
-   "id": "id1400003171516172|nfl-tot:32.5:over",
-   "key": "nfl-tot:32.5:over",
-   "label": "Over 32.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.46,
-   "p_win": 0.675,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:33.5:over": {
-   "id": "id1400003171516172|nfl-tot:33.5:over",
-   "key": "nfl-tot:33.5:over",
-   "label": "Over 33.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.55,
-   "p_win": 0.6303,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:41.5:under": {
-   "id": "id1400003171516172|nfl-tot:41.5:under",
-   "key": "nfl-tot:41.5:under",
-   "label": "Under 41.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.57,
-   "p_win": 0.6282,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:42.5:under": {
-   "id": "id1400003171516172|nfl-tot:42.5:under",
-   "key": "nfl-tot:42.5:under",
-   "label": "Under 42.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.54,
-   "p_win": 0.6486,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:43.5:under": {
-   "id": "id1400003171516172|nfl-tot:43.5:under",
-   "key": "nfl-tot:43.5:under",
-   "label": "Under 43.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.47,
-   "p_win": 0.6839,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:44.5:under": {
-   "id": "id1400003171516172|nfl-tot:44.5:under",
-   "key": "nfl-tot:44.5:under",
-   "label": "Under 44.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.4,
-   "p_win": 0.7165,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:45.5:under": {
-   "id": "id1400003171516172|nfl-tot:45.5:under",
-   "key": "nfl-tot:45.5:under",
-   "label": "Under 45.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.38,
-   "p_win": 0.7392,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:46.5:under": {
-   "id": "id1400003171516172|nfl-tot:46.5:under",
-   "key": "nfl-tot:46.5:under",
-   "label": "Under 46.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.35,
-   "p_win": 0.7574,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:47.5:under": {
-   "id": "id1400003171516172|nfl-tot:47.5:under",
-   "key": "nfl-tot:47.5:under",
-   "label": "Under 47.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.29,
-   "p_win": 0.7909,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:48.5:under": {
-   "id": "id1400003171516172|nfl-tot:48.5:under",
-   "key": "nfl-tot:48.5:under",
-   "label": "Under 48.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.27,
-   "p_win": 0.8107,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:49.5:under": {
-   "id": "id1400003171516172|nfl-tot:49.5:under",
-   "key": "nfl-tot:49.5:under",
-   "label": "Under 49.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.8121,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:50.5:under": {
-   "id": "id1400003171516172|nfl-tot:50.5:under",
-   "key": "nfl-tot:50.5:under",
-   "label": "Under 50.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.21,
-   "p_win": 0.8363,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:51.5:under": {
-   "id": "id1400003171516172|nfl-tot:51.5:under",
-   "key": "nfl-tot:51.5:under",
-   "label": "Under 51.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.18,
-   "p_win": 0.8546,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:52.5:under": {
-   "id": "id1400003171516172|nfl-tot:52.5:under",
-   "key": "nfl-tot:52.5:under",
-   "label": "Under 52.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.17,
-   "p_win": 0.8681,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:53.5:under": {
-   "id": "id1400003171516172|nfl-tot:53.5:under",
-   "key": "nfl-tot:53.5:under",
-   "label": "Under 53.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.15,
-   "p_win": 0.8826,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:54.5:under": {
-   "id": "id1400003171516172|nfl-tot:54.5:under",
-   "key": "nfl-tot:54.5:under",
-   "label": "Under 54.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.12,
-   "p_win": 0.9002,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:55.5:under": {
-   "id": "id1400003171516172|nfl-tot:55.5:under",
-   "key": "nfl-tot:55.5:under",
-   "label": "Under 55.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.11,
-   "p_win": 0.9102,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:56.5:under": {
-   "id": "id1400003171516172|nfl-tot:56.5:under",
-   "key": "nfl-tot:56.5:under",
-   "label": "Under 56.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.1,
-   "p_win": 0.9199,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:57.5:under": {
-   "id": "id1400003171516172|nfl-tot:57.5:under",
-   "key": "nfl-tot:57.5:under",
-   "label": "Under 57.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.087,
-   "p_win": 0.9327,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-tot:58.5:under": {
-   "id": "id1400003171516172|nfl-tot:58.5:under",
-   "key": "nfl-tot:58.5:under",
-   "label": "Under 58.5 points",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.02,
-   "p_win": 0.9719,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ah:1:+1.5": {
-   "id": "id1000002472341488|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Leyton Orient London +1.5 (handicap)",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8657,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ah:2:+1.5": {
-   "id": "id1000002472341488|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Notts County +1.5 (handicap)",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.21,
-   "p_win": 0.8733,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ou:0.5:over": {
-   "id": "id1000002472341488|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.07,
-   "p_win": 0.9389,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ou:1.5:over": {
-   "id": "id1000002472341488|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.32,
-   "p_win": 0.7652,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ou:3.5:under": {
-   "id": "id1000002472341488|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.39,
-   "p_win": 0.7184,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ou:4.5:under": {
-   "id": "id1000002472341488|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8732,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ts:1:yes": {
-   "id": "id1000002472341488|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Leyton Orient London to score",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.263,
-   "p_win": 0.7763,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002472341488|ts:2:yes": {
-   "id": "id1000002472341488|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Notts County to score",
-   "match": "Leyton Orient London v Notts County",
-   "league": "League One",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.333,
-   "p_win": 0.7398,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E2",
-    "home": "Leyton Orient",
-    "away": "Notts County"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000002472341498|ah:1:+1.5": {
    "id": "id1000002472341498|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -39902,1484 +38937,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ah:1:+1.5": {
-   "id": "id1000002572342488|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Newport County +1.5 (handicap)",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8753,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ah:2:+1.5": {
-   "id": "id1000002572342488|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Oldham Athletic +1.5 (handicap)",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7832,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ou:0.5:over": {
-   "id": "id1000002572342488|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.08,
-   "p_win": 0.9276,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ou:1.5:over": {
-   "id": "id1000002572342488|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.37,
-   "p_win": 0.7454,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ou:3.5:under": {
-   "id": "id1000002572342488|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.34,
-   "p_win": 0.7436,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ou:4.5:under": {
-   "id": "id1000002572342488|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8879,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ts:1:yes": {
-   "id": "id1000002572342488|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Newport County to score",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.263,
-   "p_win": 0.7836,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000002572342488|ts:2:yes": {
-   "id": "id1000002572342488|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Oldham Athletic to score",
-   "match": "Newport County v Oldham Athletic",
-   "league": "League Two",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.375,
-   "p_win": 0.7047,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E3",
-    "home": "Newport County",
-    "away": "Oldham"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ah:1:+1.5": {
-   "id": "id1000005373093256|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Calcio Padova +1.5 (handicap)",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.22,
-   "p_win": 0.8709,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ah:2:+1.5": {
-   "id": "id1000005373093256|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Cesena FC +1.5 (handicap)",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8356,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ou:0.5:over": {
-   "id": "id1000005373093256|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.08,
-   "p_win": 0.9285,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ou:1.5:over": {
-   "id": "id1000005373093256|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7598,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ou:3.5:under": {
-   "id": "id1000005373093256|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.38,
-   "p_win": 0.7258,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ou:4.5:under": {
-   "id": "id1000005373093256|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8744,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ts:1:yes": {
-   "id": "id1000005373093256|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Calcio Padova to score",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7296,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093256|ts:2:yes": {
-   "id": "id1000005373093256|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Cesena FC to score",
-   "match": "Calcio Padova v Cesena FC",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T14:00:00Z",
-   "price": 1.294,
-   "p_win": 0.7768,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Padova",
-    "away": "Cesena"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ah:1:+1.5": {
-   "id": "id1000020672202770|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Greenock Morton FC +1.5 (handicap)",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.13,
-   "p_win": 0.8697,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ah:2:+1.5": {
-   "id": "id1000020672202770|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Arbroath FC +1.5 (handicap)",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.2,
-   "p_win": 0.7732,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ou:0.5:over": {
-   "id": "id1000020672202770|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.08,
-   "p_win": 0.9326,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ou:1.5:over": {
-   "id": "id1000020672202770|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7597,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ou:3.5:under": {
-   "id": "id1000020672202770|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.37,
-   "p_win": 0.7309,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ou:4.5:under": {
-   "id": "id1000020672202770|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.133,
-   "p_win": 0.8807,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ts:1:yes": {
-   "id": "id1000020672202770|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Greenock Morton FC to score",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7746,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000020672202770|ts:2:yes": {
-   "id": "id1000020672202770|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Arbroath FC to score",
-   "match": "Greenock Morton FC v Arbroath FC",
-   "league": "Championship",
-   "kickoff": "2026-12-19T15:00:00Z",
-   "price": 1.333,
-   "p_win": 0.7355,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC1",
-    "home": "Morton",
-    "away": "Arbroath"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ah:1:+1.5": {
-   "id": "id1000005373093248|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Empoli FC +1.5 (handicap)",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.23,
-   "p_win": 0.8484,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ah:2:+1.5": {
-   "id": "id1000005373093248|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Sampdoria Genoa +1.5 (handicap)",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.1,
-   "p_win": 0.8295,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ou:0.5:over": {
-   "id": "id1000005373093248|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.09,
-   "p_win": 0.9181,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ou:1.5:over": {
-   "id": "id1000005373093248|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.38,
-   "p_win": 0.7269,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ou:3.5:under": {
-   "id": "id1000005373093248|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.31,
-   "p_win": 0.7604,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ou:4.5:under": {
-   "id": "id1000005373093248|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.111,
-   "p_win": 0.8973,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ts:1:yes": {
-   "id": "id1000005373093248|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Empoli FC to score",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.455,
-   "p_win": 0.682,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005373093248|ts:2:yes": {
-   "id": "id1000005373093248|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Sampdoria Genoa to score",
-   "match": "Empoli FC v Sampdoria Genoa",
-   "league": "Serie B",
-   "kickoff": "2026-12-19T16:15:00Z",
-   "price": 1.294,
-   "p_win": 0.7781,
-   "p_void": 0.0,
-   "fd": {
-    "div": "I2",
-    "home": "Empoli",
-    "away": "Sampdoria"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0030506:29.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0030506:29.5:over",
-   "key": "nfl-prop:rec_yds:00-0030506:29.5:over",
-   "label": "Travis Kelce 30+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.43,
-   "p_win": 0.6324,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0030506:19.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0030506:19.5:over",
-   "key": "nfl-prop:rec_yds:00-0030506:19.5:over",
-   "label": "Travis Kelce 20+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.19,
-   "p_win": 0.7718,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0030506:24.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0030506:24.5:over",
-   "key": "nfl-prop:rec_yds:00-0030506:24.5:over",
-   "label": "Travis Kelce 25+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.7048,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0030506:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0030506:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0030506:14.5:over",
-   "label": "Travis Kelce 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.1,
-   "p_win": 0.8299,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0030506:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0030506:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0030506:9.5:over",
-   "label": "Travis Kelce 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.059,
-   "p_win": 0.8873,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0033090:19.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0033090:19.5:over",
-   "key": "nfl-prop:rec_yds:00-0033090:19.5:over",
-   "label": "Hunter Henry 20+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.58,
-   "p_win": 0.5546,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0033090:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0033090:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0033090:9.5:over",
-   "label": "Hunter Henry 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.17,
-   "p_win": 0.7033,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0033090:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0033090:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0033090:14.5:over",
-   "label": "Hunter Henry 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.3,
-   "p_win": 0.6242,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0033555:19.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0033555:19.5:over",
-   "key": "nfl-prop:rec_yds:00-0033555:19.5:over",
-   "label": "Mack Hollins 20+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.44,
-   "p_win": 0.6517,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0033555:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0033555:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0033555:9.5:over",
-   "label": "Mack Hollins 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.14,
-   "p_win": 0.8396,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0033555:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0033555:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0033555:14.5:over",
-   "label": "Mack Hollins 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.29,
-   "p_win": 0.7524,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:174.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:174.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:174.5:over",
-   "label": "Patrick Mahomes 175+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.17,
-   "p_win": 0.7757,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:149.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:149.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:149.5:over",
-   "label": "Patrick Mahomes 150+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.06,
-   "p_win": 0.8632,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:199.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:199.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:199.5:over",
-   "label": "Patrick Mahomes 200+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.4,
-   "p_win": 0.6533,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:179.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:179.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:179.5:over",
-   "label": "Patrick Mahomes 180+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.189,
-   "p_win": 0.7538,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:159.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:159.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:159.5:over",
-   "label": "Patrick Mahomes 160+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.083,
-   "p_win": 0.8217,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:209.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:209.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:209.5:over",
-   "label": "Patrick Mahomes 210+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.435,
-   "p_win": 0.6012,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:169.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:169.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:169.5:over",
-   "label": "Patrick Mahomes 170+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.125,
-   "p_win": 0.7998,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:219.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:219.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:219.5:over",
-   "label": "Patrick Mahomes 220+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.578,
-   "p_win": 0.558,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:pass_yds:00-0033873:189.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0033873:189.5:over",
-   "key": "nfl-prop:pass_yds:00-0033873:189.5:over",
-   "label": "Patrick Mahomes 190+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.6991,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0036875:4.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0036875:4.5:over",
-   "key": "nfl-prop:rec_yds:00-0036875:4.5:over",
-   "label": "Rhamondre Stevenson 5+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.1,
-   "p_win": 0.7696,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0036875:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0036875:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0036875:9.5:over",
-   "label": "Rhamondre Stevenson 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.6603,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0036875:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0036875:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0036875:14.5:over",
-   "label": "Rhamondre Stevenson 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.53,
-   "p_win": 0.5641,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0036875:39.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0036875:39.5:over",
-   "key": "nfl-prop:rush_yds:00-0036875:39.5:over",
-   "label": "Rhamondre Stevenson 40+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.57,
-   "p_win": 0.6491,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0036875:24.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0036875:24.5:over",
-   "key": "nfl-prop:rush_yds:00-0036875:24.5:over",
-   "label": "Rhamondre Stevenson 25+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.13,
-   "p_win": 0.8362,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0036875:29.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0036875:29.5:over",
-   "key": "nfl-prop:rush_yds:00-0036875:29.5:over",
-   "label": "Rhamondre Stevenson 30+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.7732,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0036875:19.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0036875:19.5:over",
-   "key": "nfl-prop:rush_yds:00-0036875:19.5:over",
-   "label": "Rhamondre Stevenson 20+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.083,
-   "p_win": 0.8343,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0037816:19.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0037816:19.5:over",
-   "key": "nfl-prop:rec_yds:00-0037816:19.5:over",
-   "label": "Romeo Doubs 20+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.5,
-   "p_win": 0.629,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0037816:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0037816:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0037816:9.5:over",
-   "label": "Romeo Doubs 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.14,
-   "p_win": 0.8299,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0037816:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0037816:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0037816:14.5:over",
-   "label": "Romeo Doubs 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.3,
-   "p_win": 0.7352,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038134:4.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038134:4.5:over",
-   "key": "nfl-prop:rec_yds:00-0038134:4.5:over",
-   "label": "Kenneth Walker III 5+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.14,
-   "p_win": 0.7637,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038134:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038134:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0038134:9.5:over",
-   "label": "Kenneth Walker III 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.36,
-   "p_win": 0.6448,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0038134:69.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0038134:69.5:over",
-   "key": "nfl-prop:rush_yds:00-0038134:69.5:over",
-   "label": "Kenneth Walker III 70+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.33,
-   "p_win": 0.6934,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0038134:79.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0038134:79.5:over",
-   "key": "nfl-prop:rush_yds:00-0038134:79.5:over",
-   "label": "Kenneth Walker III 80+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.57,
-   "p_win": 0.59,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0038134:59.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0038134:59.5:over",
-   "key": "nfl-prop:rush_yds:00-0038134:59.5:over",
-   "label": "Kenneth Walker III 60+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.17,
-   "p_win": 0.7952,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0038134:49.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0038134:49.5:over",
-   "key": "nfl-prop:rush_yds:00-0038134:49.5:over",
-   "label": "Kenneth Walker III 50+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.1,
-   "p_win": 0.8584,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rush_yds:00-0038476:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0038476:9.5:over",
-   "key": "nfl-prop:rush_yds:00-0038476:9.5:over",
-   "label": "Tommy DeVito 10+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.33,
-   "p_win": 0.6182,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038621:4.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038621:4.5:over",
-   "key": "nfl-prop:rec_yds:00-0038621:4.5:over",
-   "label": "DeMario Douglas 5+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.1,
-   "p_win": 0.917,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038621:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038621:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0038621:9.5:over",
-   "label": "DeMario Douglas 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.22,
-   "p_win": 0.8271,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038621:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038621:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0038621:14.5:over",
-   "label": "DeMario Douglas 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.4,
-   "p_win": 0.7283,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038997:29.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038997:29.5:over",
-   "key": "nfl-prop:rec_yds:00-0038997:29.5:over",
-   "label": "Josh Downs 30+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.45,
-   "p_win": 0.6084,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038997:19.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038997:19.5:over",
-   "key": "nfl-prop:rec_yds:00-0038997:19.5:over",
-   "label": "Josh Downs 20+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.19,
-   "p_win": 0.7559,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038997:24.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038997:24.5:over",
-   "key": "nfl-prop:rec_yds:00-0038997:24.5:over",
-   "label": "Josh Downs 25+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.68,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0038997:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0038997:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0038997:9.5:over",
-   "label": "Josh Downs 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.059,
-   "p_win": 0.8824,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0039067:19.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0039067:19.5:over",
-   "key": "nfl-prop:rec_yds:00-0039067:19.5:over",
-   "label": "Rashee Rice 20+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.29,
-   "p_win": 0.7234,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0039067:24.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0039067:24.5:over",
-   "key": "nfl-prop:rec_yds:00-0039067:24.5:over",
-   "label": "Rashee Rice 25+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.44,
-   "p_win": 0.6448,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0039067:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0039067:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0039067:14.5:over",
-   "label": "Rashee Rice 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.14,
-   "p_win": 0.8036,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0039067:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0039067:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0039067:9.5:over",
-   "label": "Rashee Rice 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.105,
-   "p_win": 0.8721,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0039894:4.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0039894:4.5:over",
-   "key": "nfl-prop:rec_yds:00-0039894:4.5:over",
-   "label": "Xavier Worthy 5+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.33,
-   "p_win": 0.7596,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0039894:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0039894:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0039894:9.5:over",
-   "label": "Xavier Worthy 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.57,
-   "p_win": 0.6347,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0040890:4.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0040890:4.5:over",
-   "key": "nfl-prop:rec_yds:00-0040890:4.5:over",
-   "label": "Cyrus Allen 5+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.2,
-   "p_win": 0.7724,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0040890:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0040890:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0040890:9.5:over",
-   "label": "Cyrus Allen 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.36,
-   "p_win": 0.6731,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0040890:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0040890:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0040890:14.5:over",
-   "label": "Cyrus Allen 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.57,
-   "p_win": 0.5782,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0041013:4.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0041013:4.5:over",
-   "key": "nfl-prop:rec_yds:00-0041013:4.5:over",
-   "label": "Emmett Johnson 5+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.7458,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0041013:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0041013:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0041013:9.5:over",
-   "label": "Emmett Johnson 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.53,
-   "p_win": 0.6087,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0041395:4.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0041395:4.5:over",
-   "key": "nfl-prop:rec_yds:00-0041395:4.5:over",
-   "label": "Eli Raridon 5+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.13,
-   "p_win": 0.7669,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0041395:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0041395:9.5:over",
-   "key": "nfl-prop:rec_yds:00-0041395:9.5:over",
-   "label": "Eli Raridon 10+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.33,
-   "p_win": 0.6553,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516172|nfl-prop:rec_yds:00-0041395:14.5:over": {
-   "id": "id1400003171516172|nfl-prop:rec_yds:00-0041395:14.5:over",
-   "key": "nfl-prop:rec_yds:00-0041395:14.5:over",
-   "label": "Eli Raridon 15+ receiving yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.57,
-   "p_win": 0.5682,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
    "result": null,
    "score": null
   },
@@ -51328,603 +48885,663 @@
    "result": null,
    "score": null
   },
-  "id1000017372740956|1x2:1": {
-   "id": "id1000017372740956|1x2:1",
-   "key": "1x2:1",
-   "label": "Carlisle United to win",
-   "match": "Carlisle United v Aldershot Town FC",
-   "league": "National League",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.31,
-   "p_win": 0.7604,
-   "p_void": 0.0,
-   "fd": {
-    "div": "EC",
-    "home": "Carlisle",
-    "away": "Aldershot"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000017372740956|ah:1:+1.5": {
-   "id": "id1000017372740956|ah:1:+1.5",
+  "id1000018577501824|ah:1:+1.5": {
+   "id": "id1000018577501824|ah:1:+1.5",
    "key": "ah:1:+1.5",
-   "label": "Carlisle United +1.5 (handicap)",
-   "match": "Carlisle United v Aldershot Town FC",
-   "league": "National League",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9582,
+   "label": "Olympiacos Piraeus +1.5 (handicap)",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.07,
+   "p_win": 0.9325,
    "p_void": 0.0,
-   "fd": {
-    "div": "EC",
-    "home": "Carlisle",
-    "away": "Aldershot"
-   },
-   "source": "model",
+   "fd": null,
+   "source": "consensus",
    "result": null,
    "score": null
   },
-  "id1000017372740956|dnb:1": {
-   "id": "id1000017372740956|dnb:1",
-   "key": "dnb:1",
-   "label": "Carlisle United (draw no bet)",
-   "match": "Carlisle United v Aldershot Town FC",
-   "league": "National League",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.11,
-   "p_win": 0.7683,
-   "p_void": 0.1443,
-   "fd": {
-    "div": "EC",
-    "home": "Carlisle",
-    "away": "Aldershot"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000017372740956|ou:0.5:over": {
-   "id": "id1000017372740956|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Carlisle United v Aldershot Town FC",
-   "league": "National League",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.03,
-   "p_win": 0.9612,
-   "p_void": 0.0,
-   "fd": {
-    "div": "EC",
-    "home": "Carlisle",
-    "away": "Aldershot"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000017372740956|ou:1.5:over": {
-   "id": "id1000017372740956|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Carlisle United v Aldershot Town FC",
-   "league": "National League",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8718,
-   "p_void": 0.0,
-   "fd": {
-    "div": "EC",
-    "home": "Carlisle",
-    "away": "Aldershot"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000017372740956|ou:4.5:under": {
-   "id": "id1000017372740956|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Carlisle United v Aldershot Town FC",
-   "league": "National League",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7476,
-   "p_void": 0.0,
-   "fd": {
-    "div": "EC",
-    "home": "Carlisle",
-    "away": "Aldershot"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000017372740956|ts:1:yes": {
-   "id": "id1000017372740956|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Carlisle United to score",
-   "match": "Carlisle United v Aldershot Town FC",
-   "league": "National League",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9386,
-   "p_void": 0.0,
-   "fd": {
-    "div": "EC",
-    "home": "Carlisle",
-    "away": "Aldershot"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|1x2:1": {
-   "id": "id1000003872366508|1x2:1",
-   "key": "1x2:1",
-   "label": "St. Truidense VV to win",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.42,
-   "p_win": 0.7065,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|ah:1:+1.5": {
-   "id": "id1000003872366508|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "St. Truidense VV +1.5 (handicap)",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.03,
-   "p_win": 0.9885,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|dnb:1": {
-   "id": "id1000003872366508|dnb:1",
-   "key": "dnb:1",
-   "label": "St. Truidense VV (draw no bet)",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.18,
-   "p_win": 0.7126,
-   "p_void": 0.1687,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|ou:0.5:over": {
-   "id": "id1000003872366508|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.03,
-   "p_win": 0.9679,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|ou:1.5:over": {
-   "id": "id1000003872366508|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.18,
-   "p_win": 0.8482,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|ou:4.5:under": {
-   "id": "id1000003872366508|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7768,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|ts:1:yes": {
-   "id": "id1000003872366508|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "St. Truidense VV to score",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9191,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366508|ts:2:yes": {
-   "id": "id1000003872366508|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "KV Kortrijk to score",
-   "match": "St. Truidense VV v KV Kortrijk",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T15:00:00Z",
-   "price": 1.571,
-   "p_win": 0.6083,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St Truiden",
-    "away": "Kortrijk"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|1x2:1": {
-   "id": "id1000005272723408|1x2:1",
-   "key": "1x2:1",
-   "label": "Besiktas Istanbul to win",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7432,
-   "p_void": 0.0,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|ah:1:+1.5": {
-   "id": "id1000005272723408|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Besiktas Istanbul +1.5 (handicap)",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.03,
-   "p_win": 0.9401,
-   "p_void": 0.0,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|dnb:1": {
-   "id": "id1000005272723408|dnb:1",
-   "key": "dnb:1",
-   "label": "Besiktas Istanbul (draw no bet)",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.13,
-   "p_win": 0.749,
-   "p_void": 0.1488,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|ou:0.5:over": {
-   "id": "id1000005272723408|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9672,
-   "p_void": 0.0,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|ou:1.5:over": {
-   "id": "id1000005272723408|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.125,
-   "p_win": 0.8878,
-   "p_void": 0.0,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|ou:4.5:under": {
-   "id": "id1000005272723408|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.41,
-   "p_win": 0.7062,
-   "p_void": 0.0,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|ts:1:yes": {
-   "id": "id1000005272723408|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Besiktas Istanbul to score",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9416,
-   "p_void": 0.0,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000005272723408|ts:2:yes": {
-   "id": "id1000005272723408|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Caykur Rizespor to score",
-   "match": "Besiktas Istanbul v Caykur Rizespor",
-   "league": "Super Lig",
-   "kickoff": "2026-12-20T16:00:00Z",
-   "price": 1.533,
-   "p_win": 0.6298,
-   "p_void": 0.0,
-   "fd": {
-    "div": "T1",
-    "home": "Besiktas",
-    "away": "Rizespor"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366512|ah:1:+1.5": {
-   "id": "id1000003872366512|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Union Saint-Gilloise +1.5 (handicap)",
-   "match": "Union Saint-Gilloise v Club Brugge",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.16,
-   "p_win": 0.9267,
-   "p_void": 0.0,
-   "fd": {
-    "div": "B1",
-    "home": "St. Gilloise",
-    "away": "Club Brugge"
-   },
-   "source": "model",
-   "result": null,
-   "score": null
-  },
-  "id1000003872366512|ah:2:+1.5": {
-   "id": "id1000003872366512|ah:2:+1.5",
+  "id1000018577501824|ah:2:+1.5": {
+   "id": "id1000018577501824|ah:2:+1.5",
    "key": "ah:2:+1.5",
-   "label": "Club Brugge +1.5 (handicap)",
-   "match": "Union Saint-Gilloise v Club Brugge",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T17:30:00Z",
+   "label": "AEK Athens +1.5 (handicap)",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.33,
+   "p_win": 0.7369,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000018577501824|ou:0.5:over": {
+   "id": "id1000018577501824|ou:0.5:over",
+   "key": "ou:0.5:over",
+   "label": "Over 0.5 goals",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.07,
+   "p_win": 0.9424,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000018577501824|ou:1.5:over": {
+   "id": "id1000018577501824|ou:1.5:over",
+   "key": "ou:1.5:over",
+   "label": "Over 1.5 goals",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.32,
+   "p_win": 0.7611,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000018577501824|ou:3.5:under": {
+   "id": "id1000018577501824|ou:3.5:under",
+   "key": "ou:3.5:under",
+   "label": "Under 3.5 goals",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.38,
+   "p_win": 0.7225,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000018577501824|ou:4.5:under": {
+   "id": "id1000018577501824|ou:4.5:under",
+   "key": "ou:4.5:under",
+   "label": "Under 4.5 goals",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.143,
+   "p_win": 0.8748,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000018577501824|ts:1:yes": {
+   "id": "id1000018577501824|ts:1:yes",
+   "key": "ts:1:yes",
+   "label": "Olympiacos Piraeus to score",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.2,
+   "p_win": 0.8293,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000018577501824|ts:2:yes": {
+   "id": "id1000018577501824|ts:2:yes",
+   "key": "ts:2:yes",
+   "label": "AEK Athens to score",
+   "match": "Olympiacos Piraeus v AEK Athens",
+   "league": "Super League",
+   "kickoff": "2026-12-23T18:00:00Z",
+   "price": 1.48,
+   "p_win": 0.6586,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ah:1:+1.5": {
+   "id": "id1000020672202780|ah:1:+1.5",
+   "key": "ah:1:+1.5",
+   "label": "Arbroath FC +1.5 (handicap)",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.37,
+   "p_win": 0.7335,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ah:2:+1.5": {
+   "id": "id1000020672202780|ah:2:+1.5",
+   "key": "ah:2:+1.5",
+   "label": "Inverness Caledonian Thistle FC +1.5 (handicap)",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.07,
+   "p_win": 0.9397,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "consensus",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ou:0.5:over": {
+   "id": "id1000020672202780|ou:0.5:over",
+   "key": "ou:0.5:over",
+   "label": "Over 0.5 goals",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.06,
+   "p_win": 0.9472,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ou:1.5:over": {
+   "id": "id1000020672202780|ou:1.5:over",
+   "key": "ou:1.5:over",
+   "label": "Over 1.5 goals",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.29,
+   "p_win": 0.7747,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ou:3.5:under": {
+   "id": "id1000020672202780|ou:3.5:under",
+   "key": "ou:3.5:under",
+   "label": "Under 3.5 goals",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.4,
+   "p_win": 0.7157,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ou:4.5:under": {
+   "id": "id1000020672202780|ou:4.5:under",
+   "key": "ou:4.5:under",
+   "label": "Under 4.5 goals",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.15,
+   "p_win": 0.8775,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ts:1:yes": {
+   "id": "id1000020672202780|ts:1:yes",
+   "key": "ts:1:yes",
+   "label": "Arbroath FC to score",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.5,
+   "p_win": 0.6686,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202780|ts:2:yes": {
+   "id": "id1000020672202780|ts:2:yes",
+   "key": "ts:2:yes",
+   "label": "Inverness Caledonian Thistle FC to score",
+   "match": "Arbroath FC v Inverness Caledonian Thistle FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:30:00Z",
+   "price": 1.167,
+   "p_win": 0.8405,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ah:1:+1.5": {
+   "id": "id1000020672202782|ah:1:+1.5",
+   "key": "ah:1:+1.5",
+   "label": "Ayr United FC +1.5 (handicap)",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.05,
+   "p_win": 0.9535,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "consensus",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ah:2:+1.5": {
+   "id": "id1000020672202782|ah:2:+1.5",
+   "key": "ah:2:+1.5",
+   "label": "Greenock Morton FC +1.5 (handicap)",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.44,
+   "p_win": 0.6963,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|dnb:1": {
+   "id": "id1000020672202782|dnb:1",
+   "key": "dnb:1",
+   "label": "Ayr United FC (draw no bet)",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.31,
+   "p_win": 0.5742,
+   "p_void": 0.252,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ou:0.5:over": {
+   "id": "id1000020672202782|ou:0.5:over",
+   "key": "ou:0.5:over",
+   "label": "Over 0.5 goals",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.06,
+   "p_win": 0.9422,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ou:1.5:over": {
+   "id": "id1000020672202782|ou:1.5:over",
+   "key": "ou:1.5:over",
+   "label": "Over 1.5 goals",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
    "price": 1.3,
-   "p_win": 0.682,
+   "p_win": 0.7708,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ou:3.5:under": {
+   "id": "id1000020672202782|ou:3.5:under",
+   "key": "ou:3.5:under",
+   "label": "Under 3.5 goals",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.4,
+   "p_win": 0.716,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ou:4.5:under": {
+   "id": "id1000020672202782|ou:4.5:under",
+   "key": "ou:4.5:under",
+   "label": "Under 4.5 goals",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.15,
+   "p_win": 0.8757,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ts:1:yes": {
+   "id": "id1000020672202782|ts:1:yes",
+   "key": "ts:1:yes",
+   "label": "Ayr United FC to score",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.143,
+   "p_win": 0.8524,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020672202782|ts:2:yes": {
+   "id": "id1000020672202782|ts:2:yes",
+   "key": "ts:2:yes",
+   "label": "Greenock Morton FC to score",
+   "match": "Ayr United FC v Greenock Morton FC",
+   "league": "Championship",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.58,
+   "p_win": 0.6263,
+   "p_void": 0.0,
+   "fd": null,
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204026|ah:1:+1.5": {
+   "id": "id1000020772204026|ah:1:+1.5",
+   "key": "ah:1:+1.5",
+   "label": "Alloa Athletic FC +1.5 (handicap)",
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.083,
+   "p_win": 0.9331,
    "p_void": 0.0,
    "fd": {
-    "div": "B1",
-    "home": "St. Gilloise",
-    "away": "Club Brugge"
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
    },
    "source": "model",
    "result": null,
    "score": null
   },
-  "id1000003872366512|ou:0.5:over": {
-   "id": "id1000003872366512|ou:0.5:over",
+  "id1000020772204026|ah:2:+1.5": {
+   "id": "id1000020772204026|ah:2:+1.5",
+   "key": "ah:2:+1.5",
+   "label": "East Fife FC +1.5 (handicap)",
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.33,
+   "p_win": 0.7354,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
+   },
+   "source": "model",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204026|ou:0.5:over": {
+   "id": "id1000020772204026|ou:0.5:over",
    "key": "ou:0.5:over",
    "label": "Over 0.5 goals",
-   "match": "Union Saint-Gilloise v Club Brugge",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.03,
-   "p_win": 0.9688,
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.06,
+   "p_win": 0.9479,
    "p_void": 0.0,
    "fd": {
-    "div": "B1",
-    "home": "St. Gilloise",
-    "away": "Club Brugge"
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
    },
    "source": "sharp",
    "result": null,
    "score": null
   },
-  "id1000003872366512|ou:1.5:over": {
-   "id": "id1000003872366512|ou:1.5:over",
+  "id1000020772204026|ou:1.5:over": {
+   "id": "id1000020772204026|ou:1.5:over",
    "key": "ou:1.5:over",
    "label": "Over 1.5 goals",
-   "match": "Union Saint-Gilloise v Club Brugge",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.17,
-   "p_win": 0.8703,
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.29,
+   "p_win": 0.6791,
    "p_void": 0.0,
    "fd": {
-    "div": "B1",
-    "home": "St. Gilloise",
-    "away": "Club Brugge"
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
    },
-   "source": "sharp",
+   "source": "model",
    "result": null,
    "score": null
   },
-  "id1000003872366512|ou:4.5:under": {
-   "id": "id1000003872366512|ou:4.5:under",
+  "id1000020772204026|ou:3.5:under": {
+   "id": "id1000020772204026|ou:3.5:under",
+   "key": "ou:3.5:under",
+   "label": "Under 3.5 goals",
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.38,
+   "p_win": 0.7994,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
+   },
+   "source": "model",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204026|ou:4.5:under": {
+   "id": "id1000020772204026|ou:4.5:under",
    "key": "ou:4.5:under",
    "label": "Under 4.5 goals",
-   "match": "Union Saint-Gilloise v Club Brugge",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.31,
-   "p_win": 0.7466,
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.15,
+   "p_win": 0.9163,
    "p_void": 0.0,
    "fd": {
-    "div": "B1",
-    "home": "St. Gilloise",
-    "away": "Club Brugge"
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
    },
-   "source": "sharp",
+   "source": "model",
    "result": null,
    "score": null
   },
-  "id1000003872366512|ts:1:yes": {
-   "id": "id1000003872366512|ts:1:yes",
+  "id1000020772204026|ts:1:yes": {
+   "id": "id1000020772204026|ts:1:yes",
    "key": "ts:1:yes",
-   "label": "Union Saint-Gilloise to score",
-   "match": "Union Saint-Gilloise v Club Brugge",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.167,
-   "p_win": 0.8637,
+   "label": "Alloa Athletic FC to score",
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.2,
+   "p_win": 0.832,
    "p_void": 0.0,
    "fd": {
-    "div": "B1",
-    "home": "St. Gilloise",
-    "away": "Club Brugge"
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
    },
    "source": "sharp",
    "result": null,
    "score": null
   },
-  "id1000003872366512|ts:2:yes": {
-   "id": "id1000003872366512|ts:2:yes",
+  "id1000020772204026|ts:2:yes": {
+   "id": "id1000020772204026|ts:2:yes",
    "key": "ts:2:yes",
-   "label": "Club Brugge to score",
-   "match": "Union Saint-Gilloise v Club Brugge",
-   "league": "Pro League",
-   "kickoff": "2026-12-20T17:30:00Z",
-   "price": 1.222,
-   "p_win": 0.8049,
+   "label": "East Fife FC to score",
+   "match": "Alloa Athletic FC v East Fife FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.48,
+   "p_win": 0.6633,
    "p_void": 0.0,
    "fd": {
-    "div": "B1",
-    "home": "St. Gilloise",
-    "away": "Club Brugge"
+    "div": "SC2",
+    "home": "Alloa",
+    "away": "East Fife"
    },
    "source": "sharp",
    "result": null,
    "score": null
   },
-  "id1400003171516172|nfl-prop:pass_yds:00-0038476:124.5:over": {
-   "id": "id1400003171516172|nfl-prop:pass_yds:00-0038476:124.5:over",
-   "key": "nfl-prop:pass_yds:00-0038476:124.5:over",
-   "label": "Tommy DeVito 125+ passing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.19,
-   "p_win": 0.6936,
+  "id1000020772204034|1x2:1": {
+   "id": "id1000020772204034|1x2:1",
+   "key": "1x2:1",
+   "label": "Ross County FC to win",
+   "match": "Ross County FC v Montrose FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.13,
+   "p_win": 0.8957,
    "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
+   "fd": {
+    "div": "SC2",
+    "home": "Ross County",
+    "away": "Montrose"
+   },
+   "source": "sharp",
    "result": null,
    "score": null
   },
-  "id1400003171516172|nfl-prop:rush_yds:00-0040556:9.5:over": {
-   "id": "id1400003171516172|nfl-prop:rush_yds:00-0040556:9.5:over",
-   "key": "nfl-prop:rush_yds:00-0040556:9.5:over",
-   "label": "Corey Kiner 10+ rushing yds",
-   "match": "Kansas City Chiefs v New England Patriots",
-   "league": "NFL",
-   "kickoff": "2026-12-22T01:15:00Z",
-   "price": 1.25,
-   "p_win": 0.6554,
+  "id1000020772204034|dc:12": {
+   "id": "id1000020772204034|dc:12",
+   "key": "dc:12",
+   "label": "Either team to win",
+   "match": "Ross County FC v Montrose FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.09,
+   "p_win": 0.9316,
    "p_void": 0.0,
-   "fd": null,
-   "source": "sharp+model",
+   "fd": {
+    "div": "SC2",
+    "home": "Ross County",
+    "away": "Montrose"
+   },
+   "source": "sharp-derived",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204034|dc:1X": {
+   "id": "id1000020772204034|dc:1X",
+   "key": "dc:1X",
+   "label": "Ross County FC or draw",
+   "match": "Ross County FC v Montrose FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.03,
+   "p_win": 0.9641,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC2",
+    "home": "Ross County",
+    "away": "Montrose"
+   },
+   "source": "sharp-derived",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204034|dnb:1": {
+   "id": "id1000020772204034|dnb:1",
+   "key": "dnb:1",
+   "label": "Ross County FC (draw no bet)",
+   "match": "Ross County FC v Montrose FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.04,
+   "p_win": 0.9047,
+   "p_void": 0.0684,
+   "fd": {
+    "div": "SC2",
+    "home": "Ross County",
+    "away": "Montrose"
+   },
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204034|ou:1.5:over": {
+   "id": "id1000020772204034|ou:1.5:over",
+   "key": "ou:1.5:over",
+   "label": "Over 1.5 goals",
+   "match": "Ross County FC v Montrose FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.1,
+   "p_win": 0.9696,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC2",
+    "home": "Ross County",
+    "away": "Montrose"
+   },
+   "source": "model",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204034|ou:4.5:under": {
+   "id": "id1000020772204034|ou:4.5:under",
+   "key": "ou:4.5:under",
+   "label": "Under 4.5 goals",
+   "match": "Ross County FC v Montrose FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.533,
+   "p_win": 0.6458,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC2",
+    "home": "Ross County",
+    "away": "Montrose"
+   },
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000020772204034|ts:1:yes": {
+   "id": "id1000020772204034|ts:1:yes",
+   "key": "ts:1:yes",
+   "label": "Ross County FC to score",
+   "match": "Ross County FC v Montrose FC",
+   "league": "League One",
+   "kickoff": "2026-12-23T19:45:00Z",
+   "price": 1.03,
+   "p_win": 0.991,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC2",
+    "home": "Ross County",
+    "away": "Montrose"
+   },
+   "source": "model",
    "result": null,
    "score": null
   }
@@ -51932,54 +49549,54 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 6023,
-    "wins": 4521,
-    "p_sum": 4336.9066,
-    "implied_sum": 4774.5109,
-    "claimed_sum": -550.2996,
-    "return_sum": -314.746
+    "n": 6089,
+    "wins": 4560,
+    "p_sum": 4384.6413,
+    "implied_sum": 4827.2933,
+    "claimed_sum": -556.6143,
+    "return_sum": -331.723
    },
    "flat": {
-    "n": 7343,
-    "wins": 6072,
-    "p_sum": 6086.414,
-    "implied_sum": 6171.7306,
-    "claimed_sum": -102.0794,
-    "return_sum": -106.946
+    "n": 7453,
+    "wins": 6161,
+    "p_sum": 6177.9816,
+    "implied_sum": 6263.793,
+    "claimed_sum": -102.673,
+    "return_sum": -110.538
    },
    "some": {
-    "n": 576,
-    "wins": 473,
-    "p_sum": 469.6525,
-    "implied_sum": 460.2637,
-    "claimed_sum": 11.8105,
-    "return_sum": 15.475
+    "n": 598,
+    "wins": 492,
+    "p_sum": 487.5299,
+    "implied_sum": 477.8084,
+    "claimed_sum": 12.2333,
+    "return_sum": 17.302
    },
    "big": {
-    "n": 101,
-    "wins": 83,
-    "p_sum": 84.8165,
-    "implied_sum": 77.2435,
-    "claimed_sum": 10.117,
-    "return_sum": 7.322
+    "n": 104,
+    "wins": 86,
+    "p_sum": 87.4874,
+    "implied_sum": 79.7517,
+    "claimed_sum": 10.3112,
+    "return_sum": 7.912
    }
   },
   "source": {
    "model": {
-    "n": 456,
-    "wins": 398,
-    "p_sum": 387.8673,
-    "implied_sum": 400.4156,
-    "claimed_sum": -13.9104,
-    "return_sum": -2.411
+    "n": 473,
+    "wins": 413,
+    "p_sum": 402.716,
+    "implied_sum": 415.4663,
+    "claimed_sum": -14.1386,
+    "return_sum": -2.341
    },
    "sharp": {
-    "n": 1927,
-    "wins": 1476,
-    "p_sum": 1456.0381,
-    "implied_sum": 1500.4206,
-    "claimed_sum": -56.4073,
-    "return_sum": -28.882
+    "n": 1985,
+    "wins": 1519,
+    "p_sum": 1502.3119,
+    "implied_sum": 1547.2214,
+    "claimed_sum": -57.0323,
+    "return_sum": -33.731
    },
    "unknown": {
     "n": 43,
@@ -51990,12 +49607,12 @@
     "return_sum": 3.41
    },
    "consensus": {
-    "n": 6287,
-    "wins": 5176,
-    "p_sum": 5194.715,
-    "implied_sum": 5267.9218,
-    "claimed_sum": -89.402,
-    "return_sum": -98.921
+    "n": 6353,
+    "wins": 5231,
+    "p_sum": 5250.1658,
+    "implied_sum": 5323.5057,
+    "claimed_sum": -89.5613,
+    "return_sum": -99.696
    },
    "sharp-derived": {
     "n": 27,
@@ -52006,12 +49623,12 @@
     "return_sum": -1.99
    },
    "sharp+model": {
-    "n": 5153,
-    "wins": 3922,
-    "p_sum": 3775.276,
-    "implied_sum": 4141.9135,
-    "claimed_sum": -459.2462,
-    "return_sum": -273.614
+    "n": 5213,
+    "wins": 3959,
+    "p_sum": 3818.5533,
+    "implied_sum": 4189.3757,
+    "claimed_sum": -464.525,
+    "return_sum": -286.212
    },
    "market+model": {
     "n": 150,
@@ -52024,44 +49641,44 @@
   },
   "market": {
    "ou": {
-    "n": 988,
-    "wins": 820,
-    "p_sum": 810.0587,
-    "implied_sum": 826.8244,
-    "claimed_sum": -19.9827,
-    "return_sum": -8.281
+    "n": 1020,
+    "wins": 846,
+    "p_sum": 836.8744,
+    "implied_sum": 853.6011,
+    "claimed_sum": -19.9263,
+    "return_sum": -9.352
    },
    "dnb": {
-    "n": 74,
-    "wins": 60,
-    "p_sum": 50.4558,
-    "implied_sum": 62.7152,
-    "claimed_sum": -14.684,
-    "return_sum": -3.37
+    "n": 77,
+    "wins": 63,
+    "p_sum": 52.6857,
+    "implied_sum": 65.3486,
+    "claimed_sum": -15.1439,
+    "return_sum": -2.95
    },
    "ah": {
-    "n": 352,
-    "wins": 291,
-    "p_sum": 282.2508,
-    "implied_sum": 292.9144,
-    "claimed_sum": -12.9444,
-    "return_sum": -0.813
+    "n": 367,
+    "wins": 304,
+    "p_sum": 295.1711,
+    "implied_sum": 306.0138,
+    "claimed_sum": -13.1492,
+    "return_sum": -0.793
    },
    "ts": {
-    "n": 486,
-    "wins": 375,
-    "p_sum": 376.7361,
-    "implied_sum": 388.0731,
-    "claimed_sum": -14.489,
-    "return_sum": -14.235
+    "n": 503,
+    "wins": 385,
+    "p_sum": 389.9231,
+    "implied_sum": 401.4363,
+    "claimed_sum": -14.7238,
+    "return_sum": -18.623
    },
    "1x2": {
-    "n": 65,
-    "wins": 44,
-    "p_sum": 45.7249,
-    "implied_sum": 46.1052,
-    "claimed_sum": -0.5523,
-    "return_sum": -3.67
+    "n": 68,
+    "wins": 47,
+    "p_sum": 47.935,
+    "implied_sum": 48.3135,
+    "claimed_sum": -0.5497,
+    "return_sum": -2.59
    },
    "btts": {
     "n": 2,
@@ -52080,52 +49697,52 @@
     "return_sum": -2.09
    },
    "nfl-ml": {
-    "n": 73,
+    "n": 74,
     "wins": 55,
-    "p_sum": 53.6479,
-    "implied_sum": 54.763,
-    "claimed_sum": -1.4904,
-    "return_sum": -0.078
+    "p_sum": 54.5002,
+    "implied_sum": 55.6177,
+    "claimed_sum": -1.4932,
+    "return_sum": -1.078
    },
    "nfl-sp": {
-    "n": 3318,
-    "wins": 2733,
-    "p_sum": 2722.6596,
-    "implied_sum": 2762.3004,
-    "claimed_sum": -49.1816,
-    "return_sum": -33.179
+    "n": 3353,
+    "wins": 2758,
+    "p_sum": 2752.178,
+    "implied_sum": 2792.143,
+    "claimed_sum": -49.5728,
+    "return_sum": -39.098
    },
    "nfl-tot": {
-    "n": 3349,
-    "wins": 2705,
-    "p_sum": 2727.0116,
-    "implied_sum": 2765.1511,
-    "claimed_sum": -46.7203,
-    "return_sum": -63.058
+    "n": 3384,
+    "wins": 2738,
+    "p_sum": 2755.8512,
+    "implied_sum": 2793.8082,
+    "claimed_sum": -46.4984,
+    "return_sum": -57.754
    },
    "rush_yds": {
-    "n": 1082,
-    "wins": 824,
-    "p_sum": 811.2474,
-    "implied_sum": 878.6548,
-    "claimed_sum": -84.9948,
-    "return_sum": -67.171
+    "n": 1092,
+    "wins": 833,
+    "p_sum": 818.5508,
+    "implied_sum": 886.6046,
+    "claimed_sum": -85.7963,
+    "return_sum": -65.718
    },
    "rec_yds": {
-    "n": 3039,
-    "wins": 2306,
-    "p_sum": 2233.1332,
-    "implied_sum": 2422.3227,
-    "claimed_sum": -237.856,
-    "return_sum": -145.099
+    "n": 3079,
+    "wins": 2333,
+    "p_sum": 2261.8877,
+    "implied_sum": 2453.6985,
+    "claimed_sum": -241.1991,
+    "return_sum": -150.34
    },
    "pass_yds": {
-    "n": 1183,
-    "wins": 910,
-    "p_sum": 840.2541,
-    "implied_sum": 957.0594,
-    "claimed_sum": -144.9486,
-    "return_sum": -58.831
+    "n": 1193,
+    "wins": 911,
+    "p_sum": 847.4735,
+    "implied_sum": 965.196,
+    "claimed_sum": -146.0829,
+    "return_sum": -67.641
    }
   }
  },
@@ -74229,6 +71846,530 @@
   "id1400003171516166|nfl-prop:rec_yds:00-0036849:8.5:over": {
    "r": "lost",
    "k": "2026-12-20T21:25:00Z"
+  },
+  "id1400003171516172|nfl-ml:1": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+0.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+1.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+2.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+3.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+4.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+5.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+6.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+7.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+8.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:+9.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:-0.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:-1.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:-2.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:-3.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:-4.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:-5.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:1:-6.5": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+14.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+15.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+16.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+17.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+18.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+19.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+20.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+21.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+22.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+23.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+24.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+25.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+26.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+27.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+28.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+29.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+30.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-sp:2:+31.5": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:17.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:18.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:19.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:20.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:21.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:22.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:23.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:24.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:25.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:26.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:27.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:28.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:29.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:30.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:31.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:32.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:33.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:41.5:under": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:42.5:under": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:43.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:44.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:45.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:46.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:47.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:48.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:49.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:50.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:51.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:52.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:53.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:54.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:55.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:56.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:57.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-tot:58.5:under": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0030506:29.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0030506:19.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0030506:24.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0030506:14.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0030506:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0033090:19.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0033090:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0033090:14.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0033555:19.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0033555:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0033555:14.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:174.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:149.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:199.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:179.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:159.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:209.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:169.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:219.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0033873:189.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0036875:4.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0036875:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0036875:14.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0036875:39.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0036875:24.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0036875:29.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0036875:19.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0037816:19.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0037816:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0037816:14.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038134:4.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038134:9.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0038134:69.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0038134:79.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0038134:59.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0038134:49.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0038476:9.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038621:4.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038621:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038621:14.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038997:29.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038997:19.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038997:24.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0038997:9.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0039067:19.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0039067:24.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0039067:14.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0039067:9.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0039894:4.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0039894:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0040890:4.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0040890:9.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0040890:14.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0041013:4.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0041013:9.5:over": {
+   "r": "lost",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0041395:4.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0041395:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rec_yds:00-0041395:14.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:pass_yds:00-0038476:124.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
+  },
+  "id1400003171516172|nfl-prop:rush_yds:00-0040556:9.5:over": {
+   "r": "won",
+   "k": "2026-12-22T01:15:00Z"
   }
  }
 }
