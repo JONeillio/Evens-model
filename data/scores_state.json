@@ -1,12 +1,5 @@
 {
  "fixtures": {
-  "id1000001872340196": {
-   "home": "West Bromwich Albion",
-   "away": "Sheffield United",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-18T20:00:00Z"
-  },
   "id1000001872340176": {
    "home": "Birmingham City",
    "away": "West Ham United",
@@ -562,14 +555,6 @@
   }
  },
  "scores": {
-  "id1000001872340196": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-19T00:01:38Z"
-  },
   "id1000001872340176": {
    "s": "FT",
    "min": null,
@@ -769,10 +754,10 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-22T17:49:38Z"
+   "at": "2026-12-22T22:31:40Z"
   }
  },
- "last_called_at": "2026-12-22T17:49:38Z",
+ "last_called_at": "2026-12-22T22:31:40Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1804,8 +1789,8 @@
   "id1400003171516172": {}
  },
  "last_log": {
-  "at": "2026-12-22T17:49:38Z",
-  "want": 23,
+  "at": "2026-12-22T22:31:40Z",
+  "want": 9,
   "live": false,
   "called": true,
   "calls": [
@@ -1821,26 +1806,12 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 23,
+   "checked": 9,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
-    "Carolina Panthers v Cincinnati Bengals (NFL)",
-    "Green Bay Packers v Miami Dolphins (NFL)",
-    "Houston Texans v Jacksonville Jaguars (NFL)",
-    "New York Giants v Cleveland Browns (NFL)",
-    "Pittsburgh Steelers v Baltimore Ravens (NFL)",
-    "Tampa Bay Buccaneers v New Orleans Saints (NFL)",
-    "Tennessee Titans v Indianapolis Colts (NFL)",
-    "Washington Commanders v Atlanta Falcons (NFL)",
-    "Arizona Cardinals v New York Jets (NFL)",
-    "Los Angeles Rams v Dallas Cowboys (NFL)",
-    "Las Vegas Raiders v Denver Broncos (NFL)",
     "Minnesota Vikings v Detroit Lions (NFL)",
     "Kansas City Chiefs v New England Patriots (NFL)",
-    "Brooklyn Nets v Washington Wizards (NBA)",
-    "Toronto Raptors v Houston Rockets (NBA)",
-    "Memphis Grizzlies v Phoenix Suns (NBA)",
     "Cleveland Cavaliers v Utah Jazz (NBA)",
     "Miami Heat v Sacramento Kings (NBA)",
     "Atlanta Hawks v Oklahoma City Thunder (NBA)",
