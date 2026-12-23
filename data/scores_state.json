@@ -147,90 +147,6 @@
    "country": "England",
    "kickoff": "2026-12-20T14:00:00Z"
   },
-  "id1100013273719948": {
-   "home": "Charlotte Hornets",
-   "away": "Oklahoma City Thunder",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T00:00:00Z"
-  },
-  "id1100013273719952": {
-   "home": "Washington Wizards",
-   "away": "New York Knicks",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T00:00:00Z"
-  },
-  "id1100013273719960": {
-   "home": "Toronto Raptors",
-   "away": "Golden State Warriors",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T00:00:00Z"
-  },
-  "id1100013273719954": {
-   "home": "Boston Celtics",
-   "away": "Utah Jazz",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T00:30:00Z"
-  },
-  "id1100013273719956": {
-   "home": "Brooklyn Nets",
-   "away": "Orlando Magic",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T00:30:00Z"
-  },
-  "id1100013273719958": {
-   "home": "Detroit Pistons",
-   "away": "Cleveland Cavaliers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T00:30:00Z"
-  },
-  "id1100013273719950": {
-   "home": "Miami Heat",
-   "away": "LA Clippers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T01:00:00Z"
-  },
-  "id1100013273719962": {
-   "home": "Memphis Grizzlies",
-   "away": "Houston Rockets",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T01:00:00Z"
-  },
-  "id1100013273719964": {
-   "home": "Milwaukee Bucks",
-   "away": "Phoenix Suns",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T01:00:00Z"
-  },
-  "id1100013273719966": {
-   "home": "Minnesota Timberwolves",
-   "away": "Los Angeles Lakers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T01:00:00Z"
-  },
-  "id1100013273719968": {
-   "home": "New Orleans Pelicans",
-   "away": "Sacramento Kings",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T01:00:00Z"
-  },
-  "id1100013273719970": {
-   "home": "San Antonio Spurs",
-   "away": "Chicago Bulls",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-19T01:00:00Z"
-  },
   "id1000001772221496": {
    "home": "Arsenal FC",
    "away": "Manchester United",
@@ -741,28 +657,28 @@
   }
  },
  "budget": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "api_football": 1,
-  "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
+  "af_blocked": "plan: Free plans do not have access to this date, try from 2026-12-22 to 2026-12-24."
  },
  "feeds": {
   "api_football": {
    "ok": false,
-   "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-22T02:03:59Z"
+   "note": "plan: Free plans do not have access to this date, try from 2026-12-22 to 2026-12-24.",
+   "at": "2026-12-23T02:52:56Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-22T22:31:40Z"
+   "at": "2026-12-23T02:52:56Z"
   }
  },
- "last_called_at": "2026-12-22T22:31:40Z",
+ "last_called_at": "2026-12-23T02:52:56Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-22",
+ "af_status_date": "2026-12-23",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1789,38 +1705,45 @@
   "id1400003171516172": {}
  },
  "last_log": {
-  "at": "2026-12-22T22:31:40Z",
-  "want": 9,
+  "at": "2026-12-23T02:52:56Z",
+  "want": 2,
   "live": false,
   "called": true,
   "calls": [
    {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-21",
+    "status": 200,
+    "error": "plan: Free plans do not have access to this date, try from 2026-12-22 to 2026-12-24.",
+    "results": 0
+   },
+   {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-20",
+    "from": "2026-12-21",
     "to": "2026-12-23",
     "status": 200,
     "error": "",
-    "results": 31
+    "results": 6
    }
   ],
   "changed": 0,
   "coverage": {
-   "checked": 9,
+   "checked": 2,
    "api_football": 0,
    "football_data": 0,
    "unmatched": [
-    "Minnesota Vikings v Detroit Lions (NFL)",
     "Kansas City Chiefs v New England Patriots (NFL)",
-    "Cleveland Cavaliers v Utah Jazz (NBA)",
-    "Miami Heat v Sacramento Kings (NBA)",
-    "Atlanta Hawks v Oklahoma City Thunder (NBA)",
-    "New Orleans Pelicans v San Antonio Spurs (NBA)",
-    "Boston Celtics v Detroit Pistons (NBA)",
-    "Milwaukee Bucks v Golden State Warriors (NBA)",
     "LA Clippers v Indiana Pacers (NBA)"
    ]
   }
  },
- "af_last_at": "2026-12-22T02:03:59Z"
+ "af_last_at": "2026-12-23T02:52:56Z"
 }
