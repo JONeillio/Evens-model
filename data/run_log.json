@@ -1,29 +1,24 @@
 {
- "started_at": "2026-12-22T14:56:51Z",
+ "started_at": "2026-12-23T14:50:31Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not covered today (saving requests): League Two"
+  "Saving requests for the rest of the month; showing the last odds.",
+  "Reused odds snapshot from 2026-12-22T14:56:51Z."
  ],
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 167,
-  "remaining": 83
+  "used": 174,
+  "remaining": 76
  },
  "plan": {
-  "allowance": 8,
-  "remaining": 83,
-  "share": 8.7,
-  "weekday_weight": 1,
-  "fetch": true,
-  "leagues_with_games": 6,
-  "chunks_needed": 2,
-  "chunks_fetched": 1,
-  "matches_priced": 5,
-  "planned_calls": 7
+  "allowance": 0,
+  "remaining": 76,
+  "share": 0.0,
+  "weekday_weight": 0,
+  "fetch": false
  },
- "priority_picks": 0,
  "nfl": {
   "prop_legs": 0,
   "projections": 0
@@ -62,81 +57,7 @@
    "seconds": 0.38,
    "billable": false,
    "note": ""
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "sportId": 10,
-    "from": "2026-12-22T14:56:51Z",
-    "to": "2026-12-24T13:56:51Z"
-   },
-   "status": 200,
-   "seconds": 0.41,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "24,238,206,185,207",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.63,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000018577501824"
-   },
-   "status": 200,
-   "seconds": 1.48,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000020672202780"
-   },
-   "status": 200,
-   "seconds": 1.36,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000020672202782"
-   },
-   "status": 200,
-   "seconds": 1.25,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000020772204034"
-   },
-   "status": 200,
-   "seconds": 1.12,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds",
-   "params": {
-    "fixtureId": "id1000020772204026"
-   },
-   "status": 200,
-   "seconds": 1.04,
-   "billable": true,
-   "note": ""
   }
  ],
- "finished_at": "2026-12-22T14:57:26Z"
+ "finished_at": "2026-12-23T14:50:40Z"
 }
