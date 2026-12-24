@@ -12,7 +12,7 @@ on:
         description: "refresh (normal), probe (check which bookies have data, 1 request), sports (NFL/NBA discovery, ~9 requests) or rebuild (re-run the engine on the last odds snapshot, 0 requests)"
         default: refresh
         type: choice
-        options: [refresh, probe, sports, datacheck, nflbacktest, rebuild]
+        options: [refresh, probe, sports, multisport, datacheck, nflbacktest, rebuild]
       calls:
         description: "refresh only: spend up to this many requests (blank = the normal daily share)"
         required: false
@@ -51,6 +51,7 @@ jobs:
         run: |
           if [ "${{ inputs.task }}" = "probe" ]; then python -m engine.probe;
           elif [ "${{ inputs.task }}" = "sports" ]; then python -m engine.probe_sports;
+          elif [ "${{ inputs.task }}" = "multisport" ]; then python -m engine.probe_multisport;
           elif [ "${{ inputs.task }}" = "datacheck" ]; then python -m engine.datacheck;
           elif [ "${{ inputs.task }}" = "nflbacktest" ]; then python -m engine.nfl.backtest;
           elif [ "${{ inputs.task }}" = "rebuild" ]; then python -m engine.run --reuse-snapshot;
