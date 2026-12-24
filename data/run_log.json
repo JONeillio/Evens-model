@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-24T16:14:12Z",
+ "started_at": "2026-12-24T16:42:33Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [],
@@ -12,7 +12,7 @@
   "prop_legs": 92,
   "projections": 169
  },
- "builder_seconds": 0.03,
+ "builder_seconds": 0.04,
  "fixtures": 43,
  "legs": 889,
  "slips": 14,
@@ -27,5 +27,5 @@
  "model_fixtures": 20,
  "fd_errors": [],
  "calls": [],
- "finished_at": "2026-12-24T16:14:27Z"
+ "finished_at": "2026-12-24T16:42:48Z"
 }
