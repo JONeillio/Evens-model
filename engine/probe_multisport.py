@@ -63,7 +63,6 @@ def main():
         for fx in rows(res):
             by.setdefault(str(fx.get("tournamentId")), []).append(fx)
         rep[f"depth_{bk}"] = {t: {"games": len(v), **(book_depth(v).get(bk) or {})} for t, v in by.items()}
-        dump(OUT / f"multisport_{bk}.json", rows(res))
     mk = rows(step("markets", api.markets) or [])
     for sid in (12, 15, 19):
         dump(REF / f"markets_{sid}.json", [m for m in mk if isinstance(m, dict) and m.get("sportId") == sid])
@@ -80,7 +79,6 @@ def main():
     fid = next((x["fixtureId"] for x in past if x.get("statusId") not in (0, 1, None)), "id1000001772221502")
     h = step("historical", lambda: api.get("historical-odds", fixtureId=fid, bookmakers="pinnacle,bet365"))
     if h:
-        dump(OUT / "historical_sample.json", h)
         rep["historical_books"] = {b: len(v.get("markets") or {}) for b, v in (h.get("bookmakers") or {}).items()}
     rep["usage_mid"], rep["usage_end"] = mid, step("usage_end", used)
 

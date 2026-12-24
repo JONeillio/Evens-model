@@ -1,0 +1,45 @@
+name: Learn from finished games
+
+# Pulls price history for finished matches (free on OddsPapi, doesn't use the monthly
+# quota), then re-marks which sports and bet types have earned trust.
+on:
+  schedule:
+    - cron: "40 4 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "how many finished matches to pull"
+        default: "60"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: learning
+  cancel-in-progress: false
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 125
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Collect
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          LIMIT: ${{ inputs.limit || '60' }}
+        run: python -m engine.training collect --limit "$LIMIT"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "evens-bot"
+          git config user.email "evens-bot@users.noreply.github.com"
+          git add data/training
+          git diff --cached --quiet && exit 0
+          git commit -m "Training data $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
