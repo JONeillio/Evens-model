@@ -11,11 +11,9 @@ from .scores import ESPN, ESPN_PATH, US_LEAGUES, parse_espn
 
 def main():
     now, rep = datetime.now(timezone.utc), {}
-    a, b = now - timedelta(days=5), now
     for t, path in ESPN_PATH.items():
         row = rep[path] = {}
-        for name, params in (("range", {"dates": f"{a:%Y%m%d}-{b:%Y%m%d}", "limit": 300}), ("range, no limit", {"dates": f"{a:%Y%m%d}-{b:%Y%m%d}"}),
-                             ("one day", {"dates": f"{now - timedelta(days=4):%Y%m%d}"})):
+        for name, params in (("one day", {"dates": f"{now - timedelta(days=4):%Y%m%d}"}),):   # date ranges get a 400
             try:
                 r = requests.get(ESPN.format(path=path), params=params, timeout=20)
                 body = r.json() if r.ok else {}

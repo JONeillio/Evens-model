@@ -54,6 +54,12 @@ ESPN_PATH = {31: "football/nfl", 132: "basketball/nba", 234: "hockey/nhl", 17: "
              200: "soccer/nir.1", 254: "soccer/wal.1"}
 US_LEAGUES = {31, 132, 234}
 
+
+def espn_day(kickoff: datetime) -> str:
+    """ESPN files games by US Eastern date, one day per request (it refuses date ranges)."""
+    return f"{kickoff - timedelta(hours=5):%Y%m%d}"
+
+
 AF_DAILY_CAP = 90          # of 100, leaving room for a manual look
 AF_GAP = timedelta(minutes=9)   # API-Football at most every ~10 min (about 60 a match day);
                                 # football-data.org (no daily cap) fills in between
@@ -284,16 +290,15 @@ class Feeds:
         return None if err else parse_football_data(body)
 
     # -- ESPN --
-    def espn(self, league_id: int, first: datetime, last: datetime) -> list[dict]:
+    def espn(self, league_id: int, day: str) -> list[dict]:
         path = ESPN_PATH.get(league_id)
         if not path:
             return []
         if self.mock_dir:
             code, body = 200, self._mock(f"espn_{league_id}.json") or {}
         else:
-            days = f"{(first - timedelta(days=1)):%Y%m%d}-{last:%Y%m%d}"  # their dates are US time
             try:
-                r = requests.get(ESPN.format(path=path), params={"dates": days, "limit": 300}, timeout=20)
+                r = requests.get(ESPN.format(path=path), params={"dates": day}, timeout=20)
                 code, body = r.status_code, (r.json() if r.ok else {})
             except (requests.RequestException, ValueError):
                 code, body = 0, {}
@@ -403,12 +408,12 @@ def run(now: datetime, root: Path = ROOT, mock_dir: Path | None = None, force: b
         fdo = got
 
     espn: dict[int, list] = {}
-    by_league: dict[int, list] = {}
+    by_league: dict[int, set] = {}
     for fid in want:
         if fixtures[fid].get("league_id"):
-            by_league.setdefault(fixtures[fid]["league_id"], []).append(ts(fixtures[fid]["kickoff"]))
-    for lid, kos in by_league.items():
-        espn[lid] = feeds.espn(lid, min(kos), max(kos))
+            by_league.setdefault(fixtures[fid]["league_id"], set()).add(espn_day(ts(fixtures[fid]["kickoff"])))
+    for lid, days_wanted in by_league.items():
+        espn[lid] = [m for d in sorted(days_wanted) for m in feeds.espn(lid, d)]
 
     scores = state.setdefault("scores", {})
     links = state.setdefault("links", {})

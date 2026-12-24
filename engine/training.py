@@ -128,32 +128,27 @@ def darts_winner(g: dict):
 
 
 def espn_results(data, fetch=None) -> dict:
-    """Finished scores from ESPN's public scoreboard, a fortnight at a time per league (NBA, NHL and
+    """Finished scores from ESPN's public scoreboard, one day at a time per league (NBA, NHL and
     the smaller football leagues have no other free source). Returns {league id: [asked, found]}."""
     import requests
-    from .scores import ESPN, ESPN_PATH, US_LEAGUES, match_fixture, parse_espn
+    from .scores import ESPN, ESPN_PATH, US_LEAGUES, espn_day, match_fixture, parse_espn
     fetch = fetch or (lambda url, params: requests.get(url, params=params, timeout=30).json())
     want, log = {}, {}
     for g in data["games"].values():
         if not g.get("r") and g["t"] in ESPN_PATH:
-            want.setdefault(g["t"], []).append(g)
-    for t, gs in want.items():
-        gs.sort(key=lambda g: g["ko"])
-        found, i = 0, 0
-        while i < len(gs):
-            start = _ts(gs[i]["ko"])
-            batch = [g for g in gs[i:] if _ts(g["ko"]) <= start + timedelta(days=13)]
-            i += len(batch)
-            days = f"{start - timedelta(days=1):%Y%m%d}-{_ts(batch[-1]['ko']):%Y%m%d}"
-            try:
-                feed = parse_espn(fetch(ESPN.format(path=ESPN_PATH[t]), {"dates": days, "limit": 400}), t in US_LEAGUES)
-            except Exception:
-                continue
-            for g in batch:
-                m = match_fixture({"home": g["h"], "away": g["a"], "kickoff": g["ko"]}, feed)
-                if m and m["s"] == "FT" and m["h"] is not None:
-                    g["r"], found = [m["h"], m["a"]], found + 1
-        log[t] = [len(gs), found]
+            want.setdefault((g["t"], espn_day(_ts(g["ko"]))), []).append(g)
+    for (t, day), gs in sorted(want.items()):
+        tally = log.setdefault(t, [0, 0])
+        tally[0] += len(gs)
+        try:
+            feed = parse_espn(fetch(ESPN.format(path=ESPN_PATH[t]), {"dates": day}), t in US_LEAGUES)
+        except Exception:
+            continue
+        for g in gs:
+            m = match_fixture({"home": g["h"], "away": g["a"], "kickoff": g["ko"]}, feed)
+            if m and m["s"] == "FT" and m["h"] is not None:
+                g["r"] = [m["h"], m["a"]]
+                tally[1] += 1
     data["espn"] = log
     return log
 

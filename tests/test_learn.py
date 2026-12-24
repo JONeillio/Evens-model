@@ -62,4 +62,6 @@ def test_espn_scores_fill_training_games():
     ev = {"id": "1", "competitions": [{"date": "2026-12-20T00:30Z", "status": {"type": {"state": "post", "name": "STATUS_FINAL"}}, "competitors": [
         {"homeAway": "home", "score": "120", "team": {"displayName": "Boston Celtics"}}, {"homeAway": "away", "score": "99", "team": {"displayName": "Miami Heat"}}]}]}
     data = {"games": {"x": {"t": 132, "sport": 11, "ko": "2026-12-20T00:30:00Z", "h": "Boston Celtics", "a": "Miami Heat", "r": None, "b": {}}}}
-    assert espn_results(data, lambda url, params: {"events": [ev]}) == {132: [1, 1]} and data["games"]["x"]["r"] == [120, 99]
+    asked = []
+    assert espn_results(data, lambda url, params: asked.append(params["dates"]) or {"events": [ev]}) == {132: [1, 1]}
+    assert data["games"]["x"]["r"] == [120, 99] and asked == ["20261219"]  # US date
