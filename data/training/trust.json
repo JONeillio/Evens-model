@@ -1,7 +1,7 @@
 {
- "at": "2026-12-24T15:59:32Z",
- "games": 387,
- "bets": 5699,
+ "at": "2026-12-24T16:26:00Z",
+ "games": 544,
+ "bets": 8149,
  "level": {
   "trusted": 0.8,
   "trial": 0.4,
@@ -9,44 +9,44 @@
  },
  "groups": {
   "Football both score": {
-   "status": "trial",
-   "games": 315,
-   "bets": 569,
-   "z": 1.6,
-   "said": 0.5163,
-   "came": 0.5062,
+   "status": "trusted",
+   "games": 445,
+   "bets": 814,
+   "z": 2.0,
+   "said": 0.5139,
+   "came": 0.5074,
    "edges": {
-    "bets": 0,
+    "bets": 2,
     "return": {
-     "mean": 0.0,
-     "se": null,
-     "games": 0
+     "mean": -0.1,
+     "se": 0.9,
+     "games": 2
     },
     "vs_close": {
-     "mean": 0.0,
-     "se": null,
-     "games": 0
+     "mean": 0.0047,
+     "se": 0.0254,
+     "games": 2
     }
    }
   },
   "Football goals": {
    "status": "trial",
-   "games": 315,
-   "bets": 1392,
-   "z": 1.44,
-   "said": 0.653,
+   "games": 445,
+   "bets": 1962,
+   "z": 1.2,
+   "said": 0.6513,
    "came": 0.6437,
    "edges": {
-    "bets": 9,
+    "bets": 21,
     "return": {
-     "mean": -0.1008,
-     "se": 0.3203,
-     "games": 6
+     "mean": 0.0476,
+     "se": 0.1823,
+     "games": 15
     },
     "vs_close": {
-     "mean": 0.01,
-     "se": 0.0108,
-     "games": 6
+     "mean": 0.0051,
+     "se": 0.0084,
+     "games": 15
     }
    }
   },
@@ -73,106 +73,106 @@
   },
   "Football result": {
    "status": "trial",
-   "games": 310,
-   "bets": 1108,
-   "z": 0.22,
-   "said": 0.6325,
-   "came": 0.6182,
+   "games": 440,
+   "bets": 1713,
+   "z": 0.27,
+   "said": 0.6338,
+   "came": 0.6223,
    "edges": {
-    "bets": 4,
+    "bets": 6,
     "return": {
-     "mean": -0.3,
-     "se": 0.7,
-     "games": 3
+     "mean": -0.061,
+     "se": 0.4171,
+     "games": 5
     },
     "vs_close": {
-     "mean": -0.0584,
-     "se": 0.047,
-     "games": 3
+     "mean": -0.0307,
+     "se": 0.0311,
+     "games": 5
     }
    }
   },
   "Football team goals": {
-   "status": "trial",
-   "games": 248,
-   "bets": 597,
-   "z": 1.42,
-   "said": 0.6362,
-   "came": 0.6415,
+   "status": "trusted",
+   "games": 366,
+   "bets": 890,
+   "z": 2.47,
+   "said": 0.6345,
+   "came": 0.6449,
    "edges": {
-    "bets": 2,
+    "bets": 6,
     "return": {
-     "mean": -1.0,
-     "se": 0.0,
-     "games": 2
+     "mean": -0.3362,
+     "se": 0.2975,
+     "games": 6
     },
     "vs_close": {
-     "mean": 0.0122,
-     "se": 0.0009,
-     "games": 2
+     "mean": 0.0099,
+     "se": 0.0061,
+     "games": 6
     }
    }
   },
   "NFL handicap": {
    "status": "paper",
-   "games": 72,
-   "bets": 884,
-   "z": -0.59,
-   "said": 0.5399,
-   "came": 0.5452,
+   "games": 99,
+   "bets": 1211,
+   "z": -0.67,
+   "said": 0.5416,
+   "came": 0.5458,
    "edges": {
-    "bets": 26,
+    "bets": 28,
     "return": {
-     "mean": -0.1093,
-     "se": 0.1502,
-     "games": 22
+     "mean": -0.0536,
+     "se": 0.1437,
+     "games": 24
     },
     "vs_close": {
-     "mean": 0.0154,
-     "se": 0.0047,
-     "games": 22
+     "mean": 0.0157,
+     "se": 0.0046,
+     "games": 24
     }
    }
   },
   "NFL total points": {
    "status": "trial",
-   "games": 72,
-   "bets": 1016,
-   "z": 1.65,
-   "said": 0.5411,
-   "came": 0.5374,
+   "games": 99,
+   "bets": 1394,
+   "z": 1.13,
+   "said": 0.5405,
+   "came": 0.5409,
    "edges": {
-    "bets": 71,
+    "bets": 78,
     "return": {
-     "mean": 0.108,
-     "se": 0.1113,
-     "games": 32
+     "mean": 0.0864,
+     "se": 0.1119,
+     "games": 35
     },
     "vs_close": {
-     "mean": 0.0234,
-     "se": 0.0041,
-     "games": 29
+     "mean": 0.0226,
+     "se": 0.0045,
+     "games": 32
     }
    }
   },
   "NFL winner": {
-   "status": "trial",
-   "games": 71,
-   "bets": 82,
-   "z": 0.26,
-   "said": 0.669,
-   "came": 0.6098,
+   "status": "paper",
+   "games": 98,
+   "bets": 114,
+   "z": -0.49,
+   "said": 0.6606,
+   "came": 0.6579,
    "edges": {
-    "bets": 3,
+    "bets": 4,
     "return": {
-     "mean": 0.1433,
-     "se": 0.5816,
-     "games": 3
+     "mean": 0.385,
+     "se": 0.477,
+     "games": 4
     },
     "vs_close": {
-     "mean": 0.0323,
-     "se": 0.0255,
-     "games": 3
+     "mean": 0.0443,
+     "se": 0.0217,
+     "games": 4
     }
    }
   },
