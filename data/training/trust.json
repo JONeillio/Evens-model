@@ -1,7 +1,7 @@
 {
- "at": "2026-12-24T16:37:58Z",
- "games": 544,
- "bets": 8149,
+ "at": "2026-12-24T16:41:11Z",
+ "games": 668,
+ "bets": 10330,
  "level": {
   "trusted": 0.8,
   "trial": 0.4,
@@ -10,11 +10,11 @@
  "groups": {
   "Football both score": {
    "status": "trusted",
-   "games": 445,
-   "bets": 814,
-   "z": 2.0,
-   "said": 0.5139,
-   "came": 0.5074,
+   "games": 468,
+   "bets": 853,
+   "z": 2.1,
+   "said": 0.5146,
+   "came": 0.5076,
    "edges": {
     "bets": 2,
     "return": {
@@ -31,11 +31,11 @@
   },
   "Football goals": {
    "status": "trial",
-   "games": 445,
-   "bets": 1962,
-   "z": 1.2,
-   "said": 0.6513,
-   "came": 0.6437,
+   "games": 469,
+   "bets": 2067,
+   "z": 1.09,
+   "said": 0.651,
+   "came": 0.6454,
    "edges": {
     "bets": 21,
     "return": {
@@ -51,12 +51,12 @@
    }
   },
   "Football handicap": {
-   "status": "trial",
-   "games": 51,
-   "bets": 51,
-   "z": 0.39,
-   "said": 0.6462,
-   "came": 0.7255,
+   "status": "paper",
+   "games": 55,
+   "bets": 55,
+   "z": -0.23,
+   "said": 0.647,
+   "came": 0.7273,
    "edges": {
     "bets": 2,
     "return": {
@@ -73,32 +73,32 @@
   },
   "Football result": {
    "status": "trial",
-   "games": 440,
-   "bets": 1713,
-   "z": 0.27,
-   "said": 0.6338,
-   "came": 0.6223,
+   "games": 461,
+   "bets": 1763,
+   "z": 0.13,
+   "said": 0.6326,
+   "came": 0.6222,
    "edges": {
-    "bets": 6,
+    "bets": 7,
     "return": {
-     "mean": -0.061,
-     "se": 0.4171,
-     "games": 5
+     "mean": 0.0158,
+     "se": 0.3491,
+     "games": 6
     },
     "vs_close": {
-     "mean": -0.0307,
-     "se": 0.0311,
-     "games": 5
+     "mean": -0.0262,
+     "se": 0.0258,
+     "games": 6
     }
    }
   },
   "Football team goals": {
    "status": "trusted",
-   "games": 366,
-   "bets": 890,
-   "z": 2.47,
-   "said": 0.6345,
-   "came": 0.6449,
+   "games": 370,
+   "bets": 898,
+   "z": 2.3,
+   "said": 0.6341,
+   "came": 0.6425,
    "edges": {
     "bets": 6,
     "return": {
@@ -110,6 +110,69 @@
      "mean": 0.0099,
      "se": 0.0061,
      "games": 6
+    }
+   }
+  },
+  "NBA handicap": {
+   "status": "trial",
+   "games": 91,
+   "bets": 695,
+   "z": 1.65,
+   "said": 0.5003,
+   "came": 0.5007,
+   "edges": {
+    "bets": 6,
+    "return": {
+     "mean": 0.5583,
+     "se": 0.3119,
+     "games": 6
+    },
+    "vs_close": {
+     "mean": 0.0207,
+     "se": 0.0189,
+     "games": 5
+    }
+   }
+  },
+  "NBA total points": {
+   "status": "paper",
+   "games": 100,
+   "bets": 1165,
+   "z": -0.0,
+   "said": 0.5003,
+   "came": 0.5004,
+   "edges": {
+    "bets": 57,
+    "return": {
+     "mean": 0.1831,
+     "se": 0.2147,
+     "games": 25
+    },
+    "vs_close": {
+     "mean": 0.0228,
+     "se": 0.0158,
+     "games": 22
+    }
+   }
+  },
+  "NBA winner": {
+   "status": "trial",
+   "games": 91,
+   "bets": 115,
+   "z": 0.74,
+   "said": 0.6334,
+   "came": 0.6348,
+   "edges": {
+    "bets": 0,
+    "return": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    },
+    "vs_close": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
     }
    }
   },

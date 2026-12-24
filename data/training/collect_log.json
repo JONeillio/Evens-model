@@ -1,6 +1,6 @@
 {
- "wanted": 125,
- "got": 122,
+ "wanted": 8,
+ "got": 5,
  "empty": 0,
  "errors": [
   "id1000001772221486: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
@@ -9,5 +9,5 @@
  ],
  "quota_before": 194,
  "quota_after": 194,
- "at": "2026-12-24T16:37:56+00:00"
+ "at": "2026-12-24T16:41:10+00:00"
 }
