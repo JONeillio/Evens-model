@@ -55,3 +55,11 @@ def test_untested_bets_get_no_edge():
     assert believed_edge(0.05, "sharp", None, 0.0) == 0
     assert believed_edge(0.02, "sharp", None, 0.4) == 0.4 * 0.02
     assert believed_edge(-0.02, "sharp", None, 0.0) == -0.02
+
+
+def test_espn_scores_fill_training_games():
+    from engine.training import espn_results
+    ev = {"id": "1", "competitions": [{"date": "2026-12-20T00:30Z", "status": {"type": {"state": "post", "name": "STATUS_FINAL"}}, "competitors": [
+        {"homeAway": "home", "score": "120", "team": {"displayName": "Boston Celtics"}}, {"homeAway": "away", "score": "99", "team": {"displayName": "Miami Heat"}}]}]}
+    data = {"games": {"x": {"t": 132, "sport": 11, "ko": "2026-12-20T00:30:00Z", "h": "Boston Celtics", "a": "Miami Heat", "r": None, "b": {}}}}
+    assert espn_results(data, lambda url, params: {"events": [ev]}) == {132: [1, 1]} and data["games"]["x"]["r"] == [120, 99]
