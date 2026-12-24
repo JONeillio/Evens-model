@@ -22,12 +22,11 @@
         <button class="speaker" id="soundBtn" aria-label="Sound on. Tap to mute" aria-pressed="true"></button>
         <h1 class="blink" id="marqueeTitle">Evens jackpot</h1>
         <div class="where-row">
-          <button class="subline" id="machineWhere" aria-label="Change kick-off time">Loading odds…</button>
+          <p class="subline" id="machineWhere">Loading odds…</p>
           <button class="book-pill" id="bookPill" aria-label="Change bookie" hidden></button>
         </div>
-        <div class="game-select" id="gameSelect" role="group" aria-label="Which competitions go on the reels"></div>
+        <div class="filters"></div>
       </div>
-      <div class="bulbs" aria-hidden="true" data-bulbs="12" data-offset="1"></div>
       <div class="reel-bay">
         <div class="reel-box">
           <div class="reels" id="reels"></div>
@@ -48,14 +47,14 @@
         <span class="big num" id="mOdds" title="Hold to switch fractions and decimals">–</span>
         <span class="right num" id="mStats" role="status" aria-live="polite"></span>
       </div>
-      <div class="ticket-slot">
-        <div class="ticket" id="ticket" aria-label="Your slip"></div>
-      </div>
-      <button class="watch-btn" id="watchBtn" hidden></button>
       <div class="cab-actions spin-actions">
         <button class="btn-pull" id="pullBtn">Pull for new slips</button>
         <a class="btn-edit" href="#build">Edit this<br>slip</a>
       </div>
+      <div class="ticket-slot">
+        <div class="ticket" id="ticket" aria-label="Your slip"></div>
+      </div>
+      <button class="watch-btn" id="watchBtn" hidden></button>
       <div class="cab-actions sweat-actions">
         <button class="btn-pull" id="unsweatBtn">Spin a new slip</button>
         <a class="btn-edit" href="#winnings">All the<br>scores</a>
@@ -82,7 +81,7 @@
   <section class="page" id="next" hidden aria-labelledby="nxTitle">
     <nav class="rooms" aria-label="Rooms"><a class="room-btn" href="#next" aria-current="page">On next</a><a class="room-btn" href="#home">Slots</a><a class="room-btn" href="#table">Table</a></nav>
     <div class="next-top"><h2 id="nxTitle" class="sr">On next</h2><p id="nxSub"></p></div>
-    <div class="game-select" id="nxSports" role="group" aria-label="Which sport"></div>
+    <div class="filters"></div>
     <div id="nxBody"></div>
     <div class="cp-foot" id="nxFoot" aria-live="polite"></div>
   </section>
@@ -143,9 +142,9 @@
     <header class="page-head">
       <a class="back" href="#home">‹ Slots</a>
       <h2 id="buildTitle">Build a bet</h2>
-      <button class="where" id="buildWhere" aria-label="Change bookie or kick-off time"></button>
+      <span></span>
     </header>
-    <div class="bulbs small" aria-hidden="true" data-bulbs="16"></div>
+    <div class="filters"></div>
     <div id="buildLegs" class="build-legs"></div>
     <button class="add-leg" id="addLeg">+ Add a leg from another match</button>
     <div class="meter-panel">

@@ -3,22 +3,24 @@
    or have a block filled to about evens. Uses the helpers and data in app.js.
    Your crosses live on this phone only (localStorage evens.coupon). */
 "use strict";
-const SPORTS = [[10, "Football"], [14, "American"], [11, "Basketball"], [15, "Ice hockey"], [19, "Darts"], [26, "Rugby"], [27, "Cricket"], [23, "Volleyball"]];
-let coupon = Object.assign({ picks: [], sport: null, stake: 10, copied: false }, store.get("coupon", {}));
+let coupon = Object.assign({ picks: [], stake: 10, copied: false }, store.get("coupon", {}));
 let openGame = null, couponMsg = "";
 const saveCoupon = () => store.set("coupon", coupon);
 const nextBook = () => myBooks()[0] || SLIP_BOOKS[0];
 const live = (iso) => Date.parse(iso) > Date.now() + 60 * 1000;
-const boardGames = () => (DATA?.board || []).filter((g) => live(g.ko));
+// The window and sports are the same ones the machine uses (app.js, the filter bar).
+const boardGames = () => { const w = curWin(); return (DATA?.board || []).filter((g) => live(g.ko) && inWin(g.ko, w) && wanted(g.sport, g.t)); };
 
 // Every bet your bookie has for a game that's worth showing, best value first (nudged to useful prices).
+let betMemo = { data: null, bk: null, by: {} };
 function gameBets(fid) {
   const bk = nextBook();
-  return (BETS_BY_GAME()[fid] || []).map((l) => {
+  if (betMemo.data !== DATA || betMemo.bk !== bk) betMemo = { data: DATA, bk, by: {} };
+  return (betMemo.by[fid] ||= (BETS_BY_GAME()[fid] || []).map((l) => {
     const price = l.prices[bk];
     return price && price >= 1.04 && price <= 2.3 ? { id: l.id, fid, label: l.label, price, p: l.p_win, v: l.p_void || 0,
       edge: price * l.p_win + (l.p_void || 0) - 1, own: l.source === "own" } : null;
-  }).filter((b) => b && (b.own || b.edge >= -0.03)).sort((a, b) => betScore(b) - betScore(a));
+  }).filter((b) => b && (b.own || b.edge >= -0.03)).sort((a, b) => betScore(b) - betScore(a)));
 }
 const betScore = (b) => b.edge - 0.03 * (1 - bandFit(b.price)) - (b.own ? 0.03 : 0);
 let betIndex = null, betIndexFor = null;
@@ -122,7 +124,7 @@ function rowHTML(g) {
   return `<li class="cp-row${picked ? " on" : ""}">
     <div class="cp-main">
       <button class="cp-text" data-open="${esc(g.id)}" aria-expanded="${open}">
-        <span class="cp-time num">${esc(fmtTime(g.ko, false))}</span>
+        <span class="cp-when"><b class="num">${esc(fmtTime(g.ko, false))}</b>${sportBadge(g.sport, g.country)}</span>
         <span class="cp-game"><b>${esc(match)}</b><span class="cp-bet">${esc(b.label)}</span><small>${esc(g.league || "")}${bets.length > 1 ? ` · ${bets.length - 1} more` : ""}</small></span>
       </button>
       <span class="cp-odds"><b class="num">${oddsH(b.price)}</b><small class="cp-tag ${cls}">${txt}</small></span>
@@ -145,17 +147,18 @@ function blockHTML(bl) {
       ${checked >= 2 || (checked && mine.size) ? `<button class="cp-fill" data-fill="${esc(bl.id)}">Fill to evens</button>` : ""}</header>
     ${priced.length ? `<ul class="cp-rows">${priced.map(rowHTML).join("")}</ul>` : ""}
     ${blank.length ? `<details class="cp-blank"><summary>${blank.length} ${priced.length ? "more " : ""}${blank.length === 1 ? "game" : "games"} with no ${esc(bookName(nextBook()))} price yet</summary>
-      ${Object.entries(byLeague).map(([lg, gs]) => `<p><b>${esc(lg)}</b> ${gs.map((g) => `<span class="num">${esc(fmtTime(g.ko, false))}</span> ${esc(g.h)} v ${esc(g.a)}`).join(" · ")}</p>`).join("")}</details>` : ""}
+      ${Object.entries(byLeague).map(([lg, gs]) => `<p><b>${esc(lg)}</b> ${gs.map((g) => `${sportIcon(g.sport)} <span class="num">${esc(fmtTime(g.ko, false))}</span> ${esc(g.h)} v ${esc(g.a)}`).join(" · ")}</p>`).join("")}</details>` : ""}
   </section>`;
 }
+const FILLALL = (cls = "") => (boardGames().some((g) => gameBets(g.id).some((b) => !b.own)) ? `<button class="cp-btn ${cls}" data-fill="*">Fill from the ${esc(curWin().label)}</button>` : "");
 function footHTML(n) {
-  if (!n.bets.length) return `<p class="cp-hint">${esc(couponMsg || "Put a cross by a bet, or tap Fill to evens.")}</p>`;
+  if (!n.bets.length) return `<p class="cp-hint">${esc(couponMsg || "Put a cross by any bet, or let me pick.")}</p>${FILLALL()}`;
   const state = n.odds < ZONE[0] ? "short of evens" : n.odds <= ZONE[1] ? "about evens" : "longer than evens";
   return `<div class="cp-sum"><b class="num">${oddsH(n.odds)}</b><span><strong>${n.bets.length} ${n.bets.length === 1 ? "pick" : "picks"}, ${state}</strong>
       <small>${n.unchecked ? `${n.unchecked} price${n.unchecked > 1 ? "s" : ""} not checked` : `Lands ${pct(n.chance)} · ${perTenner(n.ev)}`}</small></span>
       <button class="cp-clear" data-act="clear">Clear</button></div>
     ${couponMsg ? `<p class="cp-hint">${esc(couponMsg)}</p>` : ""}
-    <div class="cp-acts"><button class="cp-btn" data-act="copy">${coupon.copied ? "Copied ✓" : `Copy for ${esc(bookName(nextBook()))}`}</button>${coupon.copied ? `<button class="cp-btn alt" data-act="placed">Placed it</button>` : ""}</div>`;
+    <div class="cp-acts"><button class="cp-btn" data-act="copy">${coupon.copied ? "Copied ✓" : `Copy for ${esc(bookName(nextBook()))}`}</button>${coupon.copied ? "" : FILLALL("alt2")}${coupon.copied ? `<button class="cp-btn alt" data-act="placed">Placed it</button>` : ""}</div>`;
 }
 function nextRefresh() {
   const slots = DATA?.schedule?.slots_uk || [], now = fmtTime(new Date().toISOString(), false);
@@ -164,14 +167,11 @@ function nextRefresh() {
 function renderNext() {
   const all = boardGames(), n = couponNums();
   coupon.picks = n.bets.map((b) => b.id);
-  const counts = Object.fromEntries(SPORTS.map(([id]) => [id, all.filter((g) => g.sport === id).length]));
-  if (coupon.sport && !counts[coupon.sport]) coupon.sport = null;
-  $("#nxSports").innerHTML = [[null, "All", all.length], ...SPORTS.map(([id, nm]) => [id, nm, counts[id]])].filter(([id, , c]) => id === null || c)
-    .map(([id, nm, c]) => `<button class="game-chip" data-sport="${id ?? ""}" aria-pressed="${coupon.sport === id}">${esc(nm)}<small class="num">${c}</small></button>`).join("");
-  const games = coupon.sport ? all.filter((g) => g.sport === coupon.sport) : all;
+  const games = all;
+  renderFilters();
   const r = nextRefresh();
   $("#nxSub").textContent = `${bookName(nextBook())} prices from ${fmtTime(DATA.odds_taken_at)}${r ? ` · next check after ${r}` : ""}`;
-  $("#nxBody").innerHTML = games.length ? blocks(games).map(blockHTML).join("") : `<div class="empty">Nothing on in the next two days that we follow.</div>`;
+  $("#nxBody").innerHTML = games.length ? blocks(games).map(blockHTML).join("") : `<div class="empty">No games in the ${esc(curWin().label)}${scopeName() ? ` for ${esc(scopeName().toLowerCase())}` : ""}. Pick a longer window or more sports above.</div>`;
   $("#nxFoot").innerHTML = footHTML(n);
   saveCoupon();
 }
@@ -201,15 +201,13 @@ function couponAsBet(n) {
     legIds: n.bets.map((b) => b.id), legs: n.bets.map((b) => ({ label: b.label, match: `${FIX[b.fid].home} v ${FIX[b.fid].away}`, kickoff: FIX[b.fid].kickoff, price: b.price, p_win: b.p })) };
 }
 $("#next").addEventListener("click", async (e) => {
-  const t = e.target.closest("[data-pick],[data-open],[data-fill],[data-sport],[data-act]");
+  const t = e.target.closest("[data-pick],[data-open],[data-fill],[data-act]");
   if (!t || !DATA) return;
   const d = t.dataset;
   if (d.pick) return pickBet(d.pick);
-  if ("sport" in d) { coupon.sport = d.sport ? +d.sport : null; couponMsg = ""; buzz(10); return renderNext(); }
   if (d.open) { openGame = openGame === d.open ? null : d.open; return renderNext(); }
   if (d.fill) {
-    const games = boardGames().filter((g) => !coupon.sport || g.sport === coupon.sport);
-    const bl = blocks(games).find((x) => x.id === d.fill);
+    const games = boardGames(), bl = d.fill === "*" ? { list: games } : blocks(games).find((x) => x.id === d.fill);
     if (!bl) return renderNext();
     const before = coupon.picks.slice();
     coupon.picks = coupon.picks.filter((x) => !filled.includes(x)); // swap the last fill, keep your own

@@ -15,6 +15,7 @@ the app can list games that have no price yet.
 from __future__ import annotations
 
 import math
+import re
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -100,6 +101,7 @@ def tidy(rows, sport: dict, leagues: dict) -> list[dict]:
         h, a = f.get("participant1Name"), f.get("participant2Name")
         if not h or not a or (sport.get("people") and "," not in f"{h}{a}"):
             continue  # "QF Player 1": not decided yet
+        h, a = (re.sub(r"\s*\([A-Z]{3}\)$", "", x) for x in (h, a))  # "Al Ahly SC (EGY)"
         if sport.get("people"):
             h, a = flip_name(h), flip_name(a)
         out.append({"id": f["fixtureId"], "t": f["tournamentId"], "ko": iso(_ts(f["startTime"])), "h": h, "a": a})

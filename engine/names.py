@@ -202,6 +202,8 @@ def short_code(name: str) -> str:
         if key in SHORT_CODES:
             return SHORT_CODES[key]
     words = [w for w in n.split() if w not in _SKIP] or n.split() or ["???"]
+    if len(words) > 1 and words[0] in ("al", "el", "kk", "bc", "sk", "hc"):  # "Al Ahly" -> AHL, not AL
+        words = words[1:]
     return re.sub(r"[^A-Z0-9]", "", words[0].upper())[:3] or "???"
 
 

@@ -24,7 +24,6 @@ from zoneinfo import ZoneInfo
 
 from . import budget, builder, fetch, settle
 from .trust import DEFAULT as trust_defaults
-from .pools import build_pools
 from .catalog import prob_from_matrix, LEG_DEFS
 from .footballdata import FootballData
 from .goals_model import fit
@@ -139,7 +138,13 @@ class Run:
         mine = [b for b in self.s["my_books"] if b in read]
         books = [sharp] + mine
         bare = {int(t) for t, d in (self.state.get("no_price") or {}).items() if (self.now - parse_ts(d)).total_seconds() < 2 * 86400}
-        groups, missed = fetch.choose_groups(self.calendar, self.now, slot, {t: l for t, l in leagues.items() if t not in bare}, allow - self.api.billable_calls, len(books))
+        if self.calls_override:  # a by-hand top-up: look a day ahead, and skip what was priced in the last two hours
+            slot_look = "morning"
+            bare |= {e["meta"].get("tournamentId") for e in index.values() for b in mine
+                     if (e.get("at") or {}).get(b) and (self.now - parse_ts(e["at"][b])).total_seconds() < 7200}
+        else:
+            slot_look = slot
+        groups, missed = fetch.choose_groups(self.calendar, self.now, slot_look, {t: l for t, l in leagues.items() if t not in bare}, allow - self.api.billable_calls, len(books))
         got_any, ok = False, True
         for g in groups:
             no_sharp = [t for t in g if leagues[t].get("reference")]
@@ -346,7 +351,7 @@ class Run:
             "fixtures": sorted(fixtures.values(), key=lambda f: (f["kickoff"], f["league"])),
             "legs": sorted(legs, key=lambda l: (fixtures[l["fixture_id"]]["kickoff"], -l["best_edge"])),
             "slips": slips,
-            "windows": build_pools(legs, fixtures, slip_books, s),
+            "windows": [],  # the app builds its own rolling windows from `legs` now
             "budget": {k: self.log.get("plan", {}).get(k) for k in ("remaining", "planned_calls", "leagues_with_games", "chunks_fetched", "chunks_needed")},
             "schedule": {"fetch_days": budget.fetch_days(s["budget"]), "slots_uk": [f"{h:02d}:{m:02d}" for _, h, m in fetch.SLOTS]},
             "board": board(self.calendar, fixtures, legs, league_by_id, slip_books, self.now, s),
@@ -414,19 +419,19 @@ class Run:
 
 
 def board(cal, fixtures, legs, leagues, books, now, s) -> list[dict]:
-    """Every game in our competitions over the next two days, priced or not, for the app's On next page.
+    """Every game in our competitions over the next three days, priced or not, for the app's On next page.
     `best` is the bet closest to (or better than) a fair price, `odds` your bookie's price for it."""
     by_fx: dict[str, list] = {}
     for l in legs:
         by_fx.setdefault(l["fixture_id"], []).append(l)
-    rows = {f["id"]: {"id": f["id"], "t": f["t"], "ko": f["ko"], "h": f["h"], "a": f["a"]} for f in fetch.upcoming(cal, now, 48)}
+    rows = {f["id"]: {"id": f["id"], "t": f["t"], "ko": f["ko"], "h": f["h"], "a": f["a"]} for f in fetch.upcoming(cal, now, 72)}
     for fid, f in fixtures.items():
-        if parse_ts(f["kickoff"]) <= now + timedelta(hours=48):
+        if parse_ts(f["kickoff"]) <= now + timedelta(hours=72):
             rows[fid] = {"id": fid, "t": f["league_id"], "ko": f["kickoff"], "h": f["home"], "a": f["away"], "seen": f["seen_at"]}
     lo, hi = s["pools"]["min_price"], s["pools"]["max_price"]
     for fid, r in rows.items():
         lg = leagues.get(r["t"], {})
-        r.update({"league": lg.get("name"), "sport": lg.get("sport", 10)})
+        r.update({"league": lg.get("name"), "sport": lg.get("sport", 10), "country": lg.get("country")})
         found = [(round(l["prices"][b] * l["p_win"] + l["p_void"] - 1, 4), l, b) for l in by_fx.get(fid, []) for b in books
                  if b in l["prices"] and lo <= l["prices"][b] <= hi and l["p_win"] >= s["pools"]["min_fair_prob"]]
         r["bets"] = len(found)

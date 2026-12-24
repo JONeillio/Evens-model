@@ -52,8 +52,7 @@ a { color: inherit; }
 .speaker { position: absolute; right: -4px; top: -8px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgba(43, 10, 16, .55); color: var(--jackpot); display: grid; place-items: center; padding: 0; }
 .speaker[aria-pressed="false"] { color: var(--blush); opacity: .8; }
 .marquee h1 { font-family: var(--font-display); font-weight: 400; font-size: 27px; line-height: 1; margin: 0; color: var(--jackpot); text-shadow: 3px 3px 0 var(--ink); }
-.subline { background: none; border: 0; color: var(--blush); font-size: 16px; margin-top: 2px; min-height: 30px; padding: 0 6px; text-decoration: underline dotted rgba(242, 201, 168, .5); text-underline-offset: 4px; }
-.subline::after { content: " ▾"; color: var(--jackpot); text-decoration: none; display: inline-block; margin-left: 2px; }
+.subline { background: none; border: 0; color: var(--blush); font-size: 17px; margin: 3px 0 0; padding: 0 6px; }
 
 /* Where row: kick-off time + a bookie pill you can see is tappable */
 .where-row { display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
@@ -744,3 +743,62 @@ details.board-wrap > summary::after { position: absolute; right: 12px; top: 12px
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .approx { white-space: nowrap; }
 .cp-sum > b, .cp-odds b { white-space: nowrap; }
+
+/* ---------- The filter bar: when, then which sports (24 Dec 2026) ---------- */
+.filters { display: flex; flex-direction: column; gap: 7px; text-align: left; }
+.marquee .filters { margin-top: 8px; }
+.f-row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -10px; padding: 0 10px; position: relative; }
+.f-row::-webkit-scrollbar { display: none; }
+.f-chip { flex: none; min-height: 44px; padding: 0 11px; border-radius: 9px; border: 2px solid var(--off); background: var(--ink); color: var(--reel); display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-size: 17px; white-space: nowrap; }
+.f-chip b { font-weight: 700; }
+.f-chip small { font-size: 15px; color: var(--blush); }
+.f-chip .ic { font-size: 20px; line-height: 1; }
+.f-chip[aria-pressed="true"] { background: var(--jackpot); border-color: var(--jackpot); color: var(--yellow-ink); }
+.f-chip[aria-pressed="true"] small { color: var(--yellow-ink); }
+.f-chip.none:not([aria-pressed="true"]) { opacity: .55; }
+.f-comp .f-chip { min-height: 38px; font-size: 16px; }
+.cabinet.sweating .filters { display: none; }
+.badge { display: inline-flex; gap: 4px; align-items: center; font-size: 1.05em; line-height: 1; vertical-align: -.08em; white-space: nowrap; }
+
+/* ---------- Bigger, clearer reels ---------- */
+.reel { height: 172px; }
+.reel .face { padding: 7px 3px 7px; }
+.reel .badge { font-size: 23px; gap: 5px; }
+.reel .fxl { font-size: 14px; line-height: 1.15; letter-spacing: 0; opacity: 1; color: #6A2A20; }
+.reel .lbl { --lbl-max: 18; }
+.reel .lbl .t { font-size: 18px; line-height: 1.1; font-weight: 700; }
+.reel .px { font-size: 27px; }
+.reels.many .reel .lbl { --lbl-max: 15; }
+.reels.many .reel .px { font-size: 21px; }
+.reels.many .reel .fxl { font-size: 12px; }
+.reels.many .reel .badge { font-size: 18px; gap: 2px; }
+.cabinet.sweating .reel { height: 150px; }
+.payline .right { font-size: 16px; }
+.tk-fx { font-size: 14px; }
+.tk-leg { font-size: 17px; }
+.tk-leg b { font-size: 18px; }
+.tk-foot { font-size: 16px; }
+.lever-track { min-height: 170px; }
+.hold-btn { font-size: 13px; min-height: 44px; }
+.nudge { height: 34px; }
+.cabinet.no-slip .lever-col, .cabinet.no-slip .payline, .cabinet.no-slip .ticket-slot, .cabinet.no-slip .spin-actions, .cabinet.no-slip .holds, .cabinet.no-slip .nudges { display: none; }
+.cabinet.no-slip .reels { display: block; }
+.reel-none { background: var(--reel); color: var(--ink); border-radius: 6px; padding: 26px 16px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font-size: 17px; }
+.reel-none b { font-size: 20px; line-height: 1.2; }
+.reel-none .chip { min-height: 48px; margin-top: 8px; }
+
+/* On next: time over the sport and country, so a row reads at a glance */
+.cp-text { grid-template-columns: 58px minmax(0, 1fr); }
+.cp-when { display: flex; flex-direction: column; gap: 5px; }
+.cp-when b { font-size: 18px; line-height: 1.2; font-weight: 700; }
+.cp-when .badge { font-size: 19px; }
+.cp-game b { font-size: 18px; }
+.cp-bet { font-size: 18px; }
+.cp-odds b { font-size: 22px; }
+.cp-tag { font-size: 14px; }
+.cp-more { padding-left: 70px; }
+.cp-btn.alt2 { background: none; border: 2px solid var(--gold); color: var(--reel); font-size: 16px; line-height: 1.1; }
+#nxFoot > .cp-hint + .cp-btn { width: 100%; margin-top: 8px; }
+.book-pill[hidden] { display: none; }
+.spin-actions { margin: 2px 0 4px; }
+.spin-actions .btn-pull, .spin-actions .btn-edit { min-height: 52px; }

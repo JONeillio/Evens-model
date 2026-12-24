@@ -19,14 +19,15 @@ const poundTick = (t) => `${t < 0 ? "−" : ""}£${Math.abs(Math.round(t))}`;
 const edgeTag = (e) => `<span class="edge ${e >= -0.0005 ? "pos" : "neg"}">${signedPct(e)}</span>`;
 // The same thing in pence per £10 staked: "−87p" is what the bet costs on average.
 const costTag = (e) => { const p = Math.round(e * 1000); return `<span class="edge ${p >= 0 ? "pos" : "neg"}">${p > 0 ? "+" : p < 0 ? "−" : ""}${Math.abs(p) >= 100 ? `£${(Math.abs(p) / 100).toFixed(2)}` : `${Math.abs(p)}p`}</span>`; };
-const fmtTime = (iso, withDay = true) => new Intl.DateTimeFormat("en-GB", withDay
-  ? { weekday: "short", hour: "2-digit", minute: "2-digit", timeZone: TZ }
-  : { hour: "2-digit", minute: "2-digit", timeZone: TZ }).format(new Date(iso));
+// Formatters are slow to make and these run hundreds of times a screen, so make each once and remember answers.
+const dtf = (loc, o) => { const f = new Intl.DateTimeFormat(loc, { ...o, timeZone: TZ }), seen = new Map(); return (iso) => { let v = seen.get(iso); if (v === undefined) { v = f.format(new Date(iso)); if (seen.size > 3000) seen.clear(); seen.set(iso, v); } return v; }; };
+const F_DAYTIME = dtf("en-GB", { weekday: "short", hour: "2-digit", minute: "2-digit" }), F_TIME = dtf("en-GB", { hour: "2-digit", minute: "2-digit" });
+const fmtTime = (iso, withDay = true) => (withDay ? F_DAYTIME : F_TIME)(iso);
 // Days in UK time (round 3): "Today", "Tomorrow", else "Mon 9 Nov".
-const dayKey = (iso) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
+const dayKey = dtf("en-CA", { year: "numeric", month: "2-digit", day: "2-digit" });
 const dayOffset = (iso) => Math.round((Date.parse(dayKey(iso)) - Date.parse(dayKey(new Date().toISOString()))) / 86400000);
-const dayLong = (iso) => new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: TZ }).format(new Date(iso));
-const dayShort = (iso) => new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: TZ }).format(new Date(iso));
+const dayLong = dtf("en-GB", { weekday: "short", day: "numeric", month: "short" });
+const dayShort = dtf("en-GB", { weekday: "short" });
 const dayWord = (iso) => { const d = dayOffset(iso); return d === 0 ? "Today" : d === 1 ? "Tomorrow" : dayLong(iso); };
 
 // Fractional odds (display only: every sum uses the decimal price).
@@ -56,14 +57,16 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem("evens." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem("evens." + k, JSON.stringify(v)); } catch { /* storage unavailable: keep in memory */ } },
 };
-const DEFAULTS = { monthlyLimit: 100, myBooks: null, minP: 0.68, maxLeg: 1.45 };
+const DEFAULTS = { monthlyLimit: 100, myBooks: null, minP: 0.6, maxLeg: 1.6 };
 let settings = Object.assign({}, DEFAULTS, store.get("settings", {}));
 // Round 2 preferences live in evens.prefs.
 // comps: which competitions go on the reels ([] = all). fav_book: your main bookie (null = any).
-const PREF_DEFAULTS = { odds_format: "fraction", sound: true, vibration: true, min_edge: -0.02, legs_per_slip: "mix", sweet_spot: [1.17, 1.33], comps: [], fav_book: null, day_range: "7", start_room: "home", v: 2 };
+const PREF_DEFAULTS = { odds_format: "fraction", sound: true, vibration: true, min_edge: -0.02, legs_per_slip: "mix", sweet_spot: [1.17, 1.33], comps: [], fav_book: null, win: "h6", sports: [], start_room: "home", v: 3 };
 let prefs = Object.assign({}, PREF_DEFAULTS, store.get("prefs", {}));
 // 24 Dec 2026: 3-4 legs instead of 4-5, and Bet365 only. Older saved choices for these no longer fit.
 if ((store.get("prefs", {}).v || 1) < 2) { ["min_edge", "legs_per_slip", "sweet_spot", "fav_book", "v"].forEach((k) => (prefs[k] = PREF_DEFAULTS[k])); settings.myBooks = null; store.set("settings", settings); store.set("prefs", prefs); }
+// Windows are wider now, so legs up to 3/5 are allowed: with few games on, that's the only way near evens.
+if ((store.get("prefs", {}).v || 1) < 3) { settings.minP = DEFAULTS.minP; settings.maxLeg = DEFAULTS.maxLeg; prefs.comps = []; prefs.v = 3; store.set("settings", settings); store.set("prefs", prefs); }
 const savePrefs = () => store.set("prefs", prefs);
 let bets = store.get("bets", []);
 let slip = store.get("slip", null); // shared by the machine and Build a bet
@@ -72,7 +75,7 @@ const saveBets = () => store.set("bets", bets);
 const saveSlip = () => store.set("slip", slip);
 
 // ---------- data ----------
-let PROJ = null, DATA = null, HIST = null, LIVE = null, FIX = {}, LEGS = {}, BOOKS = {}, BOOKCHECK = {}, SLIP_BOOKS = [], WINDOWS = [];
+let PROJ = null, DATA = null, HIST = null, LIVE = null, FIX = {}, LEGS = {}, BOOKS = {}, BOOKCHECK = {}, SLIP_BOOKS = [];
 const EXCHANGES = ["betfair-ex", "matchbook"];
 const myBooks = () => { const m = (settings.myBooks || SLIP_BOOKS).filter((b) => SLIP_BOOKS.includes(b)); return m.length ? m : SLIP_BOOKS; };
 const bookName = (b) => BOOKS[b] || b;
@@ -97,7 +100,7 @@ async function load() {
   BOOKCHECK = Object.fromEntries(DATA.books.map((b) => [b.slug, !!b.check]));
   SLIP_BOOKS = DATA.books.filter((b) => b.slips !== false && !EXCHANGES.includes(b.slug)).map((b) => b.slug);
   applyTrust();
-  WINDOWS = (DATA.windows || []).slice().sort((a, b) => a.start_utc.localeCompare(b.start_utc));
+  POOL = null;
   $("#oddsStamp").textContent = `Odds checked ${fmtTime(DATA.odds_taken_at)}`;
   autoSettleBets();
   liveSettleBets();
@@ -120,9 +123,6 @@ function applyTrust() {
     const e = p * l.p_win + (l.p_void || 0) - 1;
     if (e > 0) l.p_win -= (e - believed(e, l.source, l.trust)) / p;
   });
-  (DATA.windows || []).forEach((w) => w.bookies.forEach((b) => b.fixtures.forEach((f) => f.legs.forEach((l) => {
-    if (l.edge > 0) { const e = believed(l.edge, l.fair_source, l.trust); l.fair_p -= (l.edge - e) / l.price; l.edge = e; }
-  }))));
 }
 
 // ---------- live scores ----------
@@ -267,30 +267,83 @@ function renderLiveStrip() {
   });
 }
 
-// ---------- pools ----------
-const windowById = (id) => WINDOWS.find((w) => w.id === id);
+// ---------- which sport, which country: for spotting games quickly ----------
+const SPORTS = [[10, "Football", "⚽"], [14, "American", "🏈"], [11, "Basketball", "🏀"], [15, "Ice hockey", "🏒"], [19, "Darts", "🎯"], [26, "Rugby", "🏉"], [27, "Cricket", "🏏"], [23, "Volleyball", "🏐"]];
+const sportIcon = (id) => SPORTS.find((x) => x[0] === id)?.[2] || "🏅";
+const sportName = (id) => SPORTS.find((x) => x[0] === id)?.[1] || "Other sport";
+const ISO = { Algeria: "DZ", Australia: "AU", Austria: "AT", Belgium: "BE", Britain: "GB", China: "CN", Czechia: "CZ", Egypt: "EG", Europe: "EU", Finland: "FI", France: "FR", Germany: "DE", Greece: "GR", Indonesia: "ID", Israel: "IL", Italy: "IT", Japan: "JP", Lithuania: "LT", Morocco: "MA", Netherlands: "NL", "New Zealand": "NZ", "Northern Ireland": "GB", Poland: "PL", Portugal: "PT", Russia: "RU", "Saudi Arabia": "SA", "South Korea": "KR", Spain: "ES", Sweden: "SE", Switzerland: "CH", Thailand: "TH", Tunisia: "TN", Turkey: "TR", UAE: "AE", USA: "US" };
+const HOME_NATIONS = { England: "gbeng", Scotland: "gbsct", Wales: "gbwls" };
+function flag(country) {
+  if (HOME_NATIONS[country]) return "\u{1F3F4}" + [...HOME_NATIONS[country]].map((c) => String.fromCodePoint(0xE0000 + c.charCodeAt(0))).join("") + "\u{E007F}";
+  const iso = ISO[country];
+  return iso ? [...iso].map((c) => String.fromCodePoint(0x1F1A5 + c.charCodeAt(0))).join("") : "🌍";
+}
+const sportBadge = (sport, country) => `<span class="badge" role="img" aria-label="${esc(sportName(sport))}, ${esc(country || "international")}"><span aria-hidden="true">${sportIcon(sport)}</span><span aria-hidden="true">${flag(country)}</span></span>`;
+const fxBadge = (fid) => sportBadge(FIX[fid]?.sport, FIX[fid]?.country);
+
+// ---------- time windows (24 Dec 2026): everything from now to N hours ahead, or a whole day ----------
+// They roll with the clock. The machine, Build a bet and On next all share the one you pick.
+const HOURS = [2, 4, 6, 10, 24];
+const notStarted = (iso) => Date.parse(iso) > Date.now() + 2 * 60 * 1000;
+let winMemo = null;
+function winList() { // rebuilt at most every 30 seconds
+  const stamp = Math.floor(Date.now() / 30000);
+  if (winMemo?.stamp === stamp && winMemo.data === DATA) return winMemo.out;
+  const out = HOURS.map((h) => ({ id: `h${h}`, chip: `${h}h`, label: `next ${h} hours`, has: (iso) => Date.parse(iso) - Date.now() <= h * 3600e3 }));
+  const days = [...new Set(Object.values(FIX).map((f) => f.kickoff).concat((DATA?.board || []).map((g) => g.ko)).filter(notStarted).map(dayKey))].sort();
+  days.filter((d) => d > dayKey(new Date().toISOString())).slice(0, 3).forEach((d) => {
+    const at = `${d}T12:00:00Z`;
+    out.push({ id: `d${d}`, chip: dayOffset(at) === 1 ? "Tomorrow" : dayShort(at), label: dayOffset(at) === 1 ? "tomorrow" : dayLong(at), has: (iso) => dayKey(iso) === d });
+  });
+  winMemo = { stamp, data: DATA, out };
+  return out;
+}
+const windowById = (id) => winList().find((w) => w.id === id) || null;
+const curWin = () => windowById(prefs.win) || windowById("h6");
+const inWin = (iso, w = curWin()) => notStarted(iso) && w.has(iso);
+
+// Every usable bet, per bookie and match. Bad prices are out: over seven weeks, legs more than
+// 3% below fair lost about 5% each. "own" = only this bookie prices it, so it's unchecked.
+let POOL = null, poolCache = {};
+function allPool(bookie) {
+  if (!POOL) { POOL = {}; poolCache = {}; }
+  if (POOL[bookie]) return POOL[bookie];
+  const by = {};
+  DATA.legs.forEach((l) => {
+    const price = l.prices[bookie], f = FIX[l.fixture_id];
+    if (!price || !f || price < 1.02 || price > 1.6 || l.p_win < 0.6) return;
+    const edge = price * l.p_win + (l.p_void || 0) - 1;
+    if (l.source !== "own" && edge < -0.03) return;
+    const fx = (by[f.id] ||= { fixture_id: f.id, home: f.home, away: f.away, home_short: f.home_short, away_short: f.away_short, league: f.league, country: f.country, sport: f.sport, kickoff_utc: f.kickoff, legs: [] });
+    fx.legs.push({ leg_id: l.id, label: l.label, market_type: l.market, price, fair_p: l.p_win, p_void: l.p_void || 0, edge, fair_source: l.source, short: l.short, why: l.why });
+  });
+  const list = Object.values(by).sort((a, b) => a.kickoff_utc.localeCompare(b.kickoff_utc) || a.home.localeCompare(b.home));
+  list.forEach((f) => f.legs.sort((a, b) => b.edge - a.edge || a.price - b.price));
+  return (POOL[bookie] = list);
+}
 function rawPool(windowId, bookie) {
   const w = windowById(windowId);
-  return w ? (w.bookies.find((b) => b.bookie === bookie) || null) : null;
+  if (!w || !bookie) return null;
+  const list = allPool(bookie), key = `${windowId}|${bookie}|${Math.floor(Date.now() / 30000)}`;
+  if (!poolCache[key]) { if (Object.keys(poolCache).length > 30) poolCache = {}; poolCache[key] = { bookie, fixtures: list.filter((f) => inWin(f.kickoff_utc, w)) }; }
+  return poolCache[key];
 }
-// ---------- game select: which competitions go on the reels ----------
-// Grouped by OddsPapi tournament id (config/settings.json leagues).
+
+// ---------- which games: sport first, then competitions within football ----------
 const COMPS = [
   { id: "prem", name: "Prem", long: "Premier League", ids: [17] },
-  { id: "nfl", name: "American", long: "American football", ids: [31, 27625], sport: 14 },
   { id: "efl", name: "EFL", long: "EFL", ids: [18, 24, 25] },
-  { id: "nba", name: "Basketball", long: "basketball", ids: [132], sport: 11 },
-  { id: "nhl", name: "Hockey", long: "ice hockey", ids: [234], sport: 15 },
-  { id: "darts", name: "Darts", long: "darts", ids: [616] },
-  { id: "cups", name: "Cups", long: "cup", ids: [19, 21, 347] },
+  { id: "cups", name: "Cups", long: "cup", ids: [19, 21, 347, 96, 370] },
   { id: "scot", name: "Scotland", long: "Scottish", ids: [36, 206, 207, 209] },
   { id: "euro", name: "Euro nights", long: "European", ids: [7, 679, 34480] },
-  { id: "abroad", name: "Abroad", long: "overseas league", ids: [35, 8, 23, 34, 37, 238, 38, 52, 185, 44, 54, 53, 182, 955, 136] },
+  { id: "abroad", name: "Abroad", long: "overseas league", ids: [35, 8, 23, 34, 37, 238, 38, 52, 185, 44, 54, 53, 182, 955, 136, 808, 937, 971, 984, 841, 1032, 1015] },
   { id: "other", name: "Others", long: "other", ids: [] },
 ];
-const compOf = (fid) => { const lid = FIX[fid]?.league_id, sp = FIX[fid]?.sport; return (COMPS.find((c) => c.ids.includes(lid) || (c.sport && c.sport === sp)) || COMPS[COMPS.length - 1]).id; };
-const inComps = (fid) => !prefs.comps?.length || prefs.comps.includes(compOf(fid));
-const scopeName = () => (prefs.comps || []).map((c) => COMPS.find((x) => x.id === c)?.name).filter(Boolean).join(" + ");
+const compOf = (lid) => (COMPS.find((c) => c.ids.includes(lid)) || COMPS[COMPS.length - 1]).id;
+const footballOnly = () => prefs.sports?.length === 1 && prefs.sports[0] === 10;
+const wanted = (sport, league) => (!prefs.sports?.length || prefs.sports.includes(sport)) && (!footballOnly() || !prefs.comps?.length || prefs.comps.includes(compOf(league)));
+const inComps = (fid) => !!FIX[fid] && wanted(FIX[fid].sport, FIX[fid].league_id);
+const scopeName = () => (footballOnly() && prefs.comps?.length ? prefs.comps.map((c) => COMPS.find((x) => x.id === c)?.name).filter(Boolean).join(" + ") : (prefs.sports || []).map(sportName).join(" + "));
 const legOk = (l) => l.fair_p >= settings.minP && l.price <= settings.maxLeg;
 
 // The pool with your filters applied (used for spins and adding legs).
@@ -301,40 +354,15 @@ function pool(windowId, bookie) {
     legs: f.legs.filter(legOk),
   })).filter((f) => f.legs.length);
 }
-// Matches with usable legs in the chosen day range, per competition group (your bookies only).
-function compCounts() {
-  const seen = {};
-  for (const w of upcoming()) for (const b of w.bookies) {
-    if (!myBooks().includes(b.bookie)) continue;
-    for (const f of b.fixtures) if (f.legs.some(legOk)) (seen[compOf(f.fixture_id)] ||= new Set()).add(f.fixture_id);
-  }
-  return Object.fromEntries(Object.entries(seen).map(([k, v]) => [k, v.size]));
-}
+// Matches with a usable bet, for the numbers on the filter buttons.
+const usable1 = (w, test) => allPool(slipBook()).filter((f) => inWin(f.kickoff_utc, w) && test(f) && f.legs.some(legOk)).length;
+const slipBook = () => (slip && myBooks().includes(slip.bookie) ? slip.bookie : prefs.fav_book && myBooks().includes(prefs.fav_book) ? prefs.fav_book : myBooks()[0]);
 function findLeg(windowId, bookie, legId) {
   const p = rawPool(windowId, bookie);
   if (!p) return null;
   for (const fx of p.fixtures) for (const leg of fx.legs) if (leg.leg_id === legId) return { fx, leg };
   return null;
 }
-const upcomingAll = () => WINDOWS.filter((w) => Date.parse(w.start_utc) > Date.now() + 2 * 60 * 1000);
-// Day range (round 3): Today · Tomorrow · Next 7 days · Next 14 days. Sets the scope with the league chips.
-const RANGES = [["today", "Today"], ["tomorrow", "Tomorrow"], ["7", "Next 7 days"], ["14", "Next 14 days"]];
-function inRange(iso, r = prefs.day_range) {
-  const d = dayOffset(iso);
-  return r === "today" ? d === 0 : r === "tomorrow" ? d === 1 : r === "14" ? d < 14 : d < 7;
-}
-const upcoming = () => upcomingAll().filter((w) => inRange(w.start_utc));
-// Only offer ranges the data covers: a range is off if it adds no kick-offs.
-function rangeAvailable(r) {
-  const ws = upcomingAll().filter((w) => booksFor(w).length);
-  if (r === "today") return ws.some((w) => dayOffset(w.start_utc) === 0);
-  if (r === "tomorrow") return ws.some((w) => dayOffset(w.start_utc) === 1);
-  if (r === "7") return ws.some((w) => dayOffset(w.start_utc) < 7);
-  return ws.some((w) => dayOffset(w.start_utc) >= 7 && dayOffset(w.start_utc) < 14);
-}
-const rangeName = (r = prefs.day_range) => (RANGES.find((x) => x[0] === r) || RANGES[2])[1];
-const booksFor = (w) => w.bookies.map((b) => b.bookie).filter((b) => myBooks().includes(b));
-
 // ---------- the shared slip ----------
 function resolve(s = slip) {
   if (!s) return [];
@@ -356,13 +384,14 @@ function bandFit(price) {
   if (price < lo) { const e = lo - 0.06; return price < e ? 0.1 : 0.3 + (0.7 * (price - e)) / (lo - e); }
   const e = hi + 0.09; return price > e ? 0.1 : 0.3 + (0.7 * (e - price)) / (e - hi);
 }
-const legWeight = (leg) => Math.max(leg.edge, 0.001) * bandFit(leg.price);
+// Value first, nudged towards useful prices; unchecked prices last.
+const legWeight = (leg) => leg.edge - 0.03 * (1 - bandFit(leg.price)) - (leg.fair_source === "own" ? 0.05 : 0);
 const sizeOptions = () => (prefs.legs_per_slip === 3 ? [3] : prefs.legs_per_slip === 4 ? [4] : [3, 4]);
 const FIT_PENALTY = 0.03;
 
 /* Every combination of legs from unused matches (plus the held legs) that lands
    in the evens zone with `sizes` legs in total. Returns [{picks, ev, odds, fit, score}]. */
-function searchCombos(windowId, bookie, heldLegs, sizes, nodeCap = 120000) {
+function searchCombos(windowId, bookie, heldLegs, sizes, unchecked = false, nodeCap = 120000) {
   const heldR = heldLegs.map((l) => findLeg(windowId, bookie, l.leg_id)).filter(Boolean);
   const heldFx = new Set(heldLegs.map((l) => l.fixture_id));
   let o0 = 1, v0 = 1, f0 = 0;
@@ -371,9 +400,9 @@ function searchCombos(windowId, bookie, heldLegs, sizes, nodeCap = 120000) {
   if (!ks.size) return [];
   const maxK = Math.max(...ks);
   const perFx = {}, items = [];
-  pool(windowId, bookie).filter((f) => !heldFx.has(f.fixture_id)).forEach((fx) => fx.legs.forEach((leg) => items.push({ fx, leg, w: legWeight(leg) })));
+  pool(windowId, bookie).filter((f) => !heldFx.has(f.fixture_id)).forEach((fx) => fx.legs.forEach((leg) => { if (unchecked || leg.fair_source !== "own") items.push({ fx, leg, w: legWeight(leg) }); }));
   items.sort((a, b) => b.w - a.w || b.leg.edge - a.leg.edge);
-  const top = items.filter((it) => (perFx[it.fx.fixture_id] = (perFx[it.fx.fixture_id] || 0) + 1) <= 3).slice(0, 28)
+  const top = items.filter((it) => (perFx[it.fx.fixture_id] = (perFx[it.fx.fixture_id] || 0) + 1) <= 3).slice(0, 36)
     .sort((a, b) => a.leg.price - b.leg.price);
   const found = [], chosen = [], used = new Set();
   let nodes = 0;
@@ -397,9 +426,12 @@ function searchCombos(windowId, bookie, heldLegs, sizes, nodeCap = 120000) {
   return found;
 }
 function combosWithFallback(windowId, bookie, held) {
-  let found = searchCombos(windowId, bookie, held, sizeOptions());
-  if (!found.length) found = searchCombos(windowId, bookie, held, [2]); // only when 3–4 can't be done
-  return found;
+  // Checked prices first, 3-4 legs before 2; unchecked prices only when nothing else gets near evens.
+  for (const [sizes, un] of [[sizeOptions(), false], [[2], false], [sizeOptions(), true], [[2], true]]) {
+    const found = searchCombos(windowId, bookie, held, sizes, un);
+    if (found.length) return found;
+  }
+  return [];
 }
 function applyCombo(choice, held) {
   const legs = held.map((l) => Object.assign({}, l)).concat(choice.picks.map((p) => ({ fixture_id: p.fx.fixture_id, leg_id: p.leg.leg_id, held: false })));
@@ -408,63 +440,25 @@ function applyCombo(choice, held) {
   saveSlip();
 }
 
-// The best-scoring slip for a window: highest edge among 3–4 short legs (item 8).
-function bestSlipFor(w, favOnly = false) {
-  let best = null;
-  const fav = prefs.fav_book;
-  const books = favOnly && fav ? booksFor(w).filter((b) => b === fav) : booksFor(w);
-  for (const bk of books) {
-    const found = combosWithFallback(w.id, bk, []);
-    for (const c of found) {
-      const meets = c.ev >= prefs.min_edge;
-      const rank = (meets ? 1 : 0) * 10 + c.score;
-      if (!best || rank > best.rank) best = { rank, bookie: bk, combo: c, meets };
-    }
-  }
-  return best;
-}
-
+let fallbackNote = null; // shown once on the machine when it had to look further ahead
 function ensureSlip() {
-  const valid = slip && windowById(slip.window_id) && Date.parse(windowById(slip.window_id).start_utc) > Date.now()
-    && myBooks().includes(slip.bookie) && resolve().length >= MIN_LEGS;
-  if (valid) {
-    slip.legs = slip.legs.filter((l) => findLeg(slip.window_id, slip.bookie, l.leg_id));
-    saveSlip();
-    return;
+  const legs = slip ? slip.legs.filter((l) => FIX[l.fixture_id] && notStarted(FIX[l.fixture_id].kickoff) && findLeg(slip.window_id, slip.bookie, l.leg_id)) : [];
+  if (slip && windowById(slip.window_id) && myBooks().includes(slip.bookie) && legs.length >= MIN_LEGS && legs.length === slip.legs.length) return;
+  rebuildSlip(true);
+}
+/* A fresh slip for the window and sports you've picked. When the app opens and there's nothing
+   near evens that soon, it looks further ahead and says so; when you pick a window, it doesn't. */
+function rebuildSlip(widen = false) {
+  const bk = slipBook(), stake = slip?.stake || 10, ids = winList().map((w) => w.id), at = Math.max(0, ids.indexOf(curWin().id));
+  for (const id of widen ? ids.slice(at) : [curWin().id]) {
+    slip = { window_id: id, bookie: bk, stake, legs: [] };
+    if (!spin().ok) continue;
+    if (id !== curWin().id) { fallbackNote = `Nothing near evens in the ${curWin().label}, so this looks at the ${windowById(id).label.replace(/^next/, "next")}.`; prefs.win = id; savePrefs(); }
+    return true;
   }
-  if (rebuildSlip()) return;
-  const w = upcoming().find((x) => booksFor(x).length);
-  if (!w) { slip = null; saveSlip(); return; }
-  slip = { window_id: w.id, bookie: booksFor(w)[0], stake: slip?.stake || 10, legs: [] };
-  fillTo(4); sortSlip(); saveSlip();
+  slip = null; saveSlip();
+  return false;
 }
-
-/* A fresh slip for the current filters: the next kick-off where your main bookie
-   can make one, else the next kick-off where any of your bookies can. */
-function pickFresh() {
-  const passes = prefs.fav_book ? [true, false] : [false];
-  for (const favOnly of passes) for (const w of upcoming()) {
-    if (!booksFor(w).length) continue;
-    const best = bestSlipFor(w, favOnly);
-    if (best) return { w, best };
-  }
-  return null;
-}
-let fallbackNote = null; // shown once on the machine when your bookie couldn't make a slip
-function rebuildSlip() {
-  const found = pickFresh();
-  if (!found) return false;
-  const fav = prefs.fav_book;
-  fallbackNote = fav && found.best.bookie !== fav && myBooks().includes(fav)
-    ? `${bookName(fav)} hasn't priced enough matches to make a slip near evens, so this one's at ${bookName(found.best.bookie)}.` : null;
-  slip = { window_id: found.w.id, bookie: found.best.bookie, stake: slip?.stake || 10, legs: [] };
-  applyCombo(found.best.combo, []);
-  recordScope();
-  return true;
-}
-
-// The slip remembers the scope it was built in, so the machine and Build a bet agree.
-function recordScope() { if (slip) { slip.league = (prefs.comps || []).slice(); slip.day_range = prefs.day_range; saveSlip(); } }
 function sortSlip() {
   const ko = (l) => findLeg(slip.window_id, slip.bookie, l.leg_id)?.fx.kickoff_utc || "";
   slip.legs.sort((a, b) => ko(a).localeCompare(ko(b)));
@@ -497,39 +491,32 @@ function fillTo(n) {
    minimum edge, takes the best available and says so ("Thin pickings"). */
 function spin() {
   const held = slip.legs.filter((l) => l.held);
-  if (held.length >= Math.max(...sizeOptions(), 6)) return { ok: false, why: "Every reel is held · release one" };
+  if (held.length >= Math.max(...sizeOptions())) return { ok: false, why: "Every reel is held · release one" };
   const found = combosWithFallback(slip.window_id, slip.bookie, held);
-  if (!found.length) return { ok: false, why: "Nothing fits with those holds · release one" };
-  const current = slip.legs.filter((l) => !l.held).map((l) => l.leg_id).sort().join("|");
+  if (!found.length) return { ok: false, why: held.length ? "Nothing fits with those holds · release one" : `Nothing near evens in the ${curWin().label}` };
   const key = (c) => c.picks.map((p) => p.leg.leg_id).sort().join("|");
-  let pickFrom = found.filter((c) => c.ev >= prefs.min_edge);
-  let thin = null;
-  if (!pickFrom.length) {
-    const best = found.slice().sort((a, b) => b.score - a.score)[0];
-    thin = best.ev;
-    pickFrom = [best];
-  } else {
-    pickFrom = pickFrom.sort((a, b) => b.score - a.score).slice(0, 60);
-    if (pickFrom.length > 1) pickFrom = pickFrom.filter((c) => key(c) !== current);
-  }
-  // Weight: edge (exp) times each leg's sweet-spot fit.
-  const weights = pickFrom.map((c) => Math.exp(30 * c.ev) * c.picks.reduce((m, p) => m * bandFit(p.leg.price), 1));
-  let r = Math.random() * weights.reduce((a, b) => a + b, 0), choice = pickFrom[0];
-  for (let i = 0; i < pickFrom.length; i++) { r -= weights[i]; if (r <= 0) { choice = pickFrom[i]; break; } }
-  const same = key(choice) === current;
+  const current = slip.legs.filter((l) => !l.held).map((l) => l.leg_id).sort().join("|");
+  const best = found.sort((a, b) => b.score - a.score);
+  const good = best.filter((c) => c.ev >= prefs.min_edge);
+  // Nothing at your price? Still give a choice, from the dozen that cost least, and say so.
+  const list = (good.length ? good.slice(0, 60) : best.slice(0, 12)), fresh = list.filter((c) => key(c) !== current);
+  const from = fresh.length ? fresh : list;
+  const weights = from.map((c) => Math.exp(30 * c.ev) * c.picks.reduce((m, p) => m * bandFit(p.leg.price), 1));
+  let x = Math.random() * weights.reduce((a, b) => a + b, 0), choice = from[0];
+  for (let i = 0; i < from.length; i++) { x -= weights[i]; if (x <= 0) { choice = from[i]; break; } }
   applyCombo(choice, held);
-  return { ok: true, same, thin };
+  return { ok: true, same: key(choice) === current, thin: good.length ? null : choice.ev };
 }
 
 // ---------- router ----------
 const PAGES = ["home", "next", "table", "play", "build", "winnings", "payout"];
-function route() {
+function route(stay = false) {
   const page = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : prefs.start_room === "next" ? "next" : "home";
   PAGES.forEach((p) => ($("#" + p).hidden = p !== page));
   if (!DATA) return;
   roomTransition(page);
   ({ home: renderMachine, next: renderNext, table: renderTable, play: renderPlay, build: renderBuild, winnings: renderBets, payout: renderRecord })[page]();
-  window.scrollTo({ top: 0 });
+  if (stay !== true) window.scrollTo({ top: 0 });
 }
 window.addEventListener("hashchange", route);
 
@@ -680,13 +667,16 @@ document.querySelectorAll("[data-bulbs]").forEach((el) => {
   el.innerHTML = Array.from({ length: n }, (_, i) => `<span class="bulb${(i + off) % 2 ? " alt" : ""}"></span>`).join("");
 });
 
+const slipTimes = () => numbers().legs.map((r) => r.fx.kickoff_utc).sort();
+function slipLabel() {
+  const t = slipTimes();
+  if (!t.length) return "";
+  const a = t[0], b = t[t.length - 1], one = `${dayWord(a)} ${fmtTime(a, false)}`;
+  return a === b ? one : dayKey(a) === dayKey(b) ? `${one}–${fmtTime(b, false)}` : `${one} – ${dayShort(b)} ${fmtTime(b, false)}`;
+}
 function marqueeTime() {
-  const legs = numbers().legs;
-  const first = legs.map((r) => r.fx.kickoff_utc).sort()[0] || windowById(slip.window_id)?.start_utc;
-  if (!first) return "";
-  const mins = (Date.parse(first) - Date.now()) / 60000;
-  const t = `${dayWord(first)} ${fmtTime(first, false)}`;
-  return mins <= 180 ? `${t} · ${countdown(first).replace("kicks off ", "")}` : t;
+  const first = slipTimes()[0];
+  return first ? `${slipLabel()} · ${(Date.parse(first) - Date.now()) / 60000 <= 600 ? `first ${countdown(first).replace("kicks off ", "")}` : bookName(slip.bookie)}` : "";
 }
 const slipSpansDays = () => new Set(numbers().legs.map((r) => dayKey(r.fx.kickoff_utc))).size > 1;
 function countdown(iso) {
@@ -703,7 +693,7 @@ const shortLabel = (fx, label) => label.split(fx.home).join(code(fx, "home")).sp
 
 function reelFace({ fx, leg }, spans = slipSpansDays()) {
   const when = spans ? `${dayShort(fx.kickoff_utc).toUpperCase()} ${fmtTime(fx.kickoff_utc, false)}` : fmtTime(fx.kickoff_utc, false);
-  return `<div class="face"><span class="fxl" aria-label="${esc(`${fx.home} v ${fx.away}, ${dayWord(fx.kickoff_utc)} ${fmtTime(fx.kickoff_utc, false)}`)}"><span>${esc(code(fx, "home"))} v ${esc(code(fx, "away"))}</span><span>${esc(when)}</span></span><span class="lbl" data-short="${esc(leg.short || shortLabel(fx, leg.label))}"><span class="t">${esc(leg.label)}</span></span><span class="px num">${oddsH(leg.price)}</span></div>`;
+  return `<div class="face">${fxBadge(fx.fixture_id)}<span class="fxl" aria-label="${esc(`${fx.home} v ${fx.away}, ${dayWord(fx.kickoff_utc)} ${fmtTime(fx.kickoff_utc, false)}`)}"><span>${esc(code(fx, "home"))} v ${esc(code(fx, "away"))}</span><span>${esc(when)}</span></span><span class="lbl" data-short="${esc(leg.short || shortLabel(fx, leg.label))}"><span class="t">${esc(leg.label)}</span></span><span class="px num">${oddsH(leg.price)}</span></div>`;
 }
 // Shrink a reel label in steps (to 12px), up to 3 lines, never clipped sideways;
 // if it still won't fit, swap team names for their codes ("SAM to score").
@@ -713,9 +703,10 @@ function fitLabels(root = document) {
     if (!t) return;
     const max = parseFloat(getComputedStyle(el).getPropertyValue("--lbl-max")) || 14;
     const fits = () => t.scrollWidth <= el.clientWidth + 1 && t.offsetHeight <= Math.ceil(parseFloat(getComputedStyle(t).lineHeight) * 3) + 1;
-    const tryAll = () => { for (let size = max; size >= 12; size--) { t.style.fontSize = `${size}px`; if (fits()) return true; } return false; };
-    if (tryAll()) return;
-    if (el.dataset.short && t.textContent !== el.dataset.short) { t.textContent = el.dataset.short; tryAll(); }
+    const tryAll = (min = 12) => { for (let size = max; size >= min; size--) { t.style.fontSize = `${size}px`; if (fits()) return true; } return false; };
+    if (tryAll(Math.min(16, max))) return; // full names if they fit at a readable size, else team codes
+    if (el.dataset.short && t.textContent !== el.dataset.short) { t.textContent = el.dataset.short; }
+    tryAll();
   });
 }
 
@@ -731,20 +722,23 @@ function renderMachine(opts = {}) {
     return;
   }
   leaveSweat();
-  renderGameSelect(); renderBookPill();
+  renderFilters(); renderBookPill();
   if (fallbackNote && !spinning) { const n = fallbackNote; fallbackNote = null; setTimeout(() => flashStatus(n), 0); }
   const cand = sweatCandidate();
   const wb = $("#watchBtn");
   wb.hidden = !cand;
   if (cand) { const pr = betProgress(cand); wb.textContent = `▶ Watch your ${cand.bookName} bet live · ${pr.landed} of ${cand.legIds.length} in`; }
+  $("#cabinet").classList.toggle("no-slip", !slip);
   if (!slip) {
-    where.textContent = `No kick-offs with prices · ${rangeName().toLowerCase()} ▾`;
-    $("#reels").innerHTML = ""; $("#holds").innerHTML = ""; $("#nudges").innerHTML = "";
-    $("#mOdds").textContent = "–"; $("#mStats").textContent = "";
+    where.textContent = `${bookName(slipBook())} prices from ${fmtTime(DATA.odds_taken_at)}`;
+    $("#holds").innerHTML = ""; $("#nudges").innerHTML = "";
+    $("#mOdds").textContent = "–"; if (!statusTimer) $("#mStats").textContent = "";
     ticket.innerHTML = ""; ticket.hidden = true;
+    const n = usable1(curWin(), (f) => inComps(f.fixture_id)), next = winList().find((w) => usable1(w, (f) => inComps(f.fixture_id)) >= 2 && w.id !== prefs.win);
+    $("#reels").innerHTML = `<div class="reel-none"><b>${n ? `Only ${plural(n, "priced game")}` : "No priced games"} in the ${esc(curWin().label)}${scopeName() ? ` for ${esc(scopeName().toLowerCase())}` : ""}</b>
+      <span>${n ? "That can't get near evens." : "More prices arrive through the day."}</span>${next ? `<button class="chip" data-win="${next.id}">Look at the ${esc(next.label)}</button>` : ""}</div>`;
   } else {
     where.textContent = marqueeTime();
-    where.setAttribute("aria-label", `Kick-off ${marqueeTime()}. Tap to change the day, kick-off or bookie`);
     const nums = numbers();
     const n = nums.legs.length;
     const reels = $("#reels"), holds = $("#holds"), nudges = $("#nudges");
@@ -803,8 +797,8 @@ function fairLine(nums) {
   if (!nums.legs.length) return "";
   // Decimals here even in fraction mode: fractions round away the difference.
   const unchecked = nums.legs.filter(({ leg }) => leg.fair_source === "own").length;
-  if (unchecked) return `${unchecked} of ${nums.legs.length} prices not checked · nobody else prices ${unchecked > 1 ? "them" : "it"}`;
-  return `Fair price ${(1 / nums.chance).toFixed(2)}, you're getting ${nums.odds.toFixed(2)} · ${nums.ev < -0.03 ? "No bet, just for fun: " : ""}${perTenner(nums.ev)}`;
+  if (unchecked) return `${unchecked} of ${nums.legs.length} prices not checked · no second price to compare`;
+  return `Fair ${(1 / nums.chance).toFixed(2)}, you get ${nums.odds.toFixed(2)} · ${nums.ev < -0.03 ? "For fun: " : ""}${perTenner(nums.ev)}`;
 }
 
 // ---------- the printed ticket (item 1) ----------
@@ -812,7 +806,7 @@ function fairLine(nums) {
 let ticketState = { copied: false };
 function ticketRows() {
   return numbers().legs.map(({ fx, leg }) => ({ time: fmtTime(fx.kickoff_utc, false), day: dayKey(fx.kickoff_utc), ko: fx.kickoff_utc,
-    match: `${fx.home} v ${fx.away}`, league: fx.league || "", label: leg.label, price: leg.price }));
+    match: `${fx.home} v ${fx.away}`, league: fx.league || "", label: leg.label, price: leg.price, badge: fxBadge(fx.fixture_id) }));
 }
 // "TOMORROW · SUN 8 NOV" once, then a second header only for a leg on another day.
 const dayHeader = (iso) => { const w = dayWord(iso), l = dayLong(iso); return (w === l ? l : `${w} · ${l}`).toUpperCase(); };
@@ -824,7 +818,7 @@ function renderTicket(print) {
   t.innerHTML = `${ticketRows().map((r) => {
       const head = r.day !== lastDay ? `<div class="tk-day">${esc(dayHeader(r.ko))}</div>` : "";
       lastDay = r.day;
-      return `${head}<div class="tk-row"><span class="tk-fx">${esc(r.time)} · ${esc(r.match)}${r.league ? ` · ${esc(r.league)}` : ""}</span>
+      return `${head}<div class="tk-row"><span class="tk-fx">${r.badge} ${esc(r.time)} · ${esc(r.match)}${r.league ? ` · ${esc(r.league)}` : ""}</span>
       <span class="tk-leg"><span>${esc(r.label)}</span><b class="num">${oddsH(r.price)}</b></span></div>`;
     }).join("")}
     ${BOOKCHECK[slip.bookie] ? `<div class="tk-check">${esc(bookName(slip.bookie))}'s prices reach us on a delay. Check each one in the ${esc(bookName(slip.bookie))} app before you place it.</div>` : ""}
@@ -874,7 +868,7 @@ async function shareTicket() {
   g.fillStyle = "#5C0F1B"; g.fillRect(0, 0, Wd, Hd);
   g.fillStyle = "#FFD23F"; g.font = "400 28px Bungee, sans-serif"; g.textAlign = "center"; g.fillText("EVENS JACKPOT", Wd / 2, 44);
   g.fillStyle = "#F2C9A8"; g.font = "600 17px 'Barlow Condensed', sans-serif";
-  g.fillText(`${bookName(slip.bookie)} · ${rows.length} legs · ${windowById(slip.window_id).label}`, Wd / 2, 70);
+  g.fillText(`${bookName(slip.bookie)} · ${rows.length} legs · ${slipLabel()}`, Wd / 2, 70);
   const top = 86;
   g.fillStyle = "#FFF6E0"; g.fillRect(16, top, Wd - 32, Hd - top - 24);
   for (let x = 16; x < Wd - 16; x += 12) { g.beginPath(); g.moveTo(x, Hd - 24); g.lineTo(x + 6, Hd - 16); g.lineTo(x + 12, Hd - 24); g.fill(); }
@@ -985,11 +979,13 @@ function pull() {
     return;
   }
   playSpin(res);
-  if (res.thin != null) flashStatus(`No bet here worth making. For fun only: ${perTenner(res.thin)}`);
+  if (res.thin != null) flashStatus(`No bet worth making here. For fun: ${perTenner(res.thin)}`);
   else if (res.same) flashStatus("Same again · the only slip that fits");
 }
 // The reel animation for a slip that's already been chosen (Pull, game select, bookie change).
+let spinRun = 0; // a new window or sport cuts the last spin short
 function playSpin(res = { ok: true }) {
+  const run = ++spinRun;
   nudgesLeft = 3;
   ticketState.copied = false;
   spinning = true;
@@ -1004,6 +1000,7 @@ function playSpin(res = { ok: true }) {
   if (!reduced) Sound.spin();
   const first = reduced ? 120 : 600, step = reduced ? 0 : 250;
   spinners.forEach((r, j) => setTimeout(() => {
+    if (run !== spinRun) return;
     const i = +r.dataset.i;
     r.innerHTML = reelFace(legs[i]);
     fitLabels(r);
@@ -1011,6 +1008,7 @@ function playSpin(res = { ok: true }) {
     Sound.stop(); buzz(12);
   }, first + j * step));
   setTimeout(() => {
+    if (run !== spinRun) return;
     spinning = false;
     $("#pullBtn").disabled = false; $("#pullBtn").textContent = "Pull for new slips";
     renderMachine({ print: true, keepReels: true });
@@ -1070,103 +1068,95 @@ function nudge(i, dir) {
 })();
 
 $("#pullBtn").addEventListener("click", pull);
-$("#machineWhere").addEventListener("click", () => slip && openWhereSheet());
-$("#bookPill").addEventListener("click", () => slip && openWhereSheet());
+$("#bookPill").addEventListener("click", openWhereSheet);
 setInterval(() => { if (!$("#home").hidden && slip && !spinning && !$("#cabinet").classList.contains("sweating")) $("#machineWhere").textContent = marqueeTime(); }, 30000);
 
 // ---------- round 3: the filters set the scope, holds live inside it ----------
 // Scope = league chips + day range + kick-off + bookie. On any change: held legs still in
 // scope stay held, the rest are released and their reels re-spin; Undo puts it all back.
-const snapshotScope = () => ({ comps: (prefs.comps || []).slice(), day_range: prefs.day_range, slip: slip && JSON.parse(JSON.stringify(slip)) });
-function restoreScope(snap) {
-  prefs.comps = snap.comps; prefs.day_range = snap.day_range; savePrefs();
-  slip = snap.slip; saveSlip();
-  ticketState.copied = false;
-  renderMachine({ print: true });
-}
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-function rescope(snap, why) {
-  const undo = () => restoreScope(snap);
-  const released = slip.legs.filter((l) => l.held && !inComps(l.fixture_id));
-  released.forEach((l) => { l.held = false; });
-  const w = windowById(slip.window_id);
-  let ok = false;
-  if (w && inRange(w.start_utc) && booksFor(w).includes(slip.bookie)) ok = spin().ok;
-  if (!ok && !slip.legs.some((l) => l.held)) ok = rebuildSlip();
-  if (!ok) {
-    slip = snap.slip; prefs.comps = snap.comps; prefs.day_range = snap.day_range; savePrefs(); saveSlip();
-    const n = Object.values(compCounts()).reduce((a, b) => a + b, 0);
-    renderMachine();
-    flashStatus(slip.legs.some((l) => l.held) ? "Nothing there fits your holds · release one" : `Not enough matches priced there (${n})`);
-    return false;
-  }
-  sortSlip(); recordScope(); saveSlip();
-  playSpin();
-  if (released.length) flashStatus(`Released ${plural(released.length, "hold")} · ${why}`, { undo });
-  return true;
+const SCOPE = ["win", "sports", "comps"];
+const snapshotScope = () => ({ prefs: Object.fromEntries(SCOPE.map((k) => [k, JSON.parse(JSON.stringify(prefs[k] ?? null))])), slip: slip && JSON.parse(JSON.stringify(slip)) });
+function restoreScope(snap) {
+  Object.assign(prefs, snap.prefs); savePrefs();
+  slip = snap.slip; saveSlip(); route();
+}
+/* Change the window or the sports: keeps held legs that still fit, spins the rest, offers Undo. */
+function changeScope(change) {
+  const snap = snapshotScope(), had = (slip?.legs || []).filter((l) => l.held);
+  change(); savePrefs();
+  Sound.unlock(); Sound.hold(); buzz(10);
+  clearStatus();
+  const bk = slipBook(), stake = slip?.stake || 10;
+  slip = { window_id: curWin().id, bookie: bk, stake, legs: [] };
+  slip.legs = had.filter((l) => inComps(l.fixture_id) && findLeg(slip.window_id, bk, l.leg_id));
+  const kept = slip.legs.length, res = spin();
+  if (!res.ok && kept < MIN_LEGS) slip = null;
+  copied = false; saveSlip();
+  const lost = had.length - kept, onHome = !$("#home").hidden && $("#sheet").hidden && !$("#cabinet").classList.contains("sweating");
+  if (onHome) { if (slip && res.ok) playSpin(res); else renderMachine(); } else route(true);
+  if (lost && onHome) flashStatus(`Released ${plural(lost, "hold")} · not in the ${curWin().label}`, { undo: () => restoreScope(snap) });
 }
 
-// ---------- game select (competitions) and bookie pill ----------
-function renderGameSelect() {
-  const el = $("#gameSelect");
-  if (!DATA) { el.innerHTML = ""; return; }
-  const counts = compCounts();
-  const total = Object.values(counts).reduce((a, b) => a + b, 0);
-  const sel = prefs.comps || [];
-  const chips = [{ id: "all", name: "All", n: total }]
-    .concat(COMPS.map((c) => ({ id: c.id, name: c.name, n: counts[c.id] || 0 })))
-    .filter((c) => c.id !== "other" || c.n || sel.includes("other"));
-  el.innerHTML = chips.map((c) => {
-    const on = c.id === "all" ? !sel.length : sel.includes(c.id);
-    return `<button class="game-chip" data-comp="${c.id}" aria-pressed="${on}"${c.n || on ? "" : ' aria-disabled="true"'}>${esc(c.name)}<small class="num">${c.n}</small></button>`;
-  }).join("");
+// ---------- the filter bar: when, then which sports. Same one on Slots, On next and Build a bet ----------
+function filterHTML() {
+  const cur = curWin(), scoped = (f) => wanted(f.sport, FIX[f.fixture_id].league_id), sel = prefs.sports || [];
+  const wins = winList().map((w) => ({ w, n: usable1(w, scoped) }));
+  const all = DATA.board || [], listed = (id) => all.some((g) => g.sport === id && notStarted(g.ko)) || Object.values(FIX).some((f) => f.sport === id && notStarted(f.kickoff));
+  const sports = SPORTS.filter(([id]) => listed(id) || sel.includes(id)).map(([id, nm, ic]) => ({ id, nm, ic, n: usable1(cur, (f) => f.sport === id) })).sort((a, b) => b.n - a.n);
+  const comps = footballOnly() ? COMPS.map((c) => ({ c, n: usable1(cur, (f) => f.sport === 10 && compOf(FIX[f.fixture_id].league_id) === c.id) })).filter((x) => x.n || prefs.comps?.includes(x.c.id)) : [];
+  return `<div class="f-row f-win" role="group" aria-label="Games starting in">${wins.map(({ w, n }) => `<button class="f-chip" data-win="${w.id}" aria-pressed="${w.id === cur.id}" aria-label="${esc(w.label)}, ${plural(n, "priced game")}"><b>${esc(w.chip)}</b><small class="num">${n}</small></button>`).join("")}</div>
+    <div class="f-row f-sport" role="group" aria-label="Sports"><button class="f-chip" data-sp="" aria-pressed="${!sel.length}"><b>All sports</b></button>${sports.map((x) => `<button class="f-chip${x.n ? "" : " none"}" data-sp="${x.id}" aria-pressed="${sel.includes(x.id)}" aria-label="${esc(x.nm)}, ${plural(x.n, "priced game")}"><span class="ic" aria-hidden="true">${x.ic}</span><b>${esc(x.nm)}</b><small class="num">${x.n}</small></button>`).join("")}</div>
+    ${comps.length > 1 ? `<div class="f-row f-comp" role="group" aria-label="Football competitions"><button class="f-chip" data-comp="" aria-pressed="${!prefs.comps?.length}"><b>All football</b></button>${comps.map(({ c, n }) => `<button class="f-chip" data-comp="${c.id}" aria-pressed="${!!prefs.comps?.includes(c.id)}"><b>${esc(c.name)}</b><small class="num">${n}</small></button>`).join("")}</div>` : ""}`;
 }
+function renderFilters() {
+  document.querySelectorAll(".filters").forEach((el) => {
+    if (!DATA) { el.innerHTML = ""; return; }
+    if (el.closest("[hidden]")) return;
+    const at = [...el.querySelectorAll(".f-row")].map((x) => x.scrollLeft);
+    el.innerHTML = filterHTML();
+    el.querySelectorAll(".f-row").forEach((row, i) => {
+      row.scrollLeft = at[i] || 0;
+      const on = row.querySelector('[aria-pressed="true"]');
+      if (on && (on.offsetLeft < row.scrollLeft || on.offsetLeft + on.offsetWidth > row.scrollLeft + row.clientWidth)) row.scrollLeft = on.offsetLeft - 24;
+    });
+  });
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-win], [data-sp], [data-comp]");
+  if (!b || !DATA) return;
+  if (spinning) { spinRun++; spinning = false; $("#pullBtn").disabled = false; $("#pullBtn").textContent = "Pull for new slips"; }
+  const d = b.dataset, flip = (list, x) => (list.includes(x) ? list.filter((y) => y !== x) : list.concat(x));
+  if (d.win) { if (d.win !== prefs.win || !slip) changeScope(() => { prefs.win = d.win; }); }
+  else if (d.sp != null) changeScope(() => { prefs.sports = d.sp ? flip(prefs.sports || [], +d.sp) : []; prefs.comps = []; });
+  else changeScope(() => { prefs.comps = d.comp ? flip(prefs.comps || [], d.comp) : []; });
+  if (!$("#sheet").hidden) renderFilters();
+});
 function renderBookPill() {
   const b = $("#bookPill");
-  b.hidden = !slip;
-  if (!slip) return;
+  b.hidden = !slip || myBooks().length < 2; // one bookie: nothing to choose
+  if (b.hidden) return;
   const fav = prefs.fav_book === slip.bookie;
   b.innerHTML = `${fav ? '<span class="star" aria-hidden="true">★</span>' : ""}${esc(bookName(slip.bookie))}`;
   b.setAttribute("aria-label", `Bookie: ${bookName(slip.bookie)}${fav ? " (your bookie)" : ""}. Tap to change`);
 }
-$("#gameSelect").addEventListener("click", (e) => {
-  const b = e.target.closest("[data-comp]");
-  if (!b || spinning || !DATA) return;
-  const id = b.dataset.comp;
-  const name = COMPS.find((c) => c.id === id)?.long;
-  if (b.getAttribute("aria-disabled") === "true") {
-    flashStatus(`No ${name} prices · ${rangeName().toLowerCase()}`);
-    buzz(10);
-    return;
-  }
-  const cur = prefs.comps || [];
-  // First tap focuses on one competition; more taps add or remove; All clears.
-  const next = id === "all" ? [] : !cur.length ? [id] : cur.includes(id) ? cur.filter((x) => x !== id) : cur.concat(id);
-  const snap = snapshotScope();
-  prefs.comps = next; savePrefs();
-  Sound.unlock(); Sound.hold(); buzz(10);
-  renderGameSelect();
-  if (!slip || $("#cabinet").classList.contains("sweating")) return;
-  rescope(snap, next.length ? `not ${scopeName()}` : "");
-});
 window.addEventListener("resize", () => fitLabels($("#reels")));
 
 // ---------- Build a bet ----------
 let copied = false;
 function renderBuild() {
+  renderFilters();
   if (!slip) {
-    $("#buildLegs").innerHTML = `<div class="empty">No kick-offs with prices in the next two days. Check back after the morning refresh.</div>`;
+    $("#buildLegs").innerHTML = `<div class="empty">Nothing near evens in the ${esc(curWin().label)}. Pick a longer window or more sports above.</div>`; $("#pool").innerHTML = "";
     return;
   }
-  const w = windowById(slip.window_id);
-  $("#buildWhere").innerHTML = `<span>${esc(bookName(slip.bookie))}</span><small>${esc(dayWord(w.start_utc))} ${esc(fmtTime(w.start_utc, false))}</small>`;
   const nums = numbers();
   const n = nums.legs.length;
   $("#buildLegs").innerHTML = nums.legs.map(({ fx, leg, held }, i) => {
     const choices = (rawPool(slip.window_id, slip.bookie).fixtures.find((f) => f.fixture_id === fx.fixture_id)?.legs || []).length;
     return `<div class="bleg${held ? " held" : ""}" data-i="${i}">
       <button class="hold-btn" data-act="hold" aria-pressed="${held}" aria-label="Hold this leg">${held ? "Held" : "Hold"}</button>
-      <div class="info"><span class="match">${esc(fx.home)} v ${esc(fx.away)} · ${esc(dayWord(fx.kickoff_utc))} ${esc(fmtTime(fx.kickoff_utc, false))}</span>
+      <div class="info"><span class="match">${fxBadge(fx.fixture_id)} ${esc(fx.home)} v ${esc(fx.away)} · ${esc(dayWord(fx.kickoff_utc))} ${esc(fmtTime(fx.kickoff_utc, false))}</span>
         <span class="sel">${esc(leg.label)}</span>
         <span class="meta num">${oddsH(leg.price)} · ${pct(leg.fair_p)} chance · edge ${edgeTag(leg.edge)}${bandFit(leg.price) < 1 ? ` · <span class="offspot">outside sweet spot</span>` : ""}</span></div>
       <button class="ibtn" data-act="prev" aria-label="Previous market for this match" ${choices < 2 ? "disabled" : ""}><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4 L6 10 L12 16" fill="none" stroke="#5C0F1B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -1212,7 +1202,7 @@ function renderBuild() {
 function renderPool() {
   const inSlip = Object.fromEntries(slip.legs.map((l) => [l.fixture_id, l.leg_id]));
   const p = pool(slip.window_id, slip.bookie);
-  $("#pool").innerHTML = p.map((fx) => `<div class="pool-match"><div class="pm-head"><span>${esc(fx.home)} v ${esc(fx.away)}</span><small>${esc(fmtTime(fx.kickoff_utc, false))} ${esc(fx.league)}</small></div>
+  $("#pool").innerHTML = p.map((fx) => `<div class="pool-match"><div class="pm-head"><span>${fxBadge(fx.fixture_id)} ${esc(fx.home)} v ${esc(fx.away)}</span><small>${esc(fmtTime(fx.kickoff_utc, false))} ${esc(fx.league)}</small></div>
     ${fx.legs.map((l) => `<button class="pool-leg${inSlip[fx.fixture_id] === l.leg_id ? " in" : ""}" data-fx="${esc(fx.fixture_id)}" data-leg="${esc(l.leg_id)}">
       <span>${esc(l.label)}<br><small class="num">real chance ${pct(l.fair_p)}${bandFit(l.price) === 1 ? " · sweet spot" : ""}</small></span><span class="p num">${oddsH(l.price)}</span>${edgeTag(l.edge)}</button>`).join("")}</div>`).join("")
     || `<p class="hint">No legs match your filters. Loosen them in Settings.</p>`;
@@ -1233,7 +1223,6 @@ $("#addLeg").addEventListener("click", () => {
 });
 $("#stakeDown").addEventListener("click", () => { slip.stake = Math.max(5, slip.stake - 5); saveSlip(); renderBuild(); });
 $("#stakeUp").addEventListener("click", () => { slip.stake = Math.min(20, slip.stake + 5); saveSlip(); renderBuild(); });
-$("#buildWhere").addEventListener("click", () => slip && openWhereSheet());
 
 $("#copyBtn").addEventListener("click", async () => {
   await copyText(ticketText());
@@ -1243,7 +1232,7 @@ $("#placedBtn").addEventListener("click", () => openPlaceSheet(currentSlipAsBet(
 
 function currentSlipAsBet() {
   const nums = numbers();
-  return { book: slip.bookie, label: windowById(slip.window_id).label, start: slip.window_id, odds: nums.odds,
+  return { book: slip.bookie, label: slipLabel(), start: slipTimes()[0], odds: nums.odds,
     hit_p: nums.chance, ev: nums.ev, stake: slip.stake,
     legIds: nums.legs.map(({ leg }) => leg.leg_id),
     legs: nums.legs.map(({ fx, leg }) => ({ label: leg.label, match: `${fx.home} v ${fx.away}`, kickoff: fx.kickoff_utc, price: leg.price, p_win: leg.fair_p })) };
@@ -1251,74 +1240,9 @@ function currentSlipAsBet() {
 
 // ---------- choose window and bookie ----------
 function openWhereSheet() {
-  let wid = slip.window_id, bk = slip.bookie, range = prefs.day_range;
-  const draw = (s) => {
-    const inR = (w) => inRange(w.start_utc, range) && booksFor(w).length;
-    const wins = upcomingAll().filter(inR);
-    if (!wins.some((x) => x.id === wid)) wid = wins[0]?.id || wid;
-    const w = windowById(wid);
-    const fav = prefs.fav_book;
-    const books = booksFor(w).slice().sort((a, b) => (b === fav) - (a === fav));
-    if (!books.includes(bk)) bk = books[0];
-    const favMissing = fav && !books.includes(fav);
-    // Kick-offs grouped under day headers.
-    let lastDay = null;
-    const kicks = wins.map((x) => {
-      const head = dayKey(x.start_utc) !== lastDay ? `<div class="day-head">${esc(dayHeader(x.start_utc))}</div>` : "";
-      lastDay = dayKey(x.start_utc);
-      return `${head}<button class="chip" data-w="${x.id}" aria-pressed="${x.id === wid}">${esc(fmtTime(x.start_utc, false))}</button>`;
-    }).join("");
-    s.innerHTML = `<h3 id="sheetTitle">When, and which bookie?</h3>
-      <div class="seg" role="group" aria-label="Day range">${RANGES.map(([r, label]) => {
-        const ok = rangeAvailable(r);
-        return `<button class="seg-btn" data-r="${r}" aria-pressed="${r === range}"${ok ? "" : ' aria-disabled="true" title="No odds that far out yet"'}>${esc(label)}</button>`;
-      }).join("")}</div>
-      ${rangeAvailable("14") ? "" : '<p class="hint seg-note">Next 14 days: no odds that far out yet.</p>'}
-      <div class="field"><span class="lbl">Kick-off</span><div class="chips day-chips">${kicks || '<span class="hint">No kick-offs with prices in this range.</span>'}</div></div>
-      <div class="field"><span class="lbl">Bookie</span><div class="chips">${books.map((b) => `<button class="chip" data-b="${b}" aria-pressed="${b === bk}">${b === fav ? "★ " : ""}${esc(bookName(b))} <small>${pool(wid, b).length}</small></button>`).join("")}</div>
-        <button class="star-btn" id="wStar" aria-pressed="${fav === bk}">${fav === bk ? `★ ${esc(bookName(bk))} is your bookie` : `☆ Make ${esc(bookName(bk))} my bookie`}</button></div>
-      <p class="hint">The number is how many matches that bookie has priced at this kick-off${prefs.comps?.length ? ` (${esc(scopeName())} only)` : ""}. Your bookie is the one the machine loads first, whenever it has prices.${favMissing ? ` ${esc(bookName(fav))} hasn't priced this kick-off.` : ""}</p>
-      ${bk && pool(wid, bk).length < 3 ? `<div class="notice">${esc(bookName(bk))} has only priced ${pool(wid, bk).length} ${pool(wid, bk).length === 1 ? "match" : "matches"} here, so the reels can't get near evens with it.</div>` : ""}
-      <div class="sheet-actions"><button class="cbtn plain" id="wCancel">Cancel</button><button class="cbtn yellow" id="wGo"${wins.length ? "" : " disabled"}>Load the reels</button></div>`;
-    s.querySelectorAll("[data-r]").forEach((b) => b.addEventListener("click", () => {
-      if (b.getAttribute("aria-disabled") === "true") return;
-      range = b.dataset.r; draw(s);
-    }));
-    s.querySelectorAll("[data-w]").forEach((b) => b.addEventListener("click", () => { wid = b.dataset.w; draw(s); }));
-    s.querySelectorAll("[data-b]").forEach((b) => b.addEventListener("click", () => { bk = b.dataset.b; draw(s); }));
-    s.querySelector("#wStar").addEventListener("click", () => {
-      prefs.fav_book = prefs.fav_book === bk ? null : bk; savePrefs(); buzz(10); draw(s);
-    });
-    s.querySelector("#wCancel").addEventListener("click", () => { closeSheet(); route(); });
-    s.querySelector("#wGo").addEventListener("click", () => {
-      const snap = snapshotScope();
-      const rangeChanged = range !== prefs.day_range;
-      prefs.day_range = range; savePrefs();
-      const res = changeWhere(wid, bk);
-      closeSheet(); route();
-      if (!res.changed) { if (rangeChanged) renderMachine(); return; }
-      if (!$("#home").hidden && !$("#cabinet").classList.contains("sweating")) {
-        playSpin();
-        const o = numbers().odds;
-        const why = bk !== snap.slip.bookie ? `not at ${bookName(bk)}` : "other kick-off";
-        if (res.released) flashStatus(`Released ${plural(res.released, "hold")} · ${why}`, { undo: () => restoreScope(snap) });
-        else if (o < ZONE[0] || o > ZONE[1]) flashStatus(`${bookName(bk)} can't reach evens here`);
-      }
-    });
-  };
-  openSheet("", draw);
-}
-function changeWhere(wid, bk) {
-  if (wid === slip.window_id && bk === slip.bookie) return { changed: false, released: 0 };
-  const n = Math.max(4, Math.min(slip.legs.length, MAX_LEGS));
-  const held = slip.legs.filter((l) => l.held);
-  const keep = held.filter((l) => findLeg(wid, bk, l.leg_id) && inComps(l.fixture_id));
-  const kept = keep.length;
-  slip = { window_id: wid, bookie: bk, stake: slip.stake, legs: keep };
-  fillTo(Math.max(n, MIN_LEGS));
-  if (slip.legs.length >= MIN_LEGS) spin();
-  sortSlip(); copied = false; recordScope(); saveSlip();
-  return { changed: true, released: held.length - kept };
+  openSheet(`<h3 id="sheetTitle">Which bookie?</h3><div class="chips">${myBooks().map((b) => `<button class="chip" data-bk="${b}" aria-pressed="${b === slipBook()}">${esc(bookName(b))}</button>`).join("")}</div>`, (s) => {
+    s.querySelectorAll("[data-bk]").forEach((b) => b.addEventListener("click", () => { prefs.fav_book = b.dataset.bk; if (slip) slip.bookie = b.dataset.bk; closeSheet(); changeScope(() => {}); }));
+  });
 }
 
 // ---------- Play (today's slips) ----------
@@ -1343,8 +1267,7 @@ function renderPlay() {
   if (!starts.includes(playWindow)) playWindow = starts[0] || null;
   $("#windows").innerHTML = starts.map((st) => `<button class="chip num" data-start="${st}" aria-pressed="${st === playWindow}">${esc(fmtTime(st))}</button>`).join("");
   $("#windows").querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => { playWindow = c.dataset.start; renderPlay(); }));
-  const picked = (prefs.comps || []).map((c) => COMPS.find((x) => x.id === c)?.name).filter(Boolean);
-  $("#playNotes").innerHTML = (picked.length ? `<div class="notice">Showing ${esc(picked.join(" + "))} only. Change it with the game buttons on the machine.</div>` : "")
+  $("#playNotes").innerHTML = (scopeName() ? `<div class="notice">Showing ${esc(scopeName())} only. Change it with the sport buttons on the machine.</div>` : "")
     + (DATA.notes || []).filter((n) => !/^Refreshed/.test(n)).map((n) => `<div class="notice">${esc(n)}</div>`).join("");
   const shown = slips.filter((s) => s.start === playWindow);
   $("#slips").innerHTML = shown.length ? shown.map(slipCard).join("") +
@@ -1357,7 +1280,9 @@ function renderPlay() {
   });
 }
 function loadPublished(s) {
-  slip = { window_id: s.start, bookie: s.book, stake: slip?.stake || 10,
+  const w = winList().find((x) => s.legs.every((id) => FIX[LEGS[id]?.fixture_id] && inWin(FIX[LEGS[id].fixture_id].kickoff, x)));
+  if (w) { prefs.win = w.id; prefs.sports = []; prefs.comps = []; savePrefs(); }
+  slip = { window_id: curWin().id, bookie: s.book, stake: slip?.stake || 10,
     legs: s.legs.map((id) => ({ fixture_id: LEGS[id]?.fixture_id || id.split("|")[0], leg_id: id, held: false })) };
   sortSlip(); copied = false; saveSlip();
 }
@@ -1674,7 +1599,7 @@ $("#settingsBtn").addEventListener("click", () => {
         <p class="hint">A slip around evens lands about half the time however many legs it has. Short legs make each one safer and the sweat more fun, but don't lower the overall risk. Bookie margin adds up with every leg, so the edge filter matters.</p></div>
       <div class="field"><label for="sEdge">Lowest edge a spin can land on <output id="oEdge">${signedPct(p.min_edge)}</output></label><input id="sEdge" type="range" min="-0.05" max="0.05" step="0.005" value="${p.min_edge}"></div>
       <div class="field"><label for="sMinP">Each leg at least this likely <output id="oMinP">${pct(draft.minP)}</output></label><input id="sMinP" type="range" min="0.6" max="0.95" step="0.01" value="${draft.minP}"></div>
-      <div class="field"><label for="sMax">Highest price per leg <output id="oMax">${esc(odds(draft.maxLeg))}</output></label><input id="sMax" type="range" min="1.1" max="1.5" step="0.01" value="${draft.maxLeg}"></div>
+      <div class="field"><label for="sMax">Highest price per leg <output id="oMax">${esc(odds(draft.maxLeg))}</output></label><input id="sMax" type="range" min="1.1" max="1.6" step="0.01" value="${draft.maxLeg}"></div>
       <div class="field"><span class="lbl">Open the app on</span>${chipRow("room", [["home", "Slots"], ["next", "On next"]], p.start_room)}</div>
       <div class="field"><span class="lbl">Sound</span>${chipRow("snd", [["on", "On"], ["off", "Off"]], p.sound === false ? "off" : "on")}</div>
       <div class="field"><span class="lbl">Vibration</span>${chipRow("vib", [["on", "On"], ["off", "Off"]], p.vibration === false ? "off" : "on")}</div>
@@ -1721,7 +1646,7 @@ $("#settingsBtn").addEventListener("click", () => {
       if (favChanged && slip && rebuildSlip()) { /* reels now show your bookie */ }
       else if (shapeChanged && slip && windowById(slip.window_id)) {
         slip.legs = slip.legs.filter((l) => l.held);
-        if (!spin().ok) { fillTo(4); sortSlip(); saveSlip(); }
+        if (!spin().ok) slip = null;
       }
       ensureSlip();
       route();
