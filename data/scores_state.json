@@ -1,89 +1,5 @@
 {
  "fixtures": {
-  "id1000001772221502": {
-   "home": "Brighton & Hove Albion",
-   "away": "Ipswich Town",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-20T14:00:00Z"
-  },
-  "id1000001772221512": {
-   "home": "Nottingham Forest",
-   "away": "Everton FC",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-20T14:00:00Z"
-  },
-  "id1000001772221514": {
-   "home": "Sunderland AFC",
-   "away": "Crystal Palace",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-20T14:00:00Z"
-  },
-  "id1000001772221496": {
-   "home": "Arsenal FC",
-   "away": "Manchester United",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-20T16:30:00Z"
-  },
-  "id1400003171516148": {
-   "home": "Carolina Panthers",
-   "away": "Cincinnati Bengals",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
-  "id1400003171516150": {
-   "home": "Green Bay Packers",
-   "away": "Miami Dolphins",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
-  "id1400003171516152": {
-   "home": "Houston Texans",
-   "away": "Jacksonville Jaguars",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
-  "id1400003171516154": {
-   "home": "New York Giants",
-   "away": "Cleveland Browns",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
-  "id1400003171516156": {
-   "home": "Pittsburgh Steelers",
-   "away": "Baltimore Ravens",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
-  "id1400003171516158": {
-   "home": "Tampa Bay Buccaneers",
-   "away": "New Orleans Saints",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
-  "id1400003171516160": {
-   "home": "Tennessee Titans",
-   "away": "Indianapolis Colts",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
-  "id1400003171516162": {
-   "home": "Washington Commanders",
-   "away": "Atlanta Falcons",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-20T18:00:00Z"
-  },
   "id1400003171516164": {
    "home": "Arizona Cardinals",
    "away": "New York Jets",
@@ -125,62 +41,6 @@
    "league": "NFL",
    "country": "USA",
    "kickoff": "2026-12-22T01:15:00Z"
-  },
-  "id1000003872366508": {
-   "home": "St. Truidense VV",
-   "away": "KV Kortrijk",
-   "league": "Pro League",
-   "country": "Belgium",
-   "kickoff": "2026-12-20T15:00:00Z"
-  },
-  "id1000003772041328": {
-   "home": "Go Ahead Eagles",
-   "away": "Ajax Amsterdam",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "kickoff": "2026-12-20T15:45:00Z"
-  },
-  "id1000017372740956": {
-   "home": "Carlisle United",
-   "away": "Aldershot Town FC",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-20T16:00:00Z"
-  },
-  "id1000005272723408": {
-   "home": "Besiktas Istanbul",
-   "away": "Caykur Rizespor",
-   "league": "Super Lig",
-   "country": "Turkey",
-   "kickoff": "2026-12-20T16:00:00Z"
-  },
-  "id1000000872478796": {
-   "home": "Getafe CF",
-   "away": "Levante UD",
-   "league": "LaLiga",
-   "country": "Spain",
-   "kickoff": "2026-12-20T17:30:00Z"
-  },
-  "id1000003872366512": {
-   "home": "Union Saint-Gilloise",
-   "away": "Club Brugge",
-   "league": "Pro League",
-   "country": "Belgium",
-   "kickoff": "2026-12-20T17:30:00Z"
-  },
-  "id1100013273719980": {
-   "home": "Brooklyn Nets",
-   "away": "Washington Wizards",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-20T20:00:00Z"
-  },
-  "id1100013273719982": {
-   "home": "Toronto Raptors",
-   "away": "Houston Rockets",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-20T20:30:00Z"
   },
   "id1100013273719984": {
    "home": "Memphis Grizzlies",
@@ -272,57 +132,769 @@
    "league": "League One",
    "country": "Scotland",
    "kickoff": "2026-12-23T19:45:00Z"
+  },
+  "id1000080873463792": {
+   "home": "Suez Petrojet",
+   "away": "Modern Sport FC",
+   "league": "Egyptian Premier League",
+   "country": "Egypt",
+   "kickoff": "2026-12-24T18:00:00Z",
+   "league_id": 808
+  },
+  "id1000080873463794": {
+   "home": "Ceramica Cleopatra",
+   "away": "AL Ahly SC",
+   "league": "Egyptian Premier League",
+   "country": "Egypt",
+   "kickoff": "2026-12-24T18:00:00Z",
+   "league_id": 808
+  },
+  "id1000093777867122": {
+   "home": "Raja Casablanca Athletic",
+   "away": "Wydad AC",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-24T18:00:00Z",
+   "league_id": 937
+  },
+  "id1402762576881354": {
+   "home": "Tulane Green Wave",
+   "away": "Wyoming Cowboys",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-24T19:30:00Z",
+   "league_id": 27625
+  },
+  "id1402762576881356": {
+   "home": "UNLV Rebels",
+   "away": "San Diego State Aztecs",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-25T00:00:00Z",
+   "league_id": 27625
+  },
+  "id1400003171516174": {
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-25T01:15:00Z",
+   "league_id": 31
+  },
+  "id1100154073657648": {
+   "home": "Goyang Skygunners",
+   "away": "Mobis Phoebus",
+   "league": "Korean KBL",
+   "country": "South Korea",
+   "kickoff": "2026-12-25T05:00:00Z",
+   "league_id": 1540
+  },
+  "id1100154073657650": {
+   "home": "LG Sakers",
+   "away": "Daegu Pegasus",
+   "league": "Korean KBL",
+   "country": "South Korea",
+   "kickoff": "2026-12-25T05:00:00Z",
+   "league_id": 1540
+  },
+  "id1100154073657652": {
+   "home": "Seoul SK Knights",
+   "away": "Samsung Thunders",
+   "league": "Korean KBL",
+   "country": "South Korea",
+   "kickoff": "2026-12-25T07:30:00Z",
+   "league_id": 1540
+  },
+  "id1100152472016962": {
+   "home": "Sydney Kings",
+   "away": "Illawarra Hawks",
+   "league": "Australian NBL",
+   "country": "Australia",
+   "kickoff": "2026-12-25T08:30:00Z",
+   "league_id": 1524
+  },
+  "id1100150272696532": {
+   "home": "Levanga Hokkaido",
+   "away": "Gunma Crane Thunders",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-25T10:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696534": {
+   "home": "Utsunomiya Brex",
+   "away": "Kobe Storks",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-25T10:05:00Z",
+   "league_id": 1502
+  },
+  "id1100156674786958": {
+   "home": "Shenzhen Leopards",
+   "away": "Zhejiang Zhezheng Lions",
+   "league": "Chinese CBA",
+   "country": "China",
+   "kickoff": "2026-12-25T11:35:00Z",
+   "league_id": 1566
+  },
+  "id1100156674787052": {
+   "home": "Nanjing Monkey Kings",
+   "away": "Zhejiang Golden Bulls",
+   "league": "Chinese CBA",
+   "country": "China",
+   "kickoff": "2026-12-25T11:35:00Z",
+   "league_id": 1566
+  },
+  "id1100156674787068": {
+   "home": "Shanghai Sharks",
+   "away": "Shandong Kirin",
+   "league": "Chinese CBA",
+   "country": "China",
+   "kickoff": "2026-12-25T11:35:00Z",
+   "league_id": 1566
+  },
+  "id1100156674787078": {
+   "home": "Sichuan Blue Whales",
+   "away": "Guangzhou Loong Lions",
+   "league": "Chinese CBA",
+   "country": "China",
+   "kickoff": "2026-12-25T11:35:00Z",
+   "league_id": 1566
+  },
+  "id1100156674787084": {
+   "home": "Ningbo Rockets",
+   "away": "Jiangsu Dragons",
+   "league": "Chinese CBA",
+   "country": "China",
+   "kickoff": "2026-12-25T11:35:00Z",
+   "league_id": 1566
+  },
+  "id1100156674787050": {
+   "home": "Xinjiang Flying Tigers",
+   "away": "Fujian Sturgeons",
+   "league": "Chinese CBA",
+   "country": "China",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 1566
+  },
+  "id1100156674787060": {
+   "home": "Liaoning Flying Leopards",
+   "away": "Tianjin Pioneers",
+   "league": "Chinese CBA",
+   "country": "China",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 1566
+  },
+  "id1000037076189636": {
+   "home": "Hapoel Jerusalem FC",
+   "away": "Hapoel Haifa FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 370
+  },
+  "id1000037076189638": {
+   "home": "Hapoel Kfar Shalem FC",
+   "away": "Hapoel Afula FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 370
+  },
+  "id1000037076189640": {
+   "home": "Hapoel Rishon Lezion FC",
+   "away": "Hapoel Petah Tikva FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 370
+  },
+  "id1000037076189644": {
+   "home": "MS Football Hapoel Kiryat Yam",
+   "away": "Hapoel Ironi Kiryat Shmona FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 370
+  },
+  "id1000037076189648": {
+   "home": "Ironi Modiin",
+   "away": "Hapoel Ramat Gan Givatayim FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 370
+  },
+  "id1000037076189652": {
+   "home": "FC Kafr Qasim",
+   "away": "Maccabi Petah Tikva FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 370
+  },
+  "id1000037076189658": {
+   "home": "Maccabi Netanya FC",
+   "away": "Hapoel Kfar Saba FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-25T12:00:00Z",
+   "league_id": 370
+  },
+  "id1000097175174786": {
+   "home": "Al Jazira",
+   "away": "Al Dhafra SSC",
+   "league": "UAE Pro League",
+   "country": "UAE",
+   "kickoff": "2026-12-25T12:50:00Z",
+   "league_id": 971
+  },
+  "id1100023574132012": {
+   "home": "Dubai Basketball",
+   "away": "KK Bosna Royal Sarajevo",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-25T15:30:00Z",
+   "league_id": 235
+  },
+  "id1000097175174788": {
+   "home": "Shabab Al Ahli Dubai",
+   "away": "Al Wahda FC",
+   "league": "UAE Pro League",
+   "country": "UAE",
+   "kickoff": "2026-12-25T15:35:00Z",
+   "league_id": 971
+  },
+  "id1000093777867124": {
+   "home": "Kawkab Athletic Club of Marrakech",
+   "away": "FUS Rabat",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-25T16:00:00Z",
+   "league_id": 937
+  },
+  "id1100051973495606": {
+   "home": "Bahcesehir Koleji",
+   "away": "Trabzonspor Basketbol",
+   "league": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "kickoff": "2026-12-25T16:00:00Z",
+   "league_id": 519
+  },
+  "id1100013273682600": {
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-25T17:00:00Z",
+   "league_id": 132
+  },
+  "id1400003171516176": {
+   "home": "Chicago Bears",
+   "away": "Green Bay Packers",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-25T18:00:00Z",
+   "league_id": 31
+  },
+  "id1100013273682658": {
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-25T19:30:00Z",
+   "league_id": 132
+  },
+  "id1400003171516178": {
+   "home": "Denver Broncos",
+   "away": "Buffalo Bills",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-25T21:30:00Z",
+   "league_id": 31
+  },
+  "id1100013273682660": {
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-25T22:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273682664": {
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-26T01:00:00Z",
+   "league_id": 132
+  },
+  "id1400003171516180": {
+   "home": "Seattle Seahawks",
+   "away": "Los Angeles Rams",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-26T01:15:00Z",
+   "league_id": 31
+  },
+  "id1100013273682668": {
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-26T03:30:00Z",
+   "league_id": 132
+  },
+  "id1100152472016964": {
+   "home": "Tasmania Jackjumpers",
+   "away": "SE Melbourne Phoenix",
+   "league": "Australian NBL",
+   "country": "Australia",
+   "kickoff": "2026-12-26T08:30:00Z",
+   "league_id": 1524
+  },
+  "id1000013672897474": {
+   "home": "Western Sydney Wanderers",
+   "away": "Newcastle United Jets",
+   "league": "A-League",
+   "country": "Australia",
+   "kickoff": "2026-12-26T08:40:00Z",
+   "league_id": 136
+  },
+  "id1000001872340202": {
+   "home": "Bolton Wanderers",
+   "away": "Burnley FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T12:30:00Z",
+   "league_id": 18
+  },
+  "id1000001872340216": {
+   "home": "Sheffield United",
+   "away": "Middlesbrough FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T12:30:00Z",
+   "league_id": 18
+  },
+  "id1000001772221516": {
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-26T12:30:00Z",
+   "league_id": 17
+  },
+  "id1000037076189634": {
+   "home": "Bnei Sakhnin FC",
+   "away": "Hapoel Be`er Sheva FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-26T13:00:00Z",
+   "league_id": 370
+  },
+  "id1100023574132014": {
+   "home": "FC Universitatea Cluj",
+   "away": "KK Partizan Belgrade",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 235
+  },
+  "id1000001872340200": {
+   "home": "Blackburn Rovers",
+   "away": "Birmingham City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340204": {
+   "home": "Cardiff City",
+   "away": "Millwall FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340206": {
+   "home": "Charlton Athletic",
+   "away": "Southampton FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340208": {
+   "home": "Lincoln City",
+   "away": "West Bromwich Albion",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340210": {
+   "home": "Portsmouth FC",
+   "away": "Watford FC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340212": {
+   "home": "Preston North End",
+   "away": "Derby County",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340214": {
+   "home": "Queens Park Rangers",
+   "away": "Bristol City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340218": {
+   "home": "Stoke City",
+   "away": "Wrexham AFC",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340220": {
+   "home": "West Ham United",
+   "away": "Norwich City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001872340222": {
+   "home": "Wolverhampton Wanderers",
+   "away": "Swansea City",
+   "league": "Championship",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 18
+  },
+  "id1000001772221522": {
+   "home": "Everton FC",
+   "away": "Sunderland AFC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000001772221524": {
+   "home": "Fulham FC",
+   "away": "Brighton & Hove Albion",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000001772221528": {
+   "home": "Ipswich Town",
+   "away": "Brentford FC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000001772221534": {
+   "home": "Tottenham Hotspur",
+   "away": "AFC Bournemouth",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000037076189650": {
+   "home": "Maccabi Haifa FC",
+   "away": "Hapoel Ra`anana FC",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-26T15:30:00Z",
+   "league_id": 370
+  },
+  "id1000093777867126": {
+   "home": "Union Touarga",
+   "away": "Renaissance Zemamra",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-26T16:00:00Z",
+   "league_id": 937
+  },
+  "id1402762576881358": {
+   "home": "Northwestern Wildcats",
+   "away": "Virginia Cavaliers",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-26T17:00:00Z",
+   "league_id": 27625
+  },
+  "id1100023574131824": {
+   "home": "Buducnost Podgorica",
+   "away": "KK FMP Belgrade",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league_id": 235
+  },
+  "id1000001772221526": {
+   "home": "Hull City",
+   "away": "Liverpool FC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league_id": 17
+  },
+  "id1000037076189646": {
+   "home": "Beitar Jerusalem FC",
+   "away": "MS Ashdod",
+   "league": "Israel State Cup",
+   "country": "Israel",
+   "kickoff": "2026-12-26T18:00:00Z",
+   "league_id": 370
+  },
+  "id1000093777867128": {
+   "home": "Moghreb Athletic de Tetouan",
+   "away": "AS Far Rabat",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-26T18:00:00Z",
+   "league_id": 937
+  },
+  "id1402762576881360": {
+   "home": "Pittsburgh Panthers",
+   "away": "James Madison Dukes",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "league_id": 27625
+  },
+  "id1000093777867130": {
+   "home": "CODM Meknes",
+   "away": "Maghreb AS de Fes",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "league_id": 937
+  },
+  "id1000001772221532": {
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-26T20:00:00Z",
+   "league_id": 17
+  },
+  "id1402762576881362": {
+   "home": "North Carolina Tar Heels",
+   "away": "Illinois Fighting Illini",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-26T20:30:00Z",
+   "league_id": 27625
+  },
+  "id1400003171516200": {
+   "home": "Indianapolis Colts",
+   "away": "Cincinnati Bengals",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-26T21:30:00Z",
+   "league_id": 31
+  },
+  "id1402762576881364": {
+   "home": "Central Michigan Chippewas",
+   "away": "Marshall Herd",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-26T22:30:00Z",
+   "league_id": 27625
+  },
+  "id1500023472910064": {
+   "home": "Florida Panthers",
+   "away": "Tampa Bay Lightning",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-26T23:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910044": {
+   "home": "Boston Bruins",
+   "away": "New York Islanders",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910046": {
+   "home": "Buffalo Sabres",
+   "away": "New Jersey Devils",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910048": {
+   "home": "Montreal Canadiens",
+   "away": "Toronto Maple Leafs",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910052": {
+   "home": "Carolina Hurricanes",
+   "away": "Pittsburgh Penguins",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910054": {
+   "home": "Nashville Predators",
+   "away": "Detroit Red Wings",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910056": {
+   "home": "Minnesota Wild",
+   "away": "Winnipeg Jets",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "league_id": 234
+  },
+  "id1402762576881460": {
+   "home": "UCF Knights",
+   "away": "Minnesota Golden Gophers",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-27T00:30:00Z",
+   "league_id": 27625
+  },
+  "id1400003171516202": {
+   "home": "Minnesota Vikings",
+   "away": "Washington Commanders",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T01:00:00Z",
+   "league_id": 31
+  },
+  "id1500023472910050": {
+   "home": "Washington Capitals",
+   "away": "Columbus Blue Jackets",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T01:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910058": {
+   "home": "Calgary Flames",
+   "away": "Vancouver Canucks",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T03:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910060": {
+   "home": "Los Angeles Kings",
+   "away": "Utah Mammoth",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T03:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910062": {
+   "home": "San Jose Sharks",
+   "away": "Vegas Golden Knights",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T03:00:00Z",
+   "league_id": 234
+  },
+  "id1100152472016968": {
+   "home": "Brisbane Bullets",
+   "away": "Cairns Taipans",
+   "league": "Australian NBL",
+   "country": "Australia",
+   "kickoff": "2026-12-27T06:00:00Z",
+   "league_id": 1524
+  },
+  "id1000013672897476": {
+   "home": "Melbourne City FC",
+   "away": "Auckland FC",
+   "league": "A-League",
+   "country": "Australia",
+   "kickoff": "2026-12-27T07:00:00Z",
+   "league_id": 136
+  },
+  "id1000013672897478": {
+   "home": "Adelaide United FC",
+   "away": "Central Coast Mariners",
+   "league": "A-League",
+   "country": "Australia",
+   "kickoff": "2026-12-27T09:00:00Z",
+   "league_id": 136
+  },
+  "id1900061677222360": {
+   "home": "Adam Gawlas",
+   "away": "Jermaine Wattimena",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-27T12:45:00Z",
+   "league_id": 616
+  },
+  "id1000001772221518": {
+   "home": "Coventry City",
+   "away": "Chelsea FC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league_id": 17
+  },
+  "id1900061677222352": {
+   "home": "Cor Dekker",
+   "away": "Kevin Doets",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-27T14:15:00Z",
+   "league_id": 616
+  },
+  "id1000080873463798": {
+   "home": "Al Sharqiya Enppi",
+   "away": "National Bank of Egypt SC",
+   "league": "Egyptian Premier League",
+   "country": "Egypt",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 808
+  },
+  "id1900061677222364": {
+   "home": "Callan Rydz",
+   "away": "Rob Cross",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-27T15:45:00Z",
+   "league_id": 616
+  },
+  "id1000093777867132": {
+   "home": "Union Sportif Amal Tiznit",
+   "away": "Raja Casablanca Athletic",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-27T16:00:00Z",
+   "league_id": 937
   }
  },
  "scores": {
-  "id1000001772221502": {
-   "s": "FT",
-   "min": null,
-   "h": 4,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-20T16:01:00Z"
-  },
-  "id1000001772221512": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-20T16:11:06Z"
-  },
-  "id1000001772221514": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-20T16:06:03Z"
-  },
-  "id1000003772041328": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-20T19:50:39Z"
-  },
-  "id1000001772221496": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-20T19:50:39Z"
-  },
-  "id1000000872478796": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-20T19:50:39Z"
-  },
   "id1000001772221504": {
    "s": "FT",
    "min": null,
@@ -330,6 +902,14 @@
    "a": 2,
    "src": "fd",
    "at": "2026-12-22T02:03:59Z"
+  },
+  "id1402762576881354": {
+   "s": "LIVE",
+   "min": null,
+   "h": 10,
+   "a": 20,
+   "src": "es",
+   "at": "2026-12-24T20:48:24Z"
   }
  },
  "budget": {
@@ -346,10 +926,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-24T02:42:18Z"
+   "at": "2026-12-24T20:48:24Z"
+  },
+  "espn": {
+   "ok": true,
+   "note": "",
+   "failed": [],
+   "at": "2026-12-24T20:48:24Z"
   }
  },
- "last_called_at": "2026-12-24T02:42:18Z",
+ "last_called_at": "2026-12-24T20:48:24Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1383,49 +1969,52 @@
   "id1000020672202780": {},
   "id1000020672202782": {},
   "id1000020772204026": {},
-  "id1000020772204034": {}
+  "id1000020772204034": {},
+  "id1000080873463792": {},
+  "id1000080873463794": {},
+  "id1000093777867122": {},
+  "id1402762576881354": {
+   "es": "401874415"
+  }
  },
  "last_log": {
-  "at": "2026-12-24T02:42:18Z",
-  "want": 5,
-  "live": false,
+  "at": "2026-12-24T20:48:24Z",
+  "want": 9,
+  "live": true,
   "called": true,
   "calls": [
-   {
-    "feed": "api_football",
-    "endpoint": "status",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
-   },
-   {
-    "feed": "api_football",
-    "endpoint": "fixtures",
-    "date": "2026-12-23",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-    "results": 0
-   },
    {
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-23",
-    "to": "2026-12-24",
+    "to": "2026-12-25",
     "status": 200,
     "error": "",
     "results": 0
+   },
+   {
+    "feed": "espn",
+    "endpoint": "football/college-football",
+    "status": 200,
+    "error": "",
+    "results": 2
    }
   ],
-  "changed": 0,
+  "changed": 1,
   "coverage": {
-   "checked": 5,
+   "checked": 9,
    "api_football": 0,
    "football_data": 0,
+   "espn": 1,
    "unmatched": [
     "Olympiacos Piraeus v AEK Athens (Super League)",
     "Arbroath FC v Inverness Caledonian Thistle FC (Championship)",
     "Ayr United FC v Greenock Morton FC (Championship)",
     "Alloa Athletic FC v East Fife FC (League One)",
-    "Ross County FC v Montrose FC (League One)"
+    "Ross County FC v Montrose FC (League One)",
+    "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
+    "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
+    "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)"
    ]
   }
  },
