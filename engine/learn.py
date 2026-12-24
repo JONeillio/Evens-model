@@ -53,7 +53,7 @@ def _fair(book: dict, d, i: int, method: str):
     prices = [(m.get(s) or [None] * 5)[i] for s in d.siblings]
     if any(p is None for p in prices):
         return None
-    f = fair_probs(prices, method)
+    f = fair_probs(prices, method, 2 if d.family == "double_chance" else 1)
     return dict(zip(d.siblings, f)).get(d.outcome_id) if f else None
 
 

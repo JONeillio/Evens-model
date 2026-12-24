@@ -1,0 +1,185 @@
+{
+ "at": "2026-12-24T15:59:32Z",
+ "games": 387,
+ "bets": 5699,
+ "level": {
+  "trusted": 0.8,
+  "trial": 0.4,
+  "paper": 0.0
+ },
+ "groups": {
+  "Football both score": {
+   "status": "trial",
+   "games": 315,
+   "bets": 569,
+   "z": 1.6,
+   "said": 0.5163,
+   "came": 0.5062,
+   "edges": {
+    "bets": 0,
+    "return": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    },
+    "vs_close": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    }
+   }
+  },
+  "Football goals": {
+   "status": "trial",
+   "games": 315,
+   "bets": 1392,
+   "z": 1.44,
+   "said": 0.653,
+   "came": 0.6437,
+   "edges": {
+    "bets": 9,
+    "return": {
+     "mean": -0.1008,
+     "se": 0.3203,
+     "games": 6
+    },
+    "vs_close": {
+     "mean": 0.01,
+     "se": 0.0108,
+     "games": 6
+    }
+   }
+  },
+  "Football handicap": {
+   "status": "trial",
+   "games": 51,
+   "bets": 51,
+   "z": 0.39,
+   "said": 0.6462,
+   "came": 0.7255,
+   "edges": {
+    "bets": 2,
+    "return": {
+     "mean": 0.43,
+     "se": 0.07,
+     "games": 2
+    },
+    "vs_close": {
+     "mean": 0.0345,
+     "se": 0.0115,
+     "games": 2
+    }
+   }
+  },
+  "Football result": {
+   "status": "trial",
+   "games": 310,
+   "bets": 1108,
+   "z": 0.22,
+   "said": 0.6325,
+   "came": 0.6182,
+   "edges": {
+    "bets": 4,
+    "return": {
+     "mean": -0.3,
+     "se": 0.7,
+     "games": 3
+    },
+    "vs_close": {
+     "mean": -0.0584,
+     "se": 0.047,
+     "games": 3
+    }
+   }
+  },
+  "Football team goals": {
+   "status": "trial",
+   "games": 248,
+   "bets": 597,
+   "z": 1.42,
+   "said": 0.6362,
+   "came": 0.6415,
+   "edges": {
+    "bets": 2,
+    "return": {
+     "mean": -1.0,
+     "se": 0.0,
+     "games": 2
+    },
+    "vs_close": {
+     "mean": 0.0122,
+     "se": 0.0009,
+     "games": 2
+    }
+   }
+  },
+  "NFL handicap": {
+   "status": "paper",
+   "games": 72,
+   "bets": 884,
+   "z": -0.59,
+   "said": 0.5399,
+   "came": 0.5452,
+   "edges": {
+    "bets": 26,
+    "return": {
+     "mean": -0.1093,
+     "se": 0.1502,
+     "games": 22
+    },
+    "vs_close": {
+     "mean": 0.0154,
+     "se": 0.0047,
+     "games": 22
+    }
+   }
+  },
+  "NFL total points": {
+   "status": "trial",
+   "games": 72,
+   "bets": 1016,
+   "z": 1.65,
+   "said": 0.5411,
+   "came": 0.5374,
+   "edges": {
+    "bets": 71,
+    "return": {
+     "mean": 0.108,
+     "se": 0.1113,
+     "games": 32
+    },
+    "vs_close": {
+     "mean": 0.0234,
+     "se": 0.0041,
+     "games": 29
+    }
+   }
+  },
+  "NFL winner": {
+   "status": "trial",
+   "games": 71,
+   "bets": 82,
+   "z": 0.26,
+   "said": 0.669,
+   "came": 0.6098,
+   "edges": {
+    "bets": 3,
+    "return": {
+     "mean": 0.1433,
+     "se": 0.5816,
+     "games": 3
+    },
+    "vs_close": {
+     "mean": 0.0323,
+     "se": 0.0255,
+     "games": 3
+    }
+   }
+  },
+  "NFL player yards": {
+   "status": "paper",
+   "games": 0,
+   "note": "Bet365's player prices lost about 9% over seven weeks."
+  }
+ }
+}

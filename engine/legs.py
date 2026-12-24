@@ -30,7 +30,7 @@ def _market_fair(book_markets: dict, leg_def, method: str):
     prices = book_markets.get(leg_def.market_id) or {}
     if not all(s in prices for s in leg_def.siblings):
         return None
-    probs = fair_probs([prices[s] for s in leg_def.siblings], method)
+    probs = fair_probs([prices[s] for s in leg_def.siblings], method, 2 if leg_def.family == "double_chance" else 1)
     if probs is None:
         return None
     return dict(zip(leg_def.siblings, probs))

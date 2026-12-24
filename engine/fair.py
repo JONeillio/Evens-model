@@ -82,9 +82,22 @@ METHODS = {
 }
 
 
-def fair_probs(prices, method: str = "power"):
+def devig_two_winners(prices):
+    """Double chance: two of the three outcomes win, so the chances add up to 2, not 1. Each is
+    one minus the chance of the result it doesn't cover, so take the margin off those instead.
+    (Until 24 Dec 2026 these were scaled to add up to 1: "Arsenal or draw" looked like 42%, not 81%.)"""
+    imp = implied(prices)
+    scale = sum(imp) / 2                       # the margin, spread evenly
+    miss = [max(1e-6, 1 - x / scale) for x in imp]
+    total = sum(miss)
+    return [1 - m / total for m in miss]
+
+
+def fair_probs(prices, method: str = "power", winners: int = 1):
     if not prices or any((p is None or p <= 1.0) for p in prices):
         return None
+    if winners == 2:
+        return devig_two_winners(list(prices))
     return METHODS[method](list(prices))
 
 

@@ -21,6 +21,12 @@ def test_devig_sums_to_one(method):
     assert probs[0] > probs[1] > probs[2]
 
 
+def test_double_chance_has_two_winners():
+    true = {"1X": 0.81, "12": 0.74, "2X": 0.45}
+    p = fair.fair_probs([1 / (v * 1.05) for v in true.values()], winners=2)
+    assert abs(sum(p) - 2) < 1e-9 and all(abs(a - b) < 0.002 for a, b in zip(p, true.values()))
+
+
 def test_power_shades_longshots_more():
     prices = [1.30, 5.5, 11.0]
     mult = fair.devig_multiplicative(prices)

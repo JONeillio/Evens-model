@@ -1856,7 +1856,7 @@ function dealerRows() {
     const taken = new Set(), hands = [];
     const pick = (sorter) => all.slice().sort(sorter).find((h) => !taken.has(key(h)));
     const add = (name, tag, h) => { if (h) { taken.add(key(h)); hands.push(Object.assign({ name, tag }, h)); } };
-    add("Best value", "The biggest edge for the real chance", pick((a, b) => (b.ev + 0.02 * b.conf) - (a.ev + 0.02 * a.conf)));
+    add("Best value", "The best price for the real chance", pick((a, b) => (b.ev + 0.02 * b.conf) - (a.ev + 0.02 * a.conf)));
     add("Safest", "The best chance of landing", pick((a, b) => b.chance - a.chance));
     const few = pick((a, b) => a.cards.length - b.cards.length || b.ev - a.ev);
     if (few && few.cards.length < Math.min(...hands.map((h) => h.cards.length))) add("Fewest cards", "Fewest players to sweat on", few);
