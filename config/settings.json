@@ -28,7 +28,7 @@
  },
  "budget": {
   "monthly_limit_fallback": 250,
-  "reserve": 5,
+  "reserve": 1,
   "max_calls_per_run": 60,
   "participants_refresh_days": 7,
   "tournaments_refresh_days": 30,
@@ -44,12 +44,12 @@
   },
   "_weights_readme": "The month's requests are shared over its remaining days by these weights (date_weights win). Every day gets some: no blank days. Each day is split over three slots (engine/fetch.py).",
   "date_weights": {
-   "2026-12-25": 1.2,
-   "2026-12-26": 2.0,
+   "2026-12-25": 1.7,
+   "2026-12-26": 2.2,
    "2026-12-27": 1.4,
    "2026-12-28": 1.0,
-   "2026-12-29": 1.2,
-   "2026-12-30": 1.1,
+   "2026-12-29": 1.1,
+   "2026-12-30": 0.8,
    "2026-12-31": 0.8,
    "2027-01-01": 2.0,
    "2027-01-02": 1.6,
@@ -82,7 +82,12 @@
    "nhl_moneyline",
    "nhl_spread",
    "nhl_total",
-   "darts_winner"
+   "darts_winner",
+   "vol_winner",
+   "cri_winner",
+   "rug_winner",
+   "rug_spread",
+   "rug_total"
   ]
  },
  "slips": {
@@ -374,6 +379,342 @@
    "tier": 1,
    "sport": 19,
    "reference": "betfair-ex"
+  },
+  {
+   "id": 27625,
+   "name": "College bowls",
+   "country": "USA",
+   "fd": null,
+   "tier": 2,
+   "sport": 14
+  },
+  {
+   "id": 96,
+   "name": "Turkish Cup",
+   "country": "Turkey",
+   "fd": null,
+   "tier": 4,
+   "sport": 10
+  },
+  {
+   "id": 808,
+   "name": "Egyptian Premier League",
+   "country": "Egypt",
+   "fd": null,
+   "tier": 4,
+   "sport": 10
+  },
+  {
+   "id": 937,
+   "name": "Moroccan Botola",
+   "country": "Morocco",
+   "fd": null,
+   "tier": 4,
+   "sport": 10
+  },
+  {
+   "id": 971,
+   "name": "UAE Pro League",
+   "country": "UAE",
+   "fd": null,
+   "tier": 4,
+   "sport": 10
+  },
+  {
+   "id": 984,
+   "name": "Tunisian Ligue 1",
+   "country": "Tunisia",
+   "fd": null,
+   "tier": 5,
+   "sport": 10
+  },
+  {
+   "id": 841,
+   "name": "Algerian Ligue 1",
+   "country": "Algeria",
+   "fd": null,
+   "tier": 5,
+   "sport": 10
+  },
+  {
+   "id": 1032,
+   "name": "Thai League 1",
+   "country": "Thailand",
+   "fd": null,
+   "tier": 5,
+   "sport": 10
+  },
+  {
+   "id": 1015,
+   "name": "Indonesian Super League",
+   "country": "Indonesia",
+   "fd": null,
+   "tier": 5,
+   "sport": 10
+  },
+  {
+   "id": 370,
+   "name": "Israel State Cup",
+   "country": "Israel",
+   "fd": null,
+   "tier": 5,
+   "sport": 10
+  },
+  {
+   "id": 1524,
+   "name": "Australian NBL",
+   "country": "Australia",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 1566,
+   "name": "Chinese CBA",
+   "country": "China",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 1502,
+   "name": "Japan B League",
+   "country": "Japan",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 1540,
+   "name": "Korean KBL",
+   "country": "South Korea",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 519,
+   "name": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 235,
+   "name": "ABA League",
+   "country": "Adriatic",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 1438,
+   "name": "VTB United League",
+   "country": "Eastern Europe",
+   "fd": null,
+   "tier": 4,
+   "sport": 11
+  },
+  {
+   "id": 227,
+   "name": "German BBL",
+   "country": "Germany",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 156,
+   "name": "French LNB",
+   "country": "France",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 262,
+   "name": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 264,
+   "name": "Spanish ACB",
+   "country": "Spain",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 304,
+   "name": "Greek Basket League",
+   "country": "Greece",
+   "fd": null,
+   "tier": 3,
+   "sport": 11
+  },
+  {
+   "id": 263,
+   "name": "Polish PLK",
+   "country": "Poland",
+   "fd": null,
+   "tier": 4,
+   "sport": 11
+  },
+  {
+   "id": 975,
+   "name": "Lithuanian LKL",
+   "country": "Lithuania",
+   "fd": null,
+   "tier": 4,
+   "sport": 11
+  },
+  {
+   "id": 44375,
+   "name": "Super League Basketball",
+   "country": "Britain",
+   "fd": null,
+   "tier": 4,
+   "sport": 11
+  },
+  {
+   "id": 268,
+   "name": "KHL",
+   "country": "Russia",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 481,
+   "name": "Spengler Cup",
+   "country": "Switzerland",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 261,
+   "name": "Swedish SHL",
+   "country": "Sweden",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 134,
+   "name": "Finnish Liiga",
+   "country": "Finland",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 237,
+   "name": "Czech Extraliga",
+   "country": "Czechia",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 225,
+   "name": "German DEL",
+   "country": "Germany",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 256,
+   "name": "ICE Hockey League",
+   "country": "Austria",
+   "fd": null,
+   "tier": 4,
+   "sport": 15
+  },
+  {
+   "id": 1442,
+   "name": "Elite League",
+   "country": "Britain",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 769,
+   "name": "World Juniors",
+   "country": "World",
+   "fd": null,
+   "tier": 3,
+   "sport": 15
+  },
+  {
+   "id": 424,
+   "name": "Prem Rugby",
+   "country": "England",
+   "fd": null,
+   "tier": 2,
+   "sport": 26
+  },
+  {
+   "id": 419,
+   "name": "United Rugby Championship",
+   "country": "World",
+   "fd": null,
+   "tier": 2,
+   "sport": 26
+  },
+  {
+   "id": 420,
+   "name": "Top 14",
+   "country": "France",
+   "fd": null,
+   "tier": 3,
+   "sport": 26
+  },
+  {
+   "id": 2187,
+   "name": "Japan Rugby League One",
+   "country": "Japan",
+   "fd": null,
+   "tier": 4,
+   "sport": 26
+  },
+  {
+   "id": 517,
+   "name": "Italian SuperLega",
+   "country": "Italy",
+   "fd": null,
+   "tier": 4,
+   "sport": 23
+  },
+  {
+   "id": 831,
+   "name": "Polish PlusLiga",
+   "country": "Poland",
+   "fd": null,
+   "tier": 4,
+   "sport": 23
+  },
+  {
+   "id": 2478,
+   "name": "Big Bash",
+   "country": "Australia",
+   "fd": null,
+   "tier": 2,
+   "sport": 27
+  },
+  {
+   "id": 21578,
+   "name": "Super Smash",
+   "country": "New Zealand",
+   "fd": null,
+   "tier": 4,
+   "sport": 27
   }
  ],
  "uk_books": [
@@ -435,33 +776,51 @@
   {
    "id": 10,
    "name": "Football",
-   "refresh_days": 2,
+   "refresh_days": 2.5,
    "days_ahead": 4
   },
   {
    "id": 14,
    "name": "NFL",
-   "refresh_days": 6,
-   "days_ahead": 8
+   "refresh_days": 7,
+   "days_ahead": 9
   },
   {
    "id": 11,
-   "name": "NBA",
-   "refresh_days": 6,
-   "days_ahead": 8
+   "name": "Basketball",
+   "refresh_days": 3,
+   "days_ahead": 4
   },
   {
    "id": 15,
    "name": "Ice hockey",
-   "refresh_days": 6,
-   "days_ahead": 8
+   "refresh_days": 4,
+   "days_ahead": 5
   },
   {
    "id": 19,
    "name": "Darts",
-   "refresh_days": 2,
+   "refresh_days": 2.5,
    "days_ahead": 9,
    "people": true
+  },
+  {
+   "id": 26,
+   "name": "Rugby",
+   "refresh_days": 7,
+   "days_ahead": 9
+  },
+  {
+   "id": 27,
+   "name": "Cricket",
+   "refresh_days": 7,
+   "days_ahead": 9
+  },
+  {
+   "id": 23,
+   "name": "Volleyball",
+   "refresh_days": 7,
+   "days_ahead": 8
   }
  ],
  "_sports_readme": "Fixture lists: 1 request per sport every refresh_days. people = names come surname first.",

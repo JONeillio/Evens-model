@@ -32,7 +32,7 @@ from .learn import LEVEL, group_of
 from .legs import build_legs, ALIAS_OF
 from .names import Participants, assign_short_codes, best_match
 from .parse import add_payload, add_props
-from .scores import final_results
+from .scores import SETTLES, final_results
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -138,7 +138,8 @@ class Run:
 
         mine = [b for b in self.s["my_books"] if b in read]
         books = [sharp] + mine
-        groups, missed = fetch.choose_groups(self.calendar, self.now, slot, leagues, allow - self.api.billable_calls, len(books))
+        bare = {int(t) for t, d in (self.state.get("no_price") or {}).items() if (self.now - parse_ts(d)).total_seconds() < 2 * 86400}
+        groups, missed = fetch.choose_groups(self.calendar, self.now, slot, {t: l for t, l in leagues.items() if t not in bare}, allow - self.api.billable_calls, len(books))
         got_any, ok = False, True
         for g in groups:
             no_sharp = [t for t in g if leagues[t].get("reference")]
@@ -163,6 +164,13 @@ class Run:
                         self.log["errors"].append(f"{bk} {ids}: {str(exc)[:200]}")
             if not ok:
                 break
+        # Competitions Bet365 turned out not to price: don't pay to ask again for two days.
+        had = {e["meta"].get("tournamentId") for e in index.values() if any(e["books"].get(b) for b in mine)}
+        blank = self.state.setdefault("no_price", {})
+        for t in (t for g in groups for t in g):
+            blank.pop(str(t), None)
+            if ok and t not in had:
+                blank[str(t)] = iso(self.now)
         spent[day] = used_today + self.api.billable_calls
         self.state["spent"] = {k: spent[k] for k in sorted(spent)[-5:]}
         if ok or got_any:
@@ -248,7 +256,7 @@ class Run:
             away = fn[1] or parts.name(m.get("participant2Id")) or f"Team {m.get('participant2Id')}"
             fixtures[fid] = {"id": fid, "league_id": lg["id"], "league": lg["name"], "country": lg["country"],
                              "home": home, "away": away, "kickoff": iso(ko), "fd": None, "model": None,
-                             "sport": lg.get("sport", 10), "seen_at": max(((e.get("at") or {}).get(b) or odds_time) for b in mine)}
+                             "sport": lg.get("sport", 10), "auto": lg["id"] in SETTLES, "seen_at": max(((e.get("at") or {}).get(b) or odds_time) for b in mine)}
 
         assign_short_codes(fixtures)
 
@@ -279,7 +287,7 @@ class Run:
         # What each kind of bet has earned on finished games (engine/learn.py). Unknown = nothing.
         learned = load_json(ROOT / "data" / "training" / "trust.json", {})
         for l in legs:
-            g = (learned.get("groups") or {}).get(group_of(l["key"])) or {}
+            g = (learned.get("groups") or {}).get(group_of(l["key"], fixtures[l["fixture_id"]]["league_id"])) or {}
             l["trust"] = LEVEL.get(g.get("status"), 0.0)
         legs_by_id = {l["id"]: l for l in legs}
 
@@ -290,8 +298,10 @@ class Run:
 
         # Track record
         hist = load_json(DATA / "history_state.json", settle.empty_history())
-        settle.publish(hist, slips, legs_by_id, fixtures, self.now)
-        settle.track_legs(hist, legs, fixtures, self.now)
+        # The record only takes bets whose results we get by ourselves.
+        ours = {f for f, x in fixtures.items() if x["league_id"] in SETTLES}
+        settle.publish(hist, [x for x in slips if all(i.split("|")[0] in ours for i in x["legs"])], legs_by_id, fixtures, self.now)
+        settle.track_legs(hist, [l for l in legs if l["fixture_id"] in ours], fixtures, self.now)
         results = final_results(load_json(DATA / "scores_state.json", {}))
         prop_values = {}
         try:
@@ -312,7 +322,7 @@ class Run:
         if not self.mock_dir:
             qpath = DATA / "ref" / "history_fixtures.json"
             queue = {q["id"]: q for q in load_json(qpath, [])}
-            for f in fixtures.values():
+            for f in (x for x in fixtures.values() if x["league_id"] in SETTLES or x["sport"] == 19):
                 queue.setdefault(f["id"], {"id": f["id"], "t": f["league_id"], "sport": f["sport"], "ko": f["kickoff"], "h": f["home"], "a": f["away"]})
                 queue[f["id"]]["ko"] = f["kickoff"]
             cutoff = iso(self.now - timedelta(days=150))

@@ -22,7 +22,7 @@ from . import budget
 
 SLOTS = [("morning", 6, 20), ("midday", 11, 40), ("teatime", 16, 10)]   # from hh:mm UK
 SHARE = {"morning": 0.5, "midday": 0.5, "teatime": 1.0}                   # of what's left today
-LOOK = {"morning": 36, "midday": 10, "teatime": 14}                        # hours ahead
+LOOK = {"morning": 32, "midday": 10, "teatime": 14}                        # hours ahead
 
 
 def _ts(s: str) -> datetime:
@@ -112,13 +112,14 @@ def upcoming(cal: dict, now: datetime, hours: float) -> list[dict]:
 
 
 def choose_groups(cal: dict, now: datetime, slot: str, leagues: dict, room: int, books_per_group: int = 2, size: int = 5):
-    """Competitions to price now, in groups of `size`. Morning: best competitions first. Later:
+    """Competitions to price now, in groups of `size`. Morning: best competitions playing today first, then tomorrow's. Later:
     whatever kicks off soonest, because those prices matter next."""
     games: dict[int, list[dict]] = {}
     for f in upcoming(cal, now + timedelta(minutes=20), LOOK[slot]):
-        games.setdefault(f["t"], []).append(f)
+        if f["t"] in leagues:
+            games.setdefault(f["t"], []).append(f)
     if slot == "morning":
-        order = sorted(games, key=lambda t: (leagues[t].get("tier", 9), -len(games[t])))
+        order = sorted(games, key=lambda t: (_ts(games[t][0]["ko"]) > now + timedelta(hours=18), leagues[t].get("tier", 9), -len(games[t])))
     else:
         order = sorted(games, key=lambda t: (_ts(games[t][0]["ko"]) > now + timedelta(hours=5), leagues[t].get("tier", 9), games[t][0]["ko"]))
     groups = [order[i:i + size] for i in range(0, len(order), size)]

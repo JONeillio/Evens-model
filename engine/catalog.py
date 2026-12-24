@@ -115,7 +115,30 @@ def _darts_defs() -> list[LegDef]:
             LegDef("drt-ml:2", "darts_winner", "191", "192", ("191", "192"))]
 
 
-LEG_DEFS = _defs() + _us_defs() + _darts_defs()
+def _more_defs() -> list[LegDef]:
+    """Volleyball and limited-overs cricket: winner only. Rugby union: winner, handicap, total points."""
+    import json
+    from pathlib import Path
+    d = []
+    for tag, mid, a, b in (("vol", 231, 231, 232), ("cri", 271, 271, 272), ("rug", 261, 261, 262)):
+        d += [LegDef(f"{tag}-ml:{n}", f"{tag}_winner", str(mid), str(o), (str(a), str(b))) for n, o in ((1, a), (2, b))]
+    path = Path(__file__).resolve().parents[1] / "data" / "ref" / "markets_26.json"
+    for m in json.loads(path.read_text()) if path.exists() else []:
+        kind, h = m.get("marketType"), float(m.get("handicap") or 0)
+        outs = {str(o.get("outcomeName")): str(o.get("outcomeId")) for o in m.get("outcomes", [])}
+        if m.get("period") != "fulltime" or abs(h % 1 - 0.5) > 1e-9:
+            continue
+        mid = str(m["marketId"])
+        if kind == "spreads" and set(outs) == {"1", "2"}:
+            sib = (outs["1"], outs["2"])
+            d += [LegDef(f"rug-sp:1:{h:+g}", "rug_spread", mid, outs["1"], sib), LegDef(f"rug-sp:2:{-h:+g}", "rug_spread", mid, outs["2"], sib)]
+        elif kind == "totals" and set(outs) == {"Over", "Under"}:
+            sib = (outs["Over"], outs["Under"])
+            d += [LegDef(f"rug-tot:{h:g}:over", "rug_total", mid, outs["Over"], sib), LegDef(f"rug-tot:{h:g}:under", "rug_total", mid, outs["Under"], sib)]
+    return d
+
+
+LEG_DEFS = _defs() + _us_defs() + _darts_defs() + _more_defs()
 LEGS_BY_KEY = {d.key: d for d in LEG_DEFS}
 MARKET_IDS = sorted({d.market_id for d in LEG_DEFS})
 
@@ -133,9 +156,9 @@ def label(key: str, home: str, away: str) -> str:
         if k == "ml":
             return f"{team[parts[1]]} to win"
         if k == "sp":
-            return f"{team[parts[1]]} {parts[2]} points"
+            return f"{team[parts[1]]} {parts[2]} {'goals' if kind.startswith('nhl') else 'points'}"
         if k == "tot":
-            return f"{parts[2].title()} {parts[1]} points"
+            return f"{parts[2].title()} {parts[1]} {'goals' if kind.startswith('nhl') else 'points'}"
     if kind == "1x2":
         return "Draw" if parts[1] == "X" else f"{team[parts[1]]} to win"
     if kind == "dc":

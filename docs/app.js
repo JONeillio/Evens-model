@@ -277,10 +277,10 @@ function rawPool(windowId, bookie) {
 // Grouped by OddsPapi tournament id (config/settings.json leagues).
 const COMPS = [
   { id: "prem", name: "Prem", long: "Premier League", ids: [17] },
-  { id: "nfl", name: "NFL", long: "NFL", ids: [31] },
+  { id: "nfl", name: "American", long: "American football", ids: [31, 27625], sport: 14 },
   { id: "efl", name: "EFL", long: "EFL", ids: [18, 24, 25] },
-  { id: "nba", name: "NBA", long: "NBA", ids: [132] },
-  { id: "nhl", name: "Hockey", long: "NHL", ids: [234] },
+  { id: "nba", name: "Basketball", long: "basketball", ids: [132], sport: 11 },
+  { id: "nhl", name: "Hockey", long: "ice hockey", ids: [234], sport: 15 },
   { id: "darts", name: "Darts", long: "darts", ids: [616] },
   { id: "cups", name: "Cups", long: "cup", ids: [19, 21, 347] },
   { id: "scot", name: "Scotland", long: "Scottish", ids: [36, 206, 207, 209] },
@@ -288,7 +288,7 @@ const COMPS = [
   { id: "abroad", name: "Abroad", long: "overseas league", ids: [35, 8, 23, 34, 37, 238, 38, 52, 185, 44, 54, 53, 182, 955, 136] },
   { id: "other", name: "Others", long: "other", ids: [] },
 ];
-const compOf = (fid) => { const lid = FIX[fid]?.league_id; return (COMPS.find((c) => c.ids.includes(lid)) || COMPS[COMPS.length - 1]).id; };
+const compOf = (fid) => { const lid = FIX[fid]?.league_id, sp = FIX[fid]?.sport; return (COMPS.find((c) => c.ids.includes(lid) || (c.sport && c.sport === sp)) || COMPS[COMPS.length - 1]).id; };
 const inComps = (fid) => !prefs.comps?.length || prefs.comps.includes(compOf(fid));
 const scopeName = () => (prefs.comps || []).map((c) => COMPS.find((x) => x.id === c)?.name).filter(Boolean).join(" + ");
 const legOk = (l) => l.fair_p >= settings.minP && l.price <= settings.maxLeg;

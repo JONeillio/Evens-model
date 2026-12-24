@@ -83,3 +83,20 @@ def test_withdrawn_player_lines_are_ignored():
         "7": {"price": 1.2, "active": active, "playerName": "X, Y", "changedAt": "2026-12-24T10:00:00Z"}}}}}}}}, "fixtureId": "F"}
     now = T("2026-12-24T12:00")
     assert add_props({}, pl(False), now=now) == 0 and add_props({}, pl(True), now=now) == 1
+
+
+def test_lesser_leagues_earn_their_own_trust_and_settle_only_with_a_feed():
+    from engine.learn import group_of
+    from engine.scores import SETTLES
+    assert group_of("nba-tot:200.5:over", 132) == "NBA total points"
+    assert group_of("nba-tot:160.5:over", 1566) == "Other basketball total points"
+    assert group_of("nfl-sp:1:+3.5", 27625) == "College football handicap"
+    assert group_of("rug-ml:1", 424) == "Rugby winner"
+    assert 27625 in SETTLES and 1566 not in SETTLES
+
+
+def test_simulated_and_youth_games_are_never_followed():
+    import json, re
+    from pathlib import Path
+    names = [l["name"] for l in json.loads((Path(__file__).parents[1] / "config/settings.json").read_text())["leagues"]]
+    assert not [n for n in names if re.search(r"SRL|simulated|esport|U1\d|U2\d|reserve", n, re.I)]

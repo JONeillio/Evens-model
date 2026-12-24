@@ -131,7 +131,7 @@ def espn_results(data, fetch=None) -> dict:
     """Finished scores from ESPN's public scoreboard, one day at a time per league (NBA, NHL and
     the smaller football leagues have no other free source). Returns {league id: [asked, found]}."""
     import requests
-    from .scores import ESPN, ESPN_PATH, US_LEAGUES, espn_day, match_fixture, parse_espn
+    from .scores import ESPN, ESPN_EXTRA, ESPN_PATH, US_LEAGUES, espn_day, match_fixture, parse_espn
     fetch = fetch or (lambda url, params: requests.get(url, params=params, timeout=30).json())
     want, log = {}, {}
     for g in data["games"].values():
@@ -141,7 +141,7 @@ def espn_results(data, fetch=None) -> dict:
         tally = log.setdefault(t, [0, 0])
         tally[0] += len(gs)
         try:
-            feed = parse_espn(fetch(ESPN.format(path=ESPN_PATH[t]), {"dates": day}), t in US_LEAGUES)
+            feed = parse_espn(fetch(ESPN.format(path=ESPN_PATH[t]), {"dates": day, **ESPN_EXTRA.get(t, {})}), t in US_LEAGUES)
         except Exception:
             continue
         for g in gs:

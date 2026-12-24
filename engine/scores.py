@@ -51,8 +51,11 @@ ESPN_PATH = {31: "football/nfl", 132: "basketball/nba", 234: "hockey/nhl", 17: "
              955: "soccer/ksa.1", 136: "soccer/aus.1", 35: "soccer/ger.1", 44: "soccer/ger.2", 8: "soccer/esp.1",
              54: "soccer/esp.2", 23: "soccer/ita.1", 53: "soccer/ita.2", 34: "soccer/fra.1", 182: "soccer/fra.2",
              37: "soccer/ned.1", 238: "soccer/por.1", 38: "soccer/bel.1", 52: "soccer/tur.1", 185: "soccer/gre.1",
-             200: "soccer/nir.1", 254: "soccer/wal.1"}
-US_LEAGUES = {31, 132, 234}
+             200: "soccer/nir.1", 254: "soccer/wal.1",
+             27625: "football/college-football"}
+US_LEAGUES = {31, 132, 234, 27625}
+ESPN_EXTRA = {27625: {"groups": 80}}   # every college game, not just the ranked teams
+SETTLES = set(ESPN_PATH) | {7}         # leagues whose results we get by ourselves
 
 
 def espn_day(kickoff: datetime) -> str:
@@ -298,7 +301,7 @@ class Feeds:
             code, body = 200, self._mock(f"espn_{league_id}.json") or {}
         else:
             try:
-                r = requests.get(ESPN.format(path=path), params={"dates": day}, timeout=20)
+                r = requests.get(ESPN.format(path=path), params={"dates": day, **ESPN_EXTRA.get(league_id, {})}, timeout=20)
                 code, body = r.status_code, (r.json() if r.ok else {})
             except (requests.RequestException, ValueError):
                 code, body = 0, {}

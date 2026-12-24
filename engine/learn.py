@@ -33,19 +33,25 @@ LEVEL = {"trusted": 0.8, "trial": 0.4, "paper": 0.0}
 PICK = (2, 3, 1)          # price used: 3 hours before, else 1, else 8 (positions in `at`)
 CLOSE = 4
 PRICE = (1.04, 2.3)
-SPORT = {10: "Football", 14: "NFL", 11: "NBA", 15: "Ice hockey", 19: "Darts"}
+SPORT = {10: "Football", 14: "NFL", 11: "NBA", 15: "Ice hockey", 19: "Darts", 23: "Volleyball", 26: "Rugby", 27: "Cricket"}
+# The same bet in a lesser league has to earn its own trust.
+MAIN = {11: (132, "Other basketball"), 14: (31, "College football"), 15: (234, "Other ice hockey")}
 KIND = {"1x2": "result", "dc": "result", "dnb": "result", "ou": "goals", "tt": "team goals", "ts": "team goals", "btts": "both score",
         "ah": "handicap", "ml": "winner", "sp": "handicap", "tot": "total points"}
-SPORT_OF_PREFIX = {"nfl": 14, "nba": 11, "nhl": 15, "drt": 19}
+SPORT_OF_PREFIX = {"nfl": 14, "nba": 11, "nhl": 15, "drt": 19, "vol": 23, "rug": 26, "cri": 27}
 
 
-def group_of(key: str) -> str:
+def group_of(key: str, league: int | None = None) -> str:
     """'nfl-sp:1:+3.5' -> 'NFL handicap'. Shared with the engine so live bets look up the same row."""
     k = key.split(":")[0]
     if k == "nfl-prop":
         return "NFL player yards"
     pre, _, rest = k.partition("-")
-    return f"{SPORT[SPORT_OF_PREFIX[pre]]} {KIND.get(rest, rest)}" if rest else f"Football {KIND.get(k, k)}"
+    if not rest:
+        return f"Football {KIND.get(k, k)}"
+    sport = SPORT_OF_PREFIX[pre]
+    name = MAIN[sport][1] if sport in MAIN and league not in (None, MAIN[sport][0]) else SPORT[sport]
+    return f"{name} {KIND.get(rest, rest)}"
 
 
 def _fair(book: dict, d, i: int, method: str):
@@ -83,7 +89,7 @@ def rows_for(gid: str, g: dict, method: str = "power") -> list[dict]:
             continue
         close = _fair(pin, d, CLOSE, method)
         # Two-way and three-way fair chances are both conditional on the bet standing.
-        out.append({"g": gid, "ko": g["ko"], "group": group_of(d.key), "key": d.key, "price": price, "ours": p, "theirs": q,
+        out.append({"g": gid, "ko": g["ko"], "group": group_of(d.key, g["t"]), "key": d.key, "price": price, "ours": p, "theirs": q,
                     "won": res == "won", "edge": price * p - 1, "clv": price * close - 1 if close else None})
     return out
 

@@ -3,7 +3,7 @@
    or have a block filled to about evens. Uses the helpers and data in app.js.
    Your crosses live on this phone only (localStorage evens.coupon). */
 "use strict";
-const SPORTS = [[10, "Football"], [14, "NFL"], [11, "NBA"], [15, "Ice hockey"], [19, "Darts"]];
+const SPORTS = [[10, "Football"], [14, "American"], [11, "Basketball"], [15, "Ice hockey"], [19, "Darts"], [26, "Rugby"], [27, "Cricket"], [23, "Volleyball"]];
 let coupon = Object.assign({ picks: [], sport: null, stake: 10, copied: false }, store.get("coupon", {}));
 let openGame = null, couponMsg = "";
 const saveCoupon = () => store.set("coupon", coupon);
@@ -67,9 +67,10 @@ function blocks(games) {
     if (day.length <= 12) { add(d, off === 0 ? "Later today" : off === 1 ? "Tomorrow" : dayLong(list[0].ko), day); return; }
     // A big day (Boxing Day has 80-odd games): split it the way a Saturday runs.
     const hm = (g) => fmtTime(g.ko, false);
-    add(`${d}a`, `${name}, lunchtime`, day.filter((g) => hm(g) < "14:30"));
-    add(`${d}b`, `${name}, 3 o'clocks`, day.filter((g) => hm(g) >= "14:30" && hm(g) < "16:45"));
-    add(`${d}c`, `${name}, evening`, day.filter((g) => hm(g) >= "16:45"));
+    add(`${d}m`, `${name} morning`, day.filter((g) => hm(g) < "11:30"));
+    add(`${d}a`, `${name}, lunchtime`, day.filter((g) => hm(g) >= "11:30" && hm(g) < "14:30"));
+    add(`${d}b`, dayShort(list[0].ko) === "Sat" || off > 1 ? `${name}, 3 o'clocks` : `${name} afternoon`, day.filter((g) => hm(g) >= "14:30" && hm(g) < "16:45"));
+    add(`${d}c`, `${name} evening`, day.filter((g) => hm(g) >= "16:45"));
   });
   return out;
 }
