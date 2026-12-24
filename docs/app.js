@@ -17,6 +17,8 @@ const money = (x) => (x == null ? "–" : `${x < 0 ? "−" : ""}£${Math.abs(x).
 const signedMoney = (x) => (x == null ? "–" : `${x < 0 ? "−" : "+"}£${Math.abs(x).toFixed(2)}`);
 const poundTick = (t) => `${t < 0 ? "−" : ""}£${Math.abs(Math.round(t))}`;
 const edgeTag = (e) => `<span class="edge ${e >= -0.0005 ? "pos" : "neg"}">${signedPct(e)}</span>`;
+// The same thing in pence per £10 staked: "−87p" is what the bet costs on average.
+const costTag = (e) => { const p = Math.round(e * 1000); return `<span class="edge ${p >= 0 ? "pos" : "neg"}">${p > 0 ? "+" : p < 0 ? "−" : ""}${Math.abs(p) >= 100 ? `£${(Math.abs(p) / 100).toFixed(2)}` : `${Math.abs(p)}p`}</span>`; };
 const fmtTime = (iso, withDay = true) => new Intl.DateTimeFormat("en-GB", withDay
   ? { weekday: "short", hour: "2-digit", minute: "2-digit", timeZone: TZ }
   : { hour: "2-digit", minute: "2-digit", timeZone: TZ }).format(new Date(iso));
@@ -58,8 +60,10 @@ const DEFAULTS = { monthlyLimit: 100, myBooks: null, minP: 0.68, maxLeg: 1.45 };
 let settings = Object.assign({}, DEFAULTS, store.get("settings", {}));
 // Round 2 preferences live in evens.prefs.
 // comps: which competitions go on the reels ([] = all). fav_book: your main bookie (null = any).
-const PREF_DEFAULTS = { odds_format: "fraction", sound: true, vibration: true, min_edge: 0.01, legs_per_slip: "mix", sweet_spot: [1.14, 1.26], comps: [], fav_book: null, day_range: "7" };
+const PREF_DEFAULTS = { odds_format: "fraction", sound: true, vibration: true, min_edge: -0.02, legs_per_slip: "mix", sweet_spot: [1.17, 1.33], comps: [], fav_book: null, day_range: "7", start_room: "home", v: 2 };
 let prefs = Object.assign({}, PREF_DEFAULTS, store.get("prefs", {}));
+// 24 Dec 2026: 3-4 legs instead of 4-5, and Bet365 only. Older saved choices for these no longer fit.
+if ((store.get("prefs", {}).v || 1) < 2) { ["min_edge", "legs_per_slip", "sweet_spot", "fav_book", "v"].forEach((k) => (prefs[k] = PREF_DEFAULTS[k])); settings.myBooks = null; store.set("settings", settings); store.set("prefs", prefs); }
 const savePrefs = () => store.set("prefs", prefs);
 let bets = store.get("bets", []);
 let slip = store.get("slip", null); // shared by the machine and Build a bet
@@ -92,12 +96,33 @@ async function load() {
   BOOKS = Object.fromEntries(DATA.books.map((b) => [b.slug, b.name]));
   BOOKCHECK = Object.fromEntries(DATA.books.map((b) => [b.slug, !!b.check]));
   SLIP_BOOKS = DATA.books.filter((b) => b.slips !== false && !EXCHANGES.includes(b.slug)).map((b) => b.slug);
+  applyTrust();
   WINDOWS = (DATA.windows || []).slice().sort((a, b) => a.start_utc.localeCompare(b.start_utc));
   $("#oddsStamp").textContent = `Odds checked ${fmtTime(DATA.odds_taken_at)}`;
   autoSettleBets();
   liveSettleBets();
   ensureSlip();
   route();
+}
+
+// A claimed edge is only partly believed until its kind of bet has earned trust on games it
+// hadn't seen (engine/trust.py, engine/learn.py). Bad prices are never flattered.
+function believed(edge, src, level = 0) {
+  const t = DATA.trust || {};
+  if (edge <= 0) return edge;
+  const cap = t.soft_cap ?? 0.03;
+  return Math.min(t[src] ?? t.other ?? 0.25, level) * (Math.min(edge, cap) + (t.beyond_cap ?? 0.25) * Math.max(0, edge - cap));
+}
+function applyTrust() {
+  const bk = DATA.books[0]?.slug;
+  DATA.legs.forEach((l) => {
+    const p = l.prices[bk]; if (!p) return;
+    const e = p * l.p_win + (l.p_void || 0) - 1;
+    if (e > 0) l.p_win -= (e - believed(e, l.source, l.trust)) / p;
+  });
+  (DATA.windows || []).forEach((w) => w.bookies.forEach((b) => b.fixtures.forEach((f) => f.legs.forEach((l) => {
+    if (l.edge > 0) { const e = believed(l.edge, l.fair_source, l.trust); l.fair_p -= (l.edge - e) / l.price; l.edge = e; }
+  }))));
 }
 
 // ---------- live scores ----------
@@ -255,10 +280,12 @@ const COMPS = [
   { id: "nfl", name: "NFL", long: "NFL", ids: [31] },
   { id: "efl", name: "EFL", long: "EFL", ids: [18, 24, 25] },
   { id: "nba", name: "NBA", long: "NBA", ids: [132] },
+  { id: "nhl", name: "Hockey", long: "NHL", ids: [234] },
+  { id: "darts", name: "Darts", long: "darts", ids: [616] },
   { id: "cups", name: "Cups", long: "cup", ids: [19, 21, 347] },
   { id: "scot", name: "Scotland", long: "Scottish", ids: [36, 206, 207, 209] },
   { id: "euro", name: "Euro nights", long: "European", ids: [7, 679, 34480] },
-  { id: "abroad", name: "Abroad", long: "overseas league", ids: [35, 8, 23, 34, 37, 238, 38, 52, 185, 44, 54, 53, 182] },
+  { id: "abroad", name: "Abroad", long: "overseas league", ids: [35, 8, 23, 34, 37, 238, 38, 52, 185, 44, 54, 53, 182, 955, 136] },
   { id: "other", name: "Others", long: "other", ids: [] },
 ];
 const compOf = (fid) => { const lid = FIX[fid]?.league_id; return (COMPS.find((c) => c.ids.includes(lid)) || COMPS[COMPS.length - 1]).id; };
@@ -320,9 +347,9 @@ function numbers(s = slip) {
   return { legs: rs, odds: o, ev: v - 1, chance: h, ret: (s?.stake || 10) * o };
 }
 
-// ---------- slip shape: 4–5 short legs (round 2, item 0) ----------
+// ---------- slip shape: 3–4 short legs (round 2, item 0) ----------
 // Legs inside the sweet spot (1/7 to 1/4 by default) fit best; a 1.40 leg is only
-// used when nothing else works. Mirrors engine/builder.py band_fit().
+// used when nothing else works. Each extra leg pays the bookie's margin again. Mirrors engine/builder.py band_fit().
 function bandFit(price) {
   const [lo, hi] = prefs.sweet_spot || PREF_DEFAULTS.sweet_spot;
   if (price >= lo && price <= hi) return 1;
@@ -330,7 +357,7 @@ function bandFit(price) {
   const e = hi + 0.09; return price > e ? 0.1 : 0.3 + (0.7 * (e - price)) / (e - hi);
 }
 const legWeight = (leg) => Math.max(leg.edge, 0.001) * bandFit(leg.price);
-const sizeOptions = () => (prefs.legs_per_slip === 4 ? [4] : prefs.legs_per_slip === 5 ? [5] : [4, 5]);
+const sizeOptions = () => (prefs.legs_per_slip === 3 ? [3] : prefs.legs_per_slip === 4 ? [4] : [3, 4]);
 const FIT_PENALTY = 0.03;
 
 /* Every combination of legs from unused matches (plus the held legs) that lands
@@ -371,7 +398,7 @@ function searchCombos(windowId, bookie, heldLegs, sizes, nodeCap = 120000) {
 }
 function combosWithFallback(windowId, bookie, held) {
   let found = searchCombos(windowId, bookie, held, sizeOptions());
-  if (!found.length) found = searchCombos(windowId, bookie, held, [3, 6]); // only when 4–5 can't be done
+  if (!found.length) found = searchCombos(windowId, bookie, held, [2]); // only when 3–4 can't be done
   return found;
 }
 function applyCombo(choice, held) {
@@ -381,7 +408,7 @@ function applyCombo(choice, held) {
   saveSlip();
 }
 
-// The best-scoring slip for a window: highest edge among 4–5 short legs (item 8).
+// The best-scoring slip for a window: highest edge among 3–4 short legs (item 8).
 function bestSlipFor(w, favOnly = false) {
   let best = null;
   const fav = prefs.fav_book;
@@ -464,7 +491,7 @@ function fillTo(n) {
   }
 }
 
-/* Pull: re-spin the reels that aren't held. Finds every 4–5-leg combination in the
+/* Pull: re-spin the reels that aren't held. Finds every 3–4-leg combination in the
    evens zone with edge at or above your minimum, then picks one at random, weighted
    towards higher edge and towards legs in the sweet spot. If nothing meets the
    minimum edge, takes the best available and says so ("Thin pickings"). */
@@ -495,13 +522,13 @@ function spin() {
 }
 
 // ---------- router ----------
-const PAGES = ["home", "table", "play", "build", "winnings", "payout"];
+const PAGES = ["home", "next", "table", "play", "build", "winnings", "payout"];
 function route() {
-  const page = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+  const page = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : prefs.start_room === "next" ? "next" : "home";
   PAGES.forEach((p) => ($("#" + p).hidden = p !== page));
   if (!DATA) return;
   roomTransition(page);
-  ({ home: renderMachine, table: renderTable, play: renderPlay, build: renderBuild, winnings: renderBets, payout: renderRecord })[page]();
+  ({ home: renderMachine, next: renderNext, table: renderTable, play: renderPlay, build: renderBuild, winnings: renderBets, payout: renderRecord })[page]();
   window.scrollTo({ top: 0 });
 }
 window.addEventListener("hashchange", route);
@@ -775,7 +802,9 @@ function renderFooter() {
 function fairLine(nums) {
   if (!nums.legs.length) return "";
   // Decimals here even in fraction mode: fractions round away the difference.
-  return `Fair price ${(1 / nums.chance).toFixed(2)} · you're getting ${nums.odds.toFixed(2)} (${signedPct(nums.ev)})`;
+  const unchecked = nums.legs.filter(({ leg }) => leg.fair_source === "own").length;
+  if (unchecked) return `${unchecked} of ${nums.legs.length} prices not checked · nobody else prices ${unchecked > 1 ? "them" : "it"}`;
+  return `Fair price ${(1 / nums.chance).toFixed(2)}, you're getting ${nums.odds.toFixed(2)} · ${nums.ev < -0.03 ? "No bet, just for fun: " : ""}${perTenner(nums.ev)}`;
 }
 
 // ---------- the printed ticket (item 1) ----------
@@ -956,7 +985,7 @@ function pull() {
     return;
   }
   playSpin(res);
-  if (res.thin != null) flashStatus(`Thin pickings · best edge ${signedPct(res.thin)}`);
+  if (res.thin != null) flashStatus(`No bet here worth making. For fun only: ${perTenner(res.thin)}`);
   else if (res.same) flashStatus("Same again · the only slip that fits");
 }
 // The reel animation for a slip that's already been chosen (Pull, game select, bookie change).
@@ -1522,7 +1551,10 @@ function simulate() {
 // ---------- Payout table (the model's record) ----------
 function renderRecord() {
   if (!HIST || !HIST.summary) { $("#recordBody").innerHTML = `<div class="empty">The payout table fills in as matches finish. Check back after the weekend.</div>`; return; }
-  const s = HIST.summary;
+  // Rules changed on 24 Dec 2026, so the record starts again and the old one is kept beside it.
+  const now = HIST.summary_rules?.["2"], old = HIST.summary_rules?.["1"];
+  const s = now || HIST.summary;
+  const nSettled = s.won + s.lost;
   const cal = Object.values(HIST.calibration || {}).map((v) => ({ said: v.p_sum / v.n, came: v.wins / v.n, n: v.n })).filter((b) => b.n > 0).sort((a, c) => a.said - c.said);
   const list = [...(HIST.slips || []).filter((x) => x.status === "pending").slice(0, 5), ...(HIST.slips || []).filter((x) => x.status !== "pending").slice(0, 25)];
   $("#recordBody").innerHTML = `
@@ -1532,12 +1564,30 @@ function renderRecord() {
       <div class="tile"><b class="num">${s.roi == null ? "–" : signedPct(s.roi)}</b><span>Return on stakes</span></div>
       <div class="tile"><b class="num">${s.pending}</b><span>Waiting on results</span></div>
     </div>
+    ${old ? `<p class="hint">${nSettled < 60 ? `Counting from 24 December, when the rules changed. ${nSettled ? `${nSettled} settled so far: it` : "It"} takes about 100 slips before this means much. ` : ""}Before that: ${old.won} of ${old.won + old.lost} won, ${signedPct(old.roi)} on stakes.</p>` : ""}
+    ${trustHTML()}
     <h3 class="sec">Does it know what it's saying?</h3>
     <p class="hint">Each dot is a group of legs. Across: how likely the model said they were. Up: how often they came in. On the dashed line means honest chances.</p>
     ${cal.length ? `<div class="chart" id="calChart"></div>` : `<p class="hint">Needs a weekend of results first.</p>`}
     <h3 class="sec">Recent slips</h3>
     ${list.map(recordCard).join("") || `<p class="hint">None yet.</p>`}`;
   if (cal.length) calibrationChart($("#calChart"), cal);
+}
+// What each kind of bet has earned, marked every night on finished games (engine/learn.py).
+function trustHTML() {
+  const L = DATA?.learning;
+  if (!L?.groups) return "";
+  const word = { trusted: "Trusted", trial: "On trial", paper: "Paper only" }, rank = { trusted: 0, trial: 1, paper: 2 };
+  const rows = Object.entries(L.groups).sort((a, b) => rank[a[1].status] - rank[b[1].status] || (b[1].games || 0) - (a[1].games || 0));
+  const line = (g) => {
+    if (g.note) return g.note;
+    const r = g.edges?.return, c = g.edges?.vs_close;
+    return `${g.games} games. Said ${pct(g.said)}, came in ${pct(g.came)}.`
+      + (r?.games >= 10 ? ` Bets that looked good returned ${signedPct(r.mean)}${r.se ? ` (give or take ${pct(r.se)})` : ""}` + (c?.games >= 10 ? ` and beat the closing price by ${signedPct(c.mean)}.` : ".") : "");
+  };
+  return `<h3 class="sec">What's earned trust</h3>
+    <p class="hint">Marked nightly on ${L.games} finished games. To be trusted, our chance has to predict better than Bet365's own price. Until then a good-looking price counts for little or nothing.</p>
+    <ul class="trust-list">${rows.map(([k, g]) => `<li><b>${esc(k)}</b><span class="st">${word[g.status] || g.status}</span><small>${esc(line(g))}</small></li>`).join("")}</ul>`;
 }
 function recordCard(h) {
   const mark = (r) => (r === "won" ? "✓" : r === "lost" ? "✕" : r === "void" ? "–" : "·");
@@ -1607,8 +1657,8 @@ function calibrationChart(el, bins) {
 // ---------- settings ----------
 const SWEET_SPOTS = [
   { id: "short", range: [1.1, 1.2], label: "1/10 – 1/5" },
-  { id: "default", range: [1.14, 1.26], label: "1/7 – 1/4" },
-  { id: "long", range: [1.2, 1.33], label: "1/5 – 1/3" },
+  { id: "default", range: [1.17, 1.33], label: "1/6 – 1/3" },
+  { id: "long", range: [1.25, 1.42], label: "1/4 – 2/5" },
 ];
 $("#settingsBtn").addEventListener("click", () => {
   const draft = Object.assign({}, settings, { myBooks: myBooks().slice() });
@@ -1619,22 +1669,23 @@ $("#settingsBtn").addEventListener("click", () => {
     s.innerHTML = `<h3 id="sheetTitle">Settings</h3>
       <div class="field"><span class="lbl">Show odds as</span>${chipRow("fmt", [["fraction", "Fractions (6/5)"], ["decimal", "Decimal (2.20)"]], p.odds_format)}
         <p class="hint">Or hold the big odds number on the machine to flip.</p></div>
-      <div class="field"><span class="lbl">Legs per slip</span>${chipRow("legs", [["mix", "4 or 5"], [4, "4"], [5, "5"]], p.legs_per_slip)}</div>
+      <div class="field"><span class="lbl">Legs per slip</span>${chipRow("legs", [["mix", "3 or 4"], [3, "3"], [4, "4"]], p.legs_per_slip)}</div>
       <div class="field"><span class="lbl">Leg price sweet spot</span>${chipRow("spot", SWEET_SPOTS.map((x) => [x.id, x.label]), spot)}
         <p class="hint">A slip around evens lands about half the time however many legs it has. Short legs make each one safer and the sweat more fun, but don't lower the overall risk. Bookie margin adds up with every leg, so the edge filter matters.</p></div>
       <div class="field"><label for="sEdge">Lowest edge a spin can land on <output id="oEdge">${signedPct(p.min_edge)}</output></label><input id="sEdge" type="range" min="-0.05" max="0.05" step="0.005" value="${p.min_edge}"></div>
       <div class="field"><label for="sMinP">Each leg at least this likely <output id="oMinP">${pct(draft.minP)}</output></label><input id="sMinP" type="range" min="0.6" max="0.95" step="0.01" value="${draft.minP}"></div>
       <div class="field"><label for="sMax">Highest price per leg <output id="oMax">${esc(odds(draft.maxLeg))}</output></label><input id="sMax" type="range" min="1.1" max="1.5" step="0.01" value="${draft.maxLeg}"></div>
+      <div class="field"><span class="lbl">Open the app on</span>${chipRow("room", [["home", "Slots"], ["next", "On next"]], p.start_room)}</div>
       <div class="field"><span class="lbl">Sound</span>${chipRow("snd", [["on", "On"], ["off", "Off"]], p.sound === false ? "off" : "on")}</div>
       <div class="field"><span class="lbl">Vibration</span>${chipRow("vib", [["on", "On"], ["off", "Off"]], p.vibration === false ? "off" : "on")}</div>
       <div class="field"><span class="lbl">Your bookie (the machine loads it first)</span>${chipRow("fav", [["", "Any"]].concat(SLIP_BOOKS.map((b) => [b, esc(bookName(b))])), p.fav_book || "")}</div>
       <div class="field"><span class="lbl">Bookies you have accounts with</span><div class="chips">
         ${SLIP_BOOKS.map((b) => `<button class="chip" data-mybook="${b}" aria-pressed="${draft.myBooks.includes(b)}">${esc(bookName(b))}</button>`).join("")}</div>
-        <p class="hint">Sky Bet and William Hill aren't in the odds feed, so they can't be shown.</p></div>
+        <p class="hint">Only bookies you use are shown. Sky Bet isn't in our odds feed yet.</p></div>
       <div class="field"><label for="sLimit">Monthly limit (£)</label><input id="sLimit" type="number" inputmode="decimal" min="1" step="5" value="${draft.monthlyLimit}"></div>
       <div class="err" id="sErr"></div>
       <div class="sheet-actions"><button class="cbtn plain" id="sCancel">Cancel</button><button class="cbtn yellow" id="sSave">Save settings</button></div>
-      <p class="hint" style="margin-top:16px">Odds refresh every morning at about 07:15${DATA?.budget?.remaining_after != null ? `; ${DATA.budget.remaining_after} free requests left this month` : ""}. Scores update about every 10 minutes while matches are on.</p>`;
+      <p class="hint" style="margin-top:16px">Prices refresh three times a day, some time after ${(DATA?.schedule?.slots_uk || []).join(", ")}${DATA?.budget?.remaining_after != null ? `; ${DATA.budget.remaining_after} free requests left this month` : ""}. Scores update about every 10 minutes while matches are on.</p>`;
     const group = (name, apply) => s.querySelectorAll(`[data-${name}]`).forEach((b) => b.addEventListener("click", () => {
       apply(b.dataset[name]);
       s.querySelectorAll(`[data-${name}]`).forEach((x) => x.setAttribute("aria-pressed", x === b));
@@ -1642,6 +1693,7 @@ $("#settingsBtn").addEventListener("click", () => {
     group("fmt", (v) => { p.odds_format = v; });
     group("legs", (v) => { p.legs_per_slip = v === "mix" ? "mix" : +v; });
     group("spot", (v) => { p.sweet_spot = SWEET_SPOTS.find((x) => x.id === v).range.slice(); });
+    group("room", (v) => { p.start_room = v; });
     group("snd", (v) => { p.sound = v === "on"; });
     group("vib", (v) => { p.vibration = v === "on"; });
     group("fav", (v) => { p.fav_book = v || null; });
@@ -1876,7 +1928,7 @@ function renderTable(opts = {}) {
           <span class="dh-top"><span class="dh-name">${esc(h.name)}</span><span class="dh-book">${esc(bookName(h.book))}</span></span>
           <span class="dh-tag">${esc(h.tag)}</span>
           <span class="dh-cards">${h.cards.map((c) => `<span class="mini">${esc(`${c.player[0]}. ${(c.player.split(" ").slice(1).join(" ") || c.player).slice(0, 10)}`)}<b>${esc(c.side === "over" ? `${Math.round(c.line + 0.5)}+` : `u${c.line}`)}</b><i>${esc(c.stat === "pass_yds" ? "pass" : c.stat === "rush_yds" ? "rush" : "rec")}</i></span>`).join("")}</span>
-          <span class="dh-nums num"><span><small>pays</small><b>${oddsH(h.odds)}</b></span><span><small>lands</small>${pct(h.chance)}</span><span><small>edge</small>${edgeTag(h.ev)}</span></span>
+          <span class="dh-nums num"><span><small>pays</small><b>${oddsH(h.odds)}</b></span><span><small>lands</small>${pct(h.chance)}</span><span><small>per £10</small>${costTag(h.ev)}</span></span>
           <span class="dh-go">${on ? "On the felt ✓" : "Lay it down ›"}</span>
         </button>`;
       }).join("")}</div></div>`).join("")
@@ -1932,7 +1984,7 @@ function renderTable(opts = {}) {
   $("#tOdds").innerHTML = nums.cards.length ? oddsH(nums.odds) : "";
   $("#tStatus").textContent = { empty: "", short: "Short · hit for a card", evens: "✓ Evens", over: "Over · fold one" }[st];
   $("#tStatus").className = st;
-  $("#tFacts").innerHTML = nums.cards.length ? `real chance ${pct(nums.chance)} · edge ${edgeTag(nums.ev)} · £10 pays £${(10 * nums.odds).toFixed(2)}` : "";
+  $("#tFacts").innerHTML = nums.cards.length ? `real chance ${pct(nums.chance)} · ${perTenner(nums.ev)} · £10 pays £${(10 * nums.odds).toFixed(2)}` : "";
   // Actions.
   const a = $("#tActions");
   const hitOk = st !== "evens" && st !== "over" && !!nextCard(false);
@@ -1967,13 +2019,12 @@ function tips() {
     else if (fav) out.push(`I check every bookie. ${bookName(fav)} has the best prices for ${where} today: ${signedPct(bestEv)}.`);
     else { const [worst, worstEv] = ranked[ranked.length - 1]; out.push(`I check every bookie. For ${where} ${bookName(best)}'s best hand is ${signedPct(bestEv)} and ${bookName(worst)}'s is ${signedPct(worstEv)}.`); }
   }
-  const settled = DATA?.track?.settled ?? 0;
-  out.push(`Edge is the price against our fair price. It's an estimate${settled < 50 ? `, and our record is only ${plural(settled, "bet")} old, so keep stakes small` : ""}.`);
+  out.push("Player bets are the dearest on the menu. Over our first seven weeks Bet365's cost about 9p in the pound each, so this room is for fun, not value.");
   return out;
 }
 function stateLine() {
   if (sayMsg) return sayMsg;
-  if (!dealt.rows.length) return dealt.skipped.length ? "Each kick-off has only one game today, so I can't make a hand. A hand needs cards from different games." : "No NFL player prices yet. They come with the morning odds.";
+  if (!dealt.rows.length) return dealt.skipped.length ? "Each kick-off has only one game today, so I can't make a hand. A hand needs cards from different games." : "No NFL player prices yet. They come with the next price check.";
   const n = comboNums(handCards()), st = tState(n.odds, n.cards.length);
   if (st === "empty") return `I've dealt hands for ${listWords(dealt.rows.map((r) => r.title.toLowerCase()))}. Tap one to lay it on the felt. Tap me to learn the game.`;
   if (st === "short") return "You're short of evens. Hit and I'll deal a card.";
@@ -2261,11 +2312,11 @@ function startLamp() {
 // ---------- switching rooms: tap Slots | Table, or swipe sideways from the middle ----------
 let lastRoom = null;
 function roomTransition(page) {
-  const rooms = ["home", "table"];
+  const rooms = ["next", "home", "table"];
   if (rooms.includes(page) && rooms.includes(lastRoom) && page !== lastRoom && !reducedMotion()) {
     const el = $("#" + page);
     el.classList.remove("enter-left", "enter-right"); void el.offsetWidth;
-    el.classList.add(page === "table" ? "enter-right" : "enter-left");
+    el.classList.add(rooms.indexOf(page) > rooms.indexOf(lastRoom) ? "enter-right" : "enter-left");
     setTimeout(() => el.classList.remove("enter-left", "enter-right"), 600);
     Sound.hold(); buzz(12);
   }
@@ -2274,7 +2325,8 @@ function roomTransition(page) {
 }
 (function roomSwipe() {
   let x0 = null, y0 = null, locked = false;
-  ["home", "table"].forEach((id) => {
+  const order = ["next", "home", "table"];
+  order.forEach((id, at) => {
     const el = $("#" + id);
     el.addEventListener("pointerdown", (e) => {
       // Not from the screen edges (Android's back gesture), not on the lever or reels.
@@ -2290,8 +2342,8 @@ function roomTransition(page) {
       if (x0 == null) return;
       const dx = e.clientX - x0;
       if (locked && Math.abs(dx) >= 70) {
-        if (id === "home" && dx < 0) location.hash = "#table";
-        if (id === "table" && dx > 0) location.hash = "#home";
+        const to = order[at + (dx < 0 ? 1 : -1)];
+        if (to) location.hash = "#" + to;
       }
       x0 = null; locked = false;
     });

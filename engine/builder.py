@@ -69,7 +69,7 @@ def _eligible(legs, book, cfg, trust=None):
         e = price * leg["p_win"] + leg["p_void"] - 1
         if e < cfg["leg_min_edge"]:
             continue
-        value, _ = believed(price, leg["p_win"], leg["p_void"], leg.get("source"), trust)
+        value, _ = believed(price, leg["p_win"], leg["p_void"], leg.get("source"), trust, leg.get("trust"))
         out.append((leg, price, value - 1, value))
     return out
 

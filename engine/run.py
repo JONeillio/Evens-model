@@ -28,6 +28,7 @@ from .pools import build_pools
 from .catalog import prob_from_matrix, LEG_DEFS
 from .footballdata import FootballData
 from .goals_model import fit
+from .learn import LEVEL, group_of
 from .legs import build_legs, ALIAS_OF
 from .names import Participants, assign_short_codes, best_match
 from .parse import add_payload, add_props
@@ -275,6 +276,11 @@ class Run:
             self.log["nfl"] = {"prop_legs": len(nl), "projections": len(nfl_proj)}
         except Exception as exc:
             self.log["errors"].append(f"nfl model: {str(exc)[:300]}")
+        # What each kind of bet has earned on finished games (engine/learn.py). Unknown = nothing.
+        learned = load_json(ROOT / "data" / "training" / "trust.json", {})
+        for l in legs:
+            g = (learned.get("groups") or {}).get(group_of(l["key"])) or {}
+            l["trust"] = LEVEL.get(g.get("status"), 0.0)
         legs_by_id = {l["id"]: l for l in legs}
 
         t0 = time.monotonic()
@@ -302,6 +308,16 @@ class Run:
         save_json(DATA / "history_state.json", hist)
         save_json(DOCS_DATA / "history.json", settle.public_history(hist, iso(self.now)), compact=True)
 
+        # Every game we priced joins the training queue; its closing prices are pulled once it's over.
+        if not self.mock_dir:
+            qpath = DATA / "ref" / "history_fixtures.json"
+            queue = {q["id"]: q for q in load_json(qpath, [])}
+            for f in fixtures.values():
+                queue.setdefault(f["id"], {"id": f["id"], "t": f["league_id"], "sport": f["sport"], "ko": f["kickoff"], "h": f["home"], "a": f["away"]})
+                queue[f["id"]]["ko"] = f["kickoff"]
+            cutoff = iso(self.now - timedelta(days=150))
+            save_json(qpath, [q for q in queue.values() if q["ko"] >= cutoff], compact=True)
+
         # Snapshot for reuse (only fixtures we care about)
         if fetched:
             snap_index = {fid: e for fid, e in index.items() if e["books"] or e.get("props")}
@@ -324,6 +340,7 @@ class Run:
             "budget": {k: self.log.get("plan", {}).get(k) for k in ("remaining", "planned_calls", "leagues_with_games", "chunks_fetched", "chunks_needed")},
             "schedule": {"fetch_days": budget.fetch_days(s["budget"]), "slots_uk": [f"{h:02d}:{m:02d}" for _, h, m in fetch.SLOTS]},
             "board": board(self.calendar, fixtures, legs, league_by_id, slip_books, self.now, s),
+            "learning": {k: learned.get(k) for k in ("at", "games", "bets", "groups")} if learned else None,
             "notes": self.log["notes"],
             "track": settle.summary(hist),
         }
@@ -405,7 +422,8 @@ def board(cal, fixtures, legs, leagues, books, now, s) -> list[dict]:
         r["bets"] = len(found)
         if found:
             checked = [x for x in found if x[1]["source"] != "own"] or found
-            e, l, b = max(checked, key=lambda x: (x[0], x[1]["p_win"]))
+            sweet = s["slips"]["sweet_spot"]
+            e, l, b = max(checked, key=lambda x: (x[0] - 0.03 * (1 - builder.band_fit(x[1]["prices"][x[2]], *sweet)), x[1]["p_win"]))
             r["best"] = {"leg_id": l["id"], "label": l["label"], "odds": l["prices"][b], "book": b, "fair_p": l["p_win"],
                          "edge": e, "source": l["source"]}
     return sorted(rows.values(), key=lambda r: (r["ko"], r["league"] or "", r["h"]))

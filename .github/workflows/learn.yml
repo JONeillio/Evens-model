@@ -9,7 +9,7 @@ on:
     inputs:
       limit:
         description: "how many finished matches to pull"
-        default: "60"
+        default: "80"
 
 permissions:
   contents: write
@@ -32,8 +32,10 @@ jobs:
       - name: Collect
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
-          LIMIT: ${{ inputs.limit || '60' }}
+          LIMIT: ${{ inputs.limit || '80' }}
         run: python -m engine.training collect --limit "$LIMIT"
+      - name: Mark what has earned trust
+        run: python -m engine.learn
       - name: Save
         if: always()
         run: |

@@ -3,6 +3,7 @@
  "short_name": "Evens",
  "description": "A pub fruit machine for near-evens football accumulators.",
  "start_url": "./",
+ "shortcuts": [{"name": "On next", "url": "./#next"}, {"name": "My bets", "url": "./#winnings"}],
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",

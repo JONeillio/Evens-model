@@ -1,7 +1,7 @@
 // Offline support: the app shell is cached; odds data is fetched fresh when online
 // and falls back to the last copy when not.
-const VERSION = "evens-v18";
-const SHELL = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png",
+const VERSION = "evens-v19";
+const SHELL = ["./", "index.html", "app.css", "app.js", "next.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png",
   "fonts/barlow-condensed-latin-500-normal.woff2", "fonts/barlow-condensed-latin-600-normal.woff2", "fonts/barlow-condensed-latin-700-normal.woff2", "fonts/bungee-latin-400-normal.woff2", "fonts/share-tech-mono-latin-400-normal.woff2"];
 
 self.addEventListener("install", (e) => {

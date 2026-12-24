@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1A0508">
-<meta name="description" content="Near-evens football accumulators, priced against the sharpest odds.">
+<meta name="description" content="What's on next and near-evens bets, priced against the sharpest odds.">
 <title>Evens Bandit</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -15,7 +15,7 @@
 <main id="app">
   <!-- The machine (home) -->
   <section class="page" id="home" aria-label="The machine">
-    <nav class="rooms" aria-label="Rooms"><a class="room-btn" href="#home" aria-current="page">Slots</a><a class="room-btn" href="#table">Table <small>NFL</small></a><span class="room-thumb" aria-hidden="true"></span></nav>
+    <nav class="rooms" aria-label="Rooms"><a class="room-btn" href="#next">On next</a><a class="room-btn" href="#home" aria-current="page">Slots</a><a class="room-btn" href="#table">Table</a></nav>
     <div class="cabinet" id="cabinet">
       <div class="bulbs" aria-hidden="true" data-bulbs="12"></div>
       <div class="marquee">
@@ -78,9 +78,18 @@
     </div>
   </section>
 
+  <!-- On next: every game in the next two days, on a betting-shop coupon -->
+  <section class="page" id="next" hidden aria-labelledby="nxTitle">
+    <nav class="rooms" aria-label="Rooms"><a class="room-btn" href="#next" aria-current="page">On next</a><a class="room-btn" href="#home">Slots</a><a class="room-btn" href="#table">Table</a></nav>
+    <div class="next-top"><h2 id="nxTitle" class="sr">On next</h2><p id="nxSub"></p></div>
+    <div class="game-select" id="nxSports" role="group" aria-label="Which sport"></div>
+    <div id="nxBody"></div>
+    <div class="cp-foot" id="nxFoot" aria-live="polite"></div>
+  </section>
+
   <!-- The card table: NFL player props, Hold'em style. The dealer lays out hands near evens. -->
   <section class="page table-room" id="table" hidden aria-label="The card table">
-    <nav class="rooms" aria-label="Rooms"><a class="room-btn" href="#home">Slots</a><a class="room-btn" href="#table" aria-current="page">Table <small>NFL</small></a><span class="room-thumb" aria-hidden="true"></span></nav>
+    <nav class="rooms" aria-label="Rooms"><a class="room-btn" href="#next">On next</a><a class="room-btn" href="#home">Slots</a><a class="room-btn" href="#table" aria-current="page">Table</a></nav>
     <div class="felt" id="felt">
       <div class="lamp" id="lamp" aria-hidden="true">
         <span class="lamp-cord"></span>
@@ -183,5 +192,6 @@
 </div>
 
 <script src="app.js"></script>
+<script src="next.js"></script>
 </body>
 </html>

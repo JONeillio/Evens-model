@@ -82,15 +82,23 @@ def collect(api, limit: int, minutes: float = 100, now: datetime | None = None) 
     now = now or datetime.now(timezone.utc)
     data = load(PRICES, {"at": AT, "games": {}})
     games, stop = data["games"], time.monotonic() + minutes * 60
-    todo = [q for q in load(QUEUE, []) if q["id"] not in games and _ts(q["ko"]) < now - timedelta(hours=4)][:limit]
+    todo = [q for q in load(QUEUE, []) if q["id"] not in games and _ts(q["ko"]) < now - timedelta(hours=5)]
+    # Newest results first within the backlog's own order: yesterday's games close the loop on live bets.
+    fresh = [q for q in todo if _ts(q["ko"]) > now - timedelta(days=4)]
+    todo = (fresh + [q for q in todo if q not in fresh])[:limit]
     log = {"wanted": len(todo), "got": 0, "empty": 0, "errors": []}
     for q in todo:
         if time.monotonic() > stop or len(log["errors"]) >= 8:
             break
         t0 = time.monotonic()
         try:
-            books = compact(api.get("historical-odds", fixtureId=q["id"], bookmakers=BOOKS), q["ko"])
+            raw = api.get("historical-odds", fixtureId=q["id"], bookmakers=BOOKS)
+            books = compact(raw, q["ko"])
             games[q["id"]] = {**{k: q[k] for k in ("t", "sport", "ko", "h", "a")}, "r": q.get("r"), "b": books}
+            if q["sport"] == 19:
+                m = ((((raw.get("bookmakers") or {}).get("bet365") or {}).get("markets") or {}).get("191") or {}).get("outcomes") or {}
+                games[q["id"]]["last"] = {o: (sorted(v["players"]["0"], key=lambda p: p["createdAt"]) or [{}])[-1].get("price")
+                                          for o, v in m.items() if (v.get("players") or {}).get("0")}
             log["got" if books else "empty"] += 1
         except Exception as exc:
             msg = str(exc)[:160]
@@ -107,10 +115,29 @@ def collect(api, limit: int, minutes: float = 100, now: datetime | None = None) 
     return log
 
 
+def darts_winner(g: dict):
+    """Darts has no free results feed. The feed's last Bet365 price is taken moments before the
+    match ends if it stayed open in play; a 1.05-or-shorter favourite is taken as the winner.
+    Anything less clear stays unsettled."""
+    last = g.get("last") or {}
+    if last.get("191") and last["191"] <= 1.05 and not (last.get("192") and last["192"] < 8):
+        return [1, 0]
+    if last.get("192") and last["192"] <= 1.05 and not (last.get("191") and last["191"] < 8):
+        return [0, 1]
+    return None
+
+
 def fill_results(data) -> int:
-    """Full-time scores for the English leagues from football-data.co.uk (free)."""
+    """Scores: our own live-score feeds first, then football-data.co.uk for the English leagues."""
     from .footballdata import FootballData
     from .names import best_match
+    from .scores import final_results
+    ours = final_results(load(ROOT / "data" / "scores_state.json", {}))
+    for gid, g in data["games"].items():
+        if not g.get("r") and gid in ours:
+            g["r"] = list(ours[gid])
+        elif not g.get("r") and g["sport"] == 19:
+            g["r"] = darts_winner(g)
     fd, div, n = FootballData(ROOT / "data" / "cache" / "fd"), {17: "E0", 18: "E1", 24: "E2", 25: "E3"}, 0
     for g in data["games"].values():
         if g.get("r") or g["t"] not in div:
