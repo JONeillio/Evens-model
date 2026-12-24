@@ -1,40 +1,49 @@
 {
- "started_at": "2026-12-24T17:13:13Z",
+ "started_at": "2026-12-24T17:29:51Z",
  "mode": "manual",
  "errors": [],
- "notes": [],
+ "notes": [
+  "Not priced this time (saving requests): Tunisian Ligue 1, Algerian Ligue 1"
+ ],
  "plan": {
   "slot": "teatime",
   "fetch": true,
   "old_prices_dropped": 0,
-  "allowance": 6,
-  "remaining": 47,
-  "used_today": 6,
+  "allowance": 4,
+  "remaining": 45,
+  "used_today": 8,
   "groups": [
    [
-    "College bowls",
-    "Egyptian Premier League",
-    "Moroccan Botola",
-    "NFL",
-    "Korean KBL"
+    "KHL",
+    "Japan B League",
+    "Australian NBL",
+    "NBA",
+    "Chinese CBA"
+   ],
+   [
+    "ABA League",
+    "Turkish Super Lig (basketball)",
+    "UAE Pro League",
+    "VTB United League",
+    "Israel State Cup"
    ]
   ],
-  "planned_calls": 2
+  "planned_calls": 4
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 203,
-  "remaining": 47
+  "used": 205,
+  "remaining": 45
  },
  "nfl": {
   "prop_legs": 96,
   "projections": 169
  },
- "builder_seconds": 0.05,
- "fixtures": 62,
- "legs": 1570,
- "slips": 18,
+ "builder_seconds": 0.09,
+ "fixtures": 95,
+ "legs": 2098,
+ "slips": 24,
  "books": [
   "bet365",
   "williamhill",
@@ -50,34 +59,58 @@
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.35,
+   "seconds": 0.46,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "27625,808,937,31,1540",
+    "tournamentIds": "268,1502,1524,132,1566",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.63,
+   "seconds": 0.42,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "27625,808,937,31,1540",
+    "tournamentIds": "268,1502,1524,132,1566",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 1.15,
+   "seconds": 0.94,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "235,519,971,1438,370",
+    "bookmaker": "pinnacle",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.57,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "235,519,971,1438,370",
+    "bookmaker": "bet365",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.72,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-24T17:13:33Z"
+ "finished_at": "2026-12-24T17:30:18Z"
 }
