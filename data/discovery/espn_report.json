@@ -1,0 +1,794 @@
+{
+ "football/nfl": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 12,
+   "parsed": 12,
+   "final": 12,
+   "sample": {
+    "feed_id": "401873133",
+    "home": "Green Bay Packers",
+    "away": "Miami Dolphins",
+    "kickoff": "2026-12-20T18:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 28,
+    "a": 7
+   }
+  }
+ },
+ "basketball/nba": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 10,
+   "parsed": 10,
+   "final": 10,
+   "sample": {
+    "feed_id": "401910149",
+    "home": "Brooklyn Nets",
+    "away": "Washington Wizards",
+    "kickoff": "2026-12-20T20:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 105,
+    "a": 102
+   }
+  }
+ },
+ "hockey/nhl": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 9,
+   "parsed": 9,
+   "final": 9,
+   "sample": {
+    "feed_id": "401891811",
+    "home": "Chicago Blackhawks",
+    "away": "Ottawa Senators",
+    "kickoff": "2026-12-20T13:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 2,
+    "a": 5
+   }
+  }
+ },
+ "soccer/eng.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 4,
+   "parsed": 4,
+   "final": 4,
+   "sample": {
+    "feed_id": "401878739",
+    "home": "Brighton & Hove Albion",
+    "away": "Ipswich Town",
+    "kickoff": "2026-12-20T14:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 4,
+    "a": 0
+   }
+  }
+ },
+ "soccer/eng.2": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"3914\",\"uid\":\"s:600~l:3914\",\"name\":\"English League Championship\",\"abbreviation\":\"EFL Championship\",\"midsizeName\":\"ENG.2\",\"slug\":\"eng.2\",\"season\":{\"year\":2026,\"startDate\":\"2026-06-01T"
+  }
+ },
+ "soccer/eng.3": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"3915\",\"uid\":\"s:600~l:3915\",\"name\":\"English League One\",\"abbreviation\":\"EFL League One\",\"midsizeName\":\"ENG.3\",\"slug\":\"eng.3\",\"season\":{\"year\":2026,\"startDate\":\"2026-06-01T04:00Z\",\"en"
+  }
+ },
+ "soccer/eng.4": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 1,
+   "parsed": 1,
+   "final": 1,
+   "sample": {
+    "feed_id": "401881215",
+    "home": "Colchester United",
+    "away": "Fleetwood Town",
+    "kickoff": "2026-12-20T13:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 0,
+    "a": 1
+   }
+  }
+ },
+ "soccer/eng.5": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 3,
+   "parsed": 3,
+   "final": 3,
+   "sample": {
+    "feed_id": "401889138",
+    "home": "FC Halifax Town",
+    "away": "Solihull Moors",
+    "kickoff": "2026-12-20T12:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 2,
+    "a": 1
+   }
+  }
+ },
+ "soccer/sco.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 2,
+   "parsed": 2,
+   "final": 2,
+   "sample": {
+    "feed_id": "401878308",
+    "home": "Aberdeen",
+    "away": "Celtic",
+    "kickoff": "2026-12-20T12:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 0,
+    "a": 3
+   }
+  }
+ },
+ "soccer/sco.2": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"3940\",\"uid\":\"s:600~l:3940\",\"name\":\"Scottish Championship\",\"abbreviation\":\"SPFL Championship\",\"midsizeName\":\"SCO.2\",\"slug\":\"sco.2\",\"season\":{\"year\":2026,\"startDate\":\"2026-06-01T04:00"
+  }
+ },
+ "soccer/ksa.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"21231\",\"uid\":\"s:600~l:21231\",\"name\":\"Saudi Pro League\",\"abbreviation\":\"Saudi Pro League\",\"midsizeName\":\"KSA.1\",\"slug\":\"ksa.1\",\"season\":{\"year\":2026,\"startDate\":\"2026-07-01T04:00Z\",\""
+  }
+ },
+ "soccer/aus.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 1,
+   "parsed": 1,
+   "final": 1,
+   "sample": {
+    "feed_id": "401892118",
+    "home": "Adelaide United FC",
+    "away": "Newcastle Jets",
+    "kickoff": "2026-12-20T08:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 1,
+    "a": 1
+   }
+  }
+ },
+ "soccer/ger.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 3,
+   "parsed": 3,
+   "final": 3,
+   "sample": {
+    "feed_id": "401884697",
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "kickoff": "2026-12-20T14:30Z",
+    "s": "FT",
+    "min": null,
+    "h": 2,
+    "a": 1
+   }
+  }
+ },
+ "soccer/ger.2": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 3,
+   "parsed": 3,
+   "final": 3,
+   "sample": {
+    "feed_id": "401885018",
+    "home": "1. FC Heidenheim 1846",
+    "away": "TSV Eintracht Braunschweig",
+    "kickoff": "2026-12-20T12:30Z",
+    "s": "FT",
+    "min": null,
+    "h": 3,
+    "a": 2
+   }
+  }
+ },
+ "soccer/esp.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 5,
+   "parsed": 5,
+   "final": 5,
+   "sample": {
+    "feed_id": "401882759",
+    "home": "Rayo Vallecano",
+    "away": "Málaga",
+    "kickoff": "2026-12-20T13:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 3,
+    "a": 2
+   }
+  }
+ },
+ "soccer/esp.2": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 5,
+   "parsed": 5,
+   "final": 5,
+   "sample": {
+    "feed_id": "401882287",
+    "home": "Albacete",
+    "away": "Mallorca",
+    "kickoff": "2026-12-20T13:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 1,
+    "a": 1
+   }
+  }
+ },
+ "soccer/ita.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 5,
+   "parsed": 5,
+   "final": 5,
+   "sample": {
+    "feed_id": "401874836",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "kickoff": "2026-12-20T11:30Z",
+    "s": "FT",
+    "min": null,
+    "h": 1,
+    "a": 3
+   }
+  }
+ },
+ "soccer/ita.2": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 2,
+   "parsed": 2,
+   "final": 2,
+   "sample": {
+    "feed_id": "401899486",
+    "home": "Catanzaro",
+    "away": "Arezzo",
+    "kickoff": "2026-12-20T14:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 1,
+    "a": 1
+   }
+  }
+ },
+ "soccer/fra.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"710\",\"uid\":\"s:600~l:710\",\"name\":\"French Ligue 1\",\"abbreviation\":\"Ligue 1\",\"midsizeName\":\"FRA.1\",\"slug\":\"fra.1\",\"season\":{\"year\":2026,\"startDate\":\"2026-06-01T04:00Z\",\"endDate\":\"2027-"
+  }
+ },
+ "soccer/fra.2": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"3926\",\"uid\":\"s:600~l:3926\",\"name\":\"French Ligue 2\",\"abbreviation\":\"Ligue 2\",\"midsizeName\":\"FRA.2\",\"slug\":\"fra.2\",\"season\":{\"year\":2026,\"startDate\":\"2026-07-01T04:00Z\",\"endDate\":\"202"
+  }
+ },
+ "soccer/ned.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 5,
+   "parsed": 5,
+   "final": 5,
+   "sample": {
+    "feed_id": "401875506",
+    "home": "NEC Nijmegen",
+    "away": "ADO Den Haag",
+    "kickoff": "2026-12-20T11:15Z",
+    "s": "FT",
+    "min": null,
+    "h": 3,
+    "a": 0
+   }
+  }
+ },
+ "soccer/por.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 3,
+   "parsed": 3,
+   "final": 3,
+   "sample": {
+    "feed_id": "401885361",
+    "home": "C.D. Nacional",
+    "away": "Moreirense",
+    "kickoff": "2026-12-20T15:30Z",
+    "s": "FT",
+    "min": null,
+    "h": 1,
+    "a": 1
+   }
+  }
+ },
+ "soccer/bel.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 4,
+   "parsed": 4,
+   "final": 4,
+   "sample": {
+    "feed_id": "401878910",
+    "home": "Standard Liege",
+    "away": "Anderlecht",
+    "kickoff": "2026-12-20T12:30Z",
+    "s": "FT",
+    "min": null,
+    "h": 0,
+    "a": 2
+   }
+  }
+ },
+ "soccer/tur.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 3,
+   "parsed": 3,
+   "final": 3,
+   "sample": {
+    "feed_id": "401888362",
+    "home": "Genclerbirligi",
+    "away": "Çorum FK",
+    "kickoff": "2026-12-20T10:30Z",
+    "s": "FT",
+    "min": null,
+    "h": 2,
+    "a": 1
+   }
+  }
+ },
+ "soccer/gre.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 4,
+   "parsed": 4,
+   "final": 4,
+   "sample": {
+    "feed_id": "401896704",
+    "home": "Olympiacos",
+    "away": "Panetolikos",
+    "kickoff": "2026-12-20T15:00Z",
+    "s": "FT",
+    "min": null,
+    "h": 4,
+    "a": 0
+   }
+  }
+ },
+ "soccer/nir.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"3958\",\"uid\":\"s:600~l:3958\",\"name\":\"Northern Irish Premiership\",\"abbreviation\":\"NIFL Premiership\",\"midsizeName\":\"NIR.1\",\"slug\":\"nir.1\",\"season\":{\"year\":2025,\"startDate\":\"2025-07-01T0"
+  }
+ },
+ "soccer/wal.1": {
+  "range": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "range, no limit": {
+   "http": 400,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
+  },
+  "one day": {
+   "http": 200,
+   "events": 0,
+   "parsed": 0,
+   "final": 0,
+   "sample": "{\"leagues\":[{\"id\":\"3963\",\"uid\":\"s:600~l:3963\",\"name\":\"Welsh Premier League\",\"abbreviation\":\"Welsh Premier League\",\"midsizeName\":\"WAL.1\",\"slug\":\"wal.1\",\"season\":{\"year\":2024,\"startDate\":\"2024-07-01T04:"
+  }
+ }
+}
