@@ -14,6 +14,10 @@ Two free feeds (keys are GitHub secrets; never write them anywhere):
       Championship, top European leagues, Champions League). Free plan: 10
       requests a minute, no daily cap, scores a little delayed.
 
+  ESPN's public scoreboard (no key)  NBA, NHL, NFL, Saudi, A-League, EFL, Scotland and
+      more. It isn't an official API, so it can change without notice: if it fails,
+      the other feeds carry on and the failure is noted in live.json.
+
 Bets settle on the 90-minute score, so extra time and penalties are ignored.
 
 Writes:
@@ -40,11 +44,21 @@ AF_DIRECT = ("https://v3.football.api-sports.io", "x-apisports-key", None)
 AF_RAPID = ("https://api-football-v1.p.rapidapi.com/v3", "x-rapidapi-key", "api-football-v1.p.rapidapi.com")
 FDO_URL = "https://api.football-data.org/v4"
 
+ESPN = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard"
+# our league id -> ESPN path. Checked 24 Dec 2026.
+ESPN_PATH = {31: "football/nfl", 132: "basketball/nba", 234: "hockey/nhl", 17: "soccer/eng.1", 18: "soccer/eng.2",
+             24: "soccer/eng.3", 25: "soccer/eng.4", 173: "soccer/eng.5", 36: "soccer/sco.1", 206: "soccer/sco.2",
+             955: "soccer/ksa.1", 136: "soccer/aus.1", 35: "soccer/ger.1", 44: "soccer/ger.2", 8: "soccer/esp.1",
+             54: "soccer/esp.2", 23: "soccer/ita.1", 53: "soccer/ita.2", 34: "soccer/fra.1", 182: "soccer/fra.2",
+             37: "soccer/ned.1", 238: "soccer/por.1", 38: "soccer/bel.1", 52: "soccer/tur.1", 185: "soccer/gre.1",
+             200: "soccer/nir.1", 254: "soccer/wal.1"}
+US_LEAGUES = {31, 132, 234}
+
 AF_DAILY_CAP = 90          # of 100, leaving room for a manual look
 AF_GAP = timedelta(minutes=9)   # API-Football at most every ~10 min (about 60 a match day);
                                 # football-data.org (no daily cap) fills in between
 LIVE_BEFORE = timedelta(minutes=10)
-LIVE_AFTER = timedelta(hours=2, minutes=45)   # kick-off to final whistle, with stoppages and delays
+LIVE_AFTER = timedelta(hours=3, minutes=30)   # kick-off to final whistle, with stoppages and delays
 RESULT_GIVE_UP = timedelta(days=2)
 SLOW_POLL = timedelta(minutes=55)             # when only waiting on late results
 KEEP = timedelta(days=4)
@@ -123,6 +137,41 @@ def parse_football_data(payload: dict) -> list[dict]:
                     "away": (m.get("awayTeam") or {}).get("name") or (m.get("awayTeam") or {}).get("shortName") or "",
                     "kickoff": m.get("utcDate"), "s": st, "min": m.get("minute"),
                     "h": _num(sc.get("home")), "a": _num(sc.get("away"))})
+    return out
+
+
+def parse_espn(payload: dict, us: bool) -> list[dict]:
+    """ESPN scoreboard -> plain matches. US sports count overtime (that's how the bets settle);
+    a football match that went to extra time is left alone, because the 90-minute score isn't given."""
+    out = []
+    for e in payload.get("events") or []:
+        comp = (e.get("competitions") or [{}])[0]
+        side = {c.get("homeAway"): c for c in comp.get("competitors") or []}
+        if not side.get("home") or not side.get("away"):
+            continue
+        typ = ((comp.get("status") or e.get("status") or {}).get("type") or {})
+        name, state = typ.get("name") or "", typ.get("state")
+        if "POSTPONED" in name:
+            st = "PST"
+        elif "CANCEL" in name:
+            st = "CANC"
+        elif "ABANDON" in name or "SUSPEND" in name or "FORFEIT" in name:
+            st = "ABD"
+        elif state == "post":
+            if not us and any(x in name for x in ("AET", "PEN", "EXTRA")):
+                continue
+            st = "FT"
+        elif state == "in":
+            st = "HT" if "HALFTIME" in name else "LIVE"
+        else:
+            st = "NS"
+        num = lambda c: int(c["score"]) if str(c.get("score", "")).isdigit() else None
+        clock = str((comp.get("status") or {}).get("displayClock") or "")
+        mins = None if us else (int(clock.split("'")[0]) if clock.split("'")[0].isdigit() else None)
+        out.append({"feed_id": str(e.get("id")), "home": (side["home"].get("team") or {}).get("displayName", ""),
+                    "away": (side["away"].get("team") or {}).get("displayName", ""), "kickoff": comp.get("date") or e.get("date"),
+                    "s": st, "min": mins if st == "LIVE" else None,
+                    "h": None if st == "NS" else num(side["home"]), "a": None if st == "NS" else num(side["away"])})
     return out
 
 
@@ -234,6 +283,30 @@ class Feeds:
         self.feeds["football_data"] = {"ok": not err, "note": err, "at": iso(self.now)}
         return None if err else parse_football_data(body)
 
+    # -- ESPN --
+    def espn(self, league_id: int, first: datetime, last: datetime) -> list[dict]:
+        path = ESPN_PATH.get(league_id)
+        if not path:
+            return []
+        if self.mock_dir:
+            code, body = 200, self._mock(f"espn_{league_id}.json") or {}
+        else:
+            days = f"{(first - timedelta(days=1)):%Y%m%d}-{last:%Y%m%d}"  # their dates are US time
+            try:
+                r = requests.get(ESPN.format(path=path), params={"dates": days, "limit": 300}, timeout=20)
+                code, body = r.status_code, (r.json() if r.ok else {})
+            except (requests.RequestException, ValueError):
+                code, body = 0, {}
+        ok = code == 200 and isinstance(body, dict)
+        self.calls.append({"feed": "espn", "endpoint": path, "status": code, "error": "" if ok else f"HTTP {code}",
+                           "results": len(body.get("events") or []) if ok else 0})
+        prev = self.feeds.get("espn") or {}
+        fails = [] if prev.get("at") != iso(self.now) else prev.get("failed", [])
+        if not ok:
+            fails.append(path)
+        self.feeds["espn"] = {"ok": not fails, "note": f"No scores from: {', '.join(fails)}" if fails else "", "failed": fails, "at": iso(self.now)}
+        return parse_espn(body, league_id in US_LEAGUES) if ok else []
+
 
 # ---------- matching our fixtures to feed matches ----------
 
@@ -267,7 +340,7 @@ def track(state: dict, latest: dict, now: datetime):
     for f in (latest or {}).get("fixtures", []):
         cur = fx_state.setdefault(f["id"], {})
         cur.update({"home": f["home"], "away": f["away"], "league": f.get("league"),
-                    "country": f.get("country"), "kickoff": f["kickoff"]})
+                    "country": f.get("country"), "kickoff": f["kickoff"], "league_id": f.get("league_id")})
     for fid in list(fx_state):
         if ts(fx_state[fid]["kickoff"]) < now - KEEP:
             fx_state.pop(fid)
@@ -329,26 +402,36 @@ def run(now: datetime, root: Path = ROOT, mock_dir: Path | None = None, force: b
     if got:
         fdo = got
 
+    espn: dict[int, list] = {}
+    by_league: dict[int, list] = {}
+    for fid in want:
+        if fixtures[fid].get("league_id"):
+            by_league.setdefault(fixtures[fid]["league_id"], []).append(ts(fixtures[fid]["kickoff"]))
+    for lid, kos in by_league.items():
+        espn[lid] = feeds.espn(lid, min(kos), max(kos))
+
     scores = state.setdefault("scores", {})
     links = state.setdefault("links", {})
     targets = list(want)
     if force:  # manual check: also try to match everything kicking off on the days fetched
         targets += [f for f in fixtures if f not in want and fixtures[f]["kickoff"][:10] in days[-2:]]
-    cover = {"checked": len(targets), "api_football": 0, "football_data": 0, "unmatched": []}
+    cover = {"checked": len(targets), "api_football": 0, "football_data": 0, "espn": 0, "unmatched": []}
     for fid in targets:
         fx = fixtures[fid]
         link = links.setdefault(fid, {})
         best = None
-        for src, matches in (("af", af), ("fd", fdo)):
+        for src, matches in (("af", af), ("fd", fdo), ("es", espn.get(fx.get("league_id"), []))):
             if not matches:
                 continue
             m = match_fixture(fx, matches, link.get(src))
             if not m:
                 continue
             link[src] = m["feed_id"]
-            cover["api_football" if src == "af" else "football_data"] += 1
+            cover[{"af": "api_football", "fd": "football_data", "es": "espn"}[src]] += 1
             # API-Football is quicker; football-data.org fills gaps and confirms finals.
-            if best is None or (best["s"] not in ("FT",) and m["s"] == "FT" and m["h"] is not None):
+            # ESPN is quicker than football-data.org, so it wins while a match is on.
+            if best is None or (best["s"] != "FT" and m["s"] == "FT" and m["h"] is not None) or (
+                    src == "es" and best["src"] == "fd" and best["s"] != "FT" and m["s"] in ("LIVE", "HT")):
                 best = dict(m, src=src)
         if not best:
             cover["unmatched"].append(f'{fx["home"]} v {fx["away"]} ({fx.get("league")})')
@@ -357,10 +440,10 @@ def run(now: datetime, root: Path = ROOT, mock_dir: Path | None = None, force: b
         new = {"s": best["s"], "min": best.get("min"), "h": best["h"], "a": best["a"], "src": best["src"]}
         old = scores.get(fid, {})
         # football-data.org runs a few minutes behind: don't let it wind back a fresher API-Football score.
-        if (new["src"] == "fd" and old.get("src") == "af" and new["s"] != "FT"
+        if (new["src"] == "fd" and old.get("src") in ("af", "es") and new["s"] != "FT"
                 and (new["h"] or 0) + (new["a"] or 0) < (old.get("h") or 0) + (old.get("a") or 0)):
             continue
-        if new["src"] == "fd" and old.get("src") == "af" and new["s"] == old.get("s") and new["min"] is None:
+        if new["src"] == "fd" and old.get("src") in ("af", "es") and new["s"] == old.get("s") and new["min"] is None:
             new["min"] = old.get("min")
         if any(old.get(k) != new[k] for k in ("s", "min", "h", "a")):
             new["at"] = iso(now)
@@ -387,6 +470,7 @@ def run(now: datetime, root: Path = ROOT, mock_dir: Path | None = None, force: b
         "feeds": {
             "api_football": state.get("feeds", {}).get("api_football") or {"ok": None, "note": "Not called yet"},
             "football_data": state.get("feeds", {}).get("football_data") or {"ok": None, "note": "Not called yet"},
+            "espn": {k: v for k, v in (state.get("feeds", {}).get("espn") or {"ok": None, "note": "Not called yet"}).items() if k != "failed"},
             "api_football_plan": {k: (state.get("af_status") or {}).get(k) for k in ("ok", "plan", "limit_day", "note")},
             "api_football_used_today": state["budget"]["api_football"],
         },

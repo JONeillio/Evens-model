@@ -4,8 +4,13 @@ price at each UK bookie.
 Fair probability comes from, in order of trust:
   sharp          Pinnacle's own price for that market, margin removed
   sharp-derived  worked out from Pinnacle's match-result prices (double chance, draw no bet)
-  model          the goals model, when Pinnacle doesn't price the market
-  consensus      the average of the UK bookies' prices with their margins removed
+  exchange       Betfair Exchange, when Pinnacle doesn't price the market
+  consensus      the average of at least two UK bookies' prices with their margins removed
+  own            only one bookie prices it: its own price with the margin removed. There is
+                 nothing to check it against, so it can never show an edge ("unchecked")
+
+The goals model no longer sets a price (24 Dec 2026). Where it alone claimed an edge it said
+90% and 84% landed. It is still worked out (`model_p`) so the record can test it.
 """
 from __future__ import annotations
 
@@ -60,14 +65,23 @@ def sharp_probabilities(sharp_markets: dict, method: str) -> dict:
     return out
 
 
+EXCHANGE = "betfair-ex"
+
+
+def exchange_probability(books: dict, key: str, method: str):
+    fair = _market_fair(books.get(EXCHANGE, {}), LEGS_BY_KEY[key], method)
+    return fair[LEGS_BY_KEY[key].outcome_id] if fair else None
+
+
 def consensus_probability(books: dict, soft_books, key: str, method: str):
+    """(average fair chance, how many bookies it came from)"""
     d = LEGS_BY_KEY[key]
     vals = []
     for slug in soft_books:
         fair = _market_fair(books.get(slug, {}), d, method)
         if fair:
             vals.append(fair[d.outcome_id])
-    return mean(vals) if vals else None
+    return (mean(vals), len(vals)) if vals else (None, 0)
 
 
 def leg_price(book_markets: dict, key: str):
@@ -104,7 +118,7 @@ def build_legs(fixture, books: dict, sharp_book: str, soft_books, settings: dict
         if FAMILY_OF.get(key) not in families:
             continue
         prices = {}
-        for slug in soft_books:
+        for slug in settings.get("my_books") or soft_books:  # only bookies Joseph uses
             p = leg_price(books.get(slug, {}), key)
             if p:
                 prices[slug] = round(p, 3)
@@ -121,14 +135,15 @@ def build_legs(fixture, books: dict, sharp_book: str, soft_books, settings: dict
 
         if key in sharp:
             p_win, p_void, source, sharp_price = sharp[key]
-        elif model_probs and key in model_probs:
-            p_win, p_void = model_probs[key]
-            source, sharp_price = "model", None
         else:
-            c = consensus_probability(books, soft_books, key, method)
+            c, source = exchange_probability(books, key, method), "exchange"
             if c is None:
-                continue
-            p_win, p_void, source, sharp_price = c, (0.26 * (1 - c) if key.startswith("dnb") else 0.0), "consensus", None
+                c, n = consensus_probability(books, soft_books, key, method)
+                if c is None:
+                    continue
+                source = "consensus" if n >= 2 else "own"
+            p_void = model_probs[key][1] if model_probs and key in model_probs else 0.26
+            p_win, p_void, sharp_price = (c * (1 - p_void), p_void, None) if key.startswith("dnb") else (c, 0.0, None)
         if p_win < leg_cfg["min_fair_prob"]:
             continue
 

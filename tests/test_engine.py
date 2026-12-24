@@ -225,10 +225,10 @@ def test_pools_shape_and_filters():
 
 # ---------- round 2: slip shape and reel codes ----------
 def test_band_fit_shape():
-    assert builder.band_fit(1.20) == 1.0 and builder.band_fit(1.14) == 1.0 and builder.band_fit(1.26) == 1.0
-    assert math.isclose(builder.band_fit(1.08), 0.3) and math.isclose(builder.band_fit(1.35), 0.3)
-    assert builder.band_fit(1.40) == 0.1 and builder.band_fit(1.04) == 0.1
-    assert 0.3 < builder.band_fit(1.30) < 1.0
+    assert builder.band_fit(1.20) == 1.0 and builder.band_fit(1.17) == 1.0 and builder.band_fit(1.33) == 1.0
+    assert math.isclose(builder.band_fit(1.11), 0.3) and math.isclose(builder.band_fit(1.42), 0.3)
+    assert builder.band_fit(1.44) == 0.1 and builder.band_fit(1.04) == 0.1
+    assert 0.3 < builder.band_fit(1.37) < 1.0
 
 
 def test_short_codes_and_clashes():
@@ -276,7 +276,8 @@ def test_trust_shrinks_only_positive_edges():
     from engine.trust import believed, believed_edge
     assert believed_edge(-0.04, "model") == -0.04                       # a bad price is never flattered
     assert math.isclose(believed_edge(0.02, "sharp"), 0.016)            # 0.8 x 2%
-    assert math.isclose(believed_edge(0.15, "model"), 0.25 * (0.03 + 0.25 * 0.12))
+    assert believed_edge(0.15, "model") == 0                             # the goals model can't create an edge
+    assert math.isclose(believed_edge(0.15, "consensus"), 0.4 * (0.03 + 0.25 * 0.12))
     assert believed_edge(0.15, "model") < believed_edge(0.04, "sharp")  # a modest Pinnacle edge beats a big model one
     value, p = believed(1.25, 0.84, 0.0, "model")                       # claims +5%
     assert math.isclose(value, 1 + believed_edge(0.05, "model")) and math.isclose(1.25 * p, value)

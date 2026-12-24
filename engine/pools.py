@@ -50,6 +50,8 @@ def build_pools(legs, fixtures_by_id, books, settings) -> list[dict]:
                         continue
                     if leg["p_win"] < cfg["min_fair_prob"]:
                         continue
+                    if leg["source"] != "own" and price * leg["p_win"] + leg["p_void"] - 1 < cfg.get("min_edge", -1):
+                        continue  # a bad price: over seven weeks, legs this far below fair lost about 5% each
                     pool.append({
                         "leg_id": leg["id"],
                         "label": leg["label"],

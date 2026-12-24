@@ -107,7 +107,8 @@ def prop_defs() -> dict:
 
 def add_props(index: dict, payload, books=None, now=None, max_age_h=96) -> int:
     """Player over/under prices into index[fid]["props"][book] = [{pid, name, stat, line, over, under}].
-    Player-level 'active' flags are unreliable in this feed, so recency decides instead."""
+    Only lines the bookie still has up count: kept-but-withdrawn lines were showing bets
+    Joseph couldn't find in the Bet365 app."""
     defs = prop_defs()
     keep = set(books) if books else None
     added = 0
@@ -123,14 +124,16 @@ def add_props(index: dict, payload, books=None, now=None, max_age_h=96) -> int:
             rows = {}
             for mid, market in (book.get("markets") or {}).items():
                 d = defs.get(str(mid))
-                if not d or not isinstance(market, dict):
-                    continue
+                if not d or not isinstance(market, dict) or market.get("marketActive") is False:
+                    continue  # withdrawn market
                 stat, line, o_over, o_under = d
                 for side, oid in (("over", o_over), ("under", o_under)):
                     for pid, pl in (((market.get("outcomes") or {}).get(oid) or {}).get("players") or {}).items():
                         price = (pl or {}).get("price")
                         if not isinstance(price, (int, float)) or price <= 1.0:
                             continue
+                        if pl.get("active") is False:
+                            continue  # the bookie has taken this line down (24 Dec 2026: about 30% of Bet365's were)
                         if not _recent(pl.get("changedAt") or pl.get("bookmakerChangedAt"), now, max_age_h):
                             continue
                         r = rows.setdefault((pid, stat, line), {"pid": pid, "name": pl.get("playerName"), "stat": stat, "line": line})

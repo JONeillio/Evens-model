@@ -184,9 +184,9 @@ def build(index: dict, fixtures: dict, settings: dict, now: datetime, offline: b
                                     "stat": stat, "model": round(mu_model, 1), "expected": round(mu, 1),
                                     "range": [round(q[0], 0) if q[0] is not None else None, round(q[2], 0) if q[2] is not None else None],
                                     "median": round(q[1], 1), "source": source, "anchor": anchor, "why": why})
-                if source == "skip":
+                if source in ("skip", "model"):  # no market line to check it against: projection only, no bet
                     continue
-                legs.extend(_legs_for(fid, fx, pl, stat, mu, source, off, table, cfg, why, mu_model))
+                legs.extend(_legs_for(fid, fx, pl, stat, mu, source, off, table, cfg, why, mu_model, settings.get("my_books")))
     fmap = {fid: {"game_id": g["game_id"], "season": int(g["season"]), "week": int(g["week"]), "flip": bool(g["flip"])} for fid, g in gmap.items()}
     return legs, projections, fmap
 
@@ -239,7 +239,7 @@ def _why(pl, stat) -> str:
     return f"{pl['ypa']:.1f} yds per attempt · {vs}"
 
 
-def _legs_for(fid, fx, pl, stat, mu, source, off, table, cfg, why, mu_model):
+def _legs_for(fid, fx, pl, stat, mu, source, off, table, cfg, why, mu_model, mine=None):
     out = []
     surname = pl["name"].split(" ", 1)[-1] if " " in pl["name"] else pl["name"]
     for line, books in off.items():
@@ -247,7 +247,8 @@ def _legs_for(fid, fx, pl, stat, mu, source, off, table, cfg, why, mu_model):
         if p_ov is None:
             continue
         for side, p in (("over", p_ov), ("under", 1 - p_ov)):
-            prices = {b: round(r[side], 3) for b, r in books.items() if side in r and b != "pinnacle"}
+            prices = {b: round(r[side], 3) for b, r in books.items() if side in r and b != "pinnacle"
+                      and (not mine or b in mine)}
             if not prices or p < cfg["min_fair_prob"]:
                 continue
             best_book = max(prices, key=prices.get)

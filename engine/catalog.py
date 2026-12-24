@@ -70,7 +70,7 @@ def _defs() -> list[LegDef]:
 # Market and outcome ids come from data/ref/markets_<sport>.json (OddsPapi). A spread market's
 # "handicap" is team 1's (home) line; outcome 2 gets the opposite line. Only half-point
 # lines are used, so nothing pushes.
-US_SPORTS = {14: "nfl", 11: "nba"}
+US_SPORTS = {14: "nfl", 11: "nba", 15: "nhl"}  # NHL markets here include overtime and penalties
 
 
 def _us_defs() -> list[LegDef]:
@@ -109,7 +109,13 @@ def _us_defs() -> list[LegDef]:
     return out
 
 
-LEG_DEFS = _defs() + _us_defs()
+def _darts_defs() -> list[LegDef]:
+    """Darts: match winner only (market 191). 180s and handicaps stay out until a model earns them."""
+    return [LegDef("drt-ml:1", "darts_winner", "191", "191", ("191", "192")),
+            LegDef("drt-ml:2", "darts_winner", "191", "192", ("191", "192"))]
+
+
+LEG_DEFS = _defs() + _us_defs() + _darts_defs()
 LEGS_BY_KEY = {d.key: d for d in LEG_DEFS}
 MARKET_IDS = sorted({d.market_id for d in LEG_DEFS})
 

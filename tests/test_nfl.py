@@ -26,7 +26,8 @@ def test_prop_settlement():
     assert _prop_result(leg, {}, {}) is None                          # game not final
     assert _prop_result(leg, {"F1": (20, 17)}, {"F1|nfl-prop:rec_yds:00-1": 31.0}) == "won"
     assert _prop_result(leg, {"F1": (20, 17)}, {"F1|nfl-prop:rec_yds:00-1": 12.0}) == "lost"
-    assert _prop_result(leg, {"F1": (20, 17)}, {}) == "void"          # didn't play
+    assert _prop_result(leg, {"F1": (20, 17)}, {}) is None            # final score in, player stats not published yet
+    assert _prop_result(leg, {"F1": (20, 17)}, {"F1|nfl-prop:rec_yds:00-9": 5.0}) == "void"  # stats in, he has none: didn't play
 
 
 def test_line_calibration_is_gentle_and_monotonic():

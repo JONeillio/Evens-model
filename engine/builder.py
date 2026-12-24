@@ -8,7 +8,8 @@ Rules:
 
 Slips are ranked by expected value: product of (price * p_win + p_void) minus 1,
 less a small penalty when legs sit outside the short-price sweet spot (Joseph
-wants 4-5 legs of about 1/7 to 1/4 each). Legs are independent (different
+wanted 4-5 short legs; since 24 Dec 2026 it's 3-4, because every extra leg pays the
+bookie's margin again). Legs are independent (different
 matches), so that product is exact.
 """
 from __future__ import annotations
@@ -36,7 +37,7 @@ def window_label(start: datetime, end: datetime, tz: str) -> str:
     return f"{day} {a:%H:%M} – {b:%a %H:%M}"
 
 
-def band_fit(price: float, lo: float = 1.14, hi: float = 1.26) -> float:
+def band_fit(price: float, lo: float = 1.17, hi: float = 1.33) -> float:
     """1.0 inside the sweet spot, tapering to 0.3 at lo-0.06 and hi+0.09, 0.1 beyond.
     Mirrored in docs/app.js bandFit()."""
     if lo <= price <= hi:
@@ -59,7 +60,7 @@ def _eligible(legs, book, cfg, trust=None):
     out = []
     for leg in legs:
         price = leg["prices"].get(book)
-        if price is None:
+        if price is None or leg.get("source") == "own":  # "own" = nothing to check the price against
             continue
         if not (cfg["leg_min_price"] <= price <= cfg["leg_max_price"]):
             continue
@@ -73,7 +74,7 @@ def _eligible(legs, book, cfg, trust=None):
     return out
 
 
-def _pool(eligible, size, per_fixture=3, sweet=(1.14, 1.26), penalty=0.03):
+def _pool(eligible, size, per_fixture=3, sweet=(1.17, 1.33), penalty=0.03):
     """Best legs by edge (nudged towards the sweet spot), at most `per_fixture`
     per match, `size` in total."""
     eligible = sorted(eligible, key=lambda t: (t[2] - penalty * (1 - band_fit(t[1], *sweet)), t[0]["p_win"]),
@@ -91,7 +92,7 @@ def _pool(eligible, size, per_fixture=3, sweet=(1.14, 1.26), penalty=0.03):
     return pool
 
 
-def search(pool, n_legs_options, target_min, target_max, keep=40, sweet=(1.14, 1.26), penalty=0.03):
+def search(pool, n_legs_options, target_min, target_max, keep=40, sweet=(1.17, 1.33), penalty=0.03):
     """Depth-first search over leg combinations, pruned on combined odds.
     Ranked by believed EV (after trust) less `penalty` x (1 - average sweet-spot fit).
     Returns (score, tiebreak, combo, odds, hit, raw ev, believed ev)."""
@@ -148,7 +149,7 @@ def build_slips(legs, fixtures_by_id, books, cfg, tz, trust=None):
         in_window = [l for l in legs if anchor <= kickoff[l["fixture_id"]] <= anchor + spread]
         if len({l["fixture_id"] for l in in_window}) < min(cfg["legs_options"]):
             continue
-        sweet = tuple(cfg.get("sweet_spot", (1.14, 1.26)))
+        sweet = tuple(cfg.get("sweet_spot", (1.17, 1.33)))
         penalty = cfg.get("fit_penalty", 0.03)
         for book in books:
             pool = _pool(_eligible(in_window, book, cfg, trust), cfg["pool_size"], sweet=sweet, penalty=penalty)

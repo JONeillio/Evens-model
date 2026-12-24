@@ -99,3 +99,33 @@ def test_blocked_plan_stops_for_the_day(tmp_path):
     assert state["budget"]["af_blocked"]
     assert feeds.api_football("2026-11-07") is None
     assert state["budget"]["api_football"] == 1
+
+
+def _espn(state, name, h, a, **kw):
+    return {"id": "9", "date": "2026-12-25T17:00Z", "competitions": [{"date": "2026-12-25T17:00Z", "status": {"displayClock": kw.get("clock", "0:00"),
+            "type": {"state": state, "name": name}}, "competitors": [
+            {"homeAway": "home", "score": str(h), "team": {"displayName": "New York Knicks"}},
+            {"homeAway": "away", "score": str(a), "team": {"displayName": "San Antonio Spurs"}}]}]}
+
+
+def test_parse_espn():
+    p = scores.parse_espn({"events": [_espn("post", "STATUS_FINAL", 110, 104)]}, True)[0]
+    assert (p["s"], p["h"], p["a"], p["home"]) == ("FT", 110, 104, "New York Knicks")
+    assert scores.parse_espn({"events": [_espn("pre", "STATUS_SCHEDULED", 0, 0)]}, True)[0]["h"] is None
+    live = scores.parse_espn({"events": [_espn("in", "STATUS_FIRST_HALF", 1, 0, clock="37'")]}, False)[0]
+    assert (live["s"], live["min"]) == ("LIVE", 37)
+    # Went to extra time: the 90-minute score isn't given, so don't settle on it.
+    assert scores.parse_espn({"events": [_espn("post", "STATUS_FINAL_AET", 2, 1)]}, False) == []
+
+
+def test_nba_slip_settles_from_espn_but_player_legs_wait(tmp_path):
+    (tmp_path / "docs/data").mkdir(parents=True), (tmp_path / "data").mkdir(), (tmp_path / "m").mkdir()
+    fx = {"id": "N1", "home": "New York Knicks", "away": "San Antonio Spurs", "league": "NBA", "league_id": 132, "country": "USA", "kickoff": "2026-12-25T17:00:00Z"}
+    (tmp_path / "docs/data/latest.json").write_text(json.dumps({"fixtures": [fx]}))
+    (tmp_path / "m/espn_132.json").write_text(json.dumps({"events": [_espn("post", "STATUS_FINAL", 110, 104)]}))
+    leg = lambda k: {"id": f"N1|{k}", "key": k, "kickoff": fx["kickoff"], "price": 1.9, "p_win": .5, "p_void": 0, "result": None, "score": None}
+    slip = lambda i, k: {"key": i, "slip_id": i, "start": fx["kickoff"], "odds": 1.9, "hit_p": .5, "ev": 0, "status": "pending", "legs": [leg(k)], "profit_per_10": None}
+    (tmp_path / "data/history_state.json").write_text(json.dumps({"slips": [slip("a", "nba-ml:1"), slip("b", "nfl-prop:rec_yds:x:9.5:over")], "legs_pending": {}}))
+    scores.run(datetime(2026, 12, 25, 20, 0, tzinfo=timezone.utc), tmp_path, tmp_path / "m")
+    h = json.loads((tmp_path / "data/history_state.json").read_text())["slips"]
+    assert [s["status"] for s in h] == ["won", "pending"]

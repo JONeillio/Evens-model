@@ -1,5 +1,5 @@
 {
- "_readme": "Main knobs for the engine. Each run: 1 request lists the next 48h of fixtures; Pinnacle prices for every league with games (1 request per 5 leagues); then 1 request per match for every UK bookie's prices on the matches with the most short-priced legs. Sky Bet and William Hill are not in OddsPapi's data.",
+ "_readme": "Main knobs for the engine. Bet365 (and Sky Bet, if a feed is ever added) are the only bookies bets are offered at: my_books. One odds request covers one bookie for up to 5 competitions; engine/fetch.py decides what to ask for and when.",
  "sport_id": 10,
  "timezone": "Europe/London",
  "horizon_hours": 72,
@@ -30,21 +30,31 @@
   "monthly_limit_fallback": 250,
   "reserve": 5,
   "max_calls_per_run": 60,
-  "max_tournaments_per_call": 5,
   "participants_refresh_days": 7,
   "tournaments_refresh_days": 30,
   "markets_refresh_days": 60,
   "weekday_weights": {
-   "Mon": 0,
-   "Tue": 1,
-   "Wed": 0,
-   "Thu": 1,
-   "Fri": 1.15,
-   "Sat": 1.9,
-   "Sun": 1.9
+   "Mon": 0.8,
+   "Tue": 0.9,
+   "Wed": 0.9,
+   "Thu": 0.9,
+   "Fri": 1.1,
+   "Sat": 1.6,
+   "Sun": 1.4
   },
-  "min_match_calls": 6,
-  "_weights_readme": "Requests are shared out by these weights. Mon and Wed skip (the 72h lookahead from Sun and Tue covers Monday Night Football and midweek rounds); Tue covers midweek football, Thu covers Thursday Night Football; Fri-Sun get the most."
+  "_weights_readme": "The month's requests are shared over its remaining days by these weights (date_weights win). Every day gets some: no blank days. Each day is split over three slots (engine/fetch.py).",
+  "date_weights": {
+   "2026-12-25": 1.2,
+   "2026-12-26": 2.0,
+   "2026-12-27": 1.4,
+   "2026-12-28": 1.0,
+   "2026-12-29": 1.2,
+   "2026-12-30": 1.1,
+   "2026-12-31": 0.8,
+   "2027-01-01": 2.0,
+   "2027-01-02": 1.6,
+   "2027-01-03": 1.4
+  }
  },
  "devig_method": "power",
  "legs": {
@@ -68,13 +78,17 @@
    "nfl_total",
    "nba_moneyline",
    "nba_spread",
-   "nba_total"
+   "nba_total",
+   "nhl_moneyline",
+   "nhl_spread",
+   "nhl_total",
+   "darts_winner"
   ]
  },
  "slips": {
   "legs_options": [
-   4,
-   5
+   3,
+   4
   ],
   "target_min": 1.85,
   "target_max": 2.3,
@@ -87,15 +101,14 @@
   "pool_size": 26,
   "top_per_window": 2,
   "fallback_legs_options": [
-   3,
-   6
+   2
   ],
   "sweet_spot": [
-   1.14,
-   1.26
+   1.17,
+   1.33
   ],
   "fit_penalty": 0.03,
-  "_sweet_spot_readme": "Joseph wants 4-5 legs of about 1/7 to 1/4 (1.14-1.26). Slips lose up to fit_penalty of EV in the ranking when legs sit outside it; 3 or 6 legs only when 4-5 can't hit the target."
+  "_sweet_spot_readme": "24 Dec 2026: 3-4 legs of about 1/6 to 1/3. Each extra leg pays the bookie's margin again; 5-folds won 2 of 14."
  },
  "model": {
   "enabled": true,
@@ -316,6 +329,51 @@
    "fd": null,
    "tier": 2,
    "sport": 11
+  },
+  {
+   "id": 955,
+   "name": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "fd": null,
+   "tier": 2
+  },
+  {
+   "id": 136,
+   "name": "A-League",
+   "country": "Australia",
+   "fd": null,
+   "tier": 3
+  },
+  {
+   "id": 200,
+   "name": "NI Premiership",
+   "country": "Northern Ireland",
+   "fd": null,
+   "tier": 5
+  },
+  {
+   "id": 254,
+   "name": "Cymru Premier",
+   "country": "Wales",
+   "fd": null,
+   "tier": 5
+  },
+  {
+   "id": 234,
+   "name": "NHL",
+   "country": "USA",
+   "fd": null,
+   "tier": 2,
+   "sport": 15
+  },
+  {
+   "id": 616,
+   "name": "World Darts",
+   "country": "World",
+   "fd": null,
+   "tier": 1,
+   "sport": 19,
+   "reference": "betfair-ex"
   }
  ],
  "uk_books": [
@@ -343,110 +401,12 @@
   "betfair-ex",
   "matchbook"
  ],
- "shortlist": {
-  "min_fair_prob": 0.68,
-  "max_fair_price": 1.47,
-  "per_window": 16
- },
  "pools": {
   "min_price": 1.02,
   "max_price": 1.5,
   "min_fair_prob": 0.6,
-  "min_fixtures": 2
- },
- "priority": [
-  {
-   "label": "Premier League",
-   "leagues": [
-    17
-   ]
-  },
-  {
-   "label": "Championship",
-   "leagues": [
-    18
-   ]
-  }
- ],
- "_priority_readme": "Joseph's must-haves: every match in these leagues gets full UK bookie prices first, in this order, before the rest of the shortlist.",
- "core": {
-  "_readme": "One request = one bookie's prices for every game in up to 5 competitions (days ahead). Far cheaper than one request per match. Competitions are tried together across sports; days = when each group is fetched (UK).",
-  "books": [
-   "bet365",
-   "paddypower",
-   "williamhill",
-   "unibet",
-   "ladbrokes"
-  ],
-  "groups": [
-   {
-    "label": "Premier League",
-    "tournaments": [
-     17
-    ],
-    "days": [
-     "Mon",
-     "Tue",
-     "Wed",
-     "Thu",
-     "Fri",
-     "Sat",
-     "Sun"
-    ]
-   },
-   {
-    "label": "NFL",
-    "tournaments": [
-     31
-    ],
-    "days": [
-     "Thu",
-     "Sat",
-     "Sun",
-     "Mon"
-    ]
-   },
-   {
-    "label": "Championship",
-    "tournaments": [
-     18
-    ],
-    "days": [
-     "Mon",
-     "Tue",
-     "Wed",
-     "Thu",
-     "Fri",
-     "Sat",
-     "Sun"
-    ]
-   },
-   {
-    "label": "NBA",
-    "tournaments": [
-     132
-    ],
-    "days": [
-     "Fri",
-     "Sat",
-     "Sun"
-    ]
-   },
-   {
-    "label": "FA Cup",
-    "tournaments": [
-     19
-    ],
-    "days": [
-     "Fri",
-     "Sat",
-     "Sun",
-     "Mon",
-     "Tue",
-     "Wed"
-    ]
-   }
-  ]
+  "min_fixtures": 2,
+  "min_edge": -0.03
  },
  "lenient_books": [
   "bet365",
@@ -458,12 +418,52 @@
   "sharp+model": 0.5,
   "consensus": 0.4,
   "market+model": 0.4,
-  "model": 0.25,
-  "other": 0.4,
+  "model": 0.0,
+  "other": 0.25,
   "soft_cap": 0.03,
-  "beyond_cap": 0.25
+  "beyond_cap": 0.25,
+  "exchange": 0.6,
+  "own": 0.0
  },
- "_trust_readme": "How much of a claimed edge to believe, by where the fair chance came from (engine/trust.py). A positive edge counts in full up to soft_cap, then at beyond_cap, all times the source's trust; edges at or below zero are left alone. Set after the first weekend's results (legs claiming +13% returned about +2%). Revisit once the app's 'Did the edge show up?' table has a few hundred legs per row.",
  "lenient_max_age_hours": 18,
- "_lenient_readme": "OddsPapi flags Bet365 and William Hill match markets as not active even when current; keep their prices if they changed in the last 18 hours. The app marks these as 'check price'."
+ "_lenient_readme": "OddsPapi flags Bet365 and William Hill match markets as not active even when current; keep their prices if they changed in the last 18 hours. The app marks these as 'check price'.",
+ "my_books": [
+  "bet365"
+ ],
+ "max_price_age_hours": 30,
+ "sports": [
+  {
+   "id": 10,
+   "name": "Football",
+   "refresh_days": 2,
+   "days_ahead": 4
+  },
+  {
+   "id": 14,
+   "name": "NFL",
+   "refresh_days": 6,
+   "days_ahead": 8
+  },
+  {
+   "id": 11,
+   "name": "NBA",
+   "refresh_days": 6,
+   "days_ahead": 8
+  },
+  {
+   "id": 15,
+   "name": "Ice hockey",
+   "refresh_days": 6,
+   "days_ahead": 8
+  },
+  {
+   "id": 19,
+   "name": "Darts",
+   "refresh_days": 2,
+   "days_ahead": 9,
+   "people": true
+  }
+ ],
+ "_sports_readme": "Fixture lists: 1 request per sport every refresh_days. people = names come surname first.",
+ "_trust_readme": "How much of a claimed edge to believe, by where the fair chance came from (engine/trust.py). A positive edge counts in full up to soft_cap, then at beyond_cap, all times the source's trust; edges at or below zero are left alone. Set after the first weekend's results (legs claiming +13% returned about +2%). Revisit once the app's 'Did the edge show up?' table has a few hundred legs per row."
 }

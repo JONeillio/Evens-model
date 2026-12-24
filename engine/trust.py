@@ -18,8 +18,8 @@ config/settings.json `trust` and are published in latest.json so the two agree.
 from __future__ import annotations
 
 DEFAULT = {
-    "sharp": 0.8, "sharp-derived": 0.7, "sharp+model": 0.5, "consensus": 0.4,
-    "market+model": 0.4, "model": 0.25, "other": 0.4,
+    "sharp": 0.8, "sharp-derived": 0.7, "exchange": 0.6, "sharp+model": 0.5, "consensus": 0.4,
+    "market+model": 0.4, "model": 0.0, "own": 0.0, "other": 0.25,
     "soft_cap": 0.03, "beyond_cap": 0.25,
 }
 

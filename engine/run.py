@@ -22,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import budget, builder, settle
+from . import budget, builder, fetch, settle
 from .trust import DEFAULT as trust_defaults
 from .pools import build_pools
 from .catalog import prob_from_matrix, LEG_DEFS
@@ -81,21 +81,28 @@ class Run:
                     "errors": [], "notes": []}
         self.state = load_json(DATA / "state.json", {})
         self.api = None
-        self.fixture_names = {}
-        self.priced = set()
+        self.reuse = False  # rebuild from the last prices, no requests
+        self.calendar = load_json(DATA / "calendar.json", {})
 
     # -- odds -----------------------------------------------------------------
     def fetch_odds(self):
-        uk = self.s["uk_books"]
+        """(index, books present, fetched?). Asks for prices only when a slot is due (engine/fetch.py)."""
+        read = self.s["uk_books"]
         sharp = self.s["sharp_book"]
-        tier = {l["id"]: l.get("tier", 9) for l in self.s["leagues"]}
-        self.fixture_names = {}
         if self.mock_dir:
             index = {}
             for p in sorted(self.mock_dir.glob("*.json")):
-                add_payload(index, json.loads(p.read_text()), books=[sharp] + uk)
+                add_payload(index, json.loads(p.read_text()), books=[sharp] + read)
             self.log["plan"] = {"fetch": True, "mock": True}
             return index, self._books_present(index), True
+
+        slot = None if self.reuse else fetch.due(self.state, self.now) or ("teatime" if self.manual else None)
+        snap = load_json(DATA / "snapshot.json", None) or {"index": {}, "taken_at": None}
+        index = snap["index"]
+        dropped = fetch.drop_old(index, self.now, self.s["max_price_age_hours"], snap.get("taken_at"))
+        self.log["plan"] = {"slot": slot, "fetch": False, "old_prices_dropped": dropped}
+        if not slot:
+            return index, self._books_present(index), False
 
         from .oddspapi import OddsPapi, QuotaExhausted
         self.api = OddsPapi()
@@ -106,204 +113,73 @@ class Run:
             self.log["errors"].append(f"account check failed: {exc}")
         cfg = self.s["budget"]
         usage = budget.usage_from_account(account, cfg["monthly_limit_fallback"])
-        plan = budget.allowance(usage, self.now, cfg, manual=self.manual)
-        self.log["usage_before"] = usage
-        self.log["plan"] = plan
+        day = self.now.astimezone(ZoneInfo(self.s["timezone"])).date().isoformat()
+        spent = self.state.get("spent") or {}
+        used_today = spent.get(day, 0)
+        allow = fetch.slot_allowance(usage, self.now, cfg, slot, used_today)
         if self.calls_override:
-            spendable = max(0, usage["remaining"] - cfg["reserve"])
-            plan["allowance"] = min(int(self.calls_override), spendable)
-            plan["override"] = int(self.calls_override)
-        allow = plan["allowance"]
-        if allow < 4:  # fixtures + Pinnacle + at least two matches
-            plan["fetch"] = False
-            self.log["notes"].append("Saving requests for the rest of the month; showing the last odds.")
-            return None, [], False
+            allow = min(int(self.calls_override), max(0, usage["remaining"] - cfg["reserve"]))
+        self.log["usage_before"] = usage
+        self.log["plan"].update({"allowance": allow, "remaining": usage["remaining"], "used_today": used_today})
+        leagues = {l["id"]: l for l in self.s["leagues"]}
 
-        # 1 request: which of our leagues play in the next ~2 days?
-        start = self.now.strftime("%Y-%m-%dT%H:%M:%SZ")
-        end = (self.now + timedelta(hours=min(47, self.s["horizon_hours"]))).strftime("%Y-%m-%dT%H:%M:%SZ")
-        try:
-            fx_list = self.api.fixtures(sportId=self.s["sport_id"], **{"from": start, "to": end})
-        except Exception as exc:
-            self.log["errors"].append(f"fixtures: {exc}")
-            fx_list = []
-        counts = {}
-        for f in fx_list if isinstance(fx_list, list) else []:
-            tid = f.get("tournamentId")
-            if tid in tier and f.get("statusId") in (0, None):
-                counts[tid] = counts.get(tid, 0) + 1
-                self.fixture_names[f.get("fixtureId")] = (f.get("participant1Name"), f.get("participant2Name"))
-        if not fx_list:
-            counts = {l["id"]: 1 for l in self.s["leagues"] if l.get("tier") == 1}
-        # Core competitions (Prem, NFL, Championship, NBA, FA Cup): one request per bookie
-        # covers every game in up to 5 competitions, so do these first.
-        core_ids = self.fetch_core(index := {}, counts, allow, sharp)
-        active = sorted((t for t in counts if t not in core_ids), key=lambda t: (tier[t], -counts[t]))
-        per_call = cfg["max_tournaments_per_call"]
-        chunks = [active[i:i + per_call] for i in range(0, len(active), per_call)]
-        if not chunks and not index:
-            self.log["notes"].append("None of our leagues play in the next few days.")
-            return {}, [], True
-
-        # Pinnacle for every league with games (1 request per 5 leagues), keeping room for match calls.
-        n_chunks = max(0, min(len(chunks), allow - self.api.billable_calls - cfg["min_match_calls"]))
-        for ids in chunks[:n_chunks]:
-            try:
-                add_payload(index, self.api.odds_by_tournaments(ids, bookmaker=sharp), books=[sharp])
-            except QuotaExhausted as exc:
-                self.log["errors"].append(str(exc))
-                return index, [], True
-            except Exception as exc:
-                self.log["errors"].append(f"pinnacle {ids}: {str(exc)[:300]}")
-        skipped = [t for c in chunks[n_chunks:] for t in c]
-        if skipped:
-            names = {l["id"]: l["name"] for l in self.s["leagues"]}
-            self.log["notes"].append("Not covered today (saving requests): " + ", ".join(names[t] for t in skipped))
-
-        # Every UK bookie for the matches most likely to give short-priced legs (1 request each).
-        match_calls = max(0, allow - self.api.billable_calls)
-        picks = self.shortlist(index, match_calls, skip_tournaments=set(core_ids))
-        for fid in picks:
-            try:
-                res = self.api.get("odds", fixtureId=fid)
-                add_payload(index, res, books=[sharp] + uk, **self.lenient())
-                add_props(index, res, books=[sharp] + uk, now=self.now)
-            except QuotaExhausted as exc:
-                self.log["errors"].append(str(exc))
+        # Fixture lists that have gone stale (1 request per sport, every few days).
+        for sp in fetch.stale_sports(self.calendar, self.now, self.s["sports"]):
+            if allow - self.api.billable_calls < 3:
                 break
+            try:
+                rows = self.api.fixtures(sportId=sp["id"], **{"from": self.now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                         "to": (self.now + timedelta(days=sp["days_ahead"])).strftime("%Y-%m-%dT%H:%M:%SZ")})
+                self.calendar[str(sp["id"])] = {"at": iso(self.now), "name": sp["name"], "fixtures": fetch.tidy(rows, sp, leagues)}
             except Exception as exc:
-                self.log["errors"].append(f"match {fid}: {str(exc)[:200]}")
-        plan.update({"fetch": True, "leagues_with_games": len(active), "chunks_needed": len(chunks),
-                     "chunks_fetched": n_chunks, "matches_priced": len(picks),
-                     "planned_calls": self.api.billable_calls})
-        self.priced = set(picks)
-        return index, self._books_present(index), True
+                self.log["errors"].append(f"fixtures {sp['name']}: {str(exc)[:200]}")
+        save_json(DATA / "calendar.json", self.calendar, compact=True)
+
+        mine = [b for b in self.s["my_books"] if b in read]
+        books = [sharp] + mine
+        groups, missed = fetch.choose_groups(self.calendar, self.now, slot, leagues, allow - self.api.billable_calls, len(books))
+        got_any, ok = False, True
+        for g in groups:
+            no_sharp = [t for t in g if leagues[t].get("reference")]
+            calls = [(b, g) for b in books]
+            if no_sharp and allow - self.api.billable_calls > len(books):  # nobody sharp prices these: get a second opinion
+                calls.append((leagues[no_sharp[0]]["reference"], no_sharp))
+            for bk, ids in calls:
+                try:
+                    res, fresh = self.api.odds_by_tournaments(ids, bookmaker=bk), {}
+                    add_payload(fresh, res, books=[bk], **self.lenient())
+                    add_props(fresh, res, books=[bk], now=self.now)
+                    fetch.merge(index, fresh, bk, ids, self.now)
+                    got_any = True
+                except QuotaExhausted as exc:
+                    self.log["errors"].append(str(exc))
+                    ok = False
+                    break
+                except Exception as exc:
+                    if "404" in str(exc):  # that bookie has nothing up for these: normal
+                        fetch.merge(index, {}, bk, ids, self.now)
+                    else:
+                        self.log["errors"].append(f"{bk} {ids}: {str(exc)[:200]}")
+            if not ok:
+                break
+        spent[day] = used_today + self.api.billable_calls
+        self.state["spent"] = {k: spent[k] for k in sorted(spent)[-5:]}
+        if ok or got_any:
+            fetch.mark_done(self.state, slot, self.now)
+        self.log["plan"].update({"fetch": got_any, "groups": [[leagues[t]["name"] for t in g] for g in groups],
+                                 "planned_calls": self.api.billable_calls})
+        if missed:
+            self.log["notes"].append("Not priced this time (saving requests): " + ", ".join(dict.fromkeys(leagues[t]["name"] for t in missed)))
+        return index, self._books_present(index), got_any
 
     def lenient(self) -> dict:
         return {"lenient": self.s.get("lenient_books", []), "now": self.now, "max_age_h": self.s.get("lenient_max_age_hours", 18)}
-
-    def fetch_core(self, index: dict, counts: dict, allow: int, sharp: str) -> list[int]:
-        """Prices for the core groups due today: one request per bookie per 5 competitions.
-        Football competitions are skipped when they have no games in the horizon."""
-        from .budget import DAY_NAMES
-        from .oddspapi import QuotaExhausted
-        core = self.s.get("core") or {}
-        sport_of = {l["id"]: l.get("sport", 10) for l in self.s["leagues"]}
-        day = DAY_NAMES[self.now.astimezone(ZoneInfo(self.s["timezone"])).weekday()]
-        ids: list[int] = []
-        for g in core.get("groups", []):
-            if day not in g.get("days", DAY_NAMES):
-                continue
-            for t in g["tournaments"]:
-                if sport_of.get(t, 10) == 10 and counts and t not in counts:
-                    continue
-                if t not in ids:
-                    ids.append(t)
-        books = [sharp] + [b for b in core.get("books", []) if b != sharp]
-        if not ids or not books:
-            return []
-        # Keep 1 request spare for the fixtures list already spent, and fit the budget.
-        room = max(0, allow - self.api.billable_calls)
-        chunks = [ids[i:i + 5] for i in range(0, len(ids), 5)]
-        while chunks and len(chunks) * len(books) > room:
-            if len(books) > 3:
-                books.pop()  # drop the last bookie before dropping competitions
-            else:
-                chunks.pop()
-        mixed = len({sport_of.get(t, 10) for t in ids}) > 1
-        done: list[int] = []
-        for chunk in chunks:
-            groups = [chunk]
-            for bk in books:
-                for g in list(groups):
-                    try:
-                        res = self.api.odds_by_tournaments(g, bookmaker=bk)
-                        add_payload(index, res, books=[bk], **self.lenient())
-                        add_props(index, res, books=[bk], now=self.now)
-                    except QuotaExhausted as exc:
-                        self.log["errors"].append(str(exc))
-                        return done
-                    except Exception as exc:
-                        msg = str(exc)
-                        if mixed and len(groups) == 1 and " 400" in msg:
-                            # This API won't mix sports in one request: split by sport from now on.
-                            by_sport: dict = {}
-                            for t in chunk:
-                                by_sport.setdefault(sport_of.get(t, 10), []).append(t)
-                            groups = list(by_sport.values())
-                            self.log["notes"].append("Core: split by sport (mixed request refused).")
-                            for g2 in groups:
-                                try:
-                                    res = self.api.odds_by_tournaments(g2, bookmaker=bk)
-                                    add_payload(index, res, books=[bk], **self.lenient())
-                                    add_props(index, res, books=[bk], now=self.now)
-                                except Exception as exc2:
-                                    self.log["errors"].append(f"core {bk} {g2}: {str(exc2)[:200]}")
-                            break
-                        if "404" not in msg:  # 404 = that bookie has no games there: normal
-                            self.log["errors"].append(f"core {bk} {g}: {msg[:200]}")
-            done.extend(chunk)
-        names = {l["id"]: l["name"] for l in self.s["leagues"]}
-        self.log["core"] = {"competitions": [names.get(t, t) for t in done], "books": books}
-        return done
 
     def _books_present(self, index) -> list[str]:
         present = set()
         for e in index.values():
             present.update(b for b, m in e["books"].items() if m)
         return [b for b in self.s["uk_books"] if b in present]
-
-    def shortlist(self, index, budget_calls: int, skip_tournaments=frozenset()) -> list[str]:
-        """Pick the matches worth a full-price request: lots of short-priced legs,
-        clustered around the same kick-off times so slips can form."""
-        from .legs import sharp_probabilities
-        cfg = self.s["shortlist"]
-        spread = timedelta(hours=self.s["slips"]["kickoff_spread_hours"])
-        soon, horizon = self.now + timedelta(minutes=30), self.now + timedelta(hours=self.s["horizon_hours"])
-        scored = []
-        for fid, e in index.items():
-            m = e["meta"]
-            if not m.get("startTime") or m.get("statusId") not in (0, None):
-                continue
-            if m.get("tournamentId") in skip_tournaments:
-                continue  # already priced by the core calls
-            ko = parse_ts(m["startTime"])
-            if not (soon <= ko <= horizon):
-                continue
-            probs = sharp_probabilities(e["books"].get(self.s["sharp_book"], {}), self.s.get("devig_method", "power"))
-            good = [p for p, *_ in probs.values() if cfg["min_fair_prob"] <= p <= 1 / 1.03 and 1 / p <= cfg["max_fair_price"]]
-            if good:
-                scored.append((fid, ko, min(len(good), 8)))
-        picks: list[str] = []
-        # Joseph's must-haves first: every match in the priority leagues (Prem, then Championship),
-        # soonest first, as long as it has at least one short-priced leg.
-        tid_of = {fid: index[fid]["meta"].get("tournamentId") for fid, _, _ in scored}
-        for tier in self.s.get("priority", []):
-            ids = set(tier.get("leagues", []))
-            for fid, ko, _ in sorted((x for x in scored if tid_of[x[0]] in ids), key=lambda x: x[1]):
-                if len(picks) >= budget_calls:
-                    break
-                if fid not in picks:
-                    picks.append(fid)
-        self.log["priority_picks"] = len(picks)
-        remaining = {fid: (ko, sc) for fid, ko, sc in scored if fid not in picks}
-        while remaining and len(picks) < budget_calls:
-            # The kick-off window with the most promising matches still unpicked.
-            best_anchor, best_set = None, []
-            for anchor in sorted({ko for ko, _ in remaining.values()}):
-                group = sorted((f for f, (ko, _) in remaining.items() if anchor <= ko <= anchor + spread),
-                               key=lambda f: -remaining[f][1])
-                if len(group) > len(best_set) or (len(group) == len(best_set) and best_anchor and anchor < best_anchor):
-                    best_anchor, best_set = anchor, group
-            take = best_set[: min(cfg["per_window"], budget_calls - len(picks))]
-            if len(take) < 3 and picks:  # too few to form a slip on their own
-                break
-            picks.extend(take)
-            for f in take:
-                remaining.pop(f, None)
-            for f in best_set[len(take):]:
-                remaining.pop(f, None)  # rest of this window: next time
-        return picks
 
     # -- reference data -----------------------------------------------------------
     def participants(self, index) -> Participants:
@@ -319,13 +195,9 @@ class Run:
             path = ROOT / "data" / "ref" / f"participants_{sp}.json"
             parts = Participants(load_json(path, {}))
             missing = parts.missing(by_sport.get(sp, ()))
-            if sp == 10 and getattr(self, "fixture_names", None):
-                have = set()
-                for fid, (h, a) in self.fixture_names.items():
-                    e = index.get(fid)
-                    if e and h and a:
-                        have.update([str(e["meta"].get("participant1Id")), str(e["meta"].get("participant2Id"))])
-                missing = [i for i in missing if i not in have]
+            named = {f["id"] for c in self.calendar.values() for f in c.get("fixtures", [])}
+            missing = [str(i) for fid, e in index.items() if fid not in named and sport_of.get(e["meta"].get("tournamentId"), 10) == sp
+                       for i in (e["meta"].get("participant1Id"), e["meta"].get("participant2Id")) if str(i) in missing]
             stamp_key = "participants_at" if sp == 10 else f"participants_{sp}_at"
             age = days_since(self.state.get(stamp_key), self.now)
             if self.api and missing and (age >= 1 or not parts.map):
@@ -345,21 +217,17 @@ class Run:
     def execute(self):
         s = self.s
         index, books, fetched = self.fetch_odds()
-        if not fetched:
-            snap = load_json(DATA / "snapshot.json", None)
-            if not snap:
-                raise RuntimeError("No odds this run and no previous snapshot to reuse.")
-            index, books = snap["index"], snap["books"]
-            self.log["notes"].append(f"Reused odds snapshot from {snap['taken_at']}.")
-            odds_time = snap["taken_at"]
-        else:
+        if fetched:
             odds_time = iso(self.now)
+        else:
+            odds_time = (load_json(DATA / "snapshot.json", None) or {}).get("taken_at") or iso(self.now)
 
         parts = self.participants(index)
         league_by_id = {l["id"]: l for l in s["leagues"]}
         horizon_end = self.now + timedelta(hours=s["horizon_hours"])
         soon = self.now + timedelta(minutes=10)
 
+        names = {f["id"]: (f["h"], f["a"]) for c in self.calendar.values() for f in c.get("fixtures", [])}
         fixtures = {}
         for fid, e in index.items():
             m = e["meta"]
@@ -371,13 +239,15 @@ class Run:
             lg = league_by_id.get(m.get("tournamentId"))
             if not lg:
                 continue
-            if not any(e["books"].get(b) for b in books):
-                continue  # no UK prices for this match
-            fn = self.fixture_names.get(fid, (None, None))
+            mine = [b for b in s["my_books"] if e["books"].get(b) or (e.get("props") or {}).get(b)]
+            if not mine:
+                continue  # Joseph's bookies haven't priced this match
+            fn = names.get(fid, (None, None))
             home = fn[0] or parts.name(m.get("participant1Id")) or f"Team {m.get('participant1Id')}"
             away = fn[1] or parts.name(m.get("participant2Id")) or f"Team {m.get('participant2Id')}"
             fixtures[fid] = {"id": fid, "league_id": lg["id"], "league": lg["name"], "country": lg["country"],
-                             "home": home, "away": away, "kickoff": iso(ko), "fd": None, "model": None}
+                             "home": home, "away": away, "kickoff": iso(ko), "fd": None, "model": None,
+                             "sport": lg.get("sport", 10), "seen_at": max(((e.get("at") or {}).get(b) or odds_time) for b in mine)}
 
         assign_short_codes(fixtures)
 
@@ -408,7 +278,7 @@ class Run:
         legs_by_id = {l["id"]: l for l in legs}
 
         t0 = time.monotonic()
-        slip_books = [b for b in books if b not in s.get("not_for_slips", [])]
+        slip_books = [b for b in s["my_books"] if any(b in l["prices"] for l in legs)]
         slips = builder.build_slips(legs, fixtures, slip_books, s["slips"], s["timezone"], trust=s.get("trust"))
         self.log["builder_seconds"] = round(time.monotonic() - t0, 2)
 
@@ -434,7 +304,7 @@ class Run:
 
         # Snapshot for reuse (only fixtures we care about)
         if fetched:
-            snap_index = {fid: index[fid] for fid in fixtures}
+            snap_index = {fid: e for fid, e in index.items() if e["books"] or e.get("props")}
             save_json(DATA / "snapshot.json", {"taken_at": odds_time, "books": books, "index": snap_index}, compact=True)
 
         book_names = s.get("book_names", {})
@@ -443,7 +313,7 @@ class Run:
             "odds_taken_at": odds_time,
             "timezone": s["timezone"],
             "books": [{"slug": b, "name": book_names.get(b, b), "slips": b not in s.get("not_for_slips", []),
-                       **({"check": True} if b in s.get("lenient_books", []) else {})} for b in books],
+                       **({"check": True} if b in s.get("lenient_books", []) else {})} for b in slip_books],
             "sharp_book": s["sharp_book"],
             "defaults": s["slips"],
             "trust": {**trust_defaults, **{k: v for k, v in (s.get("trust") or {}).items() if not k.startswith("_")}},
@@ -452,7 +322,8 @@ class Run:
             "slips": slips,
             "windows": build_pools(legs, fixtures, slip_books, s),
             "budget": {k: self.log.get("plan", {}).get(k) for k in ("remaining", "planned_calls", "leagues_with_games", "chunks_fetched", "chunks_needed")},
-            "schedule": {"fetch_days": budget.fetch_days(s["budget"]), "refresh_utc": "07:15"},
+            "schedule": {"fetch_days": budget.fetch_days(s["budget"]), "slots_uk": [f"{h:02d}:{m:02d}" for _, h, m in fetch.SLOTS]},
+            "board": board(self.calendar, fixtures, legs, league_by_id, slip_books, self.now, s),
             "notes": self.log["notes"],
             "track": settle.summary(hist),
         }
@@ -515,6 +386,31 @@ class Run:
         return out
 
 
+def board(cal, fixtures, legs, leagues, books, now, s) -> list[dict]:
+    """Every game in our competitions over the next two days, priced or not, for the app's On next page.
+    `best` is the bet closest to (or better than) a fair price, `odds` your bookie's price for it."""
+    by_fx: dict[str, list] = {}
+    for l in legs:
+        by_fx.setdefault(l["fixture_id"], []).append(l)
+    rows = {f["id"]: {"id": f["id"], "t": f["t"], "ko": f["ko"], "h": f["h"], "a": f["a"]} for f in fetch.upcoming(cal, now, 48)}
+    for fid, f in fixtures.items():
+        if parse_ts(f["kickoff"]) <= now + timedelta(hours=48):
+            rows[fid] = {"id": fid, "t": f["league_id"], "ko": f["kickoff"], "h": f["home"], "a": f["away"], "seen": f["seen_at"]}
+    lo, hi = s["pools"]["min_price"], s["pools"]["max_price"]
+    for fid, r in rows.items():
+        lg = leagues.get(r["t"], {})
+        r.update({"league": lg.get("name"), "sport": lg.get("sport", 10)})
+        found = [(round(l["prices"][b] * l["p_win"] + l["p_void"] - 1, 4), l, b) for l in by_fx.get(fid, []) for b in books
+                 if b in l["prices"] and lo <= l["prices"][b] <= hi and l["p_win"] >= s["pools"]["min_fair_prob"]]
+        r["bets"] = len(found)
+        if found:
+            checked = [x for x in found if x[1]["source"] != "own"] or found
+            e, l, b = max(checked, key=lambda x: (x[0], x[1]["p_win"]))
+            r["best"] = {"leg_id": l["id"], "label": l["label"], "odds": l["prices"][b], "book": b, "fair_p": l["p_win"],
+                         "edge": e, "source": l["source"]}
+    return sorted(rows.values(), key=lambda r: (r["ko"], r["league"] or "", r["h"]))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mock", type=Path)
@@ -529,7 +425,7 @@ def main():
     out = args.out or (Path("/tmp/evens_mock_out") if args.mock else None)
     run = Run(settings, now, mock_dir=args.mock, manual=args.manual, out_dir=out, calls=args.calls)
     if args.reuse_snapshot:
-        run.fetch_odds = lambda: (None, [], False)
+        run.reuse = True
     try:
         latest = run.execute()
         print(f"OK: {len(latest['fixtures'])} fixtures, {len(latest['legs'])} legs, {len(latest['slips'])} slips; "
