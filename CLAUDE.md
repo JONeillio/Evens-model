@@ -80,3 +80,11 @@ Where this disagrees with notes above or below, this wins. The version before it
 
 ## Skills
 Reusable learnings for future apps live in `skills/` (see `skills/README.md`). Add to them when a project teaches something new; keep them factual.
+
+## Choosing games in the app (24 Dec 2026)
+- `config/settings.json` now covers about 40 extra leagues (basketball, college football, ice hockey, world football). Only leagues in `SETTLES` (`engine/scores.py`) get tracked slips.
+- Games are picked by a rolling time window (`h2` to `h72`) or one day (`dYYYY-MM-DD`), plus sports. See `winList`, `curWin`, `phrase` in `docs/app.js`.
+- There is **no bar of filter buttons**. Joseph said it made no sense cold. Each page has one plain sentence ("Showing games in the next 6 hours, all sports") with a Change button. That opens `openMenu`: a slider for how far ahead and a tile per sport.
+- On the machine the choice sits in `pending` until the next pull. On other pages it applies at once.
+- Wording rule: anything on screen must make sense to someone who has never seen the app. No bare numbers, no unexplained symbols, no jargon (swaps, not nudges).
+- Bump `VERSION` in `docs/sw.js` whenever anything in `docs/` changes.

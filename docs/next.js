@@ -39,9 +39,9 @@ function perTenner(edge) {
 }
 function betTag(b) {
   if (b.own) return ["un", "not checked"];
-  if (b.edge > 0.004) return ["good", "above fair"];
-  if (b.edge > -0.01) return ["fair", "fair price"];
-  return ["cost", `costs ${Math.round(-b.edge * 100)}%`];
+  if (b.edge > 0.004) return ["good", "good price"];
+  if (b.edge > -0.012) return ["fair", "fair price"];
+  return b.edge > -0.022 ? ["fair", "OK price"] : ["cost", "poor price"];
 }
 
 function couponNums() {
@@ -99,7 +99,7 @@ function fillFrom(block) {
     }
   })(0, o0, s0);
   if (!found.length && block.list.every((g) => used.has(g.id) || !gameBets(g.id).length)) return { why: "You've already picked from every priced game here. Fill from another block." };
-  if (!found.length) return { why: items.length ? "Can't reach evens from these with checked prices. Try another block." : "No checked prices here yet." };
+  if (!found.length) return { why: items.length ? "Can't reach evens from these. Try another group, or look further ahead." : "No prices I can check here yet." };
   found.sort((a, b) => b.s - a.s);
   const now = coupon.picks.slice().sort().join();
   const keptIds = kept.map((b) => b.id);
@@ -125,7 +125,7 @@ function rowHTML(g) {
     <div class="cp-main">
       <button class="cp-text" data-open="${esc(g.id)}" aria-expanded="${open}">
         <span class="cp-when"><b class="num">${esc(fmtTime(g.ko, false))}</b>${sportBadge(g.sport, g.country)}</span>
-        <span class="cp-game"><b>${esc(match)}</b><span class="cp-bet">${esc(b.label)}</span><small>${esc(g.league || "")}${bets.length > 1 ? ` · ${bets.length - 1} more` : ""}</small></span>
+        <span class="cp-game"><b>${esc(match)}</b><span class="cp-bet">${esc(b.label)}</span><small>${esc(g.league || "")}${bets.length > 1 ? ` · ${bets.length - 1} more bets` : ""}</small></span>
       </button>
       <span class="cp-odds"><b class="num">${oddsH(b.price)}</b><small class="cp-tag ${cls}">${txt}</small></span>
       ${boxHTML(b, !!picked, match)}
@@ -144,21 +144,21 @@ function blockHTML(bl) {
   blank.forEach((g) => (byLeague[g.league || "Other"] ||= []).push(g));
   return `<section class="cp-block" aria-label="${esc(bl.name)}">
     <header class="cp-head"><div><h3>${esc(bl.name)}</h3><span>${bl.list.length} ${bl.list.length === 1 ? "game" : "games"} · ${esc(when)}</span></div>
-      ${checked >= 2 || (checked && mine.size) ? `<button class="cp-fill" data-fill="${esc(bl.id)}">Fill to evens</button>` : ""}</header>
+      ${checked >= 2 || (checked && mine.size) ? `<button class="cp-fill" data-fill="${esc(bl.id)}">Pick for me</button>` : ""}</header>
     ${priced.length ? `<ul class="cp-rows">${priced.map(rowHTML).join("")}</ul>` : ""}
     ${blank.length ? `<details class="cp-blank"><summary>${blank.length} ${priced.length ? "more " : ""}${blank.length === 1 ? "game" : "games"} with no ${esc(bookName(nextBook()))} price yet</summary>
       ${Object.entries(byLeague).map(([lg, gs]) => `<p><b>${esc(lg)}</b> ${gs.map((g) => `${sportIcon(g.sport)} <span class="num">${esc(fmtTime(g.ko, false))}</span> ${esc(g.h)} v ${esc(g.a)}`).join(" · ")}</p>`).join("")}</details>` : ""}
   </section>`;
 }
-const FILLALL = (cls = "") => (boardGames().some((g) => gameBets(g.id).some((b) => !b.own)) ? `<button class="cp-btn ${cls}" data-fill="*">Fill from the ${esc(curWin().label)}</button>` : "");
+const FILLALL = (cls = "", n = 0) => (boardGames().some((g) => gameBets(g.id).some((b) => !b.own)) ? `<button class="cp-btn ${cls}" data-fill="*">${n ? "Pick again" : "Pick for me"}</button>` : "");
 function footHTML(n) {
-  if (!n.bets.length) return `<p class="cp-hint">${esc(couponMsg || "Put a cross by any bet, or let me pick.")}</p>${FILLALL()}`;
+  if (!n.bets.length) return `<p class="cp-hint">${esc(couponMsg || "Tick any bets you fancy, or I'll pick 2 to 4 that pay about evens.")}</p>${FILLALL()}`;
   const state = n.odds < ZONE[0] ? "short of evens" : n.odds <= ZONE[1] ? "about evens" : "longer than evens";
   return `<div class="cp-sum"><b class="num">${oddsH(n.odds)}</b><span><strong>${n.bets.length} ${n.bets.length === 1 ? "pick" : "picks"}, ${state}</strong>
       <small>${n.unchecked ? `${n.unchecked} price${n.unchecked > 1 ? "s" : ""} not checked` : `Lands ${pct(n.chance)} · ${perTenner(n.ev)}`}</small></span>
       <button class="cp-clear" data-act="clear">Clear</button></div>
     ${couponMsg ? `<p class="cp-hint">${esc(couponMsg)}</p>` : ""}
-    <div class="cp-acts"><button class="cp-btn" data-act="copy">${coupon.copied ? "Copied ✓" : `Copy for ${esc(bookName(nextBook()))}`}</button>${coupon.copied ? "" : FILLALL("alt2")}${coupon.copied ? `<button class="cp-btn alt" data-act="placed">Placed it</button>` : ""}</div>`;
+    <div class="cp-acts"><button class="cp-btn" data-act="copy">${coupon.copied ? "Copied ✓" : `Copy for ${esc(bookName(nextBook()))}`}</button>${coupon.copied ? "" : FILLALL("alt2", 1)}${coupon.copied ? `<button class="cp-btn alt" data-act="placed">Placed it</button>` : ""}</div>`;
 }
 function nextRefresh() {
   const slots = DATA?.schedule?.slots_uk || [], now = fmtTime(new Date().toISOString(), false);
@@ -171,7 +171,7 @@ function renderNext() {
   renderFilters();
   const r = nextRefresh();
   $("#nxSub").textContent = `${bookName(nextBook())} prices from ${fmtTime(DATA.odds_taken_at)}${r ? ` · next check after ${r}` : ""}`;
-  $("#nxBody").innerHTML = games.length ? blocks(games).map(blockHTML).join("") : `<div class="empty">No games in the ${esc(curWin().label)}${scopeName() ? ` for ${esc(scopeName().toLowerCase())}` : ""}. Pick a longer window or more sports above.</div>`;
+  $("#nxBody").innerHTML = games.length ? blocks(games).map(blockHTML).join("") : `<div class="empty">No games ${esc(phrase(curWin()))}${scopeName() ? ` for ${esc(scopeName())}` : ""}. Tap Change to look further ahead or add sports.</div>`;
   $("#nxFoot").innerHTML = footHTML(n);
   saveCoupon();
 }

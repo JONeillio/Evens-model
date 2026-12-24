@@ -268,7 +268,7 @@ function renderLiveStrip() {
 }
 
 // ---------- which sport, which country: for spotting games quickly ----------
-const SPORTS = [[10, "Football", "⚽"], [14, "American", "🏈"], [11, "Basketball", "🏀"], [15, "Ice hockey", "🏒"], [19, "Darts", "🎯"], [26, "Rugby", "🏉"], [27, "Cricket", "🏏"], [23, "Volleyball", "🏐"]];
+const SPORTS = [[10, "Football", "⚽"], [14, "US football", "🏈"], [11, "Basketball", "🏀"], [15, "Ice hockey", "🏒"], [19, "Darts", "🎯"], [26, "Rugby", "🏉"], [27, "Cricket", "🏏"], [23, "Volleyball", "🏐"]];
 const sportIcon = (id) => SPORTS.find((x) => x[0] === id)?.[2] || "🏅";
 const sportName = (id) => SPORTS.find((x) => x[0] === id)?.[1] || "Other sport";
 const ISO = { Algeria: "DZ", Australia: "AU", Austria: "AT", Belgium: "BE", Britain: "GB", China: "CN", Czechia: "CZ", Egypt: "EG", Europe: "EU", Finland: "FI", France: "FR", Germany: "DE", Greece: "GR", Indonesia: "ID", Israel: "IL", Italy: "IT", Japan: "JP", Lithuania: "LT", Morocco: "MA", Netherlands: "NL", "New Zealand": "NZ", "Northern Ireland": "GB", Poland: "PL", Portugal: "PT", Russia: "RU", "Saudi Arabia": "SA", "South Korea": "KR", Spain: "ES", Sweden: "SE", Switzerland: "CH", Thailand: "TH", Tunisia: "TN", Turkey: "TR", UAE: "AE", USA: "US" };
@@ -283,13 +283,14 @@ const fxBadge = (fid) => sportBadge(FIX[fid]?.sport, FIX[fid]?.country);
 
 // ---------- time windows (24 Dec 2026): everything from now to N hours ahead, or a whole day ----------
 // They roll with the clock. The machine, Build a bet and On next all share the one you pick.
-const HOURS = [2, 4, 6, 10, 24];
+const HOURS = [2, 4, 6, 10, 24, 48, 72];
+const hoursName = (h) => (h <= 24 ? `next ${h} hours` : `next ${h / 24} days`);
 const notStarted = (iso) => Date.parse(iso) > Date.now() + 2 * 60 * 1000;
 let winMemo = null;
 function winList() { // rebuilt at most every 30 seconds
   const stamp = Math.floor(Date.now() / 30000);
   if (winMemo?.stamp === stamp && winMemo.data === DATA) return winMemo.out;
-  const out = HOURS.map((h) => ({ id: `h${h}`, chip: `${h}h`, label: `next ${h} hours`, has: (iso) => Date.parse(iso) - Date.now() <= h * 3600e3 }));
+  const out = HOURS.map((h) => ({ id: `h${h}`, chip: `${h}h`, hours: h, label: hoursName(h), has: (iso) => Date.parse(iso) - Date.now() <= h * 3600e3 }));
   const days = [...new Set(Object.values(FIX).map((f) => f.kickoff).concat((DATA?.board || []).map((g) => g.ko)).filter(notStarted).map(dayKey))].sort();
   days.filter((d) => d > dayKey(new Date().toISOString())).slice(0, 3).forEach((d) => {
     const at = `${d}T12:00:00Z`;
@@ -453,7 +454,7 @@ function rebuildSlip(widen = false) {
   for (const id of widen ? ids.slice(at) : [curWin().id]) {
     slip = { window_id: id, bookie: bk, stake, legs: [] };
     if (!spin().ok) continue;
-    if (id !== curWin().id) { fallbackNote = `Nothing near evens in the ${curWin().label}, so this looks at the ${windowById(id).label.replace(/^next/, "next")}.`; prefs.win = id; savePrefs(); }
+    if (id !== curWin().id) { fallbackNote = `Nothing near evens ${phrase(curWin())}, so here are games ${phrase(windowById(id))}.`; prefs.win = id; savePrefs(); }
     return true;
   }
   slip = null; saveSlip();
@@ -493,7 +494,7 @@ function spin() {
   const held = slip.legs.filter((l) => l.held);
   if (held.length >= Math.max(...sizeOptions())) return { ok: false, why: "Every reel is held · release one" };
   const found = combosWithFallback(slip.window_id, slip.bookie, held);
-  if (!found.length) return { ok: false, why: held.length ? "Nothing fits with those holds · release one" : `Nothing near evens in the ${curWin().label}` };
+  if (!found.length) return { ok: false, why: held.length ? "Nothing fits with those holds · release one" : `Nothing near evens ${phrase(curWin())}` };
   const key = (c) => c.picks.map((p) => p.leg.leg_id).sort().join("|");
   const current = slip.legs.filter((l) => !l.held).map((l) => l.leg_id).sort().join("|");
   const best = found.sort((a, b) => b.score - a.score);
@@ -514,6 +515,7 @@ function route(stay = false) {
   const page = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : prefs.start_room === "next" ? "next" : "home";
   PAGES.forEach((p) => ($("#" + p).hidden = p !== page));
   if (!DATA) return;
+  if (pending && page !== "home") return applyPending(); // leaving the machine loads it
   roomTransition(page);
   ({ home: renderMachine, next: renderNext, table: renderTable, play: renderPlay, build: renderBuild, winnings: renderBets, payout: renderRecord })[page]();
   if (stay !== true) window.scrollTo({ top: 0 });
@@ -676,7 +678,9 @@ function slipLabel() {
 }
 function marqueeTime() {
   const first = slipTimes()[0];
-  return first ? `${slipLabel()} · ${(Date.parse(first) - Date.now()) / 60000 <= 600 ? `first ${countdown(first).replace("kicks off ", "")}` : bookName(slip.bookie)}` : "";
+  if (!first) return "";
+  const mins = (Date.parse(first) - Date.now()) / 60000;
+  return `First game ${dayWord(first) === "Today" ? "" : `${dayWord(first).replace("Tomorrow", "tomorrow")} `}${fmtTime(first, false)}${mins <= 600 ? `, ${countdown(first).replace("kicks off ", "")}` : ""}`;
 }
 const slipSpansDays = () => new Set(numbers().legs.map((r) => dayKey(r.fx.kickoff_utc))).size > 1;
 function countdown(iso) {
@@ -734,9 +738,9 @@ function renderMachine(opts = {}) {
     $("#holds").innerHTML = ""; $("#nudges").innerHTML = "";
     $("#mOdds").textContent = "–"; if (!statusTimer) $("#mStats").textContent = "";
     ticket.innerHTML = ""; ticket.hidden = true;
-    const n = usable1(curWin(), (f) => inComps(f.fixture_id)), next = winList().find((w) => usable1(w, (f) => inComps(f.fixture_id)) >= 2 && w.id !== prefs.win);
-    $("#reels").innerHTML = `<div class="reel-none"><b>${n ? `Only ${plural(n, "priced game")}` : "No priced games"} in the ${esc(curWin().label)}${scopeName() ? ` for ${esc(scopeName().toLowerCase())}` : ""}</b>
-      <span>${n ? "That can't get near evens." : "More prices arrive through the day."}</span>${next ? `<button class="chip" data-win="${next.id}">Look at the ${esc(next.label)}</button>` : ""}</div>`;
+    const n = usable1(curWin(), (f) => inComps(f.fixture_id)), next = winList().find((w) => usable1(w, (f) => inComps(f.fixture_id)) > Math.max(1, n)); // only ever offer a window with more in it
+    $("#reels").innerHTML = `<div class="reel-none"><b>${n ? `Only ${plural(n, "priced game")}` : "No priced games"} ${esc(phrase(curWin()))}${scopeName() ? ` for ${esc(scopeName())}` : ""}</b>
+      <span>${n ? "That can't get near evens." : "Bet365 prices are checked up to three times a day."}</span>${next ? `<button class="chip" data-win="${next.id}">Look at games ${esc(phrase(next))}</button>` : (prefs.sports || []).length ? `<button class="chip" data-allsports>Show all sports</button>` : ""}</div>`;
   } else {
     where.textContent = marqueeTime();
     const nums = numbers();
@@ -756,7 +760,7 @@ function renderMachine(opts = {}) {
     nudges.innerHTML = nums.legs.map(({ held, fx }, i) => {
       const choices = rawPool(slip.window_id, slip.bookie)?.fixtures.find((f) => f.fixture_id === fx.fixture_id)?.legs.length || 0;
       const off = held || !nudgesLeft || choices < 2 ? "disabled" : "";
-      return `<div class="nudge-pair"><button class="nudge" data-i="${i}" data-d="-1" aria-label="Nudge reel ${i + 1} to the previous market" ${off}>‹</button><button class="nudge" data-i="${i}" data-d="1" aria-label="Nudge reel ${i + 1} to the next market" ${off}>›</button></div>`;
+      return `<div class="nudge-pair"><span class="nudge-l" aria-hidden="true">Swap bet</span><button class="nudge" data-i="${i}" data-d="-1" aria-label="Nudge reel ${i + 1} to the previous market" ${off}>‹</button><button class="nudge" data-i="${i}" data-d="1" aria-label="Nudge reel ${i + 1} to the next market" ${off}>›</button></div>`;
     }).join("");
     nudges.querySelectorAll(".nudge").forEach((b) => b.addEventListener("click", () => nudge(+b.dataset.i, +b.dataset.d)));
     $("#nudgeCount").textContent = nudgesLeft;
@@ -797,8 +801,8 @@ function fairLine(nums) {
   if (!nums.legs.length) return "";
   // Decimals here even in fraction mode: fractions round away the difference.
   const unchecked = nums.legs.filter(({ leg }) => leg.fair_source === "own").length;
-  if (unchecked) return `${unchecked} of ${nums.legs.length} prices not checked · no second price to compare`;
-  return `Fair ${(1 / nums.chance).toFixed(2)}, you get ${nums.odds.toFixed(2)} · ${nums.ev < -0.03 ? "For fun: " : ""}${perTenner(nums.ev)}`;
+  if (unchecked) return `Can't judge this price · nothing to compare ${unchecked === 1 ? "one bet" : `${unchecked} bets`} with`;
+  return `Lands about ${pct(nums.chance)} of the time · ${nums.ev > -0.012 ? "Fair price" : nums.ev > -0.03 ? "OK price" : "Poor price"}: ${perTenner(nums.ev).replace("a fair price", "no cost")}`;
 }
 
 // ---------- the printed ticket (item 1) ----------
@@ -821,6 +825,7 @@ function renderTicket(print) {
       return `${head}<div class="tk-row"><span class="tk-fx">${r.badge} ${esc(r.time)} · ${esc(r.match)}${r.league ? ` · ${esc(r.league)}` : ""}</span>
       <span class="tk-leg"><span>${esc(r.label)}</span><b class="num">${oddsH(r.price)}</b></span></div>`;
     }).join("")}
+    ${nums.legs.some((x) => odds(x.leg.price).startsWith("≈")) ? `<div class="tk-check">≈ means the nearest fraction. ${esc(bookName(slip.bookie))} may show it slightly differently.</div>` : ""}
     ${BOOKCHECK[slip.bookie] ? `<div class="tk-check">${esc(bookName(slip.bookie))}'s prices reach us on a delay. Check each one in the ${esc(bookName(slip.bookie))} app before you place it.</div>` : ""}
     <div class="tk-foot num"><b>${oddsH(nums.odds)}</b><span>real chance ${pct(nums.chance)}</span><span>£${slip.stake} pays £${nums.ret.toFixed(2)}</span></div>
     <div class="tk-actions">
@@ -967,6 +972,7 @@ function leverDrop() {
 
 // ---------- pull: staggered stops, sound, jackpot (item 5) ----------
 function pull() {
+  if (pending && !spinning) { Sound.unlock(); Sound.lever(); buzz(30); if (!document.querySelector(".lever-track.spring")) leverDrop(); return applyPending(); }
   if (spinning || !slip || $("#cabinet").classList.contains("sweating")) return;
   Sound.unlock();
   clearStatus();
@@ -1010,7 +1016,7 @@ function playSpin(res = { ok: true }) {
   setTimeout(() => {
     if (run !== spinRun) return;
     spinning = false;
-    $("#pullBtn").disabled = false; $("#pullBtn").textContent = "Pull for new slips";
+    $("#pullBtn").disabled = false;
     renderMachine({ print: true, keepReels: true });
     const nums = numbers();
     if (res.thin == null && nums.odds >= ZONE[0] && nums.odds <= ZONE[1] && nums.ev >= prefs.min_edge) jackpot();
@@ -1045,7 +1051,7 @@ function nudge(i, dir) {
   if (r && !reducedMotion()) { r.classList.remove("nudged"); void r.offsetWidth; r.classList.add("nudged"); r.dataset.dir = dir; }
   const now = numbers();
   if (!wasJackpot && now.odds >= ZONE[0] && now.odds <= ZONE[1] && now.ev >= prefs.min_edge) jackpot();
-  if (!nudgesLeft) flashStatus("Out of nudges · pull to refill");
+  if (!nudgesLeft) flashStatus("No swaps left · pull for more");
 }
 // Swipe up or down on a reel to nudge it.
 (function swipes() {
@@ -1093,44 +1099,105 @@ function changeScope(change) {
   const kept = slip.legs.length, res = spin();
   if (!res.ok && kept < MIN_LEGS) slip = null;
   copied = false; saveSlip();
+  spinRun++; spinning = false; $("#pullBtn").disabled = false;
   const lost = had.length - kept, onHome = !$("#home").hidden && $("#sheet").hidden && !$("#cabinet").classList.contains("sweating");
   if (onHome) { if (slip && res.ok) playSpin(res); else renderMachine(); } else route(true);
-  if (lost && onHome) flashStatus(`Released ${plural(lost, "hold")} · not in the ${curWin().label}`, { undo: () => restoreScope(snap) });
+  if (lost && onHome) flashStatus(`Released ${plural(lost, "hold")} · not ${phrase(curWin())}`, { undo: () => restoreScope(snap) });
 }
 
-// ---------- the filter bar: when, then which sports. Same one on Slots, On next and Build a bet ----------
-function filterHTML() {
-  const cur = curWin(), scoped = (f) => wanted(f.sport, FIX[f.fixture_id].league_id), sel = prefs.sports || [];
-  const wins = winList().map((w) => ({ w, n: usable1(w, scoped) }));
-  const all = DATA.board || [], listed = (id) => all.some((g) => g.sport === id && notStarted(g.ko)) || Object.values(FIX).some((f) => f.sport === id && notStarted(f.kickoff));
-  const sports = SPORTS.filter(([id]) => listed(id) || sel.includes(id)).map(([id, nm, ic]) => ({ id, nm, ic, n: usable1(cur, (f) => f.sport === id) })).sort((a, b) => b.n - a.n);
-  const comps = footballOnly() ? COMPS.map((c) => ({ c, n: usable1(cur, (f) => f.sport === 10 && compOf(FIX[f.fixture_id].league_id) === c.id) })).filter((x) => x.n || prefs.comps?.includes(x.c.id)) : [];
-  return `<div class="f-row f-win" role="group" aria-label="Games starting in">${wins.map(({ w, n }) => `<button class="f-chip" data-win="${w.id}" aria-pressed="${w.id === cur.id}" aria-label="${esc(w.label)}, ${plural(n, "priced game")}"><b>${esc(w.chip)}</b><small class="num">${n}</small></button>`).join("")}</div>
-    <div class="f-row f-sport" role="group" aria-label="Sports"><button class="f-chip" data-sp="" aria-pressed="${!sel.length}"><b>All sports</b></button>${sports.map((x) => `<button class="f-chip${x.n ? "" : " none"}" data-sp="${x.id}" aria-pressed="${sel.includes(x.id)}" aria-label="${esc(x.nm)}, ${plural(x.n, "priced game")}"><span class="ic" aria-hidden="true">${x.ic}</span><b>${esc(x.nm)}</b><small class="num">${x.n}</small></button>`).join("")}</div>
-    ${comps.length > 1 ? `<div class="f-row f-comp" role="group" aria-label="Football competitions"><button class="f-chip" data-comp="" aria-pressed="${!prefs.comps?.length}"><b>All football</b></button>${comps.map(({ c, n }) => `<button class="f-chip" data-comp="${c.id}" aria-pressed="${!!prefs.comps?.includes(c.id)}"><b>${esc(c.name)}</b><small class="num">${n}</small></button>`).join("")}</div>` : ""}`;
-}
+// ---------- what to show: one plain line, and a menu behind it (24 Dec 2026) ----------
+// The line says what you're looking at. The menu has a slider for how far ahead and a tile per
+// sport. On the machine the choice waits for the next pull; on the other pages it applies at once.
+let pending = null; // set in the menu, loaded by the next pull
+const scopeNow = () => ({ win: curWin().id, sports: (prefs.sports || []).slice(), comps: (prefs.comps || []).slice() });
+const cap = (t) => t[0].toUpperCase() + t.slice(1);
+const sportsLine = (sc) => (!sc.sports.length ? "all sports" : sc.sports.length === 1 && sc.sports[0] === 10 && sc.comps.length
+  ? sc.comps.map((c) => COMPS.find((x) => x.id === c)?.long).join(" + ") : sc.sports.map(sportName).join(" + "));
+const inScope = (sc, f) => (!sc.sports.length || sc.sports.includes(f.sport)) && (!(sc.sports.length === 1 && sc.sports[0] === 10) || !sc.comps.length || sc.comps.includes(compOf(FIX[f.fixture_id].league_id)));
+const countIn = (sc) => usable1(windowById(sc.win) || curWin(), (f) => inScope(sc, f));
+const phrase = (w) => (w.hours ? `in the ${w.label}` : /^(today|tomorrow)/i.test(w.label) ? w.label.toLowerCase() : `on ${w.label}`); // "in the next 6 hours", "tomorrow", "on Sat 26 Dec"
 function renderFilters() {
   document.querySelectorAll(".filters").forEach((el) => {
-    if (!DATA) { el.innerHTML = ""; return; }
-    if (el.closest("[hidden]")) return;
-    const at = [...el.querySelectorAll(".f-row")].map((x) => x.scrollLeft);
-    el.innerHTML = filterHTML();
-    el.querySelectorAll(".f-row").forEach((row, i) => {
-      row.scrollLeft = at[i] || 0;
-      const on = row.querySelector('[aria-pressed="true"]');
-      if (on && (on.offsetLeft < row.scrollLeft || on.offsetLeft + on.offsetWidth > row.scrollLeft + row.clientWidth)) row.scrollLeft = on.offsetLeft - 24;
+    if (!DATA || el.closest("[hidden]")) return;
+    const wait = pending && !!el.closest("#home"), sc = wait ? pending : scopeNow(), w = windowById(sc.win) || curWin();
+    const icons = sc.sports.length ? sc.sports.slice(0, 4).map(sportIcon).join("") : "";
+    el.innerHTML = `<button class="plate${wait ? " wait" : ""}" data-menu aria-haspopup="dialog">
+      <span class="plate-t"><small>${wait ? "Pull the lever to load" : w.hours ? "Showing games in the" : /^(today|tomorrow)/i.test(w.label) ? "Showing games for" : "Showing games on"}</small><b>${esc(wait || !w.hours ? cap(w.label) : w.label)}, ${icons ? `<span aria-hidden="true">${icons}</span> ` : ""}${esc(sportsLine(sc))}</b></span><span class="plate-go">Change</span></button>`;
+  });
+  $("#cabinet").classList.toggle("primed", !!pending);
+  if (!spinning) $("#pullBtn").textContent = pending ? "Pull to load these" : "Pull for new slips";
+}
+function applyPending() { const p = pending; pending = null; changeScope(() => Object.assign(prefs, p)); }
+
+function openMenu() {
+  const draft = JSON.parse(JSON.stringify(pending || scopeNow())), onHome = !$("#home").hidden && !!slip;
+  const wins = winList(), hours = wins.filter((w) => w.hours), days = wins.filter((w) => !w.hours);
+  let at = Math.max(0, hours.findIndex((w) => w.id === draft.win));
+  if (!hours.some((w) => w.id === draft.win)) at = 2;
+  const until = (h) => { const t = new Date(Date.now() + h * 3600e3).toISOString(), d = dayOffset(t); return `Kicking off before ${fmtTime(t, false)}${d === 0 ? " today" : d === 1 ? " tomorrow" : ` on ${dayLong(t)}`}`; };
+  openSheet("", (s) => {
+    const far = hours[hours.length - 1].id, has = (id) => draft.sports.includes(id) || countIn({ win: far, sports: [id], comps: [] }) || days.some((w) => countIn({ win: w.id, sports: [id], comps: [] }));
+    const listed = SPORTS.filter(([id]) => has(id)), quiet = SPORTS.filter(([id]) => !has(id)).map((x) => x[1]);
+    s.innerHTML = `<div class="m-head"><h3 id="sheetTitle">Which games?</h3><button class="m-x" id="mX" aria-label="Close without changing">✕</button></div>
+      <div class="m-sec"><label class="m-lbl" for="mSlide">How far ahead?</label>
+        <output class="m-read" id="mRead" for="mSlide"></output><p class="m-until" id="mUntil"></p>
+        <input type="range" class="m-slide" id="mSlide" min="0" max="${hours.length - 1}" step="1" value="${at}">
+        <div class="m-ticks" aria-hidden="true">${hours.map((w) => `<span>${w.hours <= 24 ? `${w.hours}h` : `${w.hours / 24}d`}</span>`).join("")}</div>
+        <div class="m-days" role="group" aria-label="Or one day only"><span>Or just</span>${days.map((w) => `<button class="m-day" data-day="${w.id}">${esc(w.chip)}</button>`).join("")}</div></div>
+      <div class="m-sec"><span class="m-lbl">Which sports?</span><div class="m-tiles" id="mTiles"></div><div class="m-comps" id="mComps"></div>${quiet.length ? `<p class="m-quiet">No Bet365 prices in the next few days: ${esc(quiet.join(", "))}.</p>` : ""}</div>
+      <div class="m-foot"><p id="mCount" role="status"></p><button class="btn-pull" id="mGo"></button></div>`;
+    const paint = () => {
+      const w = windowById(draft.win), n = countIn(draft);
+      s.querySelector("#mRead").textContent = cap(w.label);
+      s.querySelector("#mUntil").textContent = w.hours ? until(w.hours) : "That day only";
+      const sl = s.querySelector("#mSlide");
+      sl.classList.toggle("off", !w.hours); sl.setAttribute("aria-valuetext", w.label);
+      sl.style.setProperty("--fill", `${(sl.value / (hours.length - 1)) * 100}%`);
+      s.querySelectorAll(".m-ticks span").forEach((x, i) => x.classList.toggle("on", !!w.hours && i === +sl.value));
+      s.querySelectorAll("[data-day]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.day === draft.win));
+      const tile = (id, ic, nm, on, k) => `<button class="m-tile${k === 0 ? " none" : ""}" data-tile="${id}" aria-pressed="${on}"><span class="ic" aria-hidden="true">${ic}</span><b>${esc(nm)}</b><small>${k === 0 ? "no games" : plural(k, "game")}</small></button>`;
+      s.querySelector("#mTiles").innerHTML = tile("", "🏟️", "All sports", !draft.sports.length, countIn({ ...draft, sports: [], comps: [] }))
+        + listed.map(([id, nm, ic]) => tile(id, ic, nm, draft.sports.includes(id), countIn({ ...draft, sports: [id], comps: [] }))).join("");
+      const foot = draft.sports.length === 1 && draft.sports[0] === 10;
+      s.querySelector("#mComps").innerHTML = foot ? `<span>Which football?</span>${[{ id: "", name: "All of it" }, ...COMPS].map((c) => {
+        const k = c.id ? countIn({ ...draft, comps: [c.id] }) : 1;
+        return k || draft.comps.includes(c.id) ? `<button class="m-day" data-c="${c.id}" aria-pressed="${c.id ? draft.comps.includes(c.id) : !draft.comps.length}">${esc(c.name)}</button>` : "";
+      }).join("")}` : "";
+      s.querySelector("#mCount").textContent = n >= 2 ? `${n} games with ${bookName(slipBook())} prices` : `${n ? "Only 1 game" : "No games"} with ${bookName(slipBook())} prices. ${w.hours && w.hours < 72 ? "Slide further ahead" : "Add more sports"} to reach evens.`;
+      s.querySelector("#mCount").classList.toggle("low", n < 2);
+      s.querySelector("#mGo").textContent = onHome ? "Done, now pull" : "Show these";
+    };
+    paint();
+    s.querySelector("#mSlide").addEventListener("input", (e) => { draft.win = hours[+e.target.value].id; buzz(8); paint(); });
+    s.querySelector("#mSlide").addEventListener("pointerdown", (e) => { if (!windowById(draft.win).hours) { draft.win = hours[+e.target.value].id; paint(); } });
+    s.addEventListener("click", menuClick = (e) => {
+      const flip = (list, x) => (list.includes(x) ? list.filter((y) => y !== x) : list.concat(x));
+      const b = e.target.closest("[data-day], [data-tile], [data-c]");
+      if (!b) return;
+      const d = b.dataset;
+      if (d.day) draft.win = draft.win === d.day ? hours[+s.querySelector("#mSlide").value].id : d.day;
+      else if (d.tile != null) { draft.sports = d.tile ? flip(draft.sports, +d.tile) : []; draft.comps = []; }
+      else draft.comps = d.c ? flip(draft.comps, d.c) : [];
+      buzz(8); paint();
+    });
+    s.querySelector("#mX").addEventListener("click", closeSheet);
+    s.querySelector("#mGo").addEventListener("click", () => {
+      closeSheet();
+      const same = JSON.stringify(draft) === JSON.stringify(scopeNow());
+      pending = same ? null : draft;
+      Sound.unlock(); Sound.hold(); buzz(15);
+      if (pending && !onHome) return applyPending();
+      renderFilters();
     });
   });
 }
+let menuClick = null;
 document.addEventListener("click", (e) => {
-  const b = e.target.closest("[data-win], [data-sp], [data-comp]");
-  if (!b || !DATA) return;
-  if (spinning) { spinRun++; spinning = false; $("#pullBtn").disabled = false; $("#pullBtn").textContent = "Pull for new slips"; }
-  const d = b.dataset, flip = (list, x) => (list.includes(x) ? list.filter((y) => y !== x) : list.concat(x));
-  if (d.win) { if (d.win !== prefs.win || !slip) changeScope(() => { prefs.win = d.win; }); }
-  else if (d.sp != null) changeScope(() => { prefs.sports = d.sp ? flip(prefs.sports || [], +d.sp) : []; prefs.comps = []; });
-  else changeScope(() => { prefs.comps = d.comp ? flip(prefs.comps || [], d.comp) : []; });
-  if (!$("#sheet").hidden) renderFilters();
+  if (!DATA || !e.target.closest) return;
+  if (e.target.closest("[data-menu]")) return openMenu();
+  if (e.target.closest("[data-allsports]")) { pending = null; return changeScope(() => { prefs.sports = []; prefs.comps = []; }); }
+  const b = e.target.closest("[data-win]"); // "Look at the next 10 hours" when there's nothing to spin
+  if (b) { pending = null; changeScope(() => { prefs.win = b.dataset.win; }); }
 });
 function renderBookPill() {
   const b = $("#bookPill");
@@ -1147,7 +1214,7 @@ let copied = false;
 function renderBuild() {
   renderFilters();
   if (!slip) {
-    $("#buildLegs").innerHTML = `<div class="empty">Nothing near evens in the ${esc(curWin().label)}. Pick a longer window or more sports above.</div>`; $("#pool").innerHTML = "";
+    $("#buildLegs").innerHTML = `<div class="empty">Nothing near evens ${esc(phrase(curWin()))}. Tap Change to look further ahead or add sports.</div>`; $("#pool").innerHTML = "";
     return;
   }
   const nums = numbers();
@@ -1267,7 +1334,7 @@ function renderPlay() {
   if (!starts.includes(playWindow)) playWindow = starts[0] || null;
   $("#windows").innerHTML = starts.map((st) => `<button class="chip num" data-start="${st}" aria-pressed="${st === playWindow}">${esc(fmtTime(st))}</button>`).join("");
   $("#windows").querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => { playWindow = c.dataset.start; renderPlay(); }));
-  $("#playNotes").innerHTML = (scopeName() ? `<div class="notice">Showing ${esc(scopeName())} only. Change it with the sport buttons on the machine.</div>` : "")
+  $("#playNotes").innerHTML = (scopeName() ? `<div class="notice">Showing ${esc(scopeName())} only. Change it on the machine.</div>` : "")
     + (DATA.notes || []).filter((n) => !/^Refreshed/.test(n)).map((n) => `<div class="notice">${esc(n)}</div>`).join("");
   const shown = slips.filter((s) => s.start === playWindow);
   $("#slips").innerHTML = shown.length ? shown.map(slipCard).join("") +
@@ -1313,7 +1380,7 @@ function openSheet(html, mount) {
   mount && mount($("#sheetBody"));
   $("#sheetBody").querySelector("input, button")?.focus();
 }
-function closeSheet() { $("#sheet").hidden = true; $("#sheetBody").innerHTML = ""; }
+function closeSheet() { if (menuClick) { $("#sheetBody").removeEventListener("click", menuClick); menuClick = null; } $("#sheet").hidden = true; $("#sheetBody").innerHTML = ""; }
 $("#sheet").addEventListener("click", (e) => { if (e.target.id === "sheet") closeSheet(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#sheet").hidden) closeSheet(); });
 
