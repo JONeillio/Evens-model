@@ -1,21 +1,40 @@
 {
- "started_at": "2026-12-24T16:42:33Z",
- "mode": "scheduled",
+ "started_at": "2026-12-24T17:13:13Z",
+ "mode": "manual",
  "errors": [],
  "notes": [],
  "plan": {
-  "slot": null,
-  "fetch": false,
-  "old_prices_dropped": 0
+  "slot": "teatime",
+  "fetch": true,
+  "old_prices_dropped": 0,
+  "allowance": 6,
+  "remaining": 47,
+  "used_today": 6,
+  "groups": [
+   [
+    "College bowls",
+    "Egyptian Premier League",
+    "Moroccan Botola",
+    "NFL",
+    "Korean KBL"
+   ]
+  ],
+  "planned_calls": 2
+ },
+ "usage_before": {
+  "plan": "free",
+  "limit": 250,
+  "used": 203,
+  "remaining": 47
  },
  "nfl": {
-  "prop_legs": 92,
+  "prop_legs": 96,
   "projections": 169
  },
- "builder_seconds": 0.04,
- "fixtures": 43,
- "legs": 889,
- "slips": 14,
+ "builder_seconds": 0.05,
+ "fixtures": 62,
+ "legs": 1570,
+ "slips": 18,
  "books": [
   "bet365",
   "williamhill",
@@ -26,6 +45,39 @@
  ],
  "model_fixtures": 20,
  "fd_errors": [],
- "calls": [],
- "finished_at": "2026-12-24T16:42:48Z"
+ "calls": [
+  {
+   "endpoint": "account",
+   "params": {},
+   "status": 200,
+   "seconds": 0.35,
+   "billable": false,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "27625,808,937,31,1540",
+    "bookmaker": "pinnacle",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.63,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "27625,808,937,31,1540",
+    "bookmaker": "bet365",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 1.15,
+   "billable": true,
+   "note": ""
+  }
+ ],
+ "finished_at": "2026-12-24T17:13:33Z"
 }

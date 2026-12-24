@@ -1,15 +1,16 @@
 {
  "max_tournaments_per_call": 10,
- "last_run_at": "2026-12-24T16:42:33Z",
+ "last_run_at": "2026-12-24T17:13:13Z",
  "participants_11_at": "2026-11-07T09:10:31Z",
  "participants_14_at": "2026-11-07T09:10:31Z",
  "spent": {
-  "2026-12-24": 6
+  "2026-12-24": 8
  },
  "slots": {
   "2026-12-24": [
    "midday",
    "teatime"
   ]
- }
+ },
+ "no_price": {}
 }
