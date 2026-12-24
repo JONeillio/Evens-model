@@ -39,7 +39,7 @@ Where this disagrees with notes above or below, this wins. The version before it
 - **On next** (`docs/next.js`, `#next`): a betting-shop coupon, cream paper and biro crosses. `latest.json` `board` = every game in our competitions for 48 hours. Blocks: next 2 hours, tonight after midnight, tomorrow; a day with 12+ games splits into lunchtime / 3 o'clocks / evening. "Fill to evens" builds from one block and keeps Joseph's own crosses. Costs are shown as pence per £10 (`perTenner`), not edge %.
 
 ### What the evidence says (24 Dec 2026)
-- 387 finished games, both bookies' prices at the same moment: Bet365's short prices (1.15-1.45) cost about 4-5% against Pinnacle's fair price in football, 3-4% in the NFL. Football prices better than fair are about 1 in 200; NFL ones about 1 in 7, and those beat the closing price by about 2%.
+- 668 finished games (Premier League, Championship, other football, NFL, NBA), both bookies' prices at the same moment: Bet365's short prices (1.15-1.45) cost about 4-5% against Pinnacle's fair price in football, 3-4% in the NFL. Football prices better than fair are about 1 in 200; NFL ones about 1 in 7, and those beat the closing price by about 2%.
 - Our fair chance and Bet365's own margin-free price predict almost equally well. There is no proven edge in anything yet.
 - Seven-week replay: legs kept by the -3% rule returned -1.0% a game (+-1.8), rejected ones -4.7% (+-2.2). Slip-level results can't separate the rules.
 

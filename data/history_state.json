@@ -875,8 +875,8 @@
      "p_win": 0.8364,
      "p_void": 0.0,
      "fd": null,
-     "result": null,
-     "score": null,
+     "result": "won",
+     "score": "114-75",
      "source": "consensus"
     },
     {
@@ -890,8 +890,8 @@
      "p_win": 0.8021,
      "p_void": 0.0,
      "fd": null,
-     "result": null,
-     "score": null,
+     "result": "won",
+     "score": "124-121",
      "source": "consensus"
     },
     {
@@ -905,14 +905,14 @@
      "p_win": 0.7633,
      "p_void": 0.0,
      "fd": null,
-     "result": null,
-     "score": null,
+     "result": "won",
+     "score": "97-109",
      "source": "consensus"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 1.979,
+   "profit_per_10": 9.79
   },
   {
    "key": "2026-11-08T01:00:00Z",
@@ -936,8 +936,8 @@
      "p_win": 0.8364,
      "p_void": 0.0,
      "fd": null,
-     "result": null,
-     "score": null,
+     "result": "won",
+     "score": "114-75",
      "source": "consensus"
     },
     {
@@ -951,8 +951,8 @@
      "p_win": 0.7633,
      "p_void": 0.0,
      "fd": null,
-     "result": null,
-     "score": null,
+     "result": "won",
+     "score": "97-109",
      "source": "consensus"
     },
     {
@@ -966,14 +966,14 @@
      "p_win": 0.7395,
      "p_void": 0.0,
      "fd": null,
-     "result": null,
-     "score": null,
+     "result": "lost",
+     "score": "102-99",
      "source": "sharp"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-08T12:00:00Z",
@@ -2125,8 +2125,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "125-118"
     },
     {
      "id": "id1100013273696996|nba-ml:1",
@@ -2140,8 +2140,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "123-85"
     },
     {
      "id": "id1100013273696998|nba-ml:2",
@@ -2155,8 +2155,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "107-120"
     },
     {
      "id": "id1100013273697000|nba-ml:2",
@@ -2170,13 +2170,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "113-112"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-15T18:00:00Z",
@@ -2520,8 +2520,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "111-97"
     },
     {
      "id": "id1100013273697024|nba-tot:200.5:over",
@@ -2535,8 +2535,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "102-105"
     },
     {
      "id": "id1100013273697006|nba-ml:1",
@@ -2550,8 +2550,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "126-120"
     },
     {
      "id": "id1100013273697022|nba-ml:1",
@@ -2565,13 +2565,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "128-119"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.164,
+   "profit_per_10": 11.64
   },
   {
    "key": "2026-11-21T00:30:00Z",
@@ -2596,8 +2596,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "102-105"
     },
     {
      "id": "id1100013273697004|nba-tot:259.5:under",
@@ -2611,8 +2611,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "94-98"
     },
     {
      "id": "id1100013273697006|nba-ml:1",
@@ -2626,8 +2626,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "126-120"
     },
     {
      "id": "id1100013273697022|nba-ml:1",
@@ -2641,13 +2641,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "128-119"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.183,
+   "profit_per_10": 11.83
   },
   {
    "key": "2026-11-21T01:00:00Z",
@@ -2672,8 +2672,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "106-104"
     },
     {
      "id": "id1100013273697006|nba-ml:1",
@@ -2687,8 +2687,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "126-120"
     },
     {
      "id": "id1100013273697012|nba-tot:217.5:over",
@@ -2702,13 +2702,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "133-124"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 1.898,
+   "profit_per_10": 8.98
   },
   {
    "key": "2026-11-21T12:30:00Z",
@@ -4017,8 +4017,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "107-120"
     },
     {
      "id": "id1100013273697054|nba-ml:1",
@@ -4032,8 +4032,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "116-94"
     },
     {
      "id": "id1100013273697062|nba-tot:222.5:over",
@@ -4047,13 +4047,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "87-111"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-28T01:00:00Z",
@@ -4078,8 +4078,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "107-120"
     },
     {
      "id": "id1100013273697042|nba-ml:1",
@@ -4093,8 +4093,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "86-87"
     },
     {
      "id": "id1100013273697054|nba-ml:1",
@@ -4108,13 +4108,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "116-94"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-29T12:00:00Z",
@@ -4342,8 +4342,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "119-111"
     },
     {
      "id": "id1100013273719776|nba-ml:1",
@@ -4357,8 +4357,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "131-93"
     },
     {
      "id": "id1100013273719770|nba-ml:1",
@@ -4372,13 +4372,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "116-118"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-11-29T16:30:00Z",
@@ -6122,8 +6122,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "121-110"
     },
     {
      "id": "id1400003171516090|nfl-prop:rec_yds:00-0036407:9.5:over",
@@ -6171,9 +6171,9 @@
      "score": null
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.237,
+   "profit_per_10": 12.37
   },
   {
    "key": "2026-12-06T20:30:00Z",
@@ -6198,8 +6198,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "121-110"
     },
     {
      "id": "id1400003171516100|nfl-prop:rec_yds:00-0041368:9.5:over",
@@ -6247,9 +6247,9 @@
      "score": null
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 1.838,
+   "profit_per_10": 8.38
   },
   {
    "key": "2026-12-06T21:05:00Z",
@@ -6831,8 +6831,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "105-118"
     },
     {
      "id": "id1100013277265446|nba-tot:231.5:under",
@@ -6846,8 +6846,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "112-115"
     },
     {
      "id": "id1400003171516106|nfl-prop:rec_yds:00-0038621:9.5:over",
@@ -6880,9 +6880,9 @@
      "score": null
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.218,
+   "profit_per_10": 12.18
   },
   {
    "key": "2026-12-06T22:00:00Z",
@@ -6907,8 +6907,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "105-104"
     },
     {
      "id": "id1100013277265450|nba-sp:1:+12.5",
@@ -6922,8 +6922,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "113-117"
     },
     {
      "id": "id1100013277265442|nba-sp:2:+13.5",
@@ -6937,8 +6937,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "136-109"
     },
     {
      "id": "id1100013277265444|nba-sp:2:+12.5",
@@ -6952,13 +6952,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "105-118"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-06T23:00:00Z",
@@ -7319,8 +7319,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "121-116"
     },
     {
      "id": "id1100013277265476|nba-sp:1:+13.5",
@@ -7334,8 +7334,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "142-117"
     },
     {
      "id": "id1100013277265474|nba-sp:1:+13.5",
@@ -7349,8 +7349,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "104-123"
     },
     {
      "id": "id1100013277539224|nba-sp:2:+11.5",
@@ -7364,13 +7364,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "129-95"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-11T01:00:00Z",
@@ -7395,8 +7395,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "109-106"
     },
     {
      "id": "id1100013277265482|nba-tot:209.5:over",
@@ -7410,8 +7410,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "113-127"
     },
     {
      "id": "id1100013277265472|nba-tot:217.5:over",
@@ -7425,13 +7425,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "119-130"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.295,
+   "profit_per_10": 12.95
   },
   {
    "key": "2026-12-11T02:00:00Z",
@@ -7456,8 +7456,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "113-127"
     },
     {
      "id": "id1100013277265480|nba-sp:1:+20.5",
@@ -7471,8 +7471,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "109-106"
     },
     {
      "id": "id1100013277265474|nba-tot:232.5:under",
@@ -7486,13 +7486,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "104-123"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "won",
+   "settled_odds": 2.135,
+   "profit_per_10": 11.35
   },
   {
    "key": "2026-12-11T03:00:00Z",
@@ -7517,8 +7517,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "113-127"
     },
     {
      "id": "id1100013277265480|nba-sp:1:+20.5",
@@ -7532,8 +7532,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "109-106"
     },
     {
      "id": "id1100013277265478|nba-tot:232.5:under",
@@ -7547,13 +7547,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "119-120"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-12T12:30:00Z",
@@ -8308,8 +8308,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "119-131"
     },
     {
      "id": "id1100013273719860|nba-tot:228.5:under",
@@ -8323,8 +8323,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "100-118"
     },
     {
      "id": "id1100013273719864|nba-tot:206.5:over",
@@ -8338,8 +8338,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "104-98"
     },
     {
      "id": "id1100013273719858|nba-tot:229.5:under",
@@ -8353,13 +8353,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "90-96"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-13T00:30:00Z",
@@ -8384,8 +8384,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "119-131"
     },
     {
      "id": "id1100013273719860|nba-tot:228.5:under",
@@ -8399,8 +8399,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "100-118"
     },
     {
      "id": "id1100013273719864|nba-tot:206.5:over",
@@ -8414,8 +8414,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "104-98"
     },
     {
      "id": "id1100013273719870|nba-tot:242.5:under",
@@ -8429,13 +8429,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "114-121"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-13T01:00:00Z",
@@ -8460,8 +8460,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "106-116"
     },
     {
      "id": "id1100013273719866|nba-tot:232.5:under",
@@ -8475,8 +8475,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "119-131"
     },
     {
      "id": "id1100013273719864|nba-tot:206.5:over",
@@ -8490,8 +8490,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "104-98"
     },
     {
      "id": "id1100013273719870|nba-tot:242.5:under",
@@ -8505,13 +8505,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "114-121"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-13T01:30:00Z",
@@ -8536,8 +8536,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "119-131"
     },
     {
      "id": "id1100013273719868|nba-tot:219.5:over",
@@ -8551,8 +8551,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "123-137"
     },
     {
      "id": "id1100013273719864|nba-tot:206.5:over",
@@ -8566,8 +8566,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "104-98"
     },
     {
      "id": "id1100013273719870|nba-tot:242.5:under",
@@ -8581,13 +8581,13 @@
      "p_void": 0.0,
      "fd": null,
      "source": "consensus",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "114-121"
     }
    ],
-   "status": "unsettled",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-13T15:00:00Z",
