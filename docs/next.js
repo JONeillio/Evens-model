@@ -95,6 +95,7 @@ function fillFrom(block) {
       cur.push(b); fx.add(b.fid); dfs(i + 1, o * b.price, s + betScore(b)); cur.pop(); fx.delete(b.fid);
     }
   })(0, o0, s0);
+  if (!found.length && block.list.every((g) => used.has(g.id) || !gameBets(g.id).length)) return { why: "You've already picked from every priced game here. Fill from another block." };
   if (!found.length) return { why: items.length ? "Can't reach evens from these with checked prices. Try another block." : "No checked prices here yet." };
   found.sort((a, b) => b.s - a.s);
   const now = coupon.picks.slice().sort().join();
@@ -132,14 +133,15 @@ function rowHTML(g) {
 }
 function blockHTML(bl) {
   const priced = bl.list.filter((g) => gameBets(g.id).length), blank = bl.list.filter((g) => !priced.includes(g));
-  const checked = priced.filter((g) => gameBets(g.id).some((b) => !b.own)).length;
+  const mine = new Set(coupon.picks.filter((id) => !filled.includes(id)).map((id) => findBet(id)?.fid));
+  const checked = priced.filter((g) => !mine.has(g.id) && gameBets(g.id).some((b) => !b.own)).length;
   const first = Date.parse(bl.list[0].ko) - Date.now();
   const when = first < 3600e3 ? `first in ${Math.max(1, Math.round(first / 60e3))} min` : first < 6 * 3600e3 ? `first in ${Math.floor(first / 3600e3)}h ${Math.round((first % 3600e3) / 60e3)}m` : `from ${fmtTime(bl.list[0].ko, false)}`;
   const byLeague = {};
   blank.forEach((g) => (byLeague[g.league || "Other"] ||= []).push(g));
   return `<section class="cp-block" aria-label="${esc(bl.name)}">
     <header class="cp-head"><div><h3>${esc(bl.name)}</h3><span>${bl.list.length} ${bl.list.length === 1 ? "game" : "games"} · ${esc(when)}</span></div>
-      ${checked >= 2 || (checked && coupon.picks.length) ? `<button class="cp-fill" data-fill="${esc(bl.id)}">Fill to evens</button>` : ""}</header>
+      ${checked >= 2 || (checked && mine.size) ? `<button class="cp-fill" data-fill="${esc(bl.id)}">Fill to evens</button>` : ""}</header>
     ${priced.length ? `<ul class="cp-rows">${priced.map(rowHTML).join("")}</ul>` : ""}
     ${blank.length ? `<details class="cp-blank"><summary>${blank.length} ${priced.length ? "more " : ""}${blank.length === 1 ? "game" : "games"} with no ${esc(bookName(nextBook()))} price yet</summary>
       ${Object.entries(byLeague).map(([lg, gs]) => `<p><b>${esc(lg)}</b> ${gs.map((g) => `<span class="num">${esc(fmtTime(g.ko, false))}</span> ${esc(g.h)} v ${esc(g.a)}`).join(" · ")}</p>`).join("")}</details>` : ""}

@@ -1583,7 +1583,7 @@ function trustHTML() {
     if (g.note) return g.note;
     const r = g.edges?.return, c = g.edges?.vs_close;
     return `${g.games} games. Said ${pct(g.said)}, came in ${pct(g.came)}.`
-      + (r?.games >= 10 ? ` Bets that looked good returned ${signedPct(r.mean)}${r.se ? ` (give or take ${pct(r.se)})` : ""}` + (c?.games >= 10 ? ` and beat the closing price by ${signedPct(c.mean)}.` : ".") : "");
+      + (r?.games >= 10 ? ` Bets that looked good returned ${signedPct(r.mean)}${r.se ? ` (give or take ${pct(r.se)})` : ""}` + (c?.games >= 10 ? ` and beat the closing price by ${signedPct(c.mean)}.` : ".") : " Bet365 hardly ever beats a fair price here.");
   };
   return `<h3 class="sec">What's earned trust</h3>
     <p class="hint">Marked nightly on ${L.games} finished games. To be trusted, our chance has to predict better than Bet365's own price. Until then a good-looking price counts for little or nothing.</p>

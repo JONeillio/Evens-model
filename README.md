@@ -6,7 +6,7 @@ A free phone app that suggests near-evens football accumulators: 4–5 short-pri
 
 ## How it works
 
-Every morning at about 07:15 a GitHub job (free) runs `engine/`:
+Three times a day a GitHub job (free) runs `engine/`:
 
 1. **Fixtures:** lists the next 48 hours of fixtures across about 28 leagues and cups (1 request).
 2. **Fair prices:** pulls Pinnacle's prices for every league with games (1 request per 5 leagues) and removes the margin. Pinnacle is the sharpest bookmaker, so these are the best guide to real chances.
@@ -31,7 +31,7 @@ The results land in `docs/data/`, and the app in `docs/` reads them.
 
 Everything is free: GitHub (public repo, Actions, Pages), OddsPapi's free plan (250 requests/month), and football-data.co.uk.
 
-The budget guard in `engine/budget.py` spends most requests on Saturdays and checks what's left before every run. Sky Bet and William Hill aren't in OddsPapi's data.
+Prices are asked for three times a day, for Bet365 and Pinnacle only, and `engine/fetch.py` checks what's left before every run. Sky Bet isn't in OddsPapi's data. A nightly job (`learn.yml`) studies finished games and decides which kinds of bet have earned trust.
 
 ## Run by hand
 
