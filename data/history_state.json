@@ -11921,58 +11921,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1957,
-   "wins": 1706,
-   "p_sum": 1712.6674,
-   "price_sum": 2184.665
+   "n": 1969,
+   "wins": 1718,
+   "p_sum": 1723.1128,
+   "price_sum": 2198.193
   },
   "0.75": {
-   "n": 2059,
-   "wins": 1605,
-   "p_sum": 1593.804,
-   "price_sum": 2527.465
+   "n": 2069,
+   "wins": 1615,
+   "p_sum": 1601.5779,
+   "price_sum": 2540.065
   },
   "0.70": {
-   "n": 1881,
-   "wins": 1400,
-   "p_sum": 1365.0771,
-   "price_sum": 2470.779
+   "n": 1888,
+   "wins": 1405,
+   "p_sum": 1370.1078,
+   "price_sum": 2480.169
   },
   "0.90": {
-   "n": 1896,
-   "wins": 1733,
-   "p_sum": 1755.9265,
-   "price_sum": 2022.585
+   "n": 1913,
+   "wins": 1750,
+   "p_sum": 1771.6286,
+   "price_sum": 2040.785
   },
   "0.65": {
-   "n": 1655,
-   "wins": 1148,
-   "p_sum": 1118.4203,
-   "price_sum": 2298.439
+   "n": 1661,
+   "wins": 1153,
+   "p_sum": 1122.446,
+   "price_sum": 2307.079
   },
   "0.80": {
-   "n": 1999,
-   "wins": 1674,
-   "p_sum": 1651.8051,
-   "price_sum": 2336.872
+   "n": 2006,
+   "wins": 1681,
+   "p_sum": 1657.5835,
+   "price_sum": 2345.162
   },
   "0.95": {
-   "n": 808,
-   "wins": 761,
-   "p_sum": 776.7663,
-   "price_sum": 833.875
+   "n": 818,
+   "wins": 771,
+   "p_sum": 786.4064,
+   "price_sum": 844.151
   },
   "0.55": {
-   "n": 622,
-   "wins": 390,
-   "p_sum": 359.5902,
-   "price_sum": 932.0
+   "n": 623,
+   "wins": 391,
+   "p_sum": 360.168,
+   "price_sum": 933.6
   },
   "0.60": {
-   "n": 1673,
-   "wins": 1102,
-   "p_sum": 1047.0971,
-   "price_sum": 2470.878
+   "n": 1681,
+   "wins": 1108,
+   "p_sum": 1052.1006,
+   "price_sum": 2483.178
   }
  },
  "legs_pending": {
@@ -38316,1131 +38316,6 @@
    "result": null,
    "score": null
   },
-  "id1400003171516176|nfl-ml:1": {
-   "id": "id1400003171516176|nfl-ml:1",
-   "key": "nfl-ml:1",
-   "label": "Chicago Bears to win",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.56,
-   "p_win": 0.6404,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+0.5": {
-   "id": "id1400003171516176|nfl-sp:1:+0.5",
-   "key": "nfl-sp:1:+0.5",
-   "label": "Chicago Bears +0.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.5,
-   "p_win": 0.6379,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+1.5": {
-   "id": "id1400003171516176|nfl-sp:1:+1.5",
-   "key": "nfl-sp:1:+1.5",
-   "label": "Chicago Bears +1.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.48,
-   "p_win": 0.6572,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+10.5": {
-   "id": "id1400003171516176|nfl-sp:1:+10.5",
-   "key": "nfl-sp:1:+10.5",
-   "label": "Chicago Bears +10.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.1,
-   "p_win": 0.9004,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+11.5": {
-   "id": "id1400003171516176|nfl-sp:1:+11.5",
-   "key": "nfl-sp:1:+11.5",
-   "label": "Chicago Bears +11.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.083,
-   "p_win": 0.9138,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+12.5": {
-   "id": "id1400003171516176|nfl-sp:1:+12.5",
-   "key": "nfl-sp:1:+12.5",
-   "label": "Chicago Bears +12.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.074,
-   "p_win": 0.9223,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+13.5": {
-   "id": "id1400003171516176|nfl-sp:1:+13.5",
-   "key": "nfl-sp:1:+13.5",
-   "label": "Chicago Bears +13.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.059,
-   "p_win": 0.9341,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+14.5": {
-   "id": "id1400003171516176|nfl-sp:1:+14.5",
-   "key": "nfl-sp:1:+14.5",
-   "label": "Chicago Bears +14.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.043,
-   "p_win": 0.9477,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+15.5": {
-   "id": "id1400003171516176|nfl-sp:1:+15.5",
-   "key": "nfl-sp:1:+15.5",
-   "label": "Chicago Bears +15.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.037,
-   "p_win": 0.9567,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+16.5": {
-   "id": "id1400003171516176|nfl-sp:1:+16.5",
-   "key": "nfl-sp:1:+16.5",
-   "label": "Chicago Bears +16.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.031,
-   "p_win": 0.9648,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+2.5": {
-   "id": "id1400003171516176|nfl-sp:1:+2.5",
-   "key": "nfl-sp:1:+2.5",
-   "label": "Chicago Bears +2.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6771,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+3.5": {
-   "id": "id1400003171516176|nfl-sp:1:+3.5",
-   "key": "nfl-sp:1:+3.5",
-   "label": "Chicago Bears +3.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7648,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+4.5": {
-   "id": "id1400003171516176|nfl-sp:1:+4.5",
-   "key": "nfl-sp:1:+4.5",
-   "label": "Chicago Bears +4.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7694,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+5.5": {
-   "id": "id1400003171516176|nfl-sp:1:+5.5",
-   "key": "nfl-sp:1:+5.5",
-   "label": "Chicago Bears +5.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7887,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+6.5": {
-   "id": "id1400003171516176|nfl-sp:1:+6.5",
-   "key": "nfl-sp:1:+6.5",
-   "label": "Chicago Bears +6.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.21,
-   "p_win": 0.8167,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+7.5": {
-   "id": "id1400003171516176|nfl-sp:1:+7.5",
-   "key": "nfl-sp:1:+7.5",
-   "label": "Chicago Bears +7.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8559,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+8.5": {
-   "id": "id1400003171516176|nfl-sp:1:+8.5",
-   "key": "nfl-sp:1:+8.5",
-   "label": "Chicago Bears +8.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8698,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:+9.5": {
-   "id": "id1400003171516176|nfl-sp:1:+9.5",
-   "key": "nfl-sp:1:+9.5",
-   "label": "Chicago Bears +9.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.13,
-   "p_win": 0.8775,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:1:-0.5": {
-   "id": "id1400003171516176|nfl-sp:1:-0.5",
-   "key": "nfl-sp:1:-0.5",
-   "label": "Chicago Bears -0.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6327,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+10.5": {
-   "id": "id1400003171516176|nfl-sp:2:+10.5",
-   "key": "nfl-sp:2:+10.5",
-   "label": "Green Bay Packers +10.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.26,
-   "p_win": 0.729,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+11.5": {
-   "id": "id1400003171516176|nfl-sp:2:+11.5",
-   "key": "nfl-sp:2:+11.5",
-   "label": "Green Bay Packers +11.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.21,
-   "p_win": 0.7775,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+12.5": {
-   "id": "id1400003171516176|nfl-sp:2:+12.5",
-   "key": "nfl-sp:2:+12.5",
-   "label": "Green Bay Packers +12.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.2,
-   "p_win": 0.794,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+13.5": {
-   "id": "id1400003171516176|nfl-sp:2:+13.5",
-   "key": "nfl-sp:2:+13.5",
-   "label": "Green Bay Packers +13.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8146,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+14.5": {
-   "id": "id1400003171516176|nfl-sp:2:+14.5",
-   "key": "nfl-sp:2:+14.5",
-   "label": "Green Bay Packers +14.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.13,
-   "p_win": 0.8452,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+15.5": {
-   "id": "id1400003171516176|nfl-sp:2:+15.5",
-   "key": "nfl-sp:2:+15.5",
-   "label": "Green Bay Packers +15.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.11,
-   "p_win": 0.861,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+16.5": {
-   "id": "id1400003171516176|nfl-sp:2:+16.5",
-   "key": "nfl-sp:2:+16.5",
-   "label": "Green Bay Packers +16.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.1,
-   "p_win": 0.871,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+17.5": {
-   "id": "id1400003171516176|nfl-sp:2:+17.5",
-   "key": "nfl-sp:2:+17.5",
-   "label": "Green Bay Packers +17.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.078,
-   "p_win": 0.8981,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+18.5": {
-   "id": "id1400003171516176|nfl-sp:2:+18.5",
-   "key": "nfl-sp:2:+18.5",
-   "label": "Green Bay Packers +18.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.064,
-   "p_win": 0.915,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+19.5": {
-   "id": "id1400003171516176|nfl-sp:2:+19.5",
-   "key": "nfl-sp:2:+19.5",
-   "label": "Green Bay Packers +19.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.056,
-   "p_win": 0.9211,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+20.5": {
-   "id": "id1400003171516176|nfl-sp:2:+20.5",
-   "key": "nfl-sp:2:+20.5",
-   "label": "Green Bay Packers +20.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.043,
-   "p_win": 0.9331,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+21.5": {
-   "id": "id1400003171516176|nfl-sp:2:+21.5",
-   "key": "nfl-sp:2:+21.5",
-   "label": "Green Bay Packers +21.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.031,
-   "p_win": 0.949,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+22.5": {
-   "id": "id1400003171516176|nfl-sp:2:+22.5",
-   "key": "nfl-sp:2:+22.5",
-   "label": "Green Bay Packers +22.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.027,
-   "p_win": 0.9563,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+23.5": {
-   "id": "id1400003171516176|nfl-sp:2:+23.5",
-   "key": "nfl-sp:2:+23.5",
-   "label": "Green Bay Packers +23.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.022,
-   "p_win": 0.965,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+24.5": {
-   "id": "id1400003171516176|nfl-sp:2:+24.5",
-   "key": "nfl-sp:2:+24.5",
-   "label": "Green Bay Packers +24.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9719,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+6.5": {
-   "id": "id1400003171516176|nfl-sp:2:+6.5",
-   "key": "nfl-sp:2:+6.5",
-   "label": "Green Bay Packers +6.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.51,
-   "p_win": 0.615,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+7.5": {
-   "id": "id1400003171516176|nfl-sp:2:+7.5",
-   "key": "nfl-sp:2:+7.5",
-   "label": "Green Bay Packers +7.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6757,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+8.5": {
-   "id": "id1400003171516176|nfl-sp:2:+8.5",
-   "key": "nfl-sp:2:+8.5",
-   "label": "Green Bay Packers +8.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7064,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+9.5": {
-   "id": "id1400003171516176|nfl-sp:2:+9.5",
-   "key": "nfl-sp:2:+9.5",
-   "label": "Green Bay Packers +9.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.32,
-   "p_win": 0.7183,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:27.5:over": {
-   "id": "id1400003171516176|nfl-tot:27.5:over",
-   "key": "nfl-tot:27.5:over",
-   "label": "Over 27.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9719,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:28.5:over": {
-   "id": "id1400003171516176|nfl-tot:28.5:over",
-   "key": "nfl-tot:28.5:over",
-   "label": "Over 28.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.041,
-   "p_win": 0.9592,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:29.5:over": {
-   "id": "id1400003171516176|nfl-tot:29.5:over",
-   "key": "nfl-tot:29.5:over",
-   "label": "Over 29.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.054,
-   "p_win": 0.9423,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:30.5:over": {
-   "id": "id1400003171516176|nfl-tot:30.5:over",
-   "key": "nfl-tot:30.5:over",
-   "label": "Over 30.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.078,
-   "p_win": 0.9251,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:31.5:over": {
-   "id": "id1400003171516176|nfl-tot:31.5:over",
-   "key": "nfl-tot:31.5:over",
-   "label": "Over 31.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.09,
-   "p_win": 0.9148,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:32.5:over": {
-   "id": "id1400003171516176|nfl-tot:32.5:over",
-   "key": "nfl-tot:32.5:over",
-   "label": "Over 32.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.098,
-   "p_win": 0.9024,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:33.5:over": {
-   "id": "id1400003171516176|nfl-tot:33.5:over",
-   "key": "nfl-tot:33.5:over",
-   "label": "Over 33.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8814,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:34.5:over": {
-   "id": "id1400003171516176|nfl-tot:34.5:over",
-   "key": "nfl-tot:34.5:over",
-   "label": "Over 34.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8638,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:35.5:over": {
-   "id": "id1400003171516176|nfl-tot:35.5:over",
-   "key": "nfl-tot:35.5:over",
-   "label": "Over 35.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8548,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:36.5:over": {
-   "id": "id1400003171516176|nfl-tot:36.5:over",
-   "key": "nfl-tot:36.5:over",
-   "label": "Over 36.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.18,
-   "p_win": 0.8362,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:37.5:over": {
-   "id": "id1400003171516176|nfl-tot:37.5:over",
-   "key": "nfl-tot:37.5:over",
-   "label": "Over 37.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.24,
-   "p_win": 0.7974,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:38.5:over": {
-   "id": "id1400003171516176|nfl-tot:38.5:over",
-   "key": "nfl-tot:38.5:over",
-   "label": "Over 38.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7798,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:39.5:over": {
-   "id": "id1400003171516176|nfl-tot:39.5:over",
-   "key": "nfl-tot:39.5:over",
-   "label": "Over 39.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.29,
-   "p_win": 0.7562,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:40.5:over": {
-   "id": "id1400003171516176|nfl-tot:40.5:over",
-   "key": "nfl-tot:40.5:over",
-   "label": "Over 40.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.34,
-   "p_win": 0.7259,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:41.5:over": {
-   "id": "id1400003171516176|nfl-tot:41.5:over",
-   "key": "nfl-tot:41.5:over",
-   "label": "Over 41.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.4,
-   "p_win": 0.7021,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:42.5:over": {
-   "id": "id1400003171516176|nfl-tot:42.5:over",
-   "key": "nfl-tot:42.5:over",
-   "label": "Over 42.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.42,
-   "p_win": 0.6772,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:43.5:over": {
-   "id": "id1400003171516176|nfl-tot:43.5:over",
-   "key": "nfl-tot:43.5:over",
-   "label": "Over 43.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.51,
-   "p_win": 0.6429,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:52.5:under": {
-   "id": "id1400003171516176|nfl-tot:52.5:under",
-   "key": "nfl-tot:52.5:under",
-   "label": "Under 52.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.54,
-   "p_win": 0.627,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:53.5:under": {
-   "id": "id1400003171516176|nfl-tot:53.5:under",
-   "key": "nfl-tot:53.5:under",
-   "label": "Under 53.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.48,
-   "p_win": 0.6533,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:54.5:under": {
-   "id": "id1400003171516176|nfl-tot:54.5:under",
-   "key": "nfl-tot:54.5:under",
-   "label": "Under 54.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6852,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:55.5:under": {
-   "id": "id1400003171516176|nfl-tot:55.5:under",
-   "key": "nfl-tot:55.5:under",
-   "label": "Under 55.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.37,
-   "p_win": 0.7188,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:56.5:under": {
-   "id": "id1400003171516176|nfl-tot:56.5:under",
-   "key": "nfl-tot:56.5:under",
-   "label": "Under 56.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7302,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:57.5:under": {
-   "id": "id1400003171516176|nfl-tot:57.5:under",
-   "key": "nfl-tot:57.5:under",
-   "label": "Under 57.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.29,
-   "p_win": 0.7592,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:58.5:under": {
-   "id": "id1400003171516176|nfl-tot:58.5:under",
-   "key": "nfl-tot:58.5:under",
-   "label": "Under 58.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7869,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:59.5:under": {
-   "id": "id1400003171516176|nfl-tot:59.5:under",
-   "key": "nfl-tot:59.5:under",
-   "label": "Under 59.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.23,
-   "p_win": 0.8003,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:60.5:under": {
-   "id": "id1400003171516176|nfl-tot:60.5:under",
-   "key": "nfl-tot:60.5:under",
-   "label": "Under 60.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.21,
-   "p_win": 0.8248,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:61.5:under": {
-   "id": "id1400003171516176|nfl-tot:61.5:under",
-   "key": "nfl-tot:61.5:under",
-   "label": "Under 61.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8406,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:62.5:under": {
-   "id": "id1400003171516176|nfl-tot:62.5:under",
-   "key": "nfl-tot:62.5:under",
-   "label": "Under 62.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8566,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:63.5:under": {
-   "id": "id1400003171516176|nfl-tot:63.5:under",
-   "key": "nfl-tot:63.5:under",
-   "label": "Under 63.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8697,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:64.5:under": {
-   "id": "id1400003171516176|nfl-tot:64.5:under",
-   "key": "nfl-tot:64.5:under",
-   "label": "Under 64.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8858,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:65.5:under": {
-   "id": "id1400003171516176|nfl-tot:65.5:under",
-   "key": "nfl-tot:65.5:under",
-   "label": "Under 65.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.1,
-   "p_win": 0.9016,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:66.5:under": {
-   "id": "id1400003171516176|nfl-tot:66.5:under",
-   "key": "nfl-tot:66.5:under",
-   "label": "Under 66.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.09,
-   "p_win": 0.9152,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:67.5:under": {
-   "id": "id1400003171516176|nfl-tot:67.5:under",
-   "key": "nfl-tot:67.5:under",
-   "label": "Under 67.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.075,
-   "p_win": 0.9264,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:68.5:under": {
-   "id": "id1400003171516176|nfl-tot:68.5:under",
-   "key": "nfl-tot:68.5:under",
-   "label": "Under 68.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9378,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:69.5:under": {
-   "id": "id1400003171516176|nfl-tot:69.5:under",
-   "key": "nfl-tot:69.5:under",
-   "label": "Under 69.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.029,
-   "p_win": 0.9606,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:70.5:under": {
-   "id": "id1400003171516176|nfl-tot:70.5:under",
-   "key": "nfl-tot:70.5:under",
-   "label": "Under 70.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.029,
-   "p_win": 0.9618,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:71.5:under": {
-   "id": "id1400003171516176|nfl-tot:71.5:under",
-   "key": "nfl-tot:71.5:under",
-   "label": "Under 71.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9719,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
   "id1400003171516178|nfl-sp:1:+10.5": {
    "id": "id1400003171516178|nfl-sp:1:+10.5",
    "key": "nfl-sp:1:+10.5",
@@ -50095,21 +48970,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "market+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:51.5:under": {
-   "id": "id1400003171516176|nfl-tot:51.5:under",
-   "key": "nfl-tot:51.5:under",
-   "label": "Under 51.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.56,
-   "p_win": 0.605,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
    "result": null,
    "score": null
   },
@@ -60992,36 +59852,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-sp:2:+5.5": {
-   "id": "id1400003171516176|nfl-sp:2:+5.5",
-   "key": "nfl-sp:2:+5.5",
-   "label": "Green Bay Packers +5.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.6,
-   "p_win": 0.5778,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516176|nfl-tot:44.5:over": {
-   "id": "id1400003171516176|nfl-tot:44.5:over",
-   "key": "nfl-tot:44.5:over",
-   "label": "Over 44.5 points",
-   "match": "Chicago Bears v Green Bay Packers",
-   "league": "NFL",
-   "kickoff": "2026-12-25T18:00:00Z",
-   "price": 1.6,
-   "p_win": 0.6026,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
    "result": null,
    "score": null
   },
@@ -73974,28 +72804,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 6237,
-    "wins": 4653,
-    "p_sum": 4489.8194,
-    "implied_sum": 4939.1582,
-    "claimed_sum": -565.3908,
-    "return_sum": -356.469
+    "n": 6258,
+    "wins": 4672,
+    "p_sum": 4504.8239,
+    "implied_sum": 4954.9253,
+    "claimed_sum": -566.409,
+    "return_sum": -352.031
    },
    "flat": {
-    "n": 7604,
-    "wins": 6285,
-    "p_sum": 6309.8806,
-    "implied_sum": 6397.9572,
-    "claimed_sum": -105.2533,
-    "return_sum": -121.472
+    "n": 7660,
+    "wins": 6338,
+    "p_sum": 6358.0889,
+    "implied_sum": 6446.7855,
+    "claimed_sum": -105.9793,
+    "return_sum": -116.686
    },
    "some": {
-    "n": 602,
-    "wins": 493,
-    "p_sum": 491.2813,
-    "implied_sum": 481.5051,
-    "claimed_sum": 12.292,
-    "return_sum": 14.385
+    "n": 603,
+    "wins": 494,
+    "p_sum": 492.0461,
+    "implied_sum": 482.257,
+    "claimed_sum": 12.3092,
+    "return_sum": 14.715
    },
    "big": {
     "n": 107,
@@ -74016,12 +72846,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2003,
-    "wins": 1534,
-    "p_sum": 1514.9683,
-    "implied_sum": 1560.2581,
-    "claimed_sum": -57.5863,
-    "return_sum": -30.338
+    "n": 2009,
+    "wins": 1539,
+    "p_sum": 1519.1012,
+    "implied_sum": 1564.5139,
+    "claimed_sum": -57.7594,
+    "return_sum": -29.218
    },
    "unknown": {
     "n": 43,
@@ -74032,12 +72862,12 @@
     "return_sum": 3.41
    },
    "consensus": {
-    "n": 6415,
-    "wins": 5290,
-    "p_sum": 5301.5225,
-    "implied_sum": 5376.4487,
-    "claimed_sum": -91.4969,
-    "return_sum": -92.594
+    "n": 6487,
+    "wins": 5358,
+    "p_sum": 5361.3672,
+    "implied_sum": 5437.5401,
+    "claimed_sum": -93.0507,
+    "return_sum": -84.16
    },
    "sharp-derived": {
     "n": 29,
@@ -74130,28 +72960,28 @@
     "return_sum": -3.06
    },
    "nfl-ml": {
-    "n": 76,
-    "wins": 57,
-    "p_sum": 55.8657,
-    "implied_sum": 57.0247,
-    "claimed_sum": -1.5509,
-    "return_sum": -0.218
+    "n": 77,
+    "wins": 58,
+    "p_sum": 56.5061,
+    "implied_sum": 57.6657,
+    "claimed_sum": -1.5519,
+    "return_sum": 0.342
    },
    "nfl-sp": {
-    "n": 3459,
-    "wins": 2843,
-    "p_sum": 2839.3872,
-    "implied_sum": 2882.23,
-    "claimed_sum": -53.1197,
-    "return_sum": -45.193
+    "n": 3497,
+    "wins": 2881,
+    "p_sum": 2870.7697,
+    "implied_sum": 2914.4909,
+    "claimed_sum": -54.2069,
+    "return_sum": -37.625
    },
    "nfl-tot": {
-    "n": 3489,
-    "wins": 2813,
-    "p_sum": 2839.2623,
-    "implied_sum": 2879.4886,
-    "claimed_sum": -49.4281,
-    "return_sum": -71.861
+    "n": 3528,
+    "wins": 2847,
+    "p_sum": 2871.217,
+    "implied_sum": 2911.934,
+    "claimed_sum": -50.0669,
+    "return_sum": -70.435
    },
    "rush_yds": {
     "n": 1095,
@@ -97303,6 +96133,318 @@
   "id1402762576881356|nfl-tot:70.5:under": {
    "r": "lost",
    "k": "2026-12-25T00:00:00Z"
+  },
+  "id1400003171516176|nfl-ml:1": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+0.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+1.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+10.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+11.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+12.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+13.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+14.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+15.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+16.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+2.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+3.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+4.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+5.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+6.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+7.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+8.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:+9.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:1:-0.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+10.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+11.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+12.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+13.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+14.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+15.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+16.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+17.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+18.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+19.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+20.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+21.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+22.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+23.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+24.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+6.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+7.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+8.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+9.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:27.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:28.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:29.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:30.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:31.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:32.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:33.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:34.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:35.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:36.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:37.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:38.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:39.5:over": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:40.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:41.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:42.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:43.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:52.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:53.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:54.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:55.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:56.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:57.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:58.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:59.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:60.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:61.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:62.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:63.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:64.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:65.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:66.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:67.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:68.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:69.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:70.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:71.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:51.5:under": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-sp:2:+5.5": {
+   "r": "won",
+   "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516176|nfl-tot:44.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T18:00:00Z"
   }
  }
 }
