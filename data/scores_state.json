@@ -928,6 +928,94 @@
    "country": "USA",
    "kickoff": "2026-12-28T01:20:00Z",
    "league_id": 31
+  },
+  "id1100051973495620": {
+   "home": "Merkezefendi Belediyesi Denizli Basket",
+   "away": "Fenerbahce Istanbul",
+   "league": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "kickoff": "2026-12-26T10:00:00Z",
+   "league_id": 519
+  },
+  "id1100051973495608": {
+   "home": "Galatasaray SK",
+   "away": "Turk Telekom",
+   "league": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "kickoff": "2026-12-26T12:30:00Z",
+   "league_id": 519
+  },
+  "id1100051973495616": {
+   "home": "Besiktas JK",
+   "away": "Korfez Basket",
+   "league": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "kickoff": "2026-12-26T15:00:00Z",
+   "league_id": 519
+  },
+  "id1100051973495610": {
+   "home": "Cayirova Belediyesi",
+   "away": "Anadolu Efes SK",
+   "league": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league_id": 519
+  },
+  "id1100023574131830": {
+   "home": "KK Krka Novo Mesto",
+   "away": "KK Cibona",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-27T12:00:00Z",
+   "league_id": 235
+  },
+  "id1100023574131826": {
+   "home": "BC Slovan Bratislava",
+   "away": "KK Crvena zvezda Belgrade",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 235
+  },
+  "id1100023574132018": {
+   "home": "BC Vienna",
+   "away": "KD Ilirija",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 235
+  },
+  "id1100023574132016": {
+   "home": "Spartak Subotica",
+   "away": "KK Mega Basket Belgrade",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-27T17:00:00Z",
+   "league_id": 235
+  },
+  "id1100023574131828": {
+   "home": "KK Cedevita Olimpija Ljubljana",
+   "away": "HKK Siroki",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 235
+  },
+  "id1100023574131832": {
+   "home": "KK Borac Cacak",
+   "away": "Igokea Aleksandrovac",
+   "league": "ABA League",
+   "country": "Adriatic",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "league_id": 235
+  },
+  "id1000013672897480": {
+   "home": "Sydney FC",
+   "away": "Macarthur FC",
+   "league": "A-League",
+   "country": "Australia",
+   "kickoff": "2026-12-28T08:00:00Z",
+   "league_id": 136
   }
  },
  "scores": {
@@ -978,7 +1066,7 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-25T07:54:23Z"
+   "at": "2026-12-25T15:36:14Z"
   },
   "espn": {
    "ok": true,
@@ -987,7 +1075,7 @@
    "at": "2026-12-25T07:08:58Z"
   }
  },
- "last_called_at": "2026-12-25T07:54:23Z",
+ "last_called_at": "2026-12-25T15:36:14Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2036,11 +2124,31 @@
   },
   "id1100154073657648": {},
   "id1100154073657650": {},
-  "id1100154073657652": {}
+  "id1100154073657652": {},
+  "id1100152472016962": {},
+  "id1100150272696532": {},
+  "id1100150272696534": {},
+  "id1100156674786958": {},
+  "id1100156674787052": {},
+  "id1100156674787068": {},
+  "id1100156674787078": {},
+  "id1100156674787084": {},
+  "id1100156674787050": {},
+  "id1100156674787060": {},
+  "id1000037076189636": {},
+  "id1000037076189638": {},
+  "id1000037076189640": {},
+  "id1000037076189644": {},
+  "id1000037076189648": {},
+  "id1000037076189652": {},
+  "id1000037076189658": {},
+  "id1000097175174786": {},
+  "id1100023574132012": {},
+  "id1000097175174788": {}
  },
  "last_log": {
-  "at": "2026-12-25T07:54:23Z",
-  "want": 11,
+  "at": "2026-12-25T15:36:14Z",
+  "want": 31,
   "live": true,
   "called": true,
   "calls": [
@@ -2056,7 +2164,7 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 11,
+   "checked": 31,
    "api_football": 0,
    "football_data": 0,
    "espn": 0,
@@ -2071,7 +2179,27 @@
     "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)",
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
     "LG Sakers v Daegu Pegasus (Korean KBL)",
-    "Seoul SK Knights v Samsung Thunders (Korean KBL)"
+    "Seoul SK Knights v Samsung Thunders (Korean KBL)",
+    "Sydney Kings v Illawarra Hawks (Australian NBL)",
+    "Levanga Hokkaido v Gunma Crane Thunders (Japan B League)",
+    "Utsunomiya Brex v Kobe Storks (Japan B League)",
+    "Shenzhen Leopards v Zhejiang Zhezheng Lions (Chinese CBA)",
+    "Nanjing Monkey Kings v Zhejiang Golden Bulls (Chinese CBA)",
+    "Shanghai Sharks v Shandong Kirin (Chinese CBA)",
+    "Sichuan Blue Whales v Guangzhou Loong Lions (Chinese CBA)",
+    "Ningbo Rockets v Jiangsu Dragons (Chinese CBA)",
+    "Xinjiang Flying Tigers v Fujian Sturgeons (Chinese CBA)",
+    "Liaoning Flying Leopards v Tianjin Pioneers (Chinese CBA)",
+    "Hapoel Jerusalem FC v Hapoel Haifa FC (Israel State Cup)",
+    "Hapoel Kfar Shalem FC v Hapoel Afula FC (Israel State Cup)",
+    "Hapoel Rishon Lezion FC v Hapoel Petah Tikva FC (Israel State Cup)",
+    "MS Football Hapoel Kiryat Yam v Hapoel Ironi Kiryat Shmona FC (Israel State Cup)",
+    "Ironi Modiin v Hapoel Ramat Gan Givatayim FC (Israel State Cup)",
+    "FC Kafr Qasim v Maccabi Petah Tikva FC (Israel State Cup)",
+    "Maccabi Netanya FC v Hapoel Kfar Saba FC (Israel State Cup)",
+    "Al Jazira v Al Dhafra SSC (UAE Pro League)",
+    "Dubai Basketball v KK Bosna Royal Sarajevo (ABA League)",
+    "Shabab Al Ahli Dubai v Al Wahda FC (UAE Pro League)"
    ]
   }
  },
