@@ -1,12 +1,5 @@
 {
  "fixtures": {
-  "id1000001772221504": {
-   "home": "Chelsea FC",
-   "away": "Aston Villa",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-21T20:00:00Z"
-  },
   "id1400003171516172": {
    "home": "Kansas City Chiefs",
    "away": "New England Patriots",
@@ -1016,17 +1009,169 @@
    "country": "Australia",
    "kickoff": "2026-12-28T08:00:00Z",
    "league_id": 136
+  },
+  "id1100150272696542": {
+   "home": "Shinshu Brave Warriors",
+   "away": "Nagasaki Velca",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T04:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696536": {
+   "home": "Shimane Susanoo Magic",
+   "away": "Saga Ballooners",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T04:10:00Z",
+   "league_id": 1502
+  },
+  "id1100154073657654": {
+   "home": "Wonju DB New Generation",
+   "away": "Anyang Jungkwanjang Red Boosters",
+   "league": "Korean KBL",
+   "country": "South Korea",
+   "kickoff": "2026-12-26T05:00:00Z",
+   "league_id": 1540
+  },
+  "id1100150272696538": {
+   "home": "Altiri Chiba",
+   "away": "Alvark Tokyo",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T05:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696540": {
+   "home": "Akita Northern Happinets",
+   "away": "Toyama Grouses",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T05:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696546": {
+   "home": "Shiga Lakestars",
+   "away": "Hiroshima Dragonflies",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T05:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696544": {
+   "home": "Nagoya Diamond Dolphins",
+   "away": "Osaka Evessa",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T05:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696548": {
+   "home": "Yokohama B-Corsairs",
+   "away": "Sendai 89Ers",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T06:05:00Z",
+   "league_id": 1502
+  },
+  "id2700247874770674": {
+   "home": "Sydney Sixers",
+   "away": "Brisbane Heat",
+   "league": "Big Bash",
+   "country": "Australia",
+   "kickoff": "2026-12-26T07:05:00Z",
+   "league_id": 2478
+  },
+  "id1100150272696550": {
+   "home": "Kyoto Hannaryz",
+   "away": "Ryukyu Golden Kings Okinawa",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T07:05:00Z",
+   "league_id": 1502
+  },
+  "id1100154073657656": {
+   "home": "KT Sonicboom",
+   "away": "KCC Egis",
+   "league": "Korean KBL",
+   "country": "South Korea",
+   "kickoff": "2026-12-26T07:30:00Z",
+   "league_id": 1540
+  },
+  "id1100150272696552": {
+   "home": "Tokyo Sunrockers",
+   "away": "Ibaraki Robots",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T08:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696554": {
+   "home": "Kawasaki Brave Thunders",
+   "away": "Chiba Jets Funabashi",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T08:05:00Z",
+   "league_id": 1502
+  },
+  "id1100150272696556": {
+   "home": "Seahorses Mikawa",
+   "away": "San-En Neophoenix",
+   "league": "Japan B League",
+   "country": "Japan",
+   "kickoff": "2026-12-26T08:05:00Z",
+   "league_id": 1502
+  },
+  "id2700247874770676": {
+   "home": "Perth Scorchers",
+   "away": "Melbourne Stars",
+   "league": "Big Bash",
+   "country": "Australia",
+   "kickoff": "2026-12-26T10:15:00Z",
+   "league_id": 2478
+  },
+  "id2700247874770678": {
+   "home": "Sydney Thunder",
+   "away": "Melbourne Renegades",
+   "league": "Big Bash",
+   "country": "Australia",
+   "kickoff": "2026-12-27T08:15:00Z",
+   "league_id": 2478
+  },
+  "id1900061677222310": {
+   "home": "Alan Soutar",
+   "away": "Niko Springer",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-28T12:45:00Z",
+   "league_id": 616
+  },
+  "id1900061677222370": {
+   "home": "Archie Self",
+   "away": "Andrew Gilding",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-28T14:15:00Z",
+   "league_id": 616
+  },
+  "id1000080873463802": {
+   "home": "Al Mokawloon Al Arab",
+   "away": "Abo Qair Semads",
+   "league": "Egyptian Premier League",
+   "country": "Egypt",
+   "kickoff": "2026-12-28T15:00:00Z",
+   "league_id": 808
+  },
+  "id1900061677222368": {
+   "home": "Justin Hood",
+   "away": "Gary Anderson",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-28T15:45:00Z",
+   "league_id": 616
   }
  },
  "scores": {
-  "id1000001772221504": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-22T02:03:59Z"
-  },
   "id1402762576881354": {
    "s": "FT",
    "min": null,
@@ -1050,6 +1195,30 @@
    "a": 17,
    "src": "es",
    "at": "2026-12-25T07:08:58Z"
+  },
+  "id1100013273682600": {
+   "s": "FT",
+   "min": null,
+   "h": 91,
+   "a": 93,
+   "src": "es",
+   "at": "2026-12-25T20:50:01Z"
+  },
+  "id1400003171516176": {
+   "s": "LIVE",
+   "min": null,
+   "h": 21,
+   "a": 13,
+   "src": "es",
+   "at": "2026-12-25T20:50:01Z"
+  },
+  "id1100013273682658": {
+   "s": "HT",
+   "min": null,
+   "h": 60,
+   "a": 41,
+   "src": "es",
+   "at": "2026-12-25T20:50:01Z"
   }
  },
  "budget": {
@@ -1066,16 +1235,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-25T16:21:38Z"
+   "at": "2026-12-25T20:50:01Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-25T07:08:58Z"
+   "at": "2026-12-25T20:50:01Z"
   }
  },
- "last_called_at": "2026-12-25T16:21:38Z",
+ "last_called_at": "2026-12-25T20:50:01Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2146,36 +2315,54 @@
   "id1100023574132012": {},
   "id1000097175174788": {},
   "id1000093777867124": {},
-  "id1100051973495606": {}
+  "id1100051973495606": {},
+  "id1100013273682600": {
+   "es": "401909097"
+  },
+  "id1400003171516176": {
+   "es": "401873141"
+  },
+  "id1100013273682658": {
+   "es": "401909098"
+  }
  },
  "last_log": {
-  "at": "2026-12-25T16:21:38Z",
-  "want": 33,
+  "at": "2026-12-25T20:50:01Z",
+  "want": 31,
   "live": true,
   "called": true,
   "calls": [
    {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-23",
+    "from": "2026-12-24",
     "to": "2026-12-26",
     "status": 200,
     "error": "",
     "results": 0
+   },
+   {
+    "feed": "espn",
+    "endpoint": "basketball/nba",
+    "status": 200,
+    "error": "",
+    "results": 5
+   },
+   {
+    "feed": "espn",
+    "endpoint": "football/nfl",
+    "status": 200,
+    "error": "",
+    "results": 3
    }
   ],
-  "changed": 0,
+  "changed": 3,
   "coverage": {
-   "checked": 33,
+   "checked": 31,
    "api_football": 0,
    "football_data": 0,
-   "espn": 0,
+   "espn": 3,
    "unmatched": [
-    "Olympiacos Piraeus v AEK Athens (Super League)",
-    "Arbroath FC v Inverness Caledonian Thistle FC (Championship)",
-    "Ayr United FC v Greenock Morton FC (Championship)",
-    "Alloa Athletic FC v East Fife FC (League One)",
-    "Ross County FC v Montrose FC (League One)",
     "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
     "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)",
@@ -2205,7 +2392,8 @@
     "Kawkab Athletic Club of Marrakech v FUS Rabat (Moroccan Botola)",
     "Bahcesehir Koleji v Trabzonspor Basketbol (Turkish Super Lig (basketball))"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-25T00:55:15Z"
 }
