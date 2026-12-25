@@ -1235,16 +1235,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-25T20:50:01Z"
+   "at": "2026-12-25T20:55:04Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-25T20:50:01Z"
+   "at": "2026-12-25T20:55:04Z"
   }
  },
- "last_called_at": "2026-12-25T20:50:01Z",
+ "last_called_at": "2026-12-25T20:55:04Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2327,8 +2327,8 @@
   }
  },
  "last_log": {
-  "at": "2026-12-25T20:50:01Z",
-  "want": 31,
+  "at": "2026-12-25T20:55:04Z",
+  "want": 30,
   "live": true,
   "called": true,
   "calls": [
@@ -2343,25 +2343,25 @@
    },
    {
     "feed": "espn",
-    "endpoint": "basketball/nba",
-    "status": 200,
-    "error": "",
-    "results": 5
-   },
-   {
-    "feed": "espn",
     "endpoint": "football/nfl",
     "status": 200,
     "error": "",
     "results": 3
+   },
+   {
+    "feed": "espn",
+    "endpoint": "basketball/nba",
+    "status": 200,
+    "error": "",
+    "results": 5
    }
   ],
-  "changed": 3,
+  "changed": 0,
   "coverage": {
-   "checked": 31,
+   "checked": 30,
    "api_football": 0,
    "football_data": 0,
-   "espn": 3,
+   "espn": 2,
    "unmatched": [
     "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
@@ -2392,8 +2392,7 @@
     "Kawkab Athletic Club of Marrakech v FUS Rabat (Moroccan Botola)",
     "Bahcesehir Koleji v Trabzonspor Basketbol (Turkish Super Lig (basketball))"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-25T00:55:15Z"
 }
