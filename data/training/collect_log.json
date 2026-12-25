@@ -1,13 +1,14 @@
 {
- "wanted": 8,
- "got": 5,
+ "wanted": 80,
+ "got": 76,
  "empty": 0,
  "errors": [
   "id1000001772221486: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
   "id1000001874193904: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
-  "id1000001872339806: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl"
+  "id1000001872339806: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
+  "id1000023872531004: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl"
  ],
- "quota_before": 194,
- "quota_after": 194,
- "at": "2026-12-24T16:41:10+00:00"
+ "quota_before": 213,
+ "quota_after": 213,
+ "at": "2026-12-25T11:53:57+00:00"
 }
