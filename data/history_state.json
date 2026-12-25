@@ -11873,58 +11873,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1941,
-   "wins": 1697,
-   "p_sum": 1698.6278,
-   "price_sum": 2166.827
+   "n": 1954,
+   "wins": 1703,
+   "p_sum": 1709.9896,
+   "price_sum": 2181.365
   },
   "0.75": {
-   "n": 2048,
-   "wins": 1599,
-   "p_sum": 1585.2514,
-   "price_sum": 2513.785
+   "n": 2058,
+   "wins": 1604,
+   "p_sum": 1593.0101,
+   "price_sum": 2526.245
   },
   "0.70": {
-   "n": 1867,
-   "wins": 1391,
-   "p_sum": 1354.8541,
-   "price_sum": 2452.329
+   "n": 1874,
+   "wins": 1395,
+   "p_sum": 1359.9333,
+   "price_sum": 2461.609
   },
   "0.90": {
-   "n": 1873,
-   "wins": 1717,
-   "p_sum": 1734.6899,
-   "price_sum": 1998.065
+   "n": 1886,
+   "wins": 1725,
+   "p_sum": 1746.6648,
+   "price_sum": 2011.953
   },
   "0.65": {
-   "n": 1641,
-   "wins": 1140,
-   "p_sum": 1108.8988,
-   "price_sum": 2278.759
+   "n": 1649,
+   "wins": 1143,
+   "p_sum": 1114.2967,
+   "price_sum": 2290.099
   },
   "0.80": {
-   "n": 1985,
-   "wins": 1666,
-   "p_sum": 1640.2054,
-   "price_sum": 2320.452
+   "n": 1993,
+   "wins": 1670,
+   "p_sum": 1646.8304,
+   "price_sum": 2329.842
   },
   "0.95": {
-   "n": 803,
-   "wins": 758,
-   "p_sum": 771.9975,
-   "price_sum": 828.7
+   "n": 805,
+   "wins": 760,
+   "p_sum": 773.9043,
+   "price_sum": 830.77
   },
   "0.55": {
-   "n": 618,
+   "n": 620,
    "wins": 389,
-   "p_sum": 357.2137,
-   "price_sum": 925.62
+   "p_sum": 358.4006,
+   "price_sum": 928.8
   },
   "0.60": {
-   "n": 1655,
-   "wins": 1090,
-   "p_sum": 1035.7928,
-   "price_sum": 2443.528
+   "n": 1662,
+   "wins": 1095,
+   "p_sum": 1040.2088,
+   "price_sum": 2454.188
   }
  },
  "legs_pending": {
@@ -54109,1056 +54109,6 @@
    "result": null,
    "score": null
   },
-  "id1402762576881356|nfl-ml:1": {
-   "id": "id1402762576881356|nfl-ml:1",
-   "key": "nfl-ml:1",
-   "label": "UNLV Rebels to win",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.54,
-   "p_win": 0.6356,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+1.5": {
-   "id": "id1402762576881356|nfl-sp:1:+1.5",
-   "key": "nfl-sp:1:+1.5",
-   "label": "UNLV Rebels +1.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.46,
-   "p_win": 0.6543,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+10.5": {
-   "id": "id1402762576881356|nfl-sp:1:+10.5",
-   "key": "nfl-sp:1:+10.5",
-   "label": "UNLV Rebels +10.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8816,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+11.5": {
-   "id": "id1402762576881356|nfl-sp:1:+11.5",
-   "key": "nfl-sp:1:+11.5",
-   "label": "UNLV Rebels +11.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.092,
-   "p_win": 0.8992,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+12.5": {
-   "id": "id1402762576881356|nfl-sp:1:+12.5",
-   "key": "nfl-sp:1:+12.5",
-   "label": "UNLV Rebels +12.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.084,
-   "p_win": 0.9062,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+13.5": {
-   "id": "id1402762576881356|nfl-sp:1:+13.5",
-   "key": "nfl-sp:1:+13.5",
-   "label": "UNLV Rebels +13.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9183,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+14.5": {
-   "id": "id1402762576881356|nfl-sp:1:+14.5",
-   "key": "nfl-sp:1:+14.5",
-   "label": "UNLV Rebels +14.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.051,
-   "p_win": 0.9374,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+15.5": {
-   "id": "id1402762576881356|nfl-sp:1:+15.5",
-   "key": "nfl-sp:1:+15.5",
-   "label": "UNLV Rebels +15.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.044,
-   "p_win": 0.9443,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+16.5": {
-   "id": "id1402762576881356|nfl-sp:1:+16.5",
-   "key": "nfl-sp:1:+16.5",
-   "label": "UNLV Rebels +16.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.039,
-   "p_win": 0.9496,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+2.5": {
-   "id": "id1402762576881356|nfl-sp:1:+2.5",
-   "key": "nfl-sp:1:+2.5",
-   "label": "UNLV Rebels +2.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.44,
-   "p_win": 0.6627,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+3.5": {
-   "id": "id1402762576881356|nfl-sp:1:+3.5",
-   "key": "nfl-sp:1:+3.5",
-   "label": "UNLV Rebels +3.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7118,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+4.5": {
-   "id": "id1402762576881356|nfl-sp:1:+4.5",
-   "key": "nfl-sp:1:+4.5",
-   "label": "UNLV Rebels +4.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.29,
-   "p_win": 0.7457,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+5.5": {
-   "id": "id1402762576881356|nfl-sp:1:+5.5",
-   "key": "nfl-sp:1:+5.5",
-   "label": "UNLV Rebels +5.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.27,
-   "p_win": 0.7592,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+6.5": {
-   "id": "id1402762576881356|nfl-sp:1:+6.5",
-   "key": "nfl-sp:1:+6.5",
-   "label": "UNLV Rebels +6.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.23,
-   "p_win": 0.7857,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+7.5": {
-   "id": "id1402762576881356|nfl-sp:1:+7.5",
-   "key": "nfl-sp:1:+7.5",
-   "label": "UNLV Rebels +7.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8301,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+8.5": {
-   "id": "id1402762576881356|nfl-sp:1:+8.5",
-   "key": "nfl-sp:1:+8.5",
-   "label": "UNLV Rebels +8.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8457,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:+9.5": {
-   "id": "id1402762576881356|nfl-sp:1:+9.5",
-   "key": "nfl-sp:1:+9.5",
-   "label": "UNLV Rebels +9.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8552,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:1:-1.5": {
-   "id": "id1402762576881356|nfl-sp:1:-1.5",
-   "key": "nfl-sp:1:-1.5",
-   "label": "UNLV Rebels -1.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.6,
-   "p_win": 0.6113,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+10.5": {
-   "id": "id1402762576881356|nfl-sp:2:+10.5",
-   "key": "nfl-sp:2:+10.5",
-   "label": "San Diego State Aztecs +10.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.31,
-   "p_win": 0.7348,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+11.5": {
-   "id": "id1402762576881356|nfl-sp:2:+11.5",
-   "key": "nfl-sp:2:+11.5",
-   "label": "San Diego State Aztecs +11.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7653,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+12.5": {
-   "id": "id1402762576881356|nfl-sp:2:+12.5",
-   "key": "nfl-sp:2:+12.5",
-   "label": "San Diego State Aztecs +12.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7752,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+13.5": {
-   "id": "id1402762576881356|nfl-sp:2:+13.5",
-   "key": "nfl-sp:2:+13.5",
-   "label": "San Diego State Aztecs +13.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.21,
-   "p_win": 0.8018,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+14.5": {
-   "id": "id1402762576881356|nfl-sp:2:+14.5",
-   "key": "nfl-sp:2:+14.5",
-   "label": "San Diego State Aztecs +14.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8371,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+15.5": {
-   "id": "id1402762576881356|nfl-sp:2:+15.5",
-   "key": "nfl-sp:2:+15.5",
-   "label": "San Diego State Aztecs +15.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8529,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+16.5": {
-   "id": "id1402762576881356|nfl-sp:2:+16.5",
-   "key": "nfl-sp:2:+16.5",
-   "label": "San Diego State Aztecs +16.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.13,
-   "p_win": 0.863,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+17.5": {
-   "id": "id1402762576881356|nfl-sp:2:+17.5",
-   "key": "nfl-sp:2:+17.5",
-   "label": "San Diego State Aztecs +17.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8908,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+18.5": {
-   "id": "id1402762576881356|nfl-sp:2:+18.5",
-   "key": "nfl-sp:2:+18.5",
-   "label": "San Diego State Aztecs +18.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.09,
-   "p_win": 0.9009,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+19.5": {
-   "id": "id1402762576881356|nfl-sp:2:+19.5",
-   "key": "nfl-sp:2:+19.5",
-   "label": "San Diego State Aztecs +19.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.08,
-   "p_win": 0.9098,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+20.5": {
-   "id": "id1402762576881356|nfl-sp:2:+20.5",
-   "key": "nfl-sp:2:+20.5",
-   "label": "San Diego State Aztecs +20.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.066,
-   "p_win": 0.9231,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+21.5": {
-   "id": "id1402762576881356|nfl-sp:2:+21.5",
-   "key": "nfl-sp:2:+21.5",
-   "label": "San Diego State Aztecs +21.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.044,
-   "p_win": 0.9439,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+22.5": {
-   "id": "id1402762576881356|nfl-sp:2:+22.5",
-   "key": "nfl-sp:2:+22.5",
-   "label": "San Diego State Aztecs +22.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.038,
-   "p_win": 0.95,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+23.5": {
-   "id": "id1402762576881356|nfl-sp:2:+23.5",
-   "key": "nfl-sp:2:+23.5",
-   "label": "San Diego State Aztecs +23.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.032,
-   "p_win": 0.9568,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+6.5": {
-   "id": "id1402762576881356|nfl-sp:2:+6.5",
-   "key": "nfl-sp:2:+6.5",
-   "label": "San Diego State Aztecs +6.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.6,
-   "p_win": 0.5907,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+7.5": {
-   "id": "id1402762576881356|nfl-sp:2:+7.5",
-   "key": "nfl-sp:2:+7.5",
-   "label": "San Diego State Aztecs +7.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.46,
-   "p_win": 0.6543,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+8.5": {
-   "id": "id1402762576881356|nfl-sp:2:+8.5",
-   "key": "nfl-sp:2:+8.5",
-   "label": "San Diego State Aztecs +8.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6767,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-sp:2:+9.5": {
-   "id": "id1402762576881356|nfl-sp:2:+9.5",
-   "key": "nfl-sp:2:+9.5",
-   "label": "San Diego State Aztecs +9.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.38,
-   "p_win": 0.6945,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:30.5:over": {
-   "id": "id1402762576881356|nfl-tot:30.5:over",
-   "key": "nfl-tot:30.5:over",
-   "label": "Over 30.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.064,
-   "p_win": 0.9251,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:31.5:over": {
-   "id": "id1402762576881356|nfl-tot:31.5:over",
-   "key": "nfl-tot:31.5:over",
-   "label": "Over 31.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.081,
-   "p_win": 0.9089,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:32.5:over": {
-   "id": "id1402762576881356|nfl-tot:32.5:over",
-   "key": "nfl-tot:32.5:over",
-   "label": "Over 32.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.087,
-   "p_win": 0.9038,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:33.5:over": {
-   "id": "id1402762576881356|nfl-tot:33.5:over",
-   "key": "nfl-tot:33.5:over",
-   "label": "Over 33.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8914,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:34.5:over": {
-   "id": "id1402762576881356|nfl-tot:34.5:over",
-   "key": "nfl-tot:34.5:over",
-   "label": "Over 34.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8717,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:35.5:over": {
-   "id": "id1402762576881356|nfl-tot:35.5:over",
-   "key": "nfl-tot:35.5:over",
-   "label": "Over 35.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.13,
-   "p_win": 0.863,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:36.5:over": {
-   "id": "id1402762576881356|nfl-tot:36.5:over",
-   "key": "nfl-tot:36.5:over",
-   "label": "Over 36.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8469,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:37.5:over": {
-   "id": "id1402762576881356|nfl-tot:37.5:over",
-   "key": "nfl-tot:37.5:over",
-   "label": "Over 37.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.19,
-   "p_win": 0.8157,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:38.5:over": {
-   "id": "id1402762576881356|nfl-tot:38.5:over",
-   "key": "nfl-tot:38.5:over",
-   "label": "Over 38.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7939,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:39.5:over": {
-   "id": "id1402762576881356|nfl-tot:39.5:over",
-   "key": "nfl-tot:39.5:over",
-   "label": "Over 39.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.23,
-   "p_win": 0.7854,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:40.5:over": {
-   "id": "id1402762576881356|nfl-tot:40.5:over",
-   "key": "nfl-tot:40.5:over",
-   "label": "Over 40.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.27,
-   "p_win": 0.7598,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:41.5:over": {
-   "id": "id1402762576881356|nfl-tot:41.5:over",
-   "key": "nfl-tot:41.5:over",
-   "label": "Over 41.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7225,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:42.5:over": {
-   "id": "id1402762576881356|nfl-tot:42.5:over",
-   "key": "nfl-tot:42.5:over",
-   "label": "Over 42.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7127,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:43.5:over": {
-   "id": "id1402762576881356|nfl-tot:43.5:over",
-   "key": "nfl-tot:43.5:over",
-   "label": "Over 43.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.39,
-   "p_win": 0.6886,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:44.5:over": {
-   "id": "id1402762576881356|nfl-tot:44.5:over",
-   "key": "nfl-tot:44.5:over",
-   "label": "Over 44.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.47,
-   "p_win": 0.6495,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:45.5:over": {
-   "id": "id1402762576881356|nfl-tot:45.5:over",
-   "key": "nfl-tot:45.5:over",
-   "label": "Over 45.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6269,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:46.5:over": {
-   "id": "id1402762576881356|nfl-tot:46.5:over",
-   "key": "nfl-tot:46.5:over",
-   "label": "Over 46.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.54,
-   "p_win": 0.6163,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:54.5:under": {
-   "id": "id1402762576881356|nfl-tot:54.5:under",
-   "key": "nfl-tot:54.5:under",
-   "label": "Under 54.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.58,
-   "p_win": 0.5962,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:55.5:under": {
-   "id": "id1402762576881356|nfl-tot:55.5:under",
-   "key": "nfl-tot:55.5:under",
-   "label": "Under 55.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.51,
-   "p_win": 0.6317,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:56.5:under": {
-   "id": "id1402762576881356|nfl-tot:56.5:under",
-   "key": "nfl-tot:56.5:under",
-   "label": "Under 56.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.48,
-   "p_win": 0.6447,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:57.5:under": {
-   "id": "id1402762576881356|nfl-tot:57.5:under",
-   "key": "nfl-tot:57.5:under",
-   "label": "Under 57.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.43,
-   "p_win": 0.6675,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:58.5:under": {
-   "id": "id1402762576881356|nfl-tot:58.5:under",
-   "key": "nfl-tot:58.5:under",
-   "label": "Under 58.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.37,
-   "p_win": 0.6993,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:59.5:under": {
-   "id": "id1402762576881356|nfl-tot:59.5:under",
-   "key": "nfl-tot:59.5:under",
-   "label": "Under 59.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.34,
-   "p_win": 0.7176,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:60.5:under": {
-   "id": "id1402762576881356|nfl-tot:60.5:under",
-   "key": "nfl-tot:60.5:under",
-   "label": "Under 60.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.31,
-   "p_win": 0.7341,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:61.5:under": {
-   "id": "id1402762576881356|nfl-tot:61.5:under",
-   "key": "nfl-tot:61.5:under",
-   "label": "Under 61.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.27,
-   "p_win": 0.7604,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:62.5:under": {
-   "id": "id1402762576881356|nfl-tot:62.5:under",
-   "key": "nfl-tot:62.5:under",
-   "label": "Under 62.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.24,
-   "p_win": 0.7803,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:63.5:under": {
-   "id": "id1402762576881356|nfl-tot:63.5:under",
-   "key": "nfl-tot:63.5:under",
-   "label": "Under 63.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7935,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:64.5:under": {
-   "id": "id1402762576881356|nfl-tot:64.5:under",
-   "key": "nfl-tot:64.5:under",
-   "label": "Under 64.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8099,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:65.5:under": {
-   "id": "id1402762576881356|nfl-tot:65.5:under",
-   "key": "nfl-tot:65.5:under",
-   "label": "Under 65.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8378,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:66.5:under": {
-   "id": "id1402762576881356|nfl-tot:66.5:under",
-   "key": "nfl-tot:66.5:under",
-   "label": "Under 66.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8529,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:67.5:under": {
-   "id": "id1402762576881356|nfl-tot:67.5:under",
-   "key": "nfl-tot:67.5:under",
-   "label": "Under 67.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.13,
-   "p_win": 0.863,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:68.5:under": {
-   "id": "id1402762576881356|nfl-tot:68.5:under",
-   "key": "nfl-tot:68.5:under",
-   "label": "Under 68.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8812,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:69.5:under": {
-   "id": "id1402762576881356|nfl-tot:69.5:under",
-   "key": "nfl-tot:69.5:under",
-   "label": "Under 69.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.096,
-   "p_win": 0.8959,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881356|nfl-tot:70.5:under": {
-   "id": "id1402762576881356|nfl-tot:70.5:under",
-   "key": "nfl-tot:70.5:under",
-   "label": "Under 70.5 points",
-   "match": "UNLV Rebels v San Diego State Aztecs",
-   "league": "College bowls",
-   "kickoff": "2026-12-25T00:00:00Z",
-   "price": 1.087,
-   "p_win": 0.9036,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1402762576881358|nfl-sp:1:+1.5": {
    "id": "id1402762576881358|nfl-sp:1:+1.5",
    "key": "nfl-sp:1:+1.5",
@@ -75233,20 +74183,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 6178,
-    "wins": 4619,
-    "p_sum": 4449.0884,
-    "implied_sum": 4896.6323,
-    "claimed_sum": -562.8693,
-    "return_sum": -344.719
+    "n": 6210,
+    "wins": 4634,
+    "p_sum": 4471.6802,
+    "implied_sum": 4920.1718,
+    "claimed_sum": -564.1736,
+    "return_sum": -356.359
    },
    "flat": {
-    "n": 7544,
-    "wins": 6247,
-    "p_sum": 6256.989,
-    "implied_sum": 6343.9746,
-    "claimed_sum": -104.0256,
-    "return_sum": -104.083
+    "n": 7582,
+    "wins": 6269,
+    "p_sum": 6290.1044,
+    "implied_sum": 6377.7995,
+    "claimed_sum": -104.8308,
+    "return_sum": -117.0
    },
    "some": {
     "n": 602,
@@ -75275,12 +74225,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 1998,
-    "wins": 1530,
-    "p_sum": 1511.8854,
-    "implied_sum": 1557.0534,
-    "claimed_sum": -57.3968,
-    "return_sum": -31.548
+    "n": 2000,
+    "wins": 1532,
+    "p_sum": 1513.1323,
+    "implied_sum": 1558.3278,
+    "claimed_sum": -57.4399,
+    "return_sum": -30.408
    },
    "unknown": {
     "n": 43,
@@ -75323,12 +74273,12 @@
     "return_sum": 3.973
    },
    "own": {
-    "n": 73,
-    "wins": 58,
-    "p_sum": 59.3331,
-    "implied_sum": 61.0247,
-    "claimed_sum": -2.1378,
-    "return_sum": -4.997
+    "n": 141,
+    "wins": 93,
+    "p_sum": 113.7934,
+    "implied_sum": 117.1147,
+    "claimed_sum": -4.2042,
+    "return_sum": -30.694
    }
   },
   "market": {
@@ -75389,28 +74339,28 @@
     "return_sum": -3.06
    },
    "nfl-ml": {
-    "n": 75,
-    "wins": 56,
-    "p_sum": 55.2301,
-    "implied_sum": 56.3753,
-    "claimed_sum": -1.5297,
-    "return_sum": -0.758
+    "n": 76,
+    "wins": 57,
+    "p_sum": 55.8657,
+    "implied_sum": 57.0247,
+    "claimed_sum": -1.5509,
+    "return_sum": -0.218
    },
    "nfl-sp": {
-    "n": 3424,
-    "wins": 2824,
-    "p_sum": 2810.7673,
-    "implied_sum": 2852.8308,
-    "claimed_sum": -52.1484,
-    "return_sum": -32.854
+    "n": 3459,
+    "wins": 2843,
+    "p_sum": 2839.3872,
+    "implied_sum": 2882.23,
+    "claimed_sum": -53.1197,
+    "return_sum": -45.193
    },
    "nfl-tot": {
-    "n": 3455,
-    "wins": 2796,
-    "p_sum": 2812.8106,
-    "implied_sum": 2852.1728,
-    "claimed_sum": -48.3111,
-    "return_sum": -59.103
+    "n": 3489,
+    "wins": 2813,
+    "p_sum": 2839.2623,
+    "implied_sum": 2879.4886,
+    "claimed_sum": -49.4281,
+    "return_sum": -71.861
    },
    "rush_yds": {
     "n": 1095,
@@ -98258,6 +97208,286 @@
   "id1400003171516174|nfl-sp:2:+11.5": {
    "r": "won",
    "k": "2026-12-25T01:15:00Z"
+  },
+  "id1402762576881356|nfl-ml:1": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+1.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+10.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+11.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+12.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+13.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+14.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+15.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+16.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+2.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+3.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+4.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+5.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+6.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+7.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+8.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:+9.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:1:-1.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+10.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+11.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+12.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+13.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+14.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+15.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+16.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+17.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+18.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+19.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+20.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+21.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+22.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+23.5": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+6.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+7.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+8.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-sp:2:+9.5": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:30.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:31.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:32.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:33.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:34.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:35.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:36.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:37.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:38.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:39.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:40.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:41.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:42.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:43.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:44.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:45.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:46.5:over": {
+   "r": "won",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:54.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:55.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:56.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:57.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:58.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:59.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:60.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:61.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:62.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:63.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:64.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:65.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:66.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:67.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:68.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:69.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
+  },
+  "id1402762576881356|nfl-tot:70.5:under": {
+   "r": "lost",
+   "k": "2026-12-25T00:00:00Z"
   }
  }
 }

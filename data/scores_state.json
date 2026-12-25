@@ -14,13 +14,6 @@
    "country": "USA",
    "kickoff": "2026-12-22T01:15:00Z"
   },
-  "id1100013273720000": {
-   "home": "LA Clippers",
-   "away": "Indiana Pacers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-21T03:00:00Z"
-  },
   "id1000018577501824": {
    "home": "Olympiacos Piraeus",
    "away": "AEK Athens",
@@ -815,6 +808,126 @@
    "country": "Morocco",
    "kickoff": "2026-12-27T16:00:00Z",
    "league_id": 937
+  },
+  "id1000093777867134": {
+   "home": "Wydad Temara",
+   "away": "Ittihad Tanger",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 937
+  },
+  "id1000093777867136": {
+   "home": "Wydad AC",
+   "away": "Hassania Union Sport Agadir",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 937
+  },
+  "id1400003171516182": {
+   "home": "Baltimore Ravens",
+   "away": "Cleveland Browns",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 31
+  },
+  "id1400003171516184": {
+   "home": "Miami Dolphins",
+   "away": "Los Angeles Chargers",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 31
+  },
+  "id1400003171516186": {
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 31
+  },
+  "id1400003171516188": {
+   "home": "New York Jets",
+   "away": "New England Patriots",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 31
+  },
+  "id1400003171516198": {
+   "home": "Atlanta Falcons",
+   "away": "Tampa Bay Buccaneers",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 31
+  },
+  "id1400003171516204": {
+   "home": "Pittsburgh Steelers",
+   "away": "Carolina Panthers",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 31
+  },
+  "id1900061677222372": {
+   "home": "Martin Schindler",
+   "away": "Krzysztof Ratajski",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-27T19:15:00Z",
+   "league_id": 616
+  },
+  "id1000093777867138": {
+   "home": "Difaa Hassani d'el-Jadida",
+   "away": "Rs Berkane",
+   "league": "Moroccan Botola",
+   "country": "Morocco",
+   "kickoff": "2026-12-27T20:00:00Z",
+   "league_id": 937
+  },
+  "id1900061677222362": {
+   "home": "Beau Greaves",
+   "away": "Jack Drayton",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-27T20:45:00Z",
+   "league_id": 616
+  },
+  "id1400003171516190": {
+   "home": "Las Vegas Raiders",
+   "away": "Tennessee Titans",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T21:05:00Z",
+   "league_id": 31
+  },
+  "id1400003171516192": {
+   "home": "Kansas City Chiefs",
+   "away": "San Francisco 49ers",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-27T21:25:00Z",
+   "league_id": 31
+  },
+  "id1900061677222350": {
+   "home": "Luke Littler",
+   "away": "Scott Williams",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-27T22:15:00Z",
+   "league_id": 616
+  },
+  "id1400003171516194": {
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "league": "NFL",
+   "country": "USA",
+   "kickoff": "2026-12-28T01:20:00Z",
+   "league_id": 31
   }
  },
  "scores": {
@@ -835,20 +948,20 @@
    "at": "2026-12-25T00:55:15Z"
   },
   "id1402762576881356": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 26,
+   "h": 47,
    "a": 25,
    "src": "es",
-   "at": "2026-12-25T01:40:41Z"
+   "at": "2026-12-25T07:08:58Z"
   },
   "id1400003171516174": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 0,
-   "a": 7,
+   "h": 13,
+   "a": 17,
    "src": "es",
-   "at": "2026-12-25T01:35:37Z"
+   "at": "2026-12-25T07:08:58Z"
   }
  },
  "budget": {
@@ -865,16 +978,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-25T01:40:41Z"
+   "at": "2026-12-25T07:08:58Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-25T01:40:41Z"
+   "at": "2026-12-25T07:08:58Z"
   }
  },
- "last_called_at": "2026-12-25T01:40:41Z",
+ "last_called_at": "2026-12-25T07:08:58Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -1920,11 +2033,13 @@
   },
   "id1400003171516174": {
    "es": "401873140"
-  }
+  },
+  "id1100154073657648": {},
+  "id1100154073657650": {}
  },
  "last_log": {
-  "at": "2026-12-25T01:40:41Z",
-  "want": 10,
+  "at": "2026-12-25T07:08:58Z",
+  "want": 12,
   "live": true,
   "called": true,
   "calls": [
@@ -1952,9 +2067,9 @@
     "results": 1
    }
   ],
-  "changed": 1,
+  "changed": 2,
   "coverage": {
-   "checked": 10,
+   "checked": 12,
    "api_football": 0,
    "football_data": 0,
    "espn": 2,
@@ -1966,9 +2081,12 @@
     "Ross County FC v Montrose FC (League One)",
     "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
-    "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)"
+    "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)",
+    "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
+    "LG Sakers v Daegu Pegasus (Korean KBL)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-25T00:55:15Z"
 }
