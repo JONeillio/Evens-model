@@ -1,24 +1,24 @@
 {
- "started_at": "2026-12-25T12:11:03Z",
+ "started_at": "2026-12-25T18:46:06Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): Tunisian Ligue 1, Algerian Ligue 1, NFL"
+  "Not priced this time (saving requests): Australian NBL, A-League, Japan Rugby League One, Indonesian Super League"
  ],
  "plan": {
-  "slot": "midday",
+  "slot": "teatime",
   "fetch": true,
   "old_prices_dropped": 0,
   "allowance": 2,
-  "remaining": 37,
-  "used_today": 4,
+  "remaining": 35,
+  "used_today": 6,
   "groups": [
    [
+    "NFL",
     "NBA",
-    "ABA League",
-    "Turkish Super Lig (basketball)",
-    "UAE Pro League",
-    "Moroccan Botola"
+    "Big Bash",
+    "Japan B League",
+    "Korean KBL"
    ]
   ],
   "planned_calls": 2
@@ -26,17 +26,17 @@
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 213,
-  "remaining": 37
+  "used": 215,
+  "remaining": 35
  },
  "nfl": {
-  "prop_legs": 205,
-  "projections": 390
+  "prop_legs": 186,
+  "projections": 360
  },
- "builder_seconds": 0.08,
- "fixtures": 95,
- "legs": 2659,
- "slips": 28,
+ "builder_seconds": 0.1,
+ "fixtures": 108,
+ "legs": 2775,
+ "slips": 25,
  "books": [
   "bet365",
   "williamhill",
@@ -52,34 +52,34 @@
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.33,
+   "seconds": 0.36,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "132,235,519,971,937",
+    "tournamentIds": "31,132,2478,1502,1540",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.46,
+   "seconds": 0.49,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "132,235,519,971,937",
+    "tournamentIds": "31,132,2478,1502,1540",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.66,
+   "seconds": 0.84,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-25T12:11:21Z"
+ "finished_at": "2026-12-25T18:46:25Z"
 }
