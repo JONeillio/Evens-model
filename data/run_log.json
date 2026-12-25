@@ -1,31 +1,31 @@
 {
- "started_at": "2026-12-24T17:29:51Z",
+ "started_at": "2026-12-25T06:56:29Z",
  "mode": "manual",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): Tunisian Ligue 1, Algerian Ligue 1"
+  "Not priced this time (saving requests): Israel State Cup, Tunisian Ligue 1, Algerian Ligue 1, Championship, League One, League Two, Premier League, Premiership, National League, Big Bash, United Rugby Championship, Prem Rugby, Finnish Liiga, Czech Extraliga, Swedish SHL, German BBL, A-League, Spengler Cup, Japan Rugby League One, Polish PLK, Pro League, Polish PlusLiga, Lithuanian LKL, Cymru Premier, NI Premiership, Indonesian Super League, Thai League 1"
  ],
  "plan": {
-  "slot": "teatime",
+  "slot": "morning",
   "fetch": true,
   "old_prices_dropped": 0,
   "allowance": 4,
-  "remaining": 45,
-  "used_today": 8,
+  "remaining": 41,
+  "used_today": 0,
   "groups": [
    [
-    "KHL",
-    "Japan B League",
-    "Australian NBL",
+    "NFL",
     "NBA",
-    "Chinese CBA"
+    "Japan B League",
+    "Chinese CBA",
+    "Turkish Super Lig (basketball)"
    ],
    [
+    "Korean KBL",
+    "Australian NBL",
     "ABA League",
-    "Turkish Super Lig (basketball)",
     "UAE Pro League",
-    "VTB United League",
-    "Israel State Cup"
+    "Moroccan Botola"
    ]
   ],
   "planned_calls": 4
@@ -33,17 +33,17 @@
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 205,
-  "remaining": 45
+  "used": 209,
+  "remaining": 41
  },
  "nfl": {
-  "prop_legs": 96,
-  "projections": 169
+  "prop_legs": 205,
+  "projections": 393
  },
- "builder_seconds": 0.09,
- "fixtures": 95,
- "legs": 2098,
- "slips": 24,
+ "builder_seconds": 0.06,
+ "fixtures": 102,
+ "legs": 2561,
+ "slips": 30,
  "books": [
   "bet365",
   "williamhill",
@@ -59,50 +59,26 @@
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.46,
+   "seconds": 0.24,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "268,1502,1524,132,1566",
+    "tournamentIds": "31,132,1502,1566,519",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.42,
+   "seconds": 0.56,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "268,1502,1524,132,1566",
-    "bookmaker": "bet365",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.94,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "235,519,971,1438,370",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.57,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "235,519,971,1438,370",
+    "tournamentIds": "31,132,1502,1566,519",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
@@ -110,7 +86,31 @@
    "seconds": 0.72,
    "billable": true,
    "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "1540,1524,235,971,937",
+    "bookmaker": "pinnacle",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.3,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "1540,1524,235,971,937",
+    "bookmaker": "bet365",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.4,
+   "billable": true,
+   "note": ""
   }
  ],
- "finished_at": "2026-12-24T17:30:18Z"
+ "finished_at": "2026-12-25T06:56:48Z"
 }
