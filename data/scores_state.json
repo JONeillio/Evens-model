@@ -978,7 +978,7 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-25T07:19:04Z"
+   "at": "2026-12-25T07:24:07Z"
   },
   "espn": {
    "ok": true,
@@ -987,7 +987,7 @@
    "at": "2026-12-25T07:08:58Z"
   }
  },
- "last_called_at": "2026-12-25T07:19:04Z",
+ "last_called_at": "2026-12-25T07:24:07Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2035,11 +2035,12 @@
    "es": "401873140"
   },
   "id1100154073657648": {},
-  "id1100154073657650": {}
+  "id1100154073657650": {},
+  "id1100154073657652": {}
  },
  "last_log": {
-  "at": "2026-12-25T07:19:04Z",
-  "want": 10,
+  "at": "2026-12-25T07:24:07Z",
+  "want": 11,
   "live": true,
   "called": true,
   "calls": [
@@ -2055,7 +2056,7 @@
   ],
   "changed": 0,
   "coverage": {
-   "checked": 10,
+   "checked": 11,
    "api_football": 0,
    "football_data": 0,
    "espn": 0,
@@ -2069,7 +2070,8 @@
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
     "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)",
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
-    "LG Sakers v Daegu Pegasus (Korean KBL)"
+    "LG Sakers v Daegu Pegasus (Korean KBL)",
+    "Seoul SK Knights v Samsung Thunders (Korean KBL)"
    ]
   }
  },
