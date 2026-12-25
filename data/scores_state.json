@@ -21,34 +21,6 @@
    "country": "USA",
    "kickoff": "2026-12-22T01:15:00Z"
   },
-  "id1100013273719986": {
-   "home": "Cleveland Cavaliers",
-   "away": "Utah Jazz",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-20T23:00:00Z"
-  },
-  "id1100013273719988": {
-   "home": "Miami Heat",
-   "away": "Sacramento Kings",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-20T23:00:00Z"
-  },
-  "id1100013273719992": {
-   "home": "Atlanta Hawks",
-   "away": "Oklahoma City Thunder",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-21T00:00:00Z"
-  },
-  "id1100013273719994": {
-   "home": "New Orleans Pelicans",
-   "away": "San Antonio Spurs",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-21T00:00:00Z"
-  },
   "id1100013273719996": {
    "home": "Boston Celtics",
    "away": "Detroit Pistons",
@@ -876,16 +848,24 @@
    "at": "2026-12-22T02:03:59Z"
   },
   "id1402762576881354": {
+   "s": "FT",
+   "min": null,
+   "h": 26,
+   "a": 34,
+   "src": "es",
+   "at": "2026-12-25T00:55:15Z"
+  },
+  "id1402762576881356": {
    "s": "LIVE",
    "min": null,
-   "h": 10,
-   "a": 27,
+   "h": 14,
+   "a": 14,
    "src": "es",
-   "at": "2026-12-24T21:28:43Z"
+   "at": "2026-12-25T00:55:15Z"
   }
  },
  "budget": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "api_football": 1,
   "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
@@ -893,26 +873,26 @@
   "api_football": {
    "ok": false,
    "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-24T02:42:18Z"
+   "at": "2026-12-25T00:55:15Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-24T21:33:46Z"
+   "at": "2026-12-25T00:55:15Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-24T21:33:46Z"
+   "at": "2026-12-25T00:55:15Z"
   }
  },
- "last_called_at": "2026-12-24T21:33:46Z",
+ "last_called_at": "2026-12-25T00:55:15Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-24",
+ "af_status_date": "2026-12-25",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -1947,19 +1927,36 @@
   "id1000093777867122": {},
   "id1402762576881354": {
    "es": "401874415"
+  },
+  "id1402762576881356": {
+   "es": "401874416"
   }
  },
  "last_log": {
-  "at": "2026-12-24T21:33:46Z",
-  "want": 9,
+  "at": "2026-12-25T00:55:15Z",
+  "want": 10,
   "live": true,
   "called": true,
   "calls": [
    {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-24",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "results": 0
+   },
+   {
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-23",
-    "to": "2026-12-25",
+    "to": "2026-12-26",
     "status": 200,
     "error": "",
     "results": 0
@@ -1972,12 +1969,12 @@
     "results": 2
    }
   ],
-  "changed": 0,
+  "changed": 2,
   "coverage": {
-   "checked": 9,
+   "checked": 10,
    "api_football": 0,
    "football_data": 0,
-   "espn": 1,
+   "espn": 2,
    "unmatched": [
     "Olympiacos Piraeus v AEK Athens (Super League)",
     "Arbroath FC v Inverness Caledonian Thistle FC (Championship)",
@@ -1988,7 +1985,8 @@
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
     "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)"
    ]
-  }
+  },
+  "history_updated": true
  },
- "af_last_at": "2026-12-24T02:42:18Z"
+ "af_last_at": "2026-12-25T00:55:15Z"
 }
