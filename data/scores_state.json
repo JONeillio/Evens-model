@@ -2465,9 +2465,9 @@
    "s": "LIVE",
    "min": null,
    "h": 17,
-   "a": 28,
+   "a": 31,
    "src": "es",
-   "at": "2026-12-26T22:10:35Z"
+   "at": "2026-12-26T22:20:41Z"
   },
   "id1000001772221532": {
    "s": "FT",
@@ -2496,18 +2496,18 @@
   "id1100013273720060": {
    "s": "LIVE",
    "min": null,
-   "h": 89,
-   "a": 91,
+   "h": 91,
+   "a": 92,
    "src": "es",
-   "at": "2026-12-26T22:15:38Z"
+   "at": "2026-12-26T22:20:41Z"
   },
   "id1100013273720062": {
    "s": "LIVE",
    "min": null,
-   "h": 0,
-   "a": 9,
+   "h": 3,
+   "a": 10,
    "src": "es",
-   "at": "2026-12-26T22:15:38Z"
+   "at": "2026-12-26T22:20:41Z"
   }
  },
  "budget": {
@@ -2524,16 +2524,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T22:15:38Z"
+   "at": "2026-12-26T22:20:41Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T22:15:38Z"
+   "at": "2026-12-26T22:20:41Z"
   }
  },
- "last_called_at": "2026-12-26T22:15:38Z",
+ "last_called_at": "2026-12-26T22:20:41Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3894,11 +3894,14 @@
   },
   "id1100015674295902": {},
   "id1100026273432238": {},
-  "id1500076975516986": {}
+  "id1500076975516986": {},
+  "id1402762576881364": {
+   "es": "401874420"
+  }
  },
  "last_log": {
-  "at": "2026-12-26T22:15:38Z",
-  "want": 74,
+  "at": "2026-12-26T22:20:41Z",
+  "want": 75,
   "live": true,
   "called": true,
   "calls": [
@@ -3940,12 +3943,12 @@
     "results": 8
    }
   ],
-  "changed": 2,
+  "changed": 3,
   "coverage": {
-   "checked": 74,
+   "checked": 75,
    "api_football": 0,
    "football_data": 0,
-   "espn": 6,
+   "espn": 7,
    "unmatched": [
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
     "LG Sakers v Daegu Pegasus (Korean KBL)",
