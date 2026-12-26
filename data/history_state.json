@@ -11706,8 +11706,8 @@
       "away": "Man City"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "1-2"
     },
     {
      "id": "id1402762576881362|nfl-ml:1",
@@ -12040,58 +12040,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2097,
-   "wins": 1828,
-   "p_sum": 1835.1248,
-   "price_sum": 2340.691
+   "n": 2114,
+   "wins": 1845,
+   "p_sum": 1850.0368,
+   "price_sum": 2359.622
   },
   "0.75": {
-   "n": 2233,
-   "wins": 1745,
-   "p_sum": 1728.7065,
-   "price_sum": 2742.085
+   "n": 2247,
+   "wins": 1757,
+   "p_sum": 1739.4439,
+   "price_sum": 2759.705
   },
   "0.70": {
-   "n": 2048,
-   "wins": 1520,
-   "p_sum": 1486.5727,
-   "price_sum": 2690.629
+   "n": 2064,
+   "wins": 1530,
+   "p_sum": 1498.2633,
+   "price_sum": 2711.639
   },
   "0.90": {
-   "n": 2063,
-   "wins": 1894,
-   "p_sum": 1910.6976,
-   "price_sum": 2200.299
+   "n": 2086,
+   "wins": 1916,
+   "p_sum": 1931.9107,
+   "price_sum": 2224.887
   },
   "0.65": {
-   "n": 1766,
-   "wins": 1221,
-   "p_sum": 1193.4666,
-   "price_sum": 2453.649
+   "n": 1780,
+   "wins": 1228,
+   "p_sum": 1202.9038,
+   "price_sum": 2473.549
   },
   "0.80": {
-   "n": 2160,
-   "wins": 1814,
-   "p_sum": 1784.4903,
-   "price_sum": 2525.664
+   "n": 2177,
+   "wins": 1830,
+   "p_sum": 1798.5085,
+   "price_sum": 2545.664
   },
   "0.95": {
-   "n": 882,
-   "wins": 833,
-   "p_sum": 847.9145,
-   "price_sum": 910.032
+   "n": 894,
+   "wins": 845,
+   "p_sum": 859.4488,
+   "price_sum": 922.376
   },
   "0.55": {
-   "n": 654,
-   "wins": 409,
-   "p_sum": 378.297,
-   "price_sum": 982.1
+   "n": 659,
+   "wins": 413,
+   "p_sum": 381.2698,
+   "price_sum": 990.06
   },
   "0.60": {
-   "n": 1796,
-   "wins": 1183,
-   "p_sum": 1124.0081,
-   "price_sum": 2655.918
+   "n": 1816,
+   "wins": 1194,
+   "p_sum": 1136.5064,
+   "price_sum": 2686.368
   }
  },
  "legs_pending": {
@@ -38435,329 +38435,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221526|1x2:2": {
-   "id": "id1000001772221526|1x2:2",
-   "key": "1x2:2",
-   "label": "Liverpool FC to win",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.48,
-   "p_win": 0.6667,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ah:1:+1.5": {
-   "id": "id1000001772221526|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Hull City +1.5 (handicap)",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.53,
-   "p_win": 0.6113,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ah:2:+1.5": {
-   "id": "id1000001772221526|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Liverpool FC +1.5 (handicap)",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.04,
-   "p_win": 0.954,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|dnb:2": {
-   "id": "id1000001772221526|dnb:2",
-   "key": "dnb:2",
-   "label": "Liverpool FC (draw no bet)",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.18,
-   "p_win": 0.5961,
-   "p_void": 0.2224,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ou:0.5:over": {
-   "id": "id1000001772221526|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.025,
-   "p_win": 0.9642,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ou:1.5:over": {
-   "id": "id1000001772221526|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.16,
-   "p_win": 0.843,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ou:3.5:under": {
-   "id": "id1000001772221526|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.57,
-   "p_win": 0.6218,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ou:4.5:under": {
-   "id": "id1000001772221526|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.25,
-   "p_win": 0.7824,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ts:1:yes": {
-   "id": "id1000001772221526|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Hull City to score",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.4,
-   "p_win": 0.6923,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|ts:2:yes": {
-   "id": "id1000001772221526|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Liverpool FC to score",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.071,
-   "p_win": 0.8921,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|ah:1:+1.5": {
-   "id": "id1000001772221532|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Newcastle United +1.5 (handicap)",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7241,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|ah:2:+1.5": {
-   "id": "id1000001772221532|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Manchester City +1.5 (handicap)",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8953,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|ou:0.5:over": {
-   "id": "id1000001772221532|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.025,
-   "p_win": 0.9611,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|ou:1.5:over": {
-   "id": "id1000001772221532|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8598,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|ou:4.5:under": {
-   "id": "id1000001772221532|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7824,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|ts:1:yes": {
-   "id": "id1000001772221532|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Newcastle United to score",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7514,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|ts:2:yes": {
-   "id": "id1000001772221532|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Manchester City to score",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8648,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1400003171516200|nfl-ml:2": {
    "id": "id1400003171516200|nfl-ml:2",
    "key": "nfl-ml:2",
@@ -44775,82 +44452,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221526|dc:12": {
-   "id": "id1000001772221526|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.22,
-   "p_win": 0.7782,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221526|dc:2X": {
-   "id": "id1000001772221526|dc:2X",
-   "key": "dc:2X",
-   "label": "Liverpool FC or draw",
-   "match": "Hull City v Liverpool FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "price": 1.18,
-   "p_win": 0.8079,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Hull",
-    "away": "Liverpool"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|dc:12": {
-   "id": "id1000001772221532|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7503,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221532|dc:2X": {
-   "id": "id1000001772221532|dc:2X",
-   "key": "dc:2X",
-   "label": "Manchester City or draw",
-   "match": "Newcastle United v Manchester City",
-   "league": "Premier League",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "price": 1.28,
-   "p_win": 0.748,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Man City"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221518|dc:12": {
    "id": "id1000001772221518|dc:12",
    "key": "dc:12",
@@ -44961,1086 +44562,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "exchange",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+1.5": {
-   "id": "id1402762576881358|nfl-sp:1:+1.5",
-   "key": "nfl-sp:1:+1.5",
-   "label": "Northwestern Wildcats +1.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.55,
-   "p_win": 0.6096,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+10.5": {
-   "id": "id1402762576881358|nfl-sp:1:+10.5",
-   "key": "nfl-sp:1:+10.5",
-   "label": "Northwestern Wildcats +10.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8808,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+11.5": {
-   "id": "id1402762576881358|nfl-sp:1:+11.5",
-   "key": "nfl-sp:1:+11.5",
-   "label": "Northwestern Wildcats +11.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.092,
-   "p_win": 0.899,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+12.5": {
-   "id": "id1402762576881358|nfl-sp:1:+12.5",
-   "key": "nfl-sp:1:+12.5",
-   "label": "Northwestern Wildcats +12.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.083,
-   "p_win": 0.9067,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+13.5": {
-   "id": "id1402762576881358|nfl-sp:1:+13.5",
-   "key": "nfl-sp:1:+13.5",
-   "label": "Northwestern Wildcats +13.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.069,
-   "p_win": 0.9198,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+14.5": {
-   "id": "id1402762576881358|nfl-sp:1:+14.5",
-   "key": "nfl-sp:1:+14.5",
-   "label": "Northwestern Wildcats +14.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.047,
-   "p_win": 0.9412,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+15.5": {
-   "id": "id1402762576881358|nfl-sp:1:+15.5",
-   "key": "nfl-sp:1:+15.5",
-   "label": "Northwestern Wildcats +15.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.04,
-   "p_win": 0.9482,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+16.5": {
-   "id": "id1402762576881358|nfl-sp:1:+16.5",
-   "key": "nfl-sp:1:+16.5",
-   "label": "Northwestern Wildcats +16.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.034,
-   "p_win": 0.9548,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+17.5": {
-   "id": "id1402762576881358|nfl-sp:1:+17.5",
-   "key": "nfl-sp:1:+17.5",
-   "label": "Northwestern Wildcats +17.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.023,
-   "p_win": 0.9674,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+2.5": {
-   "id": "id1402762576881358|nfl-sp:1:+2.5",
-   "key": "nfl-sp:1:+2.5",
-   "label": "Northwestern Wildcats +2.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.53,
-   "p_win": 0.6212,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+3.5": {
-   "id": "id1402762576881358|nfl-sp:1:+3.5",
-   "key": "nfl-sp:1:+3.5",
-   "label": "Northwestern Wildcats +3.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6767,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+4.5": {
-   "id": "id1402762576881358|nfl-sp:1:+4.5",
-   "key": "nfl-sp:1:+4.5",
-   "label": "Northwestern Wildcats +4.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7225,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+5.5": {
-   "id": "id1402762576881358|nfl-sp:1:+5.5",
-   "key": "nfl-sp:1:+5.5",
-   "label": "Northwestern Wildcats +5.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.31,
-   "p_win": 0.7341,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+6.5": {
-   "id": "id1402762576881358|nfl-sp:1:+6.5",
-   "key": "nfl-sp:1:+6.5",
-   "label": "Northwestern Wildcats +6.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7653,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+7.5": {
-   "id": "id1402762576881358|nfl-sp:1:+7.5",
-   "key": "nfl-sp:1:+7.5",
-   "label": "Northwestern Wildcats +7.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.18,
-   "p_win": 0.8224,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+8.5": {
-   "id": "id1402762576881358|nfl-sp:1:+8.5",
-   "key": "nfl-sp:1:+8.5",
-   "label": "Northwestern Wildcats +8.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8371,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:1:+9.5": {
-   "id": "id1402762576881358|nfl-sp:1:+9.5",
-   "key": "nfl-sp:1:+9.5",
-   "label": "Northwestern Wildcats +9.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8529,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+10.5": {
-   "id": "id1402762576881358|nfl-sp:2:+10.5",
-   "key": "nfl-sp:2:+10.5",
-   "label": "Virginia Cavaliers +10.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7916,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+11.5": {
-   "id": "id1402762576881358|nfl-sp:2:+11.5",
-   "key": "nfl-sp:2:+11.5",
-   "label": "Virginia Cavaliers +11.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.18,
-   "p_win": 0.8217,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+12.5": {
-   "id": "id1402762576881358|nfl-sp:2:+12.5",
-   "key": "nfl-sp:2:+12.5",
-   "label": "Virginia Cavaliers +12.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8295,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+13.5": {
-   "id": "id1402762576881358|nfl-sp:2:+13.5",
-   "key": "nfl-sp:2:+13.5",
-   "label": "Virginia Cavaliers +13.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8535,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+14.5": {
-   "id": "id1402762576881358|nfl-sp:2:+14.5",
-   "key": "nfl-sp:2:+14.5",
-   "label": "Virginia Cavaliers +14.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8891,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+15.5": {
-   "id": "id1402762576881358|nfl-sp:2:+15.5",
-   "key": "nfl-sp:2:+15.5",
-   "label": "Virginia Cavaliers +15.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.098,
-   "p_win": 0.8937,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+16.5": {
-   "id": "id1402762576881358|nfl-sp:2:+16.5",
-   "key": "nfl-sp:2:+16.5",
-   "label": "Virginia Cavaliers +16.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.086,
-   "p_win": 0.904,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+17.5": {
-   "id": "id1402762576881358|nfl-sp:2:+17.5",
-   "key": "nfl-sp:2:+17.5",
-   "label": "Virginia Cavaliers +17.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.06,
-   "p_win": 0.9282,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+18.5": {
-   "id": "id1402762576881358|nfl-sp:2:+18.5",
-   "key": "nfl-sp:2:+18.5",
-   "label": "Virginia Cavaliers +18.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.048,
-   "p_win": 0.9399,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+19.5": {
-   "id": "id1402762576881358|nfl-sp:2:+19.5",
-   "key": "nfl-sp:2:+19.5",
-   "label": "Virginia Cavaliers +19.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.043,
-   "p_win": 0.9451,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+20.5": {
-   "id": "id1402762576881358|nfl-sp:2:+20.5",
-   "key": "nfl-sp:2:+20.5",
-   "label": "Virginia Cavaliers +20.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.033,
-   "p_win": 0.956,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+21.5": {
-   "id": "id1402762576881358|nfl-sp:2:+21.5",
-   "key": "nfl-sp:2:+21.5",
-   "label": "Virginia Cavaliers +21.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.022,
-   "p_win": 0.9685,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+22.5": {
-   "id": "id1402762576881358|nfl-sp:2:+22.5",
-   "key": "nfl-sp:2:+22.5",
-   "label": "Virginia Cavaliers +22.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.02,
-   "p_win": 0.971,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+4.5": {
-   "id": "id1402762576881358|nfl-sp:2:+4.5",
-   "key": "nfl-sp:2:+4.5",
-   "label": "Virginia Cavaliers +4.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.56,
-   "p_win": 0.6054,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+5.5": {
-   "id": "id1402762576881358|nfl-sp:2:+5.5",
-   "key": "nfl-sp:2:+5.5",
-   "label": "Virginia Cavaliers +5.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.57,
-   "p_win": 0.6004,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+6.5": {
-   "id": "id1402762576881358|nfl-sp:2:+6.5",
-   "key": "nfl-sp:2:+6.5",
-   "label": "Virginia Cavaliers +6.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.48,
-   "p_win": 0.6447,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+7.5": {
-   "id": "id1402762576881358|nfl-sp:2:+7.5",
-   "key": "nfl-sp:2:+7.5",
-   "label": "Virginia Cavaliers +7.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7118,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+8.5": {
-   "id": "id1402762576881358|nfl-sp:2:+8.5",
-   "key": "nfl-sp:2:+8.5",
-   "label": "Virginia Cavaliers +8.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.32,
-   "p_win": 0.7279,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-sp:2:+9.5": {
-   "id": "id1402762576881358|nfl-sp:2:+9.5",
-   "key": "nfl-sp:2:+9.5",
-   "label": "Virginia Cavaliers +9.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7512,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:22.5:over": {
-   "id": "id1402762576881358|nfl-tot:22.5:over",
-   "key": "nfl-tot:22.5:over",
-   "label": "Over 22.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.032,
-   "p_win": 0.9574,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:23.5:over": {
-   "id": "id1402762576881358|nfl-tot:23.5:over",
-   "key": "nfl-tot:23.5:over",
-   "label": "Over 23.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.043,
-   "p_win": 0.9453,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:24.5:over": {
-   "id": "id1402762576881358|nfl-tot:24.5:over",
-   "key": "nfl-tot:24.5:over",
-   "label": "Over 24.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.055,
-   "p_win": 0.9335,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:25.5:over": {
-   "id": "id1402762576881358|nfl-tot:25.5:over",
-   "key": "nfl-tot:25.5:over",
-   "label": "Over 25.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.06,
-   "p_win": 0.9288,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:26.5:over": {
-   "id": "id1402762576881358|nfl-tot:26.5:over",
-   "key": "nfl-tot:26.5:over",
-   "label": "Over 26.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.076,
-   "p_win": 0.9135,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:27.5:over": {
-   "id": "id1402762576881358|nfl-tot:27.5:over",
-   "key": "nfl-tot:27.5:over",
-   "label": "Over 27.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8827,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:28.5:over": {
-   "id": "id1402762576881358|nfl-tot:28.5:over",
-   "key": "nfl-tot:28.5:over",
-   "label": "Over 28.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8816,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:29.5:over": {
-   "id": "id1402762576881358|nfl-tot:29.5:over",
-   "key": "nfl-tot:29.5:over",
-   "label": "Over 29.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.13,
-   "p_win": 0.864,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:30.5:over": {
-   "id": "id1402762576881358|nfl-tot:30.5:over",
-   "key": "nfl-tot:30.5:over",
-   "label": "Over 30.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8298,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:31.5:over": {
-   "id": "id1402762576881358|nfl-tot:31.5:over",
-   "key": "nfl-tot:31.5:over",
-   "label": "Over 31.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8099,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:32.5:over": {
-   "id": "id1402762576881358|nfl-tot:32.5:over",
-   "key": "nfl-tot:32.5:over",
-   "label": "Over 32.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.21,
-   "p_win": 0.8018,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:33.5:over": {
-   "id": "id1402762576881358|nfl-tot:33.5:over",
-   "key": "nfl-tot:33.5:over",
-   "label": "Over 33.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.25,
-   "p_win": 0.772,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:34.5:over": {
-   "id": "id1402762576881358|nfl-tot:34.5:over",
-   "key": "nfl-tot:34.5:over",
-   "label": "Over 34.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7406,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:35.5:over": {
-   "id": "id1402762576881358|nfl-tot:35.5:over",
-   "key": "nfl-tot:35.5:over",
-   "label": "Over 35.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.31,
-   "p_win": 0.7341,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:36.5:over": {
-   "id": "id1402762576881358|nfl-tot:36.5:over",
-   "key": "nfl-tot:36.5:over",
-   "label": "Over 36.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.35,
-   "p_win": 0.7118,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:37.5:over": {
-   "id": "id1402762576881358|nfl-tot:37.5:over",
-   "key": "nfl-tot:37.5:over",
-   "label": "Over 37.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6585,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:38.5:over": {
-   "id": "id1402762576881358|nfl-tot:38.5:over",
-   "key": "nfl-tot:38.5:over",
-   "label": "Over 38.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.5,
-   "p_win": 0.6379,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:39.5:over": {
-   "id": "id1402762576881358|nfl-tot:39.5:over",
-   "key": "nfl-tot:39.5:over",
-   "label": "Over 39.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6253,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:45.5:under": {
-   "id": "id1402762576881358|nfl-tot:45.5:under",
-   "key": "nfl-tot:45.5:under",
-   "label": "Under 45.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.6,
-   "p_win": 0.5907,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:46.5:under": {
-   "id": "id1402762576881358|nfl-tot:46.5:under",
-   "key": "nfl-tot:46.5:under",
-   "label": "Under 46.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.58,
-   "p_win": 0.5971,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:47.5:under": {
-   "id": "id1402762576881358|nfl-tot:47.5:under",
-   "key": "nfl-tot:47.5:under",
-   "label": "Under 47.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.53,
-   "p_win": 0.6212,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:48.5:under": {
-   "id": "id1402762576881358|nfl-tot:48.5:under",
-   "key": "nfl-tot:48.5:under",
-   "label": "Under 48.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.48,
-   "p_win": 0.6447,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:49.5:under": {
-   "id": "id1402762576881358|nfl-tot:49.5:under",
-   "key": "nfl-tot:49.5:under",
-   "label": "Under 49.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6585,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:50.5:under": {
-   "id": "id1402762576881358|nfl-tot:50.5:under",
-   "key": "nfl-tot:50.5:under",
-   "label": "Under 50.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.39,
-   "p_win": 0.6886,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:51.5:under": {
-   "id": "id1402762576881358|nfl-tot:51.5:under",
-   "key": "nfl-tot:51.5:under",
-   "label": "Under 51.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.32,
-   "p_win": 0.7279,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:52.5:under": {
-   "id": "id1402762576881358|nfl-tot:52.5:under",
-   "key": "nfl-tot:52.5:under",
-   "label": "Under 52.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7395,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:53.5:under": {
-   "id": "id1402762576881358|nfl-tot:53.5:under",
-   "key": "nfl-tot:53.5:under",
-   "label": "Under 53.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.27,
-   "p_win": 0.7592,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:54.5:under": {
-   "id": "id1402762576881358|nfl-tot:54.5:under",
-   "key": "nfl-tot:54.5:under",
-   "label": "Under 54.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.23,
-   "p_win": 0.7864,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:55.5:under": {
-   "id": "id1402762576881358|nfl-tot:55.5:under",
-   "key": "nfl-tot:55.5:under",
-   "label": "Under 55.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8099,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:56.5:under": {
-   "id": "id1402762576881358|nfl-tot:56.5:under",
-   "key": "nfl-tot:56.5:under",
-   "label": "Under 56.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.18,
-   "p_win": 0.8231,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:57.5:under": {
-   "id": "id1402762576881358|nfl-tot:57.5:under",
-   "key": "nfl-tot:57.5:under",
-   "label": "Under 57.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.15,
-   "p_win": 0.8457,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:58.5:under": {
-   "id": "id1402762576881358|nfl-tot:58.5:under",
-   "key": "nfl-tot:58.5:under",
-   "label": "Under 58.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8713,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:59.5:under": {
-   "id": "id1402762576881358|nfl-tot:59.5:under",
-   "key": "nfl-tot:59.5:under",
-   "label": "Under 59.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8804,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:60.5:under": {
-   "id": "id1402762576881358|nfl-tot:60.5:under",
-   "key": "nfl-tot:60.5:under",
-   "label": "Under 60.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8911,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:61.5:under": {
-   "id": "id1402762576881358|nfl-tot:61.5:under",
-   "key": "nfl-tot:61.5:under",
-   "label": "Under 61.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.08,
-   "p_win": 0.9098,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881358|nfl-tot:62.5:under": {
-   "id": "id1402762576881358|nfl-tot:62.5:under",
-   "key": "nfl-tot:62.5:under",
-   "label": "Under 62.5 points",
-   "match": "Northwestern Wildcats v Virginia Cavaliers",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9183,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
    "result": null,
    "score": null
   },
@@ -65795,683 +64316,6 @@
    "result": null,
    "score": null
   },
-  "id1000003672201798|1x2:2": {
-   "id": "id1000003672201798|1x2:2",
-   "key": "1x2:2",
-   "label": "Glasgow Rangers to win",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.3,
-   "p_win": 0.7568,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003672201798|dc:12": {
-   "id": "id1000003672201798|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.14,
-   "p_win": 0.8438,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003672201798|dc:2X": {
-   "id": "id1000003672201798|dc:2X",
-   "key": "dc:2X",
-   "label": "Glasgow Rangers or draw",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.1,
-   "p_win": 0.9,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003672201798|dnb:2": {
-   "id": "id1000003672201798|dnb:2",
-   "key": "dnb:2",
-   "label": "Glasgow Rangers (draw no bet)",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.12,
-   "p_win": 0.768,
-   "p_void": 0.147,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003672201798|ou:0.5:over": {
-   "id": "id1000003672201798|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.02,
-   "p_win": 0.9719,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003672201798|ou:1.5:over": {
-   "id": "id1000003672201798|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.14,
-   "p_win": 0.8599,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003672201798|ou:4.5:under": {
-   "id": "id1000003672201798|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.28,
-   "p_win": 0.7581,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000003672201798|ts:2:yes": {
-   "id": "id1000003672201798|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Glasgow Rangers to score",
-   "match": "Kilmarnock FC v Glasgow Rangers",
-   "league": "Premiership",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "price": 1.062,
-   "p_win": 0.935,
-   "p_void": 0.0,
-   "fd": {
-    "div": "SC0",
-    "home": "Kilmarnock",
-    "away": "Rangers"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-ml:2": {
-   "id": "id1100013273720058|nba-ml:2",
-   "key": "nba-ml:2",
-   "label": "Portland Trail Blazers to win",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6747,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+10.5": {
-   "id": "id1100013273720058|nba-sp:1:+10.5",
-   "key": "nba-sp:1:+10.5",
-   "label": "Washington Wizards +10.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6585,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+11.5": {
-   "id": "id1100013273720058|nba-sp:1:+11.5",
-   "key": "nba-sp:1:+11.5",
-   "label": "Washington Wizards +11.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.38,
-   "p_win": 0.6919,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+12.5": {
-   "id": "id1100013273720058|nba-sp:1:+12.5",
-   "key": "nba-sp:1:+12.5",
-   "label": "Washington Wizards +12.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7233,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+13.5": {
-   "id": "id1100013273720058|nba-sp:1:+13.5",
-   "key": "nba-sp:1:+13.5",
-   "label": "Washington Wizards +13.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7521,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+15.5": {
-   "id": "id1100013273720058|nba-sp:1:+15.5",
-   "key": "nba-sp:1:+15.5",
-   "label": "Washington Wizards +15.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8099,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+20.5": {
-   "id": "id1100013273720058|nba-sp:1:+20.5",
-   "key": "nba-sp:1:+20.5",
-   "label": "Washington Wizards +20.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.09,
-   "p_win": 0.9009,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+25.5": {
-   "id": "id1100013273720058|nba-sp:1:+25.5",
-   "key": "nba-sp:1:+25.5",
-   "label": "Washington Wizards +25.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.035,
-   "p_win": 0.954,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+8.5": {
-   "id": "id1100013273720058|nba-sp:1:+8.5",
-   "key": "nba-sp:1:+8.5",
-   "label": "Washington Wizards +8.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.6,
-   "p_win": 0.5953,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:1:+9.5": {
-   "id": "id1100013273720058|nba-sp:1:+9.5",
-   "key": "nba-sp:1:+9.5",
-   "label": "Washington Wizards +9.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6253,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:2:+1.5": {
-   "id": "id1100013273720058|nba-sp:2:+1.5",
-   "key": "nba-sp:2:+1.5",
-   "label": "Portland Trail Blazers +1.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.34,
-   "p_win": 0.7176,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:2:+14.5": {
-   "id": "id1100013273720058|nba-sp:2:+14.5",
-   "key": "nba-sp:2:+14.5",
-   "label": "Portland Trail Blazers +14.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.035,
-   "p_win": 0.954,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:2:+2.5": {
-   "id": "id1100013273720058|nba-sp:2:+2.5",
-   "key": "nba-sp:2:+2.5",
-   "label": "Portland Trail Blazers +2.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.29,
-   "p_win": 0.7463,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:2:+4.5": {
-   "id": "id1100013273720058|nba-sp:2:+4.5",
-   "key": "nba-sp:2:+4.5",
-   "label": "Portland Trail Blazers +4.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8099,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:2:+9.5": {
-   "id": "id1100013273720058|nba-sp:2:+9.5",
-   "key": "nba-sp:2:+9.5",
-   "label": "Portland Trail Blazers +9.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.09,
-   "p_win": 0.9009,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:2:-1.5": {
-   "id": "id1100013273720058|nba-sp:2:-1.5",
-   "key": "nba-sp:2:-1.5",
-   "label": "Portland Trail Blazers -1.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.47,
-   "p_win": 0.6495,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-sp:2:-2.5": {
-   "id": "id1100013273720058|nba-sp:2:-2.5",
-   "key": "nba-sp:2:-2.5",
-   "label": "Portland Trail Blazers -2.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6253,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:198.5:over": {
-   "id": "id1100013273720058|nba-tot:198.5:over",
-   "key": "nba-tot:198.5:over",
-   "label": "Over 198.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.04,
-   "p_win": 0.9484,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:203.5:over": {
-   "id": "id1100013273720058|nba-tot:203.5:over",
-   "key": "nba-tot:203.5:over",
-   "label": "Over 203.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.09,
-   "p_win": 0.9009,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:208.5:over": {
-   "id": "id1100013273720058|nba-tot:208.5:over",
-   "key": "nba-tot:208.5:over",
-   "label": "Over 208.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8364,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:213.5:over": {
-   "id": "id1100013273720058|nba-tot:213.5:over",
-   "key": "nba-tot:213.5:over",
-   "label": "Over 213.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.31,
-   "p_win": 0.7348,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:215.5:over": {
-   "id": "id1100013273720058|nba-tot:215.5:over",
-   "key": "nba-tot:215.5:over",
-   "label": "Over 215.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.57,
-   "p_win": 0.6004,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:216.5:over": {
-   "id": "id1100013273720058|nba-tot:216.5:over",
-   "key": "nba-tot:216.5:over",
-   "label": "Over 216.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.44,
-   "p_win": 0.6627,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:217.5:over": {
-   "id": "id1100013273720058|nba-tot:217.5:over",
-   "key": "nba-tot:217.5:over",
-   "label": "Over 217.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.5,
-   "p_win": 0.6379,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:218.5:over": {
-   "id": "id1100013273720058|nba-tot:218.5:over",
-   "key": "nba-tot:218.5:over",
-   "label": "Over 218.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.54,
-   "p_win": 0.6163,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:219.5:over": {
-   "id": "id1100013273720058|nba-tot:219.5:over",
-   "key": "nba-tot:219.5:over",
-   "label": "Over 219.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.58,
-   "p_win": 0.5952,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:226.5:under": {
-   "id": "id1100013273720058|nba-tot:226.5:under",
-   "key": "nba-tot:226.5:under",
-   "label": "Under 226.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6767,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:227.5:under": {
-   "id": "id1100013273720058|nba-tot:227.5:under",
-   "key": "nba-tot:227.5:under",
-   "label": "Under 227.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.38,
-   "p_win": 0.6919,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:228.5:under": {
-   "id": "id1100013273720058|nba-tot:228.5:under",
-   "key": "nba-tot:228.5:under",
-   "label": "Under 228.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6253,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:229.5:under": {
-   "id": "id1100013273720058|nba-tot:229.5:under",
-   "key": "nba-tot:229.5:under",
-   "label": "Under 229.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6585,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:230.5:under": {
-   "id": "id1100013273720058|nba-tot:230.5:under",
-   "key": "nba-tot:230.5:under",
-   "label": "Under 230.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.4,
-   "p_win": 0.681,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:233.5:under": {
-   "id": "id1100013273720058|nba-tot:233.5:under",
-   "key": "nba-tot:233.5:under",
-   "label": "Under 233.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.29,
-   "p_win": 0.7463,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:238.5:under": {
-   "id": "id1100013273720058|nba-tot:238.5:under",
-   "key": "nba-tot:238.5:under",
-   "label": "Under 238.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8364,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:243.5:under": {
-   "id": "id1100013273720058|nba-tot:243.5:under",
-   "key": "nba-tot:243.5:under",
-   "label": "Under 243.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.09,
-   "p_win": 0.9009,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:248.5:under": {
-   "id": "id1100013273720058|nba-tot:248.5:under",
-   "key": "nba-tot:248.5:under",
-   "label": "Under 248.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.045,
-   "p_win": 0.9434,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1100013273720060|nba-ml:1": {
    "id": "id1100013273720060|nba-ml:1",
    "key": "nba-ml:1",
@@ -71092,51 +68936,6 @@
    "result": null,
    "score": null
   },
-  "id1100013273720058|nba-sp:2:-3.5": {
-   "id": "id1100013273720058|nba-sp:2:-3.5",
-   "key": "nba-sp:2:-3.5",
-   "label": "Portland Trail Blazers -3.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.6,
-   "p_win": 0.5945,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:224.5:under": {
-   "id": "id1100013273720058|nba-tot:224.5:under",
-   "key": "nba-tot:224.5:under",
-   "label": "Under 224.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6253,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1100013273720058|nba-tot:225.5:under": {
-   "id": "id1100013273720058|nba-tot:225.5:under",
-   "key": "nba-tot:225.5:under",
-   "label": "Under 225.5 points",
-   "match": "Washington Wizards v Portland Trail Blazers",
-   "league": "NBA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "price": 1.47,
-   "p_win": 0.6495,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1100013273720060|nba-tot:189.5:over": {
    "id": "id1100013273720060|nba-tot:189.5:over",
    "key": "nba-tot:189.5:over",
@@ -71906,20 +69705,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 6813,
-    "wins": 5082,
-    "p_sum": 4905.0495,
-    "implied_sum": 5380.5714,
-    "claimed_sum": -599.4213,
-    "return_sum": -372.88
+    "n": 6881,
+    "wins": 5127,
+    "p_sum": 4952.2479,
+    "implied_sum": 5429.9595,
+    "claimed_sum": -602.466,
+    "return_sum": -379.229
    },
    "flat": {
-    "n": 8165,
-    "wins": 6776,
-    "p_sum": 6793.9814,
-    "implied_sum": 6890.2005,
-    "claimed_sum": -114.6613,
-    "return_sum": -124.101
+    "n": 8235,
+    "wins": 6842,
+    "p_sum": 6855.7969,
+    "implied_sum": 6953.1792,
+    "claimed_sum": -115.9748,
+    "return_sum": -120.849
    },
    "some": {
     "n": 612,
@@ -71948,12 +69747,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2505,
-    "wins": 1928,
-    "p_sum": 1903.6511,
-    "implied_sum": 1962.4389,
-    "claimed_sum": -74.9391,
-    "return_sum": -40.27
+    "n": 2530,
+    "wins": 1948,
+    "p_sum": 1923.2757,
+    "implied_sum": 1982.6962,
+    "claimed_sum": -75.7536,
+    "return_sum": -40.777
    },
    "unknown": {
     "n": 43,
@@ -71996,54 +69795,54 @@
     "return_sum": 5.133
    },
    "own": {
-    "n": 484,
-    "wins": 361,
-    "p_sum": 391.9974,
-    "implied_sum": 402.87,
-    "claimed_sum": -13.8836,
-    "return_sum": -52.954
+    "n": 597,
+    "wins": 452,
+    "p_sum": 481.3867,
+    "implied_sum": 494.9795,
+    "claimed_sum": -17.4275,
+    "return_sum": -55.544
    }
   },
   "market": {
    "ou": {
-    "n": 1238,
-    "wins": 1031,
-    "p_sum": 1015.7629,
-    "implied_sum": 1036.9547,
-    "claimed_sum": -25.4464,
-    "return_sum": -6.657
+    "n": 1248,
+    "wins": 1040,
+    "p_sum": 1024.1675,
+    "implied_sum": 1045.521,
+    "claimed_sum": -25.6407,
+    "return_sum": -6.077
    },
    "dnb": {
-    "n": 84,
-    "wins": 70,
-    "p_sum": 58.6167,
-    "implied_sum": 71.448,
-    "claimed_sum": -15.3398,
-    "return_sum": -1.886
+    "n": 85,
+    "wins": 71,
+    "p_sum": 59.5171,
+    "implied_sum": 72.3409,
+    "claimed_sum": -15.3314,
+    "return_sum": -1.766
    },
    "ah": {
-    "n": 467,
-    "wins": 381,
-    "p_sum": 378.1098,
-    "implied_sum": 390.8657,
-    "claimed_sum": -15.5004,
-    "return_sum": -10.641
+    "n": 471,
+    "wins": 385,
+    "p_sum": 381.2945,
+    "implied_sum": 394.1711,
+    "claimed_sum": -15.6613,
+    "return_sum": -9.691
    },
    "ts": {
-    "n": 615,
-    "wins": 470,
-    "p_sum": 477.2841,
-    "implied_sum": 491.0841,
-    "claimed_sum": -17.6614,
-    "return_sum": -24.208
+    "n": 620,
+    "wins": 475,
+    "p_sum": 481.4197,
+    "implied_sum": 495.3479,
+    "claimed_sum": -17.8134,
+    "return_sum": -23.275
    },
    "1x2": {
-    "n": 79,
-    "wins": 53,
-    "p_sum": 56.086,
-    "implied_sum": 56.6039,
-    "claimed_sum": -0.7477,
-    "return_sum": -5.3
+    "n": 81,
+    "wins": 54,
+    "p_sum": 57.5095,
+    "implied_sum": 58.0488,
+    "claimed_sum": -0.7772,
+    "return_sum": -6.0
    },
    "btts": {
     "n": 2,
@@ -72054,12 +69853,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 159,
-    "wins": 115,
-    "p_sum": 117.7781,
-    "implied_sum": 125.0666,
-    "claimed_sum": -9.0917,
-    "return_sum": -12.991
+    "n": 165,
+    "wins": 120,
+    "p_sum": 122.6063,
+    "implied_sum": 130.1013,
+    "claimed_sum": -9.3418,
+    "return_sum": -13.041
    },
    "nfl-ml": {
     "n": 79,
@@ -72070,20 +69869,20 @@
     "return_sum": 1.412
    },
    "nfl-sp": {
-    "n": 3572,
-    "wins": 2955,
-    "p_sum": 2932.2111,
-    "implied_sum": 2977.6922,
-    "claimed_sum": -56.4105,
-    "return_sum": -23.369
+    "n": 3608,
+    "wins": 2989,
+    "p_sum": 2962.004,
+    "implied_sum": 3008.289,
+    "claimed_sum": -57.4207,
+    "return_sum": -19.351
    },
    "nfl-tot": {
-    "n": 3608,
-    "wins": 2917,
-    "p_sum": 2936.1921,
-    "implied_sum": 2978.2336,
-    "claimed_sum": -51.7915,
-    "return_sum": -66.768
+    "n": 3644,
+    "wins": 2947,
+    "p_sum": 2964.584,
+    "implied_sum": 3007.5073,
+    "claimed_sum": -52.9311,
+    "return_sum": -66.161
    },
    "rush_yds": {
     "n": 1122,
@@ -72110,28 +69909,28 @@
     "return_sum": -75.169
    },
    "nba-ml": {
-    "n": 4,
+    "n": 5,
     "wins": 3,
-    "p_sum": 2.5786,
-    "implied_sum": 2.6784,
-    "claimed_sum": -0.1486,
-    "return_sum": 0.44
+    "p_sum": 3.2533,
+    "implied_sum": 3.3876,
+    "claimed_sum": -0.1973,
+    "return_sum": -0.56
    },
    "nba-sp": {
-    "n": 110,
-    "wins": 84,
-    "p_sum": 87.3718,
-    "implied_sum": 89.9709,
-    "claimed_sum": -3.4165,
-    "return_sum": -6.704
+    "n": 127,
+    "wins": 94,
+    "p_sum": 100.081,
+    "implied_sum": 103.1198,
+    "claimed_sum": -4.0158,
+    "return_sum": -10.784
    },
    "nba-tot": {
-    "n": 148,
-    "wins": 112,
-    "p_sum": 115.2994,
-    "implied_sum": 119.0277,
-    "claimed_sum": -4.9316,
-    "return_sum": -10.146
+    "n": 168,
+    "wins": 124,
+    "p_sum": 129.8676,
+    "implied_sum": 134.1579,
+    "claimed_sum": -5.7136,
+    "return_sum": -14.621
    }
   }
  },
@@ -96735,6 +94534,294 @@
   "id1400003171516178|nfl-prop:rec_yds:00-0040730:29.5:over": {
    "r": "won",
    "k": "2026-12-25T21:30:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+1.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+10.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+11.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+12.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+13.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+14.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+15.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+16.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+17.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+2.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+3.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+4.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+5.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+6.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+7.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+8.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:1:+9.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+10.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+11.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+12.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+13.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+14.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+15.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+16.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+17.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+18.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+19.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+20.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+21.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+22.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+4.5": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+5.5": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+6.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+7.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+8.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-sp:2:+9.5": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:22.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:23.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:24.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:25.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:26.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:27.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:28.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:29.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:30.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:31.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:32.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:33.5:over": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:34.5:over": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:35.5:over": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:36.5:over": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:37.5:over": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:38.5:over": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:39.5:over": {
+   "r": "lost",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:45.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:46.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:47.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:48.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:49.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:50.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:51.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:52.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:53.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:54.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:55.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:56.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:57.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:58.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:59.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:60.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:61.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881358|nfl-tot:62.5:under": {
+   "r": "won",
+   "k": "2026-12-26T17:00:00Z"
   }
  }
 }
