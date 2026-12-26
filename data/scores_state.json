@@ -2126,12 +2126,12 @@
    "at": "2026-12-26T18:25:35Z"
   },
   "id1402762576881358": {
-   "s": "LIVE",
+   "s": "HT",
    "min": null,
    "h": 7,
    "a": 7,
    "src": "es",
-   "at": "2026-12-26T18:25:35Z"
+   "at": "2026-12-26T18:30:39Z"
   },
   "id1000001772221526": {
    "s": "HT",
@@ -2447,19 +2447,19 @@
   },
   "id1000003672201798": {
    "s": "LIVE",
-   "min": 40,
+   "min": 45,
    "h": 0,
    "a": 2,
    "src": "es",
-   "at": "2026-12-26T18:25:35Z"
+   "at": "2026-12-26T18:30:39Z"
   },
   "id1100013273720058": {
    "s": "LIVE",
    "min": null,
-   "h": 22,
-   "a": 15,
+   "h": 27,
+   "a": 19,
    "src": "es",
-   "at": "2026-12-26T18:25:35Z"
+   "at": "2026-12-26T18:30:39Z"
   }
  },
  "budget": {
@@ -2476,16 +2476,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T18:25:35Z"
+   "at": "2026-12-26T18:30:39Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T18:25:35Z"
+   "at": "2026-12-26T18:30:39Z"
   }
  },
- "last_called_at": "2026-12-26T18:25:35Z",
+ "last_called_at": "2026-12-26T18:30:39Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3819,8 +3819,8 @@
   "id1500076975517006": {}
  },
  "last_log": {
-  "at": "2026-12-26T18:25:35Z",
-  "want": 113,
+  "at": "2026-12-26T18:30:39Z",
+  "want": 62,
   "live": true,
   "called": true,
   "calls": [
@@ -3835,20 +3835,6 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/eng.2",
-    "status": 200,
-    "error": "",
-    "results": 12
-   },
-   {
-    "feed": "espn",
-    "endpoint": "soccer/eng.1",
-    "status": 200,
-    "error": "",
-    "results": 7
-   },
-   {
-    "feed": "espn",
     "endpoint": "football/college-football",
     "status": 200,
     "error": "",
@@ -3856,17 +3842,10 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/eng.3",
+    "endpoint": "soccer/eng.1",
     "status": 200,
     "error": "",
-    "results": 12
-   },
-   {
-    "feed": "espn",
-    "endpoint": "soccer/eng.4",
-    "status": 200,
-    "error": "",
-    "results": 12
+    "results": 7
    },
    {
     "feed": "espn",
@@ -3890,12 +3869,12 @@
     "results": 8
    }
   ],
-  "changed": 56,
+  "changed": 3,
   "coverage": {
-   "checked": 113,
+   "checked": 62,
    "api_football": 0,
-   "football_data": 15,
-   "espn": 56,
+   "football_data": 1,
+   "espn": 5,
    "unmatched": [
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
     "LG Sakers v Daegu Pegasus (Korean KBL)",
@@ -3955,8 +3934,7 @@
     "Coventry Blaze v Cardiff Devils (Elite League)",
     "Czechia U20 v Norway U20 (World Juniors)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-26T00:41:28Z"
 }
