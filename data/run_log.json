@@ -1,85 +1,111 @@
 {
- "started_at": "2026-12-25T18:46:06Z",
+ "started_at": "2026-12-26T11:39:28Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): Australian NBL, A-League, Japan Rugby League One, Indonesian Super League"
+  "Not priced this time (saving requests): United Rugby Championship, Prem Rugby, Japan B League, German BBL, Finnish Liiga, Elite League, Czech Extraliga, French LNB, Italian Serie A (basketball), Swedish SHL, ABA League, Turkish Super Lig (basketball), World Juniors, Korean KBL, Spengler Cup, Australian NBL, Pro League, ICE Hockey League, Polish PLK, Italian SuperLega, Polish PlusLiga, Lithuanian LKL, Moroccan Botola, Japan Rugby League One, Championship, Super Smash, Serie B, Cymru Premier, Thai League 1, Tunisian Ligue 1, NI Premiership, Indonesian Super League, Israel State Cup, League One, League Two, Algerian Ligue 1, World Darts, Big Bash, Spanish ACB, Greek Basket League, Top 14, German DEL, Chinese CBA, A-League, Liga Portugal, Super League Basketball, Egyptian Premier League"
  ],
  "plan": {
-  "slot": "teatime",
+  "slot": "morning",
   "fetch": true,
-  "old_prices_dropped": 0,
-  "allowance": 2,
-  "remaining": 35,
-  "used_today": 6,
+  "old_prices_dropped": 255,
+  "allowance": 5,
+  "remaining": 33,
+  "used_today": 0,
   "groups": [
    [
-    "NFL",
+    "Championship",
+    "League One",
+    "League Two",
+    "Premier League",
+    "NFL"
+   ],
+   [
+    "Premiership",
+    "National League",
+    "NHL",
     "NBA",
-    "Big Bash",
-    "Japan B League",
-    "Korean KBL"
+    "College bowls"
    ]
   ],
-  "planned_calls": 2
+  "planned_calls": 4
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 215,
-  "remaining": 35
+  "used": 217,
+  "remaining": 33
  },
  "nfl": {
-  "prop_legs": 186,
-  "projections": 360
+  "prop_legs": 187,
+  "projections": 330
  },
- "builder_seconds": 0.1,
- "fixtures": 108,
- "legs": 2775,
- "slips": 25,
+ "builder_seconds": 0.06,
+ "fixtures": 122,
+ "legs": 2957,
+ "slips": 26,
  "books": [
-  "bet365",
-  "williamhill",
-  "paddypower",
-  "ladbrokes",
-  "unibet",
-  "betfair-ex"
+  "bet365"
  ],
- "model_fixtures": 20,
+ "model_fixtures": 62,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.36,
+   "seconds": 0.44,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "31,132,2478,1502,1540",
+    "tournamentIds": "18,24,25,17,31",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.49,
+   "seconds": 0.7,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "31,132,2478,1502,1540",
+    "tournamentIds": "18,24,25,17,31",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.84,
+   "seconds": 1.1,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "36,173,234,132,27625",
+    "bookmaker": "pinnacle",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.63,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "36,173,234,132,27625",
+    "bookmaker": "bet365",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.83,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-25T18:46:25Z"
+ "finished_at": "2026-12-26T11:40:10Z"
 }
