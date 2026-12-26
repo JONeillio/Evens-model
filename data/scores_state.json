@@ -2481,9 +2481,9 @@
    "s": "LIVE",
    "min": null,
    "h": 7,
-   "a": 21,
+   "a": 28,
    "src": "es",
-   "at": "2026-12-26T22:30:46Z"
+   "at": "2026-12-26T22:50:57Z"
   },
   "id1400003171516200": {
    "s": "LIVE",
@@ -2504,18 +2504,18 @@
   "id1100013273720062": {
    "s": "LIVE",
    "min": null,
-   "h": 21,
-   "a": 38,
+   "h": 28,
+   "a": 40,
    "src": "es",
-   "at": "2026-12-26T22:45:54Z"
+   "at": "2026-12-26T22:50:57Z"
   },
   "id1402762576881364": {
    "s": "LIVE",
    "min": null,
-   "h": 0,
+   "h": 6,
    "a": 0,
    "src": "es",
-   "at": "2026-12-26T22:45:54Z"
+   "at": "2026-12-26T22:50:57Z"
   }
  },
  "budget": {
@@ -2532,16 +2532,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T22:45:54Z"
+   "at": "2026-12-26T22:50:57Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T22:45:54Z"
+   "at": "2026-12-26T22:50:57Z"
   }
  },
- "last_called_at": "2026-12-26T22:45:54Z",
+ "last_called_at": "2026-12-26T22:50:57Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3905,11 +3905,18 @@
   "id1500076975516986": {},
   "id1402762576881364": {
    "es": "401874420"
-  }
+  },
+  "id1500023472910064": {
+   "es": "401892994"
+  },
+  "id1100013273720064": {
+   "es": "401910190"
+  },
+  "id1500076975517004": {}
  },
  "last_log": {
-  "at": "2026-12-26T22:45:54Z",
-  "want": 75,
+  "at": "2026-12-26T22:50:57Z",
+  "want": 77,
   "live": true,
   "called": true,
   "calls": [
@@ -3938,6 +3945,13 @@
    },
    {
     "feed": "espn",
+    "endpoint": "hockey/nhl",
+    "status": 200,
+    "error": "",
+    "results": 11
+   },
+   {
+    "feed": "espn",
     "endpoint": "soccer/eng.5",
     "status": 200,
     "error": "",
@@ -3951,12 +3965,12 @@
     "results": 8
    }
   ],
-  "changed": 5,
+  "changed": 3,
   "coverage": {
-   "checked": 75,
+   "checked": 77,
    "api_football": 0,
    "football_data": 0,
-   "espn": 7,
+   "espn": 8,
    "unmatched": [
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
     "LG Sakers v Daegu Pegasus (Korean KBL)",
@@ -4025,10 +4039,10 @@
     "Frolunda HC v US Collegiate Selects (Spengler Cup)",
     "ASVEL Lyon-Villeurbanne v JDA Dijon Basket (French LNB)",
     "Scaligera Basket Verona v Reyer Venezia (Italian Serie A (basketball))",
-    "Sweden U20 v Finland U20 (World Juniors)"
+    "Sweden U20 v Finland U20 (World Juniors)",
+    "Canada U20 v Switzerland U20 (World Juniors)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-26T00:41:28Z"
 }
