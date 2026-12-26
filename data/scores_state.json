@@ -1726,12 +1726,12 @@
    "at": "2026-12-26T14:24:38Z"
   },
   "id1000017372740958": {
-   "s": "LIVE",
-   "min": 90,
+   "s": "FT",
+   "min": null,
    "h": 1,
    "a": 2,
    "src": "es",
-   "at": "2026-12-26T14:19:35Z"
+   "at": "2026-12-26T14:29:40Z"
   },
   "id1000017372740964": {
    "s": "FT",
@@ -1756,16 +1756,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T14:24:38Z"
+   "at": "2026-12-26T14:29:40Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T14:24:38Z"
+   "at": "2026-12-26T14:29:40Z"
   }
  },
- "last_called_at": "2026-12-26T14:24:38Z",
+ "last_called_at": "2026-12-26T14:29:40Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2903,8 +2903,8 @@
   }
  },
  "last_log": {
-  "at": "2026-12-26T14:24:38Z",
-  "want": 52,
+  "at": "2026-12-26T14:29:40Z",
+  "want": 48,
   "live": true,
   "called": true,
   "calls": [
@@ -2919,32 +2919,18 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/eng.2",
-    "status": 200,
-    "error": "",
-    "results": 12
-   },
-   {
-    "feed": "espn",
-    "endpoint": "soccer/eng.1",
-    "status": 200,
-    "error": "",
-    "results": 7
-   },
-   {
-    "feed": "espn",
     "endpoint": "soccer/eng.5",
     "status": 200,
     "error": "",
     "results": 12
    }
   ],
-  "changed": 4,
+  "changed": 1,
   "coverage": {
-   "checked": 52,
+   "checked": 48,
    "api_football": 0,
-   "football_data": 3,
-   "espn": 5,
+   "football_data": 0,
+   "espn": 1,
    "unmatched": [
     "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
