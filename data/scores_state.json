@@ -1268,7 +1268,7 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T06:44:58Z"
+   "at": "2026-12-26T06:50:01Z"
   },
   "espn": {
    "ok": true,
@@ -1277,7 +1277,7 @@
    "at": "2026-12-26T06:39:54Z"
   }
  },
- "last_called_at": "2026-12-26T06:44:58Z",
+ "last_called_at": "2026-12-26T06:50:01Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2383,7 +2383,7 @@
   "id1100150272696548": {}
  },
  "last_log": {
-  "at": "2026-12-26T06:44:58Z",
+  "at": "2026-12-26T06:50:01Z",
   "want": 36,
   "live": true,
   "called": true,
