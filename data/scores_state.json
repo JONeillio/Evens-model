@@ -1602,6 +1602,278 @@
    "country": "USA",
    "kickoff": "2026-12-29T01:15:00Z",
    "league_id": 31
+  },
+  "id1100015674295896": {
+   "home": "Paris Basketball",
+   "away": "Saint Quentin",
+   "league": "French LNB",
+   "country": "France",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league_id": 156
+  },
+  "id1100015674295898": {
+   "home": "Roanne Chorale",
+   "away": "Elan Chalon",
+   "league": "French LNB",
+   "country": "France",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league_id": 156
+  },
+  "id1100022773451950": {
+   "home": "Riesen Ludwigsburg",
+   "away": "Skyliners Frankfurt",
+   "league": "German BBL",
+   "country": "Germany",
+   "kickoff": "2026-12-26T17:30:00Z",
+   "league_id": 227
+  },
+  "id1500144272730972": {
+   "home": "Coventry Blaze",
+   "away": "Cardiff Devils",
+   "league": "Elite League",
+   "country": "Britain",
+   "kickoff": "2026-12-26T18:00:00Z",
+   "league_id": 1442
+  },
+  "id1500076975517006": {
+   "home": "Czechia U20",
+   "away": "Norway U20",
+   "league": "World Juniors",
+   "country": "World",
+   "kickoff": "2026-12-26T18:00:00Z",
+   "league_id": 769
+  },
+  "id1500144272730970": {
+   "home": "Belfast Giants",
+   "away": "Glasgow Clan",
+   "league": "Elite League",
+   "country": "Britain",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "league_id": 1442
+  },
+  "id1500144272730974": {
+   "home": "Fife Flyers",
+   "away": "Dundee Stars",
+   "league": "Elite League",
+   "country": "Britain",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "league_id": 1442
+  },
+  "id1500144272730976": {
+   "home": "Manchester Storm",
+   "away": "Guildford Flames",
+   "league": "Elite League",
+   "country": "Britain",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "league_id": 1442
+  },
+  "id1100022773451952": {
+   "home": "Mitteldeutscher BC",
+   "away": "Niners Chemnitz",
+   "league": "German BBL",
+   "country": "Germany",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "league_id": 227
+  },
+  "id1100022773451954": {
+   "home": "Rasta Vechta",
+   "away": "Baskets Bonn",
+   "league": "German BBL",
+   "country": "Germany",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "league_id": 227
+  },
+  "id1100026273432234": {
+   "home": "Virtus Bologna",
+   "away": "Derthona Basket",
+   "league": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "kickoff": "2026-12-26T19:00:00Z",
+   "league_id": 262
+  },
+  "id1500048172119450": {
+   "home": "Frolunda HC",
+   "away": "US Collegiate Selects",
+   "league": "Spengler Cup",
+   "country": "Switzerland",
+   "kickoff": "2026-12-26T19:15:00Z",
+   "league_id": 481
+  },
+  "id1100015674295902": {
+   "home": "ASVEL Lyon-Villeurbanne",
+   "away": "JDA Dijon Basket",
+   "league": "French LNB",
+   "country": "France",
+   "kickoff": "2026-12-26T19:30:00Z",
+   "league_id": 156
+  },
+  "id1100026273432238": {
+   "home": "Scaligera Basket Verona",
+   "away": "Reyer Venezia",
+   "league": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "kickoff": "2026-12-26T19:30:00Z",
+   "league_id": 262
+  },
+  "id1500076975516986": {
+   "home": "Sweden U20",
+   "away": "Finland U20",
+   "league": "World Juniors",
+   "country": "World",
+   "kickoff": "2026-12-26T20:30:00Z",
+   "league_id": 769
+  },
+  "id1500076975517004": {
+   "home": "Canada U20",
+   "away": "Switzerland U20",
+   "league": "World Juniors",
+   "country": "World",
+   "kickoff": "2026-12-26T23:00:00Z",
+   "league_id": 769
+  },
+  "id1500076975516984": {
+   "home": "USA U20",
+   "away": "Germany U20",
+   "league": "World Juniors",
+   "country": "World",
+   "kickoff": "2026-12-27T01:30:00Z",
+   "league_id": 769
+  },
+  "id1100026273432248": {
+   "home": "APU Udine",
+   "away": "Napoli Basket",
+   "league": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "kickoff": "2026-12-27T11:00:00Z",
+   "league_id": 262
+  },
+  "id1100051973495612": {
+   "home": "Karsiyaka Basket",
+   "away": "Tofas SK Bursa",
+   "league": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "kickoff": "2026-12-27T12:30:00Z",
+   "league_id": 519
+  },
+  "id1100022773451956": {
+   "home": "Hamburg Towers",
+   "away": "Alba Berlin",
+   "league": "German BBL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T14:00:00Z",
+   "league_id": 227
+  },
+  "id1100015674295888": {
+   "home": "Boulazac Basket Dordogne",
+   "away": "Nanterre 92",
+   "league": "French LNB",
+   "country": "France",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 156
+  },
+  "id1100015674295892": {
+   "home": "BCM Gravelines Dunkerque",
+   "away": "Elan Bearnais Pau-Lacq-Orthez",
+   "league": "French LNB",
+   "country": "France",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 156
+  },
+  "id1100026273432240": {
+   "home": "Olimpia Milano",
+   "away": "Maxima Roma",
+   "league": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 262
+  },
+  "id1100051973495618": {
+   "home": "Bordo BK",
+   "away": "Esenler Erokspor",
+   "league": "Turkish Super Lig (basketball)",
+   "country": "Turkey",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 519
+  },
+  "id1100015674295890": {
+   "home": "JL Bourg Basket",
+   "away": "Limoges CSP",
+   "league": "French LNB",
+   "country": "France",
+   "kickoff": "2026-12-27T15:30:00Z",
+   "league_id": 156
+  },
+  "id1100022773451958": {
+   "home": "Medipolis SC Jena",
+   "away": "Baskets Oldenburg",
+   "league": "German BBL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T15:30:00Z",
+   "league_id": 227
+  },
+  "id1100026273432242": {
+   "home": "Pallacanestro Trieste 2004",
+   "away": "Aquila Basket Trento",
+   "league": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "kickoff": "2026-12-27T16:00:00Z",
+   "league_id": 262
+  },
+  "id1100026273432246": {
+   "home": "Pallacanestro Varese",
+   "away": "Universo Treviso Basket",
+   "league": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "kickoff": "2026-12-27T16:30:00Z",
+   "league_id": 262
+  },
+  "id1100022773451960": {
+   "home": "Bamberg Baskets",
+   "away": "Wurzburg Baskets",
+   "league": "German BBL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T17:00:00Z",
+   "league_id": 227
+  },
+  "id1100015674295894": {
+   "home": "Le Mans Sarthe Basket",
+   "away": "Cholet Basket",
+   "league": "French LNB",
+   "country": "France",
+   "kickoff": "2026-12-27T17:30:00Z",
+   "league_id": 156
+  },
+  "id1100026273432244": {
+   "home": "Basket Scafati 1969",
+   "away": "Pallacanestro Reggiana",
+   "league": "Italian Serie A (basketball)",
+   "country": "Italy",
+   "kickoff": "2026-12-27T17:30:00Z",
+   "league_id": 262
+  },
+  "id1500076975517010": {
+   "home": "Latvia U20",
+   "away": "Czechia U20",
+   "league": "World Juniors",
+   "country": "World",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 769
+  },
+  "id1500076975516990": {
+   "home": "Slovakia U20",
+   "away": "Sweden U20",
+   "league": "World Juniors",
+   "country": "World",
+   "kickoff": "2026-12-27T20:30:00Z",
+   "league_id": 769
+  },
+  "id1500076975516988": {
+   "home": "Germany U20",
+   "away": "Finland U20",
+   "league": "World Juniors",
+   "country": "World",
+   "kickoff": "2026-12-28T01:30:00Z",
+   "league_id": 769
   }
  },
  "scores": {
@@ -1740,6 +2012,454 @@
    "a": 0,
    "src": "es",
    "at": "2026-12-26T14:24:38Z"
+  },
+  "id1000001872340200": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340204": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340206": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340208": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340210": {
+   "s": "FT",
+   "min": null,
+   "h": 4,
+   "a": 4,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340212": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340214": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340218": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340220": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001872340222": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001772221522": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 2,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001772221524": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 4,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001772221528": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001772221534": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1402762576881358": {
+   "s": "LIVE",
+   "min": null,
+   "h": 7,
+   "a": 7,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000001772221526": {
+   "s": "HT",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341502": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341504": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341506": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341508": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341510": {
+   "s": "FT",
+   "min": null,
+   "h": 4,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341512": {
+   "s": "FT",
+   "min": null,
+   "h": 5,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341514": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341516": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341518": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341520": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341522": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002472341524": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342502": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342504": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342506": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342508": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342510": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342512": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342514": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342516": {
+   "s": "FT",
+   "min": null,
+   "h": 5,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342518": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342520": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342522": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000002572342524": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740960": {
+   "s": "PST",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740962": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740966": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740968": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740970": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740972": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 4,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740974": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740976": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740978": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000017372740980": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000003672201790": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000003672201792": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000003672201794": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000003672201800": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1000003672201798": {
+   "s": "LIVE",
+   "min": 40,
+   "h": 0,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
+  },
+  "id1100013273720058": {
+   "s": "LIVE",
+   "min": null,
+   "h": 22,
+   "a": 15,
+   "src": "es",
+   "at": "2026-12-26T18:25:35Z"
   }
  },
  "budget": {
@@ -1756,16 +2476,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T14:29:40Z"
+   "at": "2026-12-26T18:25:35Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T14:29:40Z"
+   "at": "2026-12-26T18:25:35Z"
   }
  },
- "last_called_at": "2026-12-26T14:29:40Z",
+ "last_called_at": "2026-12-26T18:25:35Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2900,18 +3620,214 @@
   },
   "id1000017372740964": {
    "es": "401889132"
-  }
+  },
+  "id1100023574132014": {},
+  "id1000001872340200": {
+   "fd": "562028",
+   "es": "401880076"
+  },
+  "id1000001872340204": {
+   "fd": "562033",
+   "es": "401880074"
+  },
+  "id1000001872340206": {
+   "fd": "562036",
+   "es": "401880073"
+  },
+  "id1000001872340208": {
+   "fd": "562034",
+   "es": "401880072"
+  },
+  "id1000001872340210": {
+   "fd": "562027",
+   "es": "401880071"
+  },
+  "id1000001872340212": {
+   "fd": "562035",
+   "es": "401880070"
+  },
+  "id1000001872340214": {
+   "fd": "562031",
+   "es": "401880069"
+  },
+  "id1000001872340218": {
+   "fd": "562032",
+   "es": "401879680"
+  },
+  "id1000001872340220": {
+   "fd": "562029",
+   "es": "401879679"
+  },
+  "id1000001872340222": {
+   "fd": "562030",
+   "es": "401879678"
+  },
+  "id1000001772221522": {
+   "fd": "560705",
+   "es": "401879197"
+  },
+  "id1000001772221524": {
+   "fd": "560708",
+   "es": "401878734"
+  },
+  "id1000001772221528": {
+   "fd": "560711",
+   "es": "401879196"
+  },
+  "id1000001772221534": {
+   "fd": "560709",
+   "es": "401878731"
+  },
+  "id1000037076189650": {},
+  "id1000093777867126": {},
+  "id1402762576881358": {
+   "es": "401874417"
+  },
+  "id1100023574131824": {},
+  "id1000001772221526": {
+   "fd": "560710",
+   "es": "401878733"
+  },
+  "id1000037076189646": {},
+  "id1000093777867128": {},
+  "id1100051973495616": {},
+  "id1100051973495610": {},
+  "id1000002472341502": {
+   "es": "401880049"
+  },
+  "id1000002472341504": {
+   "es": "401880048"
+  },
+  "id1000002472341506": {
+   "es": "401880047"
+  },
+  "id1000002472341508": {
+   "es": "401880046"
+  },
+  "id1000002472341510": {
+   "es": "401880045"
+  },
+  "id1000002472341512": {
+   "es": "401880044"
+  },
+  "id1000002472341514": {
+   "es": "401880043"
+  },
+  "id1000002472341516": {
+   "es": "401880042"
+  },
+  "id1000002472341518": {
+   "es": "401880041"
+  },
+  "id1000002472341520": {
+   "es": "401880040"
+  },
+  "id1000002472341522": {
+   "es": "401880039"
+  },
+  "id1000002472341524": {
+   "es": "401880038"
+  },
+  "id1000002572342502": {
+   "es": "401880700"
+  },
+  "id1000002572342504": {
+   "es": "401880699"
+  },
+  "id1000002572342506": {
+   "es": "401880698"
+  },
+  "id1000002572342508": {
+   "es": "401880697"
+  },
+  "id1000002572342510": {
+   "es": "401880696"
+  },
+  "id1000002572342512": {
+   "es": "401880695"
+  },
+  "id1000002572342514": {
+   "es": "401880694"
+  },
+  "id1000002572342516": {
+   "es": "401880693"
+  },
+  "id1000002572342518": {
+   "es": "401880692"
+  },
+  "id1000002572342520": {
+   "es": "401880691"
+  },
+  "id1000002572342522": {
+   "es": "401880690"
+  },
+  "id1000002572342524": {
+   "es": "401880689"
+  },
+  "id1000017372740960": {
+   "es": "401889134"
+  },
+  "id1000017372740962": {
+   "es": "401889133"
+  },
+  "id1000017372740966": {
+   "es": "401889131"
+  },
+  "id1000017372740968": {
+   "es": "401889130"
+  },
+  "id1000017372740970": {
+   "es": "401889129"
+  },
+  "id1000017372740972": {
+   "es": "401889128"
+  },
+  "id1000017372740974": {
+   "es": "401889127"
+  },
+  "id1000017372740976": {
+   "es": "401889126"
+  },
+  "id1000017372740978": {
+   "es": "401889411"
+  },
+  "id1000017372740980": {
+   "es": "401889125"
+  },
+  "id1000003672201790": {
+   "es": "401878302"
+  },
+  "id1000003672201792": {
+   "es": "401878301"
+  },
+  "id1000003672201794": {
+   "es": "401878300"
+  },
+  "id1000003672201800": {
+   "es": "401878297"
+  },
+  "id1000003672201798": {
+   "es": "401878298"
+  },
+  "id1100013273720058": {
+   "es": "401910187"
+  },
+  "id1100015674295896": {},
+  "id1100015674295898": {},
+  "id1100022773451950": {},
+  "id1500144272730972": {},
+  "id1500076975517006": {}
  },
  "last_log": {
-  "at": "2026-12-26T14:29:40Z",
-  "want": 48,
+  "at": "2026-12-26T18:25:35Z",
+  "want": 113,
   "live": true,
   "called": true,
   "calls": [
    {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-24",
+    "from": "2026-12-25",
     "to": "2026-12-27",
     "status": 200,
     "error": "",
@@ -2919,22 +3835,68 @@
    },
    {
     "feed": "espn",
+    "endpoint": "soccer/eng.2",
+    "status": 200,
+    "error": "",
+    "results": 12
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/eng.1",
+    "status": 200,
+    "error": "",
+    "results": 7
+   },
+   {
+    "feed": "espn",
+    "endpoint": "football/college-football",
+    "status": 200,
+    "error": "",
+    "results": 5
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/eng.3",
+    "status": 200,
+    "error": "",
+    "results": 12
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/eng.4",
+    "status": 200,
+    "error": "",
+    "results": 12
+   },
+   {
+    "feed": "espn",
     "endpoint": "soccer/eng.5",
     "status": 200,
     "error": "",
     "results": 12
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/sco.1",
+    "status": 200,
+    "error": "",
+    "results": 5
+   },
+   {
+    "feed": "espn",
+    "endpoint": "basketball/nba",
+    "status": 200,
+    "error": "",
+    "results": 8
    }
   ],
-  "changed": 1,
+  "changed": 56,
   "coverage": {
-   "checked": 48,
+   "checked": 113,
    "api_football": 0,
-   "football_data": 0,
-   "espn": 1,
+   "football_data": 15,
+   "espn": 56,
    "unmatched": [
-    "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
-    "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
-    "Raja Casablanca Athletic v Wydad AC (Moroccan Botola)",
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
     "LG Sakers v Daegu Pegasus (Korean KBL)",
     "Seoul SK Knights v Samsung Thunders (Korean KBL)",
@@ -2962,8 +3924,16 @@
     "Bahcesehir Koleji v Trabzonspor Basketbol (Turkish Super Lig (basketball))",
     "Tasmania Jackjumpers v SE Melbourne Phoenix (Australian NBL)",
     "Bnei Sakhnin FC v Hapoel Be`er Sheva FC (Israel State Cup)",
+    "FC Universitatea Cluj v KK Partizan Belgrade (ABA League)",
+    "Maccabi Haifa FC v Hapoel Ra`anana FC (Israel State Cup)",
+    "Union Touarga v Renaissance Zemamra (Moroccan Botola)",
+    "Buducnost Podgorica v KK FMP Belgrade (ABA League)",
+    "Beitar Jerusalem FC v MS Ashdod (Israel State Cup)",
+    "Moghreb Athletic de Tetouan v AS Far Rabat (Moroccan Botola)",
     "Merkezefendi Belediyesi Denizli Basket v Fenerbahce Istanbul (Turkish Super Lig (basketball))",
     "Galatasaray SK v Turk Telekom (Turkish Super Lig (basketball))",
+    "Besiktas JK v Korfez Basket (Turkish Super Lig (basketball))",
+    "Cayirova Belediyesi v Anadolu Efes SK (Turkish Super Lig (basketball))",
     "Shinshu Brave Warriors v Nagasaki Velca (Japan B League)",
     "Shimane Susanoo Magic v Saga Ballooners (Japan B League)",
     "Wonju DB New Generation v Anyang Jungkwanjang Red Boosters (Korean KBL)",
@@ -2978,9 +3948,15 @@
     "Tokyo Sunrockers v Ibaraki Robots (Japan B League)",
     "Kawasaki Brave Thunders v Chiba Jets Funabashi (Japan B League)",
     "Seahorses Mikawa v San-En Neophoenix (Japan B League)",
-    "Perth Scorchers v Melbourne Stars (Big Bash)"
+    "Perth Scorchers v Melbourne Stars (Big Bash)",
+    "Paris Basketball v Saint Quentin (French LNB)",
+    "Roanne Chorale v Elan Chalon (French LNB)",
+    "Riesen Ludwigsburg v Skyliners Frankfurt (German BBL)",
+    "Coventry Blaze v Cardiff Devils (Elite League)",
+    "Czechia U20 v Norway U20 (World Juniors)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-26T00:41:28Z"
 }
