@@ -12040,58 +12040,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2114,
-   "wins": 1845,
-   "p_sum": 1850.0368,
-   "price_sum": 2359.622
+   "n": 2129,
+   "wins": 1860,
+   "p_sum": 1863.2329,
+   "price_sum": 2376.3
   },
   "0.75": {
-   "n": 2247,
-   "wins": 1757,
-   "p_sum": 1739.4439,
-   "price_sum": 2759.705
+   "n": 2258,
+   "wins": 1768,
+   "p_sum": 1747.8924,
+   "price_sum": 2773.535
   },
   "0.70": {
-   "n": 2064,
-   "wins": 1530,
-   "p_sum": 1498.2633,
-   "price_sum": 2711.639
+   "n": 2067,
+   "wins": 1533,
+   "p_sum": 1500.4324,
+   "price_sum": 2715.629
   },
   "0.90": {
-   "n": 2086,
-   "wins": 1916,
-   "p_sum": 1931.9107,
-   "price_sum": 2224.887
+   "n": 2101,
+   "wins": 1931,
+   "p_sum": 1945.8206,
+   "price_sum": 2240.811
   },
   "0.65": {
-   "n": 1780,
-   "wins": 1228,
-   "p_sum": 1202.9038,
-   "price_sum": 2473.549
+   "n": 1791,
+   "wins": 1237,
+   "p_sum": 1210.3791,
+   "price_sum": 2489.019
   },
   "0.80": {
-   "n": 2177,
-   "wins": 1830,
-   "p_sum": 1798.5085,
-   "price_sum": 2545.664
+   "n": 2186,
+   "wins": 1839,
+   "p_sum": 1805.9168,
+   "price_sum": 2556.284
   },
   "0.95": {
-   "n": 894,
-   "wins": 845,
-   "p_sum": 859.4488,
-   "price_sum": 922.376
+   "n": 898,
+   "wins": 849,
+   "p_sum": 863.2652,
+   "price_sum": 926.516
   },
   "0.55": {
-   "n": 659,
-   "wins": 413,
-   "p_sum": 381.2698,
-   "price_sum": 990.06
+   "n": 662,
+   "wins": 415,
+   "p_sum": 383.0538,
+   "price_sum": 994.82
   },
   "0.60": {
-   "n": 1816,
-   "wins": 1194,
-   "p_sum": 1136.5064,
-   "price_sum": 2686.368
+   "n": 1827,
+   "wins": 1201,
+   "p_sum": 1143.404,
+   "price_sum": 2703.058
   }
  },
  "legs_pending": {
@@ -44565,1056 +44565,6 @@
    "result": null,
    "score": null
   },
-  "id1402762576881360|nfl-ml:2": {
-   "id": "id1402762576881360|nfl-ml:2",
-   "key": "nfl-ml:2",
-   "label": "James Madison Dukes to win",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7653,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+10.5": {
-   "id": "id1402762576881360|nfl-sp:1:+10.5",
-   "key": "nfl-sp:1:+10.5",
-   "label": "Pittsburgh Panthers +10.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.5,
-   "p_win": 0.6365,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+11.5": {
-   "id": "id1402762576881360|nfl-sp:1:+11.5",
-   "key": "nfl-sp:1:+11.5",
-   "label": "Pittsburgh Panthers +11.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.42,
-   "p_win": 0.6724,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+12.5": {
-   "id": "id1402762576881360|nfl-sp:1:+12.5",
-   "key": "nfl-sp:1:+12.5",
-   "label": "Pittsburgh Panthers +12.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.6,
-   "p_win": 0.5907,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+13.5": {
-   "id": "id1402762576881360|nfl-sp:1:+13.5",
-   "key": "nfl-sp:1:+13.5",
-   "label": "Pittsburgh Panthers +13.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6269,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+14.5": {
-   "id": "id1402762576881360|nfl-sp:1:+14.5",
-   "key": "nfl-sp:1:+14.5",
-   "label": "Pittsburgh Panthers +14.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.4,
-   "p_win": 0.681,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+15.5": {
-   "id": "id1402762576881360|nfl-sp:1:+15.5",
-   "key": "nfl-sp:1:+15.5",
-   "label": "Pittsburgh Panthers +15.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.37,
-   "p_win": 0.6983,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+16.5": {
-   "id": "id1402762576881360|nfl-sp:1:+16.5",
-   "key": "nfl-sp:1:+16.5",
-   "label": "Pittsburgh Panthers +16.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7233,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+17.5": {
-   "id": "id1402762576881360|nfl-sp:1:+17.5",
-   "key": "nfl-sp:1:+17.5",
-   "label": "Pittsburgh Panthers +17.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.25,
-   "p_win": 0.772,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+18.5": {
-   "id": "id1402762576881360|nfl-sp:1:+18.5",
-   "key": "nfl-sp:1:+18.5",
-   "label": "Pittsburgh Panthers +18.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7939,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+19.5": {
-   "id": "id1402762576881360|nfl-sp:1:+19.5",
-   "key": "nfl-sp:1:+19.5",
-   "label": "Pittsburgh Panthers +19.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8091,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+20.5": {
-   "id": "id1402762576881360|nfl-sp:1:+20.5",
-   "key": "nfl-sp:1:+20.5",
-   "label": "Pittsburgh Panthers +20.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8378,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+21.5": {
-   "id": "id1402762576881360|nfl-sp:1:+21.5",
-   "key": "nfl-sp:1:+21.5",
-   "label": "Pittsburgh Panthers +21.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8708,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+22.5": {
-   "id": "id1402762576881360|nfl-sp:1:+22.5",
-   "key": "nfl-sp:1:+22.5",
-   "label": "Pittsburgh Panthers +22.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8735,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+23.5": {
-   "id": "id1402762576881360|nfl-sp:1:+23.5",
-   "key": "nfl-sp:1:+23.5",
-   "label": "Pittsburgh Panthers +23.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8911,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+24.5": {
-   "id": "id1402762576881360|nfl-sp:1:+24.5",
-   "key": "nfl-sp:1:+24.5",
-   "label": "Pittsburgh Panthers +24.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.078,
-   "p_win": 0.9118,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+7.5": {
-   "id": "id1402762576881360|nfl-sp:1:+7.5",
-   "key": "nfl-sp:1:+7.5",
-   "label": "Pittsburgh Panthers +7.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.54,
-   "p_win": 0.6138,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+8.5": {
-   "id": "id1402762576881360|nfl-sp:1:+8.5",
-   "key": "nfl-sp:1:+8.5",
-   "label": "Pittsburgh Panthers +8.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.5,
-   "p_win": 0.6379,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+9.5": {
-   "id": "id1402762576881360|nfl-sp:1:+9.5",
-   "key": "nfl-sp:1:+9.5",
-   "label": "Pittsburgh Panthers +9.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6585,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+1.5": {
-   "id": "id1402762576881360|nfl-sp:2:+1.5",
-   "key": "nfl-sp:2:+1.5",
-   "label": "James Madison Dukes +1.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8084,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+10.5": {
-   "id": "id1402762576881360|nfl-sp:2:+10.5",
-   "key": "nfl-sp:2:+10.5",
-   "label": "James Madison Dukes +10.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.033,
-   "p_win": 0.9563,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+11.5": {
-   "id": "id1402762576881360|nfl-sp:2:+11.5",
-   "key": "nfl-sp:2:+11.5",
-   "label": "James Madison Dukes +11.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.042,
-   "p_win": 0.9463,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+12.5": {
-   "id": "id1402762576881360|nfl-sp:2:+12.5",
-   "key": "nfl-sp:2:+12.5",
-   "label": "James Madison Dukes +12.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.037,
-   "p_win": 0.9518,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+13.5": {
-   "id": "id1402762576881360|nfl-sp:2:+13.5",
-   "key": "nfl-sp:2:+13.5",
-   "label": "James Madison Dukes +13.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.033,
-   "p_win": 0.9563,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+14.5": {
-   "id": "id1402762576881360|nfl-sp:2:+14.5",
-   "key": "nfl-sp:2:+14.5",
-   "label": "James Madison Dukes +14.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.042,
-   "p_win": 0.9463,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+15.5": {
-   "id": "id1402762576881360|nfl-sp:2:+15.5",
-   "key": "nfl-sp:2:+15.5",
-   "label": "James Madison Dukes +15.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.037,
-   "p_win": 0.952,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+2.5": {
-   "id": "id1402762576881360|nfl-sp:2:+2.5",
-   "key": "nfl-sp:2:+2.5",
-   "label": "James Madison Dukes +2.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.19,
-   "p_win": 0.8164,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+3.5": {
-   "id": "id1402762576881360|nfl-sp:2:+3.5",
-   "key": "nfl-sp:2:+3.5",
-   "label": "James Madison Dukes +3.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8529,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+4.5": {
-   "id": "id1402762576881360|nfl-sp:2:+4.5",
-   "key": "nfl-sp:2:+4.5",
-   "label": "James Madison Dukes +4.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8804,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+5.5": {
-   "id": "id1402762576881360|nfl-sp:2:+5.5",
-   "key": "nfl-sp:2:+5.5",
-   "label": "James Madison Dukes +5.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8901,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+6.5": {
-   "id": "id1402762576881360|nfl-sp:2:+6.5",
-   "key": "nfl-sp:2:+6.5",
-   "label": "James Madison Dukes +6.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.092,
-   "p_win": 0.8992,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+7.5": {
-   "id": "id1402762576881360|nfl-sp:2:+7.5",
-   "key": "nfl-sp:2:+7.5",
-   "label": "James Madison Dukes +7.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.06,
-   "p_win": 0.9288,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+8.5": {
-   "id": "id1402762576881360|nfl-sp:2:+8.5",
-   "key": "nfl-sp:2:+8.5",
-   "label": "James Madison Dukes +8.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9384,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:+9.5": {
-   "id": "id1402762576881360|nfl-sp:2:+9.5",
-   "key": "nfl-sp:2:+9.5",
-   "label": "James Madison Dukes +9.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.044,
-   "p_win": 0.9443,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:-1.5": {
-   "id": "id1402762576881360|nfl-sp:2:-1.5",
-   "key": "nfl-sp:2:-1.5",
-   "label": "James Madison Dukes -1.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.27,
-   "p_win": 0.7604,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:-2.5": {
-   "id": "id1402762576881360|nfl-sp:2:-2.5",
-   "key": "nfl-sp:2:-2.5",
-   "label": "James Madison Dukes -2.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7525,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:31.5:over": {
-   "id": "id1402762576881360|nfl-tot:31.5:over",
-   "key": "nfl-tot:31.5:over",
-   "label": "Over 31.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.092,
-   "p_win": 0.8987,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:32.5:over": {
-   "id": "id1402762576881360|nfl-tot:32.5:over",
-   "key": "nfl-tot:32.5:over",
-   "label": "Over 32.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8917,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:33.5:over": {
-   "id": "id1402762576881360|nfl-tot:33.5:over",
-   "key": "nfl-tot:33.5:over",
-   "label": "Over 33.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8717,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:34.5:over": {
-   "id": "id1402762576881360|nfl-tot:34.5:over",
-   "key": "nfl-tot:34.5:over",
-   "label": "Over 34.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8523,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:35.5:over": {
-   "id": "id1402762576881360|nfl-tot:35.5:over",
-   "key": "nfl-tot:35.5:over",
-   "label": "Over 35.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8378,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:36.5:over": {
-   "id": "id1402762576881360|nfl-tot:36.5:over",
-   "key": "nfl-tot:36.5:over",
-   "label": "Over 36.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.18,
-   "p_win": 0.8231,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:37.5:over": {
-   "id": "id1402762576881360|nfl-tot:37.5:over",
-   "key": "nfl-tot:37.5:over",
-   "label": "Over 37.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.23,
-   "p_win": 0.7854,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:38.5:over": {
-   "id": "id1402762576881360|nfl-tot:38.5:over",
-   "key": "nfl-tot:38.5:over",
-   "label": "Over 38.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7665,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:39.5:over": {
-   "id": "id1402762576881360|nfl-tot:39.5:over",
-   "key": "nfl-tot:39.5:over",
-   "label": "Over 39.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7544,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:40.5:over": {
-   "id": "id1402762576881360|nfl-tot:40.5:over",
-   "key": "nfl-tot:40.5:over",
-   "label": "Over 40.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7233,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:41.5:over": {
-   "id": "id1402762576881360|nfl-tot:41.5:over",
-   "key": "nfl-tot:41.5:over",
-   "label": "Over 41.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6827,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:42.5:over": {
-   "id": "id1402762576881360|nfl-tot:42.5:over",
-   "key": "nfl-tot:42.5:over",
-   "label": "Over 42.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.41,
-   "p_win": 0.6767,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:43.5:over": {
-   "id": "id1402762576881360|nfl-tot:43.5:over",
-   "key": "nfl-tot:43.5:over",
-   "label": "Over 43.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.47,
-   "p_win": 0.6495,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:44.5:over": {
-   "id": "id1402762576881360|nfl-tot:44.5:over",
-   "key": "nfl-tot:44.5:over",
-   "label": "Over 44.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.56,
-   "p_win": 0.6054,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:45.5:over": {
-   "id": "id1402762576881360|nfl-tot:45.5:over",
-   "key": "nfl-tot:45.5:over",
-   "label": "Over 45.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6269,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:46.5:over": {
-   "id": "id1402762576881360|nfl-tot:46.5:over",
-   "key": "nfl-tot:46.5:over",
-   "label": "Over 46.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.55,
-   "p_win": 0.6096,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:47.5:over": {
-   "id": "id1402762576881360|nfl-tot:47.5:over",
-   "key": "nfl-tot:47.5:over",
-   "label": "Over 47.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.58,
-   "p_win": 0.5971,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:55.5:under": {
-   "id": "id1402762576881360|nfl-tot:55.5:under",
-   "key": "nfl-tot:55.5:under",
-   "label": "Under 55.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.4,
-   "p_win": 0.681,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:56.5:under": {
-   "id": "id1402762576881360|nfl-tot:56.5:under",
-   "key": "nfl-tot:56.5:under",
-   "label": "Under 56.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.38,
-   "p_win": 0.6945,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:57.5:under": {
-   "id": "id1402762576881360|nfl-tot:57.5:under",
-   "key": "nfl-tot:57.5:under",
-   "label": "Under 57.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.33,
-   "p_win": 0.7225,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:58.5:under": {
-   "id": "id1402762576881360|nfl-tot:58.5:under",
-   "key": "nfl-tot:58.5:under",
-   "label": "Under 58.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7525,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:59.5:under": {
-   "id": "id1402762576881360|nfl-tot:59.5:under",
-   "key": "nfl-tot:59.5:under",
-   "label": "Under 59.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7653,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:60.5:under": {
-   "id": "id1402762576881360|nfl-tot:60.5:under",
-   "key": "nfl-tot:60.5:under",
-   "label": "Under 60.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.24,
-   "p_win": 0.7803,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:61.5:under": {
-   "id": "id1402762576881360|nfl-tot:61.5:under",
-   "key": "nfl-tot:61.5:under",
-   "label": "Under 61.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8091,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:62.5:under": {
-   "id": "id1402762576881360|nfl-tot:62.5:under",
-   "key": "nfl-tot:62.5:under",
-   "label": "Under 62.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.17,
-   "p_win": 0.8295,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:63.5:under": {
-   "id": "id1402762576881360|nfl-tot:63.5:under",
-   "key": "nfl-tot:63.5:under",
-   "label": "Under 63.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8371,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:64.5:under": {
-   "id": "id1402762576881360|nfl-tot:64.5:under",
-   "key": "nfl-tot:64.5:under",
-   "label": "Under 64.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8552,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:65.5:under": {
-   "id": "id1402762576881360|nfl-tot:65.5:under",
-   "key": "nfl-tot:65.5:under",
-   "label": "Under 65.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8808,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:66.5:under": {
-   "id": "id1402762576881360|nfl-tot:66.5:under",
-   "key": "nfl-tot:66.5:under",
-   "label": "Under 66.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8901,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:67.5:under": {
-   "id": "id1402762576881360|nfl-tot:67.5:under",
-   "key": "nfl-tot:67.5:under",
-   "label": "Under 67.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.094,
-   "p_win": 0.8976,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:68.5:under": {
-   "id": "id1402762576881360|nfl-tot:68.5:under",
-   "key": "nfl-tot:68.5:under",
-   "label": "Under 68.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.076,
-   "p_win": 0.9135,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:69.5:under": {
-   "id": "id1402762576881360|nfl-tot:69.5:under",
-   "key": "nfl-tot:69.5:under",
-   "label": "Under 69.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.069,
-   "p_win": 0.9202,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:70.5:under": {
-   "id": "id1402762576881360|nfl-tot:70.5:under",
-   "key": "nfl-tot:70.5:under",
-   "label": "Under 70.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.079,
-   "p_win": 0.9108,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:71.5:under": {
-   "id": "id1402762576881360|nfl-tot:71.5:under",
-   "key": "nfl-tot:71.5:under",
-   "label": "Under 71.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.081,
-   "p_win": 0.9089,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1402762576881362|nfl-ml:1": {
    "id": "id1402762576881362|nfl-ml:1",
    "key": "nfl-ml:1",
@@ -61504,81 +60454,6 @@
    "result": null,
    "score": null
   },
-  "id1402762576881360|nfl-sp:1:+25.5": {
-   "id": "id1402762576881360|nfl-sp:1:+25.5",
-   "key": "nfl-sp:1:+25.5",
-   "label": "Pittsburgh Panthers +25.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.067,
-   "p_win": 0.9221,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:1:+26.5": {
-   "id": "id1402762576881360|nfl-sp:1:+26.5",
-   "key": "nfl-sp:1:+26.5",
-   "label": "Pittsburgh Panthers +26.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.058,
-   "p_win": 0.9308,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:-3.5": {
-   "id": "id1402762576881360|nfl-sp:2:-3.5",
-   "key": "nfl-sp:2:-3.5",
-   "label": "James Madison Dukes -3.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.37,
-   "p_win": 0.6993,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:30.5:over": {
-   "id": "id1402762576881360|nfl-tot:30.5:over",
-   "key": "nfl-tot:30.5:over",
-   "label": "Over 30.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.078,
-   "p_win": 0.9111,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:54.5:under": {
-   "id": "id1402762576881360|nfl-tot:54.5:under",
-   "key": "nfl-tot:54.5:under",
-   "label": "Under 54.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.47,
-   "p_win": 0.6495,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1402762576881362|nfl-sp:1:-4.5": {
    "id": "id1402762576881362|nfl-sp:1:-4.5",
    "key": "nfl-sp:1:-4.5",
@@ -68711,111 +67586,6 @@
    "result": null,
    "score": null
   },
-  "id1402762576881360|nfl-sp:1:+27.5": {
-   "id": "id1402762576881360|nfl-sp:1:+27.5",
-   "key": "nfl-sp:1:+27.5",
-   "label": "Pittsburgh Panthers +27.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.045,
-   "p_win": 0.9433,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:-4.5": {
-   "id": "id1402762576881360|nfl-sp:2:-4.5",
-   "key": "nfl-sp:2:-4.5",
-   "label": "James Madison Dukes -4.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.42,
-   "p_win": 0.6724,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:-5.5": {
-   "id": "id1402762576881360|nfl-sp:2:-5.5",
-   "key": "nfl-sp:2:-5.5",
-   "label": "James Madison Dukes -5.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.45,
-   "p_win": 0.6585,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-sp:2:-6.5": {
-   "id": "id1402762576881360|nfl-sp:2:-6.5",
-   "key": "nfl-sp:2:-6.5",
-   "label": "James Madison Dukes -6.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.52,
-   "p_win": 0.6253,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:29.5:over": {
-   "id": "id1402762576881360|nfl-tot:29.5:over",
-   "key": "nfl-tot:29.5:over",
-   "label": "Over 29.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.055,
-   "p_win": 0.9333,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:52.5:under": {
-   "id": "id1402762576881360|nfl-tot:52.5:under",
-   "key": "nfl-tot:52.5:under",
-   "label": "Under 52.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.58,
-   "p_win": 0.5962,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1402762576881360|nfl-tot:53.5:under": {
-   "id": "id1402762576881360|nfl-tot:53.5:under",
-   "key": "nfl-tot:53.5:under",
-   "label": "Under 53.5 points",
-   "match": "Pittsburgh Panthers v James Madison Dukes",
-   "league": "College bowls",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "price": 1.54,
-   "p_win": 0.6163,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1402762576881362|nfl-tot:50.5:under": {
    "id": "id1402762576881362|nfl-tot:50.5:under",
    "key": "nfl-tot:50.5:under",
@@ -69705,20 +68475,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 6881,
-    "wins": 5127,
-    "p_sum": 4952.2479,
-    "implied_sum": 5429.9595,
-    "claimed_sum": -602.466,
-    "return_sum": -379.229
+    "n": 6920,
+    "wins": 5159,
+    "p_sum": 4979.0224,
+    "implied_sum": 5457.9344,
+    "claimed_sum": -604.1612,
+    "return_sum": -374.019
    },
    "flat": {
-    "n": 8235,
-    "wins": 6842,
-    "p_sum": 6855.7969,
-    "implied_sum": 6953.1792,
-    "claimed_sum": -115.9748,
-    "return_sum": -120.849
+    "n": 8278,
+    "wins": 6885,
+    "p_sum": 6894.1276,
+    "implied_sum": 6992.2992,
+    "claimed_sum": -116.8532,
+    "return_sum": -116.487
    },
    "some": {
     "n": 612,
@@ -69747,12 +68517,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2530,
-    "wins": 1948,
-    "p_sum": 1923.2757,
-    "implied_sum": 1982.6962,
-    "claimed_sum": -75.7536,
-    "return_sum": -40.777
+    "n": 2531,
+    "wins": 1949,
+    "p_sum": 1924.041,
+    "implied_sum": 1983.4899,
+    "claimed_sum": -75.7893,
+    "return_sum": -40.517
    },
    "unknown": {
     "n": 43,
@@ -69795,12 +68565,12 @@
     "return_sum": 5.133
    },
    "own": {
-    "n": 597,
-    "wins": 452,
-    "p_sum": 481.3867,
-    "implied_sum": 494.9795,
-    "claimed_sum": -17.4275,
-    "return_sum": -55.544
+    "n": 678,
+    "wins": 526,
+    "p_sum": 545.7266,
+    "implied_sum": 561.2807,
+    "claimed_sum": -19.9652,
+    "return_sum": -46.232
    }
   },
   "market": {
@@ -69861,28 +68631,28 @@
     "return_sum": -13.041
    },
    "nfl-ml": {
-    "n": 79,
-    "wins": 60,
-    "p_sum": 57.7546,
-    "implied_sum": 58.969,
-    "claimed_sum": -1.6363,
-    "return_sum": 1.412
+    "n": 80,
+    "wins": 61,
+    "p_sum": 58.5199,
+    "implied_sum": 59.7627,
+    "claimed_sum": -1.672,
+    "return_sum": 1.672
    },
    "nfl-sp": {
-    "n": 3608,
-    "wins": 2989,
-    "p_sum": 2962.004,
-    "implied_sum": 3008.289,
-    "claimed_sum": -57.4207,
-    "return_sum": -19.351
+    "n": 3650,
+    "wins": 3024,
+    "p_sum": 2995.9358,
+    "implied_sum": 3043.1865,
+    "claimed_sum": -58.6599,
+    "return_sum": -20.313
    },
    "nfl-tot": {
-    "n": 3644,
-    "wins": 2947,
-    "p_sum": 2964.584,
-    "implied_sum": 3007.5073,
-    "claimed_sum": -52.9311,
-    "return_sum": -66.161
+    "n": 3683,
+    "wins": 2986,
+    "p_sum": 2994.9921,
+    "implied_sum": 3038.9111,
+    "claimed_sum": -54.2296,
+    "return_sum": -55.887
    },
    "rush_yds": {
     "n": 1122,
@@ -94822,6 +93592,334 @@
   "id1402762576881358|nfl-tot:62.5:under": {
    "r": "won",
    "k": "2026-12-26T17:00:00Z"
+  },
+  "id1402762576881360|nfl-ml:2": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+10.5": {
+   "r": "lost",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+11.5": {
+   "r": "lost",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+12.5": {
+   "r": "lost",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+13.5": {
+   "r": "lost",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+14.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+15.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+16.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+17.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+18.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+19.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+20.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+21.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+22.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+23.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+24.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+7.5": {
+   "r": "lost",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+8.5": {
+   "r": "lost",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+9.5": {
+   "r": "lost",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+1.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+10.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+11.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+12.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+13.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+14.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+15.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+2.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+3.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+4.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+5.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+6.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+7.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+8.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:+9.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:-1.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:-2.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:31.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:32.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:33.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:34.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:35.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:36.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:37.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:38.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:39.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:40.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:41.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:42.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:43.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:44.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:45.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:46.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:47.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:55.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:56.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:57.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:58.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:59.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:60.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:61.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:62.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:63.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:64.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:65.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:66.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:67.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:68.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:69.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:70.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:71.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+25.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+26.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:-3.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:30.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:54.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:1:+27.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:-4.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:-5.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-sp:2:-6.5": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:29.5:over": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:52.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
+  },
+  "id1402762576881360|nfl-tot:53.5:under": {
+   "r": "won",
+   "k": "2026-12-26T19:00:00Z"
   }
  }
 }

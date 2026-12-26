@@ -2462,12 +2462,12 @@
    "at": "2026-12-26T22:10:35Z"
   },
   "id1402762576881360": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 17,
    "a": 31,
    "src": "es",
-   "at": "2026-12-26T22:20:41Z"
+   "at": "2026-12-26T22:45:54Z"
   },
   "id1000001772221532": {
    "s": "FT",
@@ -2489,25 +2489,33 @@
    "s": "LIVE",
    "min": null,
    "h": 13,
-   "a": 17,
+   "a": 20,
    "src": "es",
-   "at": "2026-12-26T22:35:49Z"
+   "at": "2026-12-26T22:45:54Z"
   },
   "id1100013273720060": {
    "s": "LIVE",
    "min": null,
-   "h": 103,
-   "a": 103,
+   "h": 107,
+   "a": 108,
    "src": "es",
-   "at": "2026-12-26T22:40:52Z"
+   "at": "2026-12-26T22:45:54Z"
   },
   "id1100013273720062": {
    "s": "LIVE",
    "min": null,
-   "h": 17,
-   "a": 27,
+   "h": 21,
+   "a": 38,
    "src": "es",
-   "at": "2026-12-26T22:40:52Z"
+   "at": "2026-12-26T22:45:54Z"
+  },
+  "id1402762576881364": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-26T22:45:54Z"
   }
  },
  "budget": {
@@ -2524,16 +2532,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T22:40:52Z"
+   "at": "2026-12-26T22:45:54Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T22:40:52Z"
+   "at": "2026-12-26T22:45:54Z"
   }
  },
- "last_called_at": "2026-12-26T22:40:52Z",
+ "last_called_at": "2026-12-26T22:45:54Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3900,7 +3908,7 @@
   }
  },
  "last_log": {
-  "at": "2026-12-26T22:40:52Z",
+  "at": "2026-12-26T22:45:54Z",
   "want": 75,
   "live": true,
   "called": true,
@@ -3943,7 +3951,7 @@
     "results": 8
    }
   ],
-  "changed": 2,
+  "changed": 5,
   "coverage": {
    "checked": 75,
    "api_football": 0,
@@ -4019,7 +4027,8 @@
     "Scaligera Basket Verona v Reyer Venezia (Italian Serie A (basketball))",
     "Sweden U20 v Finland U20 (World Juniors)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-26T00:41:28Z"
 }
