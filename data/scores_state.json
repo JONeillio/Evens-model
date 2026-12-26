@@ -2496,10 +2496,18 @@
   "id1100013273720060": {
    "s": "LIVE",
    "min": null,
-   "h": 87,
-   "a": 85,
+   "h": 89,
+   "a": 91,
    "src": "es",
-   "at": "2026-12-26T22:10:35Z"
+   "at": "2026-12-26T22:15:38Z"
+  },
+  "id1100013273720062": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 9,
+   "src": "es",
+   "at": "2026-12-26T22:15:38Z"
   }
  },
  "budget": {
@@ -2516,16 +2524,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T22:10:35Z"
+   "at": "2026-12-26T22:15:38Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T22:10:35Z"
+   "at": "2026-12-26T22:15:38Z"
   }
  },
- "last_called_at": "2026-12-26T22:10:35Z",
+ "last_called_at": "2026-12-26T22:15:38Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3889,8 +3897,8 @@
   "id1500076975516986": {}
  },
  "last_log": {
-  "at": "2026-12-26T22:10:35Z",
-  "want": 79,
+  "at": "2026-12-26T22:15:38Z",
+  "want": 74,
   "live": true,
   "called": true,
   "calls": [
@@ -3912,13 +3920,6 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/eng.1",
-    "status": 200,
-    "error": "",
-    "results": 7
-   },
-   {
-    "feed": "espn",
     "endpoint": "football/nfl",
     "status": 200,
     "error": "",
@@ -3933,25 +3934,18 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/sco.1",
-    "status": 200,
-    "error": "",
-    "results": 5
-   },
-   {
-    "feed": "espn",
     "endpoint": "basketball/nba",
     "status": 200,
     "error": "",
     "results": 8
    }
   ],
-  "changed": 9,
+  "changed": 2,
   "coverage": {
-   "checked": 79,
+   "checked": 74,
    "api_football": 0,
-   "football_data": 2,
-   "espn": 11,
+   "football_data": 0,
+   "espn": 6,
    "unmatched": [
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
     "LG Sakers v Daegu Pegasus (Korean KBL)",
@@ -4022,8 +4016,7 @@
     "Scaligera Basket Verona v Reyer Venezia (Italian Serie A (basketball))",
     "Sweden U20 v Finland U20 (World Juniors)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-26T00:41:28Z"
 }
