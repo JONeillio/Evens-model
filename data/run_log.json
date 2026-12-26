@@ -1,111 +1,164 @@
 {
- "started_at": "2026-12-26T11:39:28Z",
+ "started_at": "2026-12-26T16:59:27Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): United Rugby Championship, Prem Rugby, Japan B League, German BBL, Finnish Liiga, Elite League, Czech Extraliga, French LNB, Italian Serie A (basketball), Swedish SHL, ABA League, Turkish Super Lig (basketball), World Juniors, Korean KBL, Spengler Cup, Australian NBL, Pro League, ICE Hockey League, Polish PLK, Italian SuperLega, Polish PlusLiga, Lithuanian LKL, Moroccan Botola, Japan Rugby League One, Championship, Super Smash, Serie B, Cymru Premier, Thai League 1, Tunisian Ligue 1, NI Premiership, Indonesian Super League, Israel State Cup, League One, League Two, Algerian Ligue 1, World Darts, Big Bash, Spanish ACB, Greek Basket League, Top 14, German DEL, Chinese CBA, A-League, Liga Portugal, Super League Basketball, Egyptian Premier League"
+  "Not priced this time (saving requests): Italian SuperLega, Moroccan Botola, ICE Hockey League, Polish PLK, Polish PlusLiga, Pro League, Israel State Cup, NHL, Australian NBL, Japan B League, Korean KBL, A-League, Super Smash, Japan Rugby League One",
+  "Refreshed team names for sport 15 (6 were unknown).",
+  "Refreshed team names for sport 26 (6 were unknown)."
  ],
  "plan": {
-  "slot": "morning",
+  "slot": "teatime",
   "fetch": true,
-  "old_prices_dropped": 255,
-  "allowance": 5,
-  "remaining": 33,
-  "used_today": 0,
+  "old_prices_dropped": 1,
+  "allowance": 6,
+  "remaining": 29,
+  "used_today": 4,
   "groups": [
    [
-    "Championship",
-    "League One",
-    "League Two",
     "Premier League",
-    "NFL"
+    "Premiership",
+    "NFL",
+    "United Rugby Championship",
+    "Prem Rugby"
    ],
    [
-    "Premiership",
-    "National League",
-    "NHL",
     "NBA",
-    "College bowls"
+    "College bowls",
+    "French LNB",
+    "German BBL",
+    "ABA League"
+   ],
+   [
+    "Turkish Super Lig (basketball)",
+    "World Juniors",
+    "Elite League",
+    "Italian Serie A (basketball)",
+    "Spengler Cup"
    ]
   ],
-  "planned_calls": 4
+  "planned_calls": 6
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 217,
-  "remaining": 33
+  "used": 221,
+  "remaining": 29
  },
  "nfl": {
   "prop_legs": 187,
   "projections": 330
  },
- "builder_seconds": 0.06,
- "fixtures": 122,
- "legs": 2957,
- "slips": 26,
+ "builder_seconds": 0.04,
+ "fixtures": 93,
+ "legs": 3034,
+ "slips": 34,
  "books": [
   "bet365"
  ],
- "model_fixtures": 62,
+ "model_fixtures": 6,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.44,
+   "seconds": 0.45,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "18,24,25,17,31",
+    "tournamentIds": "17,36,31,419,424",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.7,
+   "seconds": 0.91,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "18,24,25,17,31",
+    "tournamentIds": "17,36,31,419,424",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 1.1,
+   "seconds": 1.14,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "36,173,234,132,27625",
+    "tournamentIds": "132,27625,156,227,235",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.63,
+   "seconds": 0.75,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "36,173,234,132,27625",
+    "tournamentIds": "132,27625,156,227,235",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.83,
+   "seconds": 1.13,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "519,769,1442,262,481",
+    "bookmaker": "pinnacle",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.4,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "519,769,1442,262,481",
+    "bookmaker": "bet365",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.64,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "participants",
+   "params": {
+    "sportId": 15
+   },
+   "status": 200,
+   "seconds": 0.33,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "participants",
+   "params": {
+    "sportId": 26
+   },
+   "status": 200,
+   "seconds": 0.34,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-26T11:40:10Z"
+ "finished_at": "2026-12-26T16:59:58Z"
 }
