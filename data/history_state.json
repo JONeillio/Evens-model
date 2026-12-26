@@ -11921,58 +11921,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 1976,
-   "wins": 1723,
-   "p_sum": 1729.2986,
-   "price_sum": 2205.953
+   "n": 1990,
+   "wins": 1737,
+   "p_sum": 1741.4896,
+   "price_sum": 2221.731
   },
   "0.75": {
-   "n": 2077,
-   "wins": 1619,
-   "p_sum": 1607.7485,
-   "price_sum": 2550.095
+   "n": 2085,
+   "wins": 1627,
+   "p_sum": 1613.9656,
+   "price_sum": 2560.175
   },
   "0.70": {
-   "n": 1902,
-   "wins": 1414,
-   "p_sum": 1380.3608,
-   "price_sum": 2498.569
+   "n": 1910,
+   "wins": 1420,
+   "p_sum": 1386.1665,
+   "price_sum": 2509.379
   },
   "0.90": {
-   "n": 1936,
-   "wins": 1770,
-   "p_sum": 1792.9397,
-   "price_sum": 2065.227
+   "n": 1952,
+   "wins": 1786,
+   "p_sum": 1807.7653,
+   "price_sum": 2082.283
   },
   "0.65": {
-   "n": 1672,
-   "wins": 1160,
-   "p_sum": 1129.961,
-   "price_sum": 2322.479
+   "n": 1677,
+   "wins": 1163,
+   "p_sum": 1133.3132,
+   "price_sum": 2329.629
   },
   "0.80": {
-   "n": 2017,
-   "wins": 1691,
-   "p_sum": 1666.7424,
-   "price_sum": 2357.992
+   "n": 2025,
+   "wins": 1699,
+   "p_sum": 1673.2939,
+   "price_sum": 2367.552
   },
   "0.95": {
-   "n": 824,
-   "wins": 776,
-   "p_sum": 792.1858,
-   "price_sum": 850.312
+   "n": 832,
+   "wins": 784,
+   "p_sum": 799.8796,
+   "price_sum": 858.561
   },
   "0.55": {
-   "n": 627,
-   "wins": 393,
-   "p_sum": 362.5129,
-   "price_sum": 939.96
+   "n": 629,
+   "wins": 395,
+   "p_sum": 363.6829,
+   "price_sum": 943.16
   },
   "0.60": {
-   "n": 1696,
-   "wins": 1116,
-   "p_sum": 1061.5006,
-   "price_sum": 2505.948
+   "n": 1706,
+   "wins": 1124,
+   "p_sum": 1067.6768,
+   "price_sum": 2521.308
   }
  },
  "legs_pending": {
@@ -38316,1116 +38316,6 @@
    "result": null,
    "score": null
   },
-  "id1400003171516178|nfl-sp:1:+10.5": {
-   "id": "id1400003171516178|nfl-sp:1:+10.5",
-   "key": "nfl-sp:1:+10.5",
-   "label": "Denver Broncos +10.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.25,
-   "p_win": 0.7736,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+11.5": {
-   "id": "id1400003171516178|nfl-sp:1:+11.5",
-   "key": "nfl-sp:1:+11.5",
-   "label": "Denver Broncos +11.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.21,
-   "p_win": 0.7969,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+12.5": {
-   "id": "id1400003171516178|nfl-sp:1:+12.5",
-   "key": "nfl-sp:1:+12.5",
-   "label": "Denver Broncos +12.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.19,
-   "p_win": 0.8093,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+13.5": {
-   "id": "id1400003171516178|nfl-sp:1:+13.5",
-   "key": "nfl-sp:1:+13.5",
-   "label": "Denver Broncos +13.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.15,
-   "p_win": 0.832,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+14.5": {
-   "id": "id1400003171516178|nfl-sp:1:+14.5",
-   "key": "nfl-sp:1:+14.5",
-   "label": "Denver Broncos +14.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.12,
-   "p_win": 0.8561,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+15.5": {
-   "id": "id1400003171516178|nfl-sp:1:+15.5",
-   "key": "nfl-sp:1:+15.5",
-   "label": "Denver Broncos +15.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8718,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+16.5": {
-   "id": "id1400003171516178|nfl-sp:1:+16.5",
-   "key": "nfl-sp:1:+16.5",
-   "label": "Denver Broncos +16.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.098,
-   "p_win": 0.8816,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+17.5": {
-   "id": "id1400003171516178|nfl-sp:1:+17.5",
-   "key": "nfl-sp:1:+17.5",
-   "label": "Denver Broncos +17.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.079,
-   "p_win": 0.902,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+18.5": {
-   "id": "id1400003171516178|nfl-sp:1:+18.5",
-   "key": "nfl-sp:1:+18.5",
-   "label": "Denver Broncos +18.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.064,
-   "p_win": 0.9181,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+19.5": {
-   "id": "id1400003171516178|nfl-sp:1:+19.5",
-   "key": "nfl-sp:1:+19.5",
-   "label": "Denver Broncos +19.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.056,
-   "p_win": 0.9268,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+20.5": {
-   "id": "id1400003171516178|nfl-sp:1:+20.5",
-   "key": "nfl-sp:1:+20.5",
-   "label": "Denver Broncos +20.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.044,
-   "p_win": 0.9415,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+21.5": {
-   "id": "id1400003171516178|nfl-sp:1:+21.5",
-   "key": "nfl-sp:1:+21.5",
-   "label": "Denver Broncos +21.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.033,
-   "p_win": 0.953,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+22.5": {
-   "id": "id1400003171516178|nfl-sp:1:+22.5",
-   "key": "nfl-sp:1:+22.5",
-   "label": "Denver Broncos +22.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.028,
-   "p_win": 0.9617,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+23.5": {
-   "id": "id1400003171516178|nfl-sp:1:+23.5",
-   "key": "nfl-sp:1:+23.5",
-   "label": "Denver Broncos +23.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.022,
-   "p_win": 0.97,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+6.5": {
-   "id": "id1400003171516178|nfl-sp:1:+6.5",
-   "key": "nfl-sp:1:+6.5",
-   "label": "Denver Broncos +6.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.48,
-   "p_win": 0.6331,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+7.5": {
-   "id": "id1400003171516178|nfl-sp:1:+7.5",
-   "key": "nfl-sp:1:+7.5",
-   "label": "Denver Broncos +7.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.38,
-   "p_win": 0.6807,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+8.5": {
-   "id": "id1400003171516178|nfl-sp:1:+8.5",
-   "key": "nfl-sp:1:+8.5",
-   "label": "Denver Broncos +8.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.34,
-   "p_win": 0.7242,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+9.5": {
-   "id": "id1400003171516178|nfl-sp:1:+9.5",
-   "key": "nfl-sp:1:+9.5",
-   "label": "Denver Broncos +9.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7366,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+0.5": {
-   "id": "id1400003171516178|nfl-sp:2:+0.5",
-   "key": "nfl-sp:2:+0.5",
-   "label": "Buffalo Bills +0.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.58,
-   "p_win": 0.6092,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+1.5": {
-   "id": "id1400003171516178|nfl-sp:2:+1.5",
-   "key": "nfl-sp:2:+1.5",
-   "label": "Buffalo Bills +1.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.48,
-   "p_win": 0.6452,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+10.5": {
-   "id": "id1400003171516178|nfl-sp:2:+10.5",
-   "key": "nfl-sp:2:+10.5",
-   "label": "Buffalo Bills +10.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.1,
-   "p_win": 0.8991,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+11.5": {
-   "id": "id1400003171516178|nfl-sp:2:+11.5",
-   "key": "nfl-sp:2:+11.5",
-   "label": "Buffalo Bills +11.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.096,
-   "p_win": 0.9079,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+12.5": {
-   "id": "id1400003171516178|nfl-sp:2:+12.5",
-   "key": "nfl-sp:2:+12.5",
-   "label": "Buffalo Bills +12.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.08,
-   "p_win": 0.9193,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+13.5": {
-   "id": "id1400003171516178|nfl-sp:2:+13.5",
-   "key": "nfl-sp:2:+13.5",
-   "label": "Buffalo Bills +13.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.065,
-   "p_win": 0.9309,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+14.5": {
-   "id": "id1400003171516178|nfl-sp:2:+14.5",
-   "key": "nfl-sp:2:+14.5",
-   "label": "Buffalo Bills +14.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.047,
-   "p_win": 0.9451,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+15.5": {
-   "id": "id1400003171516178|nfl-sp:2:+15.5",
-   "key": "nfl-sp:2:+15.5",
-   "label": "Buffalo Bills +15.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.041,
-   "p_win": 0.9542,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+16.5": {
-   "id": "id1400003171516178|nfl-sp:2:+16.5",
-   "key": "nfl-sp:2:+16.5",
-   "label": "Buffalo Bills +16.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.034,
-   "p_win": 0.9629,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+2.5": {
-   "id": "id1400003171516178|nfl-sp:2:+2.5",
-   "key": "nfl-sp:2:+2.5",
-   "label": "Buffalo Bills +2.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.46,
-   "p_win": 0.6663,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+3.5": {
-   "id": "id1400003171516178|nfl-sp:2:+3.5",
-   "key": "nfl-sp:2:+3.5",
-   "label": "Buffalo Bills +3.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.35,
-   "p_win": 0.7488,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+4.5": {
-   "id": "id1400003171516178|nfl-sp:2:+4.5",
-   "key": "nfl-sp:2:+4.5",
-   "label": "Buffalo Bills +4.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.29,
-   "p_win": 0.7629,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+5.5": {
-   "id": "id1400003171516178|nfl-sp:2:+5.5",
-   "key": "nfl-sp:2:+5.5",
-   "label": "Buffalo Bills +5.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.27,
-   "p_win": 0.7829,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+6.5": {
-   "id": "id1400003171516178|nfl-sp:2:+6.5",
-   "key": "nfl-sp:2:+6.5",
-   "label": "Buffalo Bills +6.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.23,
-   "p_win": 0.8047,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+7.5": {
-   "id": "id1400003171516178|nfl-sp:2:+7.5",
-   "key": "nfl-sp:2:+7.5",
-   "label": "Buffalo Bills +7.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.18,
-   "p_win": 0.8538,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+8.5": {
-   "id": "id1400003171516178|nfl-sp:2:+8.5",
-   "key": "nfl-sp:2:+8.5",
-   "label": "Buffalo Bills +8.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.15,
-   "p_win": 0.86,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:+9.5": {
-   "id": "id1400003171516178|nfl-sp:2:+9.5",
-   "key": "nfl-sp:2:+9.5",
-   "label": "Buffalo Bills +9.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.14,
-   "p_win": 0.8703,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:2:-0.5": {
-   "id": "id1400003171516178|nfl-sp:2:-0.5",
-   "key": "nfl-sp:2:-0.5",
-   "label": "Buffalo Bills -0.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.58,
-   "p_win": 0.6067,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:32.5:over": {
-   "id": "id1400003171516178|nfl-tot:32.5:over",
-   "key": "nfl-tot:32.5:over",
-   "label": "Over 32.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.042,
-   "p_win": 0.9596,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:33.5:over": {
-   "id": "id1400003171516178|nfl-tot:33.5:over",
-   "key": "nfl-tot:33.5:over",
-   "label": "Over 33.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.052,
-   "p_win": 0.9433,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:34.5:over": {
-   "id": "id1400003171516178|nfl-tot:34.5:over",
-   "key": "nfl-tot:34.5:over",
-   "label": "Over 34.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.064,
-   "p_win": 0.9324,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:35.5:over": {
-   "id": "id1400003171516178|nfl-tot:35.5:over",
-   "key": "nfl-tot:35.5:over",
-   "label": "Over 35.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.07,
-   "p_win": 0.9244,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:36.5:over": {
-   "id": "id1400003171516178|nfl-tot:36.5:over",
-   "key": "nfl-tot:36.5:over",
-   "label": "Over 36.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.087,
-   "p_win": 0.9117,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:37.5:over": {
-   "id": "id1400003171516178|nfl-tot:37.5:over",
-   "key": "nfl-tot:37.5:over",
-   "label": "Over 37.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8858,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:38.5:over": {
-   "id": "id1400003171516178|nfl-tot:38.5:over",
-   "key": "nfl-tot:38.5:over",
-   "label": "Over 38.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.12,
-   "p_win": 0.866,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:39.5:over": {
-   "id": "id1400003171516178|nfl-tot:39.5:over",
-   "key": "nfl-tot:39.5:over",
-   "label": "Over 39.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.14,
-   "p_win": 0.8502,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:40.5:over": {
-   "id": "id1400003171516178|nfl-tot:40.5:over",
-   "key": "nfl-tot:40.5:over",
-   "label": "Over 40.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.17,
-   "p_win": 0.8281,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:41.5:over": {
-   "id": "id1400003171516178|nfl-tot:41.5:over",
-   "key": "nfl-tot:41.5:over",
-   "label": "Over 41.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.21,
-   "p_win": 0.8078,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:42.5:over": {
-   "id": "id1400003171516178|nfl-tot:42.5:over",
-   "key": "nfl-tot:42.5:over",
-   "label": "Over 42.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.22,
-   "p_win": 0.791,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:43.5:over": {
-   "id": "id1400003171516178|nfl-tot:43.5:over",
-   "key": "nfl-tot:43.5:over",
-   "label": "Over 43.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.27,
-   "p_win": 0.7655,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:44.5:over": {
-   "id": "id1400003171516178|nfl-tot:44.5:over",
-   "key": "nfl-tot:44.5:over",
-   "label": "Over 44.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.33,
-   "p_win": 0.7293,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:45.5:over": {
-   "id": "id1400003171516178|nfl-tot:45.5:over",
-   "key": "nfl-tot:45.5:over",
-   "label": "Over 45.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.35,
-   "p_win": 0.7101,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:46.5:over": {
-   "id": "id1400003171516178|nfl-tot:46.5:over",
-   "key": "nfl-tot:46.5:over",
-   "label": "Over 46.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.38,
-   "p_win": 0.6874,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:47.5:over": {
-   "id": "id1400003171516178|nfl-tot:47.5:over",
-   "key": "nfl-tot:47.5:over",
-   "label": "Over 47.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.47,
-   "p_win": 0.6537,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:48.5:over": {
-   "id": "id1400003171516178|nfl-tot:48.5:over",
-   "key": "nfl-tot:48.5:over",
-   "label": "Over 48.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.51,
-   "p_win": 0.6283,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:56.5:under": {
-   "id": "id1400003171516178|nfl-tot:56.5:under",
-   "key": "nfl-tot:56.5:under",
-   "label": "Under 56.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.55,
-   "p_win": 0.6054,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:57.5:under": {
-   "id": "id1400003171516178|nfl-tot:57.5:under",
-   "key": "nfl-tot:57.5:under",
-   "label": "Under 57.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.53,
-   "p_win": 0.6321,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:58.5:under": {
-   "id": "id1400003171516178|nfl-tot:58.5:under",
-   "key": "nfl-tot:58.5:under",
-   "label": "Under 58.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.46,
-   "p_win": 0.6641,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:59.5:under": {
-   "id": "id1400003171516178|nfl-tot:59.5:under",
-   "key": "nfl-tot:59.5:under",
-   "label": "Under 59.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.43,
-   "p_win": 0.7091,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:60.5:under": {
-   "id": "id1400003171516178|nfl-tot:60.5:under",
-   "key": "nfl-tot:60.5:under",
-   "label": "Under 60.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.38,
-   "p_win": 0.7101,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:61.5:under": {
-   "id": "id1400003171516178|nfl-tot:61.5:under",
-   "key": "nfl-tot:61.5:under",
-   "label": "Under 61.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.33,
-   "p_win": 0.7375,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:62.5:under": {
-   "id": "id1400003171516178|nfl-tot:62.5:under",
-   "key": "nfl-tot:62.5:under",
-   "label": "Under 62.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7595,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:63.5:under": {
-   "id": "id1400003171516178|nfl-tot:63.5:under",
-   "key": "nfl-tot:63.5:under",
-   "label": "Under 63.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.27,
-   "p_win": 0.7848,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:64.5:under": {
-   "id": "id1400003171516178|nfl-tot:64.5:under",
-   "key": "nfl-tot:64.5:under",
-   "label": "Under 64.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.23,
-   "p_win": 0.8004,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:65.5:under": {
-   "id": "id1400003171516178|nfl-tot:65.5:under",
-   "key": "nfl-tot:65.5:under",
-   "label": "Under 65.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.2,
-   "p_win": 0.8306,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:66.5:under": {
-   "id": "id1400003171516178|nfl-tot:66.5:under",
-   "key": "nfl-tot:66.5:under",
-   "label": "Under 66.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.18,
-   "p_win": 0.8386,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:67.5:under": {
-   "id": "id1400003171516178|nfl-tot:67.5:under",
-   "key": "nfl-tot:67.5:under",
-   "label": "Under 67.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.15,
-   "p_win": 0.853,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:68.5:under": {
-   "id": "id1400003171516178|nfl-tot:68.5:under",
-   "key": "nfl-tot:68.5:under",
-   "label": "Under 68.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.13,
-   "p_win": 0.8677,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:69.5:under": {
-   "id": "id1400003171516178|nfl-tot:69.5:under",
-   "key": "nfl-tot:69.5:under",
-   "label": "Under 69.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.12,
-   "p_win": 0.8819,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:70.5:under": {
-   "id": "id1400003171516178|nfl-tot:70.5:under",
-   "key": "nfl-tot:70.5:under",
-   "label": "Under 70.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8937,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:71.5:under": {
-   "id": "id1400003171516178|nfl-tot:71.5:under",
-   "key": "nfl-tot:71.5:under",
-   "label": "Under 71.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.087,
-   "p_win": 0.9112,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:72.5:under": {
-   "id": "id1400003171516178|nfl-tot:72.5:under",
-   "key": "nfl-tot:72.5:under",
-   "label": "Under 72.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.075,
-   "p_win": 0.922,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:73.5:under": {
-   "id": "id1400003171516178|nfl-tot:73.5:under",
-   "key": "nfl-tot:73.5:under",
-   "label": "Under 73.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.05,
-   "p_win": 0.9396,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:74.5:under": {
-   "id": "id1400003171516178|nfl-tot:74.5:under",
-   "key": "nfl-tot:74.5:under",
-   "label": "Under 74.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9494,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:75.5:under": {
-   "id": "id1400003171516178|nfl-tot:75.5:under",
-   "key": "nfl-tot:75.5:under",
-   "label": "Under 75.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.029,
-   "p_win": 0.9613,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:76.5:under": {
-   "id": "id1400003171516178|nfl-tot:76.5:under",
-   "key": "nfl-tot:76.5:under",
-   "label": "Under 76.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.02,
-   "p_win": 0.9711,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
-   "result": null,
-   "score": null
-  },
   "id1400003171516180|nfl-ml:1": {
    "id": "id1400003171516180|nfl-ml:1",
    "key": "nfl-ml:1",
@@ -48970,51 +47860,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "market+model",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-ml:2": {
-   "id": "id1400003171516178|nfl-ml:2",
-   "key": "nfl-ml:2",
-   "label": "Buffalo Bills to win",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.56,
-   "p_win": 0.6081,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-sp:1:+5.5": {
-   "id": "id1400003171516178|nfl-sp:1:+5.5",
-   "key": "nfl-sp:1:+5.5",
-   "label": "Denver Broncos +5.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.55,
-   "p_win": 0.6081,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:49.5:over": {
-   "id": "id1400003171516178|nfl-tot:49.5:over",
-   "key": "nfl-tot:49.5:over",
-   "label": "Over 49.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.54,
-   "p_win": 0.6,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
    "result": null,
    "score": null
   },
@@ -58952,21 +57797,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516178|nfl-tot:55.5:under": {
-   "id": "id1400003171516178|nfl-tot:55.5:under",
-   "key": "nfl-tot:55.5:under",
-   "label": "Under 55.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.6,
-   "p_win": 0.5869,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "consensus",
    "result": null,
    "score": null
   },
@@ -70925,21 +69755,6 @@
    "result": null,
    "score": null
   },
-  "id1400003171516178|nfl-sp:1:+4.5": {
-   "id": "id1400003171516178|nfl-sp:1:+4.5",
-   "key": "nfl-sp:1:+4.5",
-   "label": "Denver Broncos +4.5 points",
-   "match": "Denver Broncos v Buffalo Bills",
-   "league": "NFL",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "price": 1.6,
-   "p_win": 0.5831,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1400003171516180|nfl-tot:18.5:over": {
    "id": "id1400003171516180|nfl-tot:18.5:over",
    "key": "nfl-tot:18.5:over",
@@ -71319,28 +70134,28 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 6310,
-    "wins": 4702,
-    "p_sum": 4540.5074,
-    "implied_sum": 4992.2253,
-    "claimed_sum": -568.6972,
-    "return_sum": -362.001
+    "n": 6340,
+    "wins": 4726,
+    "p_sum": 4561.8721,
+    "implied_sum": 5014.5507,
+    "claimed_sum": -570.0195,
+    "return_sum": -359.573
    },
    "flat": {
-    "n": 7707,
-    "wins": 6378,
-    "p_sum": 6400.5241,
-    "implied_sum": 6490.0267,
-    "claimed_sum": -106.868,
-    "return_sum": -120.097
+    "n": 7754,
+    "wins": 6425,
+    "p_sum": 6441.6846,
+    "implied_sum": 6531.6989,
+    "claimed_sum": -107.4558,
+    "return_sum": -113.642
    },
    "some": {
-    "n": 603,
-    "wins": 494,
-    "p_sum": 492.0461,
-    "implied_sum": 482.257,
-    "claimed_sum": 12.3092,
-    "return_sum": 14.715
+    "n": 605,
+    "wins": 496,
+    "p_sum": 493.504,
+    "implied_sum": 483.697,
+    "claimed_sum": 12.3341,
+    "return_sum": 15.495
    },
    "big": {
     "n": 107,
@@ -71361,12 +70176,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2011,
-    "wins": 1541,
-    "p_sum": 1520.3434,
-    "implied_sum": 1565.8382,
-    "claimed_sum": -57.8869,
-    "return_sum": -28.188
+    "n": 2018,
+    "wins": 1547,
+    "p_sum": 1524.9914,
+    "implied_sum": 1570.6547,
+    "claimed_sum": -58.1398,
+    "return_sum": -26.318
    },
    "unknown": {
     "n": 43,
@@ -71377,12 +70192,12 @@
     "return_sum": 3.41
    },
    "consensus": {
-    "n": 6487,
-    "wins": 5358,
-    "p_sum": 5361.3672,
-    "implied_sum": 5437.5401,
-    "claimed_sum": -93.0507,
-    "return_sum": -84.16
+    "n": 6559,
+    "wins": 5425,
+    "p_sum": 5420.7023,
+    "implied_sum": 5498.1612,
+    "claimed_sum": -94.683,
+    "return_sum": -76.367
    },
    "sharp-derived": {
     "n": 29,
@@ -71475,28 +70290,28 @@
     "return_sum": -3.06
    },
    "nfl-ml": {
-    "n": 77,
-    "wins": 58,
-    "p_sum": 56.5061,
-    "implied_sum": 57.6657,
-    "claimed_sum": -1.5519,
-    "return_sum": 0.342
+    "n": 78,
+    "wins": 59,
+    "p_sum": 57.1142,
+    "implied_sum": 58.3067,
+    "claimed_sum": -1.6033,
+    "return_sum": 0.902
    },
    "nfl-sp": {
-    "n": 3497,
-    "wins": 2881,
-    "p_sum": 2870.7697,
-    "implied_sum": 2914.4909,
-    "claimed_sum": -54.2069,
-    "return_sum": -37.625
+    "n": 3535,
+    "wins": 2919,
+    "p_sum": 2901.8601,
+    "implied_sum": 2946.3148,
+    "claimed_sum": -55.142,
+    "return_sum": -29.348
    },
    "nfl-tot": {
-    "n": 3528,
-    "wins": 2847,
-    "p_sum": 2871.217,
-    "implied_sum": 2911.934,
-    "claimed_sum": -50.0669,
-    "return_sum": -70.435
+    "n": 3568,
+    "wins": 2881,
+    "p_sum": 2903.5016,
+    "implied_sum": 2944.9067,
+    "claimed_sum": -50.9657,
+    "return_sum": -69.609
    },
    "rush_yds": {
     "n": 1095,
@@ -94960,6 +93775,322 @@
   "id1400003171516176|nfl-tot:44.5:over": {
    "r": "lost",
    "k": "2026-12-25T18:00:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+10.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+11.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+12.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+13.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+14.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+15.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+16.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+17.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+18.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+19.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+20.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+21.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+22.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+23.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+6.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+7.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+8.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+9.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+0.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+1.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+10.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+11.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+12.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+13.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+14.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+15.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+16.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+2.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+3.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+4.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+5.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+6.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+7.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+8.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:+9.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:2:-0.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:32.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:33.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:34.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:35.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:36.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:37.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:38.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:39.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:40.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:41.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:42.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:43.5:over": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:44.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:45.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:46.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:47.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:48.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:56.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:57.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:58.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:59.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:60.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:61.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:62.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:63.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:64.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:65.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:66.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:67.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:68.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:69.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:70.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:71.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:72.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:73.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:74.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:75.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:76.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-ml:2": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+5.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:49.5:over": {
+   "r": "lost",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-tot:55.5:under": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
+  },
+  "id1400003171516178|nfl-sp:1:+4.5": {
+   "r": "won",
+   "k": "2026-12-25T21:30:00Z"
   }
  }
 }
