@@ -1230,20 +1230,28 @@
    "at": "2026-12-26T00:46:31Z"
   },
   "id1100013273682664": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 20,
-   "a": 20,
+   "h": 107,
+   "a": 114,
    "src": "es",
-   "at": "2026-12-26T01:26:59Z"
+   "at": "2026-12-26T06:39:54Z"
   },
   "id1400003171516180": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 0,
-   "a": 7,
+   "h": 20,
+   "a": 13,
    "src": "es",
-   "at": "2026-12-26T01:26:59Z"
+   "at": "2026-12-26T06:39:54Z"
+  },
+  "id1100013273682668": {
+   "s": "FT",
+   "min": null,
+   "h": 108,
+   "a": 116,
+   "src": "es",
+   "at": "2026-12-26T06:39:54Z"
   }
  },
  "budget": {
@@ -1260,16 +1268,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T01:26:59Z"
+   "at": "2026-12-26T06:39:54Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T01:26:59Z"
+   "at": "2026-12-26T06:39:54Z"
   }
  },
- "last_called_at": "2026-12-26T01:26:59Z",
+ "last_called_at": "2026-12-26T06:39:54Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2361,11 +2369,22 @@
   },
   "id1400003171516180": {
    "es": "401873143"
-  }
+  },
+  "id1100013273682668": {
+   "es": "401909101"
+  },
+  "id1100150272696542": {},
+  "id1100150272696536": {},
+  "id1100154073657654": {},
+  "id1100150272696538": {},
+  "id1100150272696540": {},
+  "id1100150272696546": {},
+  "id1100150272696544": {},
+  "id1100150272696548": {}
  },
  "last_log": {
-  "at": "2026-12-26T01:26:59Z",
-  "want": 30,
+  "at": "2026-12-26T06:39:54Z",
+  "want": 39,
   "live": true,
   "called": true,
   "calls": [
@@ -2393,12 +2412,12 @@
     "results": 3
    }
   ],
-  "changed": 2,
+  "changed": 3,
   "coverage": {
-   "checked": 30,
+   "checked": 39,
    "api_football": 0,
    "football_data": 0,
-   "espn": 2,
+   "espn": 3,
    "unmatched": [
     "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
@@ -2427,9 +2446,18 @@
     "Dubai Basketball v KK Bosna Royal Sarajevo (ABA League)",
     "Shabab Al Ahli Dubai v Al Wahda FC (UAE Pro League)",
     "Kawkab Athletic Club of Marrakech v FUS Rabat (Moroccan Botola)",
-    "Bahcesehir Koleji v Trabzonspor Basketbol (Turkish Super Lig (basketball))"
+    "Bahcesehir Koleji v Trabzonspor Basketbol (Turkish Super Lig (basketball))",
+    "Shinshu Brave Warriors v Nagasaki Velca (Japan B League)",
+    "Shimane Susanoo Magic v Saga Ballooners (Japan B League)",
+    "Wonju DB New Generation v Anyang Jungkwanjang Red Boosters (Korean KBL)",
+    "Altiri Chiba v Alvark Tokyo (Japan B League)",
+    "Akita Northern Happinets v Toyama Grouses (Japan B League)",
+    "Shiga Lakestars v Hiroshima Dragonflies (Japan B League)",
+    "Nagoya Diamond Dolphins v Osaka Evessa (Japan B League)",
+    "Yokohama B-Corsairs v Sendai 89Ers (Japan B League)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-26T00:41:28Z"
 }
