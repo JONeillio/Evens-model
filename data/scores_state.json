@@ -2135,11 +2135,11 @@
   },
   "id1000001772221526": {
    "s": "LIVE",
-   "min": 73,
+   "min": 78,
    "h": 1,
    "a": 1,
    "src": "es",
-   "at": "2026-12-26T19:00:57Z"
+   "at": "2026-12-26T19:06:01Z"
   },
   "id1000002472341502": {
    "s": "FT",
@@ -2447,19 +2447,19 @@
   },
   "id1000003672201798": {
    "s": "LIVE",
-   "min": 57,
+   "min": 62,
    "h": 0,
-   "a": 2,
+   "a": 3,
    "src": "es",
-   "at": "2026-12-26T19:00:57Z"
+   "at": "2026-12-26T19:06:01Z"
   },
   "id1100013273720058": {
    "s": "LIVE",
    "min": null,
-   "h": 48,
-   "a": 43,
+   "h": 52,
+   "a": 47,
    "src": "es",
-   "at": "2026-12-26T19:00:57Z"
+   "at": "2026-12-26T19:06:01Z"
   }
  },
  "budget": {
@@ -2476,16 +2476,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T19:00:57Z"
+   "at": "2026-12-26T19:06:01Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T19:00:57Z"
+   "at": "2026-12-26T19:06:01Z"
   }
  },
- "last_called_at": "2026-12-26T19:00:57Z",
+ "last_called_at": "2026-12-26T19:06:01Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3825,11 +3825,12 @@
   "id1500144272730976": {},
   "id1100022773451952": {},
   "id1100022773451954": {},
-  "id1100026273432234": {}
+  "id1100026273432234": {},
+  "id1500048172119450": {}
  },
  "last_log": {
-  "at": "2026-12-26T19:00:57Z",
-  "want": 69,
+  "at": "2026-12-26T19:06:01Z",
+  "want": 70,
   "live": true,
   "called": true,
   "calls": [
@@ -3878,9 +3879,9 @@
     "results": 8
    }
   ],
-  "changed": 4,
+  "changed": 3,
   "coverage": {
-   "checked": 69,
+   "checked": 70,
    "api_football": 0,
    "football_data": 1,
    "espn": 6,
@@ -3947,7 +3948,8 @@
     "Manchester Storm v Guildford Flames (Elite League)",
     "Mitteldeutscher BC v Niners Chemnitz (German BBL)",
     "Rasta Vechta v Baskets Bonn (German BBL)",
-    "Virtus Bologna v Derthona Basket (Italian Serie A (basketball))"
+    "Virtus Bologna v Derthona Basket (Italian Serie A (basketball))",
+    "Frolunda HC v US Collegiate Selects (Spengler Cup)"
    ]
   }
  },
