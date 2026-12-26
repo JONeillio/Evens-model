@@ -2135,11 +2135,11 @@
   },
   "id1000001772221526": {
    "s": "LIVE",
-   "min": 58,
-   "h": 0,
+   "min": 63,
+   "h": 1,
    "a": 1,
    "src": "es",
-   "at": "2026-12-26T18:45:48Z"
+   "at": "2026-12-26T18:50:51Z"
   },
   "id1000002472341502": {
    "s": "FT",
@@ -2446,20 +2446,20 @@
    "at": "2026-12-26T18:25:35Z"
   },
   "id1000003672201798": {
-   "s": "HT",
-   "min": null,
+   "s": "LIVE",
+   "min": 47,
    "h": 0,
    "a": 2,
    "src": "es",
-   "at": "2026-12-26T18:35:42Z"
+   "at": "2026-12-26T18:50:51Z"
   },
   "id1100013273720058": {
    "s": "LIVE",
    "min": null,
    "h": 40,
-   "a": 27,
+   "a": 31,
    "src": "es",
-   "at": "2026-12-26T18:45:48Z"
+   "at": "2026-12-26T18:50:51Z"
   }
  },
  "budget": {
@@ -2476,16 +2476,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T18:45:48Z"
+   "at": "2026-12-26T18:50:51Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T18:45:48Z"
+   "at": "2026-12-26T18:50:51Z"
   }
  },
- "last_called_at": "2026-12-26T18:45:48Z",
+ "last_called_at": "2026-12-26T18:50:51Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3816,11 +3816,20 @@
   "id1100015674295898": {},
   "id1100022773451950": {},
   "id1500144272730972": {},
-  "id1500076975517006": {}
+  "id1500076975517006": {},
+  "id1402762576881360": {
+   "es": "401874418"
+  },
+  "id1500144272730970": {},
+  "id1500144272730974": {},
+  "id1500144272730976": {},
+  "id1100022773451952": {},
+  "id1100022773451954": {},
+  "id1100026273432234": {}
  },
  "last_log": {
-  "at": "2026-12-26T18:45:48Z",
-  "want": 62,
+  "at": "2026-12-26T18:50:51Z",
+  "want": 69,
   "live": true,
   "called": true,
   "calls": [
@@ -3869,12 +3878,12 @@
     "results": 8
    }
   ],
-  "changed": 2,
+  "changed": 3,
   "coverage": {
-   "checked": 62,
+   "checked": 69,
    "api_football": 0,
    "football_data": 1,
-   "espn": 5,
+   "espn": 6,
    "unmatched": [
     "Goyang Skygunners v Mobis Phoebus (Korean KBL)",
     "LG Sakers v Daegu Pegasus (Korean KBL)",
@@ -3932,7 +3941,13 @@
     "Roanne Chorale v Elan Chalon (French LNB)",
     "Riesen Ludwigsburg v Skyliners Frankfurt (German BBL)",
     "Coventry Blaze v Cardiff Devils (Elite League)",
-    "Czechia U20 v Norway U20 (World Juniors)"
+    "Czechia U20 v Norway U20 (World Juniors)",
+    "Belfast Giants v Glasgow Clan (Elite League)",
+    "Fife Flyers v Dundee Stars (Elite League)",
+    "Manchester Storm v Guildford Flames (Elite League)",
+    "Mitteldeutscher BC v Niners Chemnitz (German BBL)",
+    "Rasta Vechta v Baskets Bonn (German BBL)",
+    "Virtus Bologna v Derthona Basket (Italian Serie A (basketball))"
    ]
   }
  },
