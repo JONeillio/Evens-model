@@ -1703,43 +1703,43 @@
   },
   "id1000001872340202": {
    "s": "LIVE",
-   "min": 58,
+   "min": 63,
    "h": 1,
    "a": 0,
    "src": "es",
-   "at": "2026-12-26T13:44:15Z"
+   "at": "2026-12-26T13:49:18Z"
   },
   "id1000001872340216": {
    "s": "LIVE",
-   "min": 57,
+   "min": 62,
    "h": 1,
    "a": 0,
    "src": "es",
-   "at": "2026-12-26T13:44:15Z"
+   "at": "2026-12-26T13:49:18Z"
   },
   "id1000001772221516": {
    "s": "LIVE",
-   "min": 56,
+   "min": 61,
    "h": 2,
    "a": 0,
    "src": "es",
-   "at": "2026-12-26T13:44:15Z"
+   "at": "2026-12-26T13:49:18Z"
   },
   "id1000017372740958": {
    "s": "LIVE",
-   "min": 54,
+   "min": 59,
    "h": 1,
    "a": 1,
    "src": "es",
-   "at": "2026-12-26T13:44:15Z"
+   "at": "2026-12-26T13:49:18Z"
   },
   "id1000017372740964": {
    "s": "LIVE",
-   "min": 55,
+   "min": 60,
    "h": 0,
    "a": 0,
    "src": "es",
-   "at": "2026-12-26T13:44:15Z"
+   "at": "2026-12-26T13:49:18Z"
   }
  },
  "budget": {
@@ -1756,16 +1756,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-26T13:44:15Z"
+   "at": "2026-12-26T13:49:18Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-26T13:44:15Z"
+   "at": "2026-12-26T13:49:18Z"
   }
  },
- "last_called_at": "2026-12-26T13:44:15Z",
+ "last_called_at": "2026-12-26T13:49:18Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -2903,8 +2903,8 @@
   }
  },
  "last_log": {
-  "at": "2026-12-26T13:44:15Z",
-  "want": 53,
+  "at": "2026-12-26T13:49:18Z",
+  "want": 52,
   "live": true,
   "called": true,
   "calls": [
@@ -2916,13 +2916,6 @@
     "status": 200,
     "error": "",
     "results": 19
-   },
-   {
-    "feed": "espn",
-    "endpoint": "soccer/aus.1",
-    "status": 200,
-    "error": "",
-    "results": 1
    },
    {
     "feed": "espn",
@@ -2946,12 +2939,12 @@
     "results": 12
    }
   ],
-  "changed": 6,
+  "changed": 5,
   "coverage": {
-   "checked": 53,
+   "checked": 52,
    "api_football": 0,
    "football_data": 3,
-   "espn": 6,
+   "espn": 5,
    "unmatched": [
     "Suez Petrojet v Modern Sport FC (Egyptian Premier League)",
     "Ceramica Cleopatra v AL Ahly SC (Egyptian Premier League)",
@@ -3001,8 +2994,7 @@
     "Seahorses Mikawa v San-En Neophoenix (Japan B League)",
     "Perth Scorchers v Melbourne Stars (Big Bash)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-26T00:41:28Z"
 }
