@@ -12046,28 +12046,28 @@
    "price_sum": 2262.227
   },
   "0.75": {
-   "n": 2127,
-   "wins": 1664,
-   "p_sum": 1646.4382,
-   "price_sum": 2610.445
+   "n": 2130,
+   "wins": 1667,
+   "p_sum": 1648.7857,
+   "price_sum": 2614.075
   },
   "0.70": {
-   "n": 1944,
-   "wins": 1445,
-   "p_sum": 1410.8891,
-   "price_sum": 2553.579
+   "n": 1945,
+   "wins": 1446,
+   "p_sum": 1411.6325,
+   "price_sum": 2554.879
   },
   "0.90": {
-   "n": 1998,
-   "wins": 1832,
-   "p_sum": 1850.4374,
-   "price_sum": 2131.171
+   "n": 2001,
+   "wins": 1835,
+   "p_sum": 1853.19,
+   "price_sum": 2134.396
   },
   "0.65": {
-   "n": 1720,
+   "n": 1721,
    "wins": 1192,
-   "p_sum": 1162.3949,
-   "price_sum": 2388.559
+   "p_sum": 1163.0766,
+   "price_sum": 2389.959
   },
   "0.80": {
    "n": 2070,
@@ -12088,10 +12088,10 @@
    "price_sum": 974.25
   },
   "0.60": {
-   "n": 1755,
+   "n": 1756,
    "wins": 1156,
-   "p_sum": 1098.2742,
-   "price_sum": 2593.658
+   "p_sum": 1098.9081,
+   "price_sum": 2595.158
   }
  },
  "legs_pending": {
@@ -44986,111 +44986,6 @@
    "result": null,
    "score": null
   },
-  "id1000013672897474|ah:1:+1.5": {
-   "id": "id1000013672897474|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Western Sydney Wanderers +1.5 (handicap)",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.071,
-   "p_win": 0.9231,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|ah:2:+1.5": {
-   "id": "id1000013672897474|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Newcastle United Jets +1.5 (handicap)",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.5,
-   "p_win": 0.6339,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|dnb:1": {
-   "id": "id1000013672897474|dnb:1",
-   "key": "dnb:1",
-   "label": "Western Sydney Wanderers (draw no bet)",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.3,
-   "p_win": 0.5932,
-   "p_void": 0.202,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|ou:1.5:over": {
-   "id": "id1000013672897474|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.083,
-   "p_win": 0.9113,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|ou:4.5:under": {
-   "id": "id1000013672897474|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.4,
-   "p_win": 0.6817,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|ts:1:yes": {
-   "id": "id1000013672897474|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Western Sydney Wanderers to score",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.071,
-   "p_win": 0.9182,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|ts:2:yes": {
-   "id": "id1000013672897474|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Newcastle United Jets to score",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.25,
-   "p_win": 0.7733,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1500023472910064|nhl-sp:1:+1.5": {
    "id": "id1500023472910064|nhl-sp:1:+1.5",
    "key": "nhl-sp:1:+1.5",
@@ -48315,36 +48210,6 @@
     "home": "Coventry",
     "away": "Chelsea"
    },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|dc:12": {
-   "id": "id1000013672897474|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.18,
-   "p_win": 0.791,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897474|dc:1X": {
-   "id": "id1000013672897474|dc:1X",
-   "key": "dc:1X",
-   "label": "Western Sydney Wanderers or draw",
-   "match": "Western Sydney Wanderers v Newcastle United Jets",
-   "league": "A-League",
-   "kickoff": "2026-12-26T08:40:00Z",
-   "price": 1.2,
-   "p_win": 0.7832,
-   "p_void": 0.0,
-   "fd": null,
    "source": "sharp",
    "result": null,
    "score": null
@@ -81553,20 +81418,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 6555,
-    "wins": 4889,
-    "p_sum": 4716.1622,
-    "implied_sum": 5182.1289,
-    "claimed_sum": -586.9429,
-    "return_sum": -365.427
+    "n": 6561,
+    "wins": 4893,
+    "p_sum": 4720.5687,
+    "implied_sum": 5186.7599,
+    "claimed_sum": -587.2315,
+    "return_sum": -366.497
    },
    "flat": {
-    "n": 7864,
-    "wins": 6527,
-    "p_sum": 6538.5486,
-    "implied_sum": 6630.1244,
-    "claimed_sum": -109.2145,
-    "return_sum": -110.823
+    "n": 7867,
+    "wins": 6530,
+    "p_sum": 6541.3012,
+    "implied_sum": 6632.9152,
+    "claimed_sum": -109.2556,
+    "return_sum": -110.598
    },
    "some": {
     "n": 610,
@@ -81595,12 +81460,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2030,
-    "wins": 1556,
-    "p_sum": 1532.826,
-    "implied_sum": 1578.7979,
-    "claimed_sum": -58.609,
-    "return_sum": -25.238
+    "n": 2037,
+    "wins": 1561,
+    "p_sum": 1538.1507,
+    "implied_sum": 1584.3626,
+    "claimed_sum": -58.9141,
+    "return_sum": -26.237
    },
    "unknown": {
     "n": 43,
@@ -81643,46 +81508,46 @@
     "return_sum": 5.133
    },
    "own": {
-    "n": 398,
-    "wins": 290,
-    "p_sum": 317.0028,
-    "implied_sum": 326.5268,
-    "claimed_sum": -12.3345,
-    "return_sum": -46.655
+    "n": 400,
+    "wins": 292,
+    "p_sum": 318.8372,
+    "implied_sum": 328.3839,
+    "claimed_sum": -12.359,
+    "return_sum": -46.501
    }
   },
   "market": {
    "ou": {
-    "n": 1026,
-    "wins": 850,
-    "p_sum": 841.8325,
-    "implied_sum": 858.4753,
-    "claimed_sum": -19.832,
-    "return_sum": -10.229
+    "n": 1028,
+    "wins": 851,
+    "p_sum": 843.4255,
+    "implied_sum": 860.113,
+    "claimed_sum": -19.8907,
+    "return_sum": -11.146
    },
    "dnb": {
-    "n": 77,
-    "wins": 63,
-    "p_sum": 52.6857,
-    "implied_sum": 65.3486,
-    "claimed_sum": -15.1439,
-    "return_sum": -2.95
+    "n": 78,
+    "wins": 64,
+    "p_sum": 53.4291,
+    "implied_sum": 66.1178,
+    "claimed_sum": -15.1775,
+    "return_sum": -2.65
    },
    "ah": {
-    "n": 369,
-    "wins": 306,
-    "p_sum": 296.8396,
-    "implied_sum": 307.6891,
-    "claimed_sum": -13.1606,
-    "return_sum": -0.38
+    "n": 371,
+    "wins": 307,
+    "p_sum": 298.3966,
+    "implied_sum": 309.2895,
+    "claimed_sum": -13.2212,
+    "return_sum": -1.309
    },
    "ts": {
-    "n": 506,
-    "wins": 386,
-    "p_sum": 392.4094,
-    "implied_sum": 403.9162,
-    "claimed_sum": -14.723,
-    "return_sum": -20.143
+    "n": 508,
+    "wins": 388,
+    "p_sum": 394.1009,
+    "implied_sum": 405.6499,
+    "claimed_sum": -14.773,
+    "return_sum": -19.822
    },
    "1x2": {
     "n": 69,
@@ -81701,12 +81566,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 34,
-    "wins": 25,
-    "p_sum": 25.22,
-    "implied_sum": 27.4108,
-    "claimed_sum": -2.5111,
-    "return_sum": -3.06
+    "n": 36,
+    "wins": 27,
+    "p_sum": 26.7942,
+    "implied_sum": 29.0916,
+    "claimed_sum": -2.6379,
+    "return_sum": -2.68
    },
    "nfl-ml": {
     "n": 79,
