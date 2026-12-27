@@ -11962,8 +11962,8 @@
       "away": "Nott'm Forest"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "lost",
+     "score": "2-0"
     },
     {
      "id": "id1400003171516204|nfl-tot:36.5:over",
@@ -11981,9 +11981,9 @@
      "score": null
     }
    ],
-   "status": "pending",
-   "settled_odds": null,
-   "profit_per_10": null
+   "status": "lost",
+   "settled_odds": 0,
+   "profit_per_10": -10.0
   },
   {
    "key": "2026-12-27T19:00:00Z",
@@ -12642,22 +12642,22 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2234,
-   "wins": 1943,
-   "p_sum": 1955.6114,
-   "price_sum": 2492.721
+   "n": 2235,
+   "wins": 1944,
+   "p_sum": 1956.5067,
+   "price_sum": 2493.821
   },
   "0.75": {
-   "n": 2359,
+   "n": 2360,
    "wins": 1843,
-   "p_sum": 1826.2037,
-   "price_sum": 2898.105
+   "p_sum": 1826.9668,
+   "price_sum": 2899.355
   },
   "0.70": {
-   "n": 2180,
-   "wins": 1612,
-   "p_sum": 1582.8985,
-   "price_sum": 2862.739
+   "n": 2183,
+   "wins": 1614,
+   "p_sum": 1585.0971,
+   "price_sum": 2866.619
   },
   "0.90": {
    "n": 2260,
@@ -12672,16 +12672,16 @@
    "price_sum": 2635.269
   },
   "0.80": {
-   "n": 2289,
-   "wins": 1917,
-   "p_sum": 1891.0952,
-   "price_sum": 2676.502
+   "n": 2292,
+   "wins": 1920,
+   "p_sum": 1893.5601,
+   "price_sum": 2680.062
   },
   "0.95": {
-   "n": 969,
-   "wins": 916,
-   "p_sum": 931.5656,
-   "price_sum": 999.51
+   "n": 970,
+   "wins": 917,
+   "p_sum": 932.5158,
+   "price_sum": 1000.55
   },
   "0.55": {
    "n": 704,
@@ -12690,10 +12690,10 @@
    "price_sum": 1059.82
   },
   "0.60": {
-   "n": 1956,
-   "wins": 1292,
-   "p_sum": 1223.9083,
-   "price_sum": 2897.418
+   "n": 1957,
+   "wins": 1293,
+   "p_sum": 1224.5515,
+   "price_sum": 2898.918
   }
  },
  "legs_pending": {
@@ -53842,196 +53842,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221530|ah:1:+1.5": {
-   "id": "id1000001772221530|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Manchester United +1.5 (handicap)",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.1,
-   "p_win": 0.8953,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|ah:2:+1.5": {
-   "id": "id1000001772221530|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Nottingham Forest +1.5 (handicap)",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.25,
-   "p_win": 0.7631,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|dc:12": {
-   "id": "id1000001772221530|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.28,
-   "p_win": 0.7355,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|dc:1X": {
-   "id": "id1000001772221530|dc:1X",
-   "key": "dc:1X",
-   "label": "Manchester United or draw",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7197,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|ou:0.5:over": {
-   "id": "id1000001772221530|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9502,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|ou:1.5:over": {
-   "id": "id1000001772221530|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.2,
-   "p_win": 0.815,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|ou:3.5:under": {
-   "id": "id1000001772221530|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6432,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|ou:4.5:under": {
-   "id": "id1000001772221530|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.2,
-   "p_win": 0.815,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|ts:1:yes": {
-   "id": "id1000001772221530|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Manchester United to score",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.16,
-   "p_win": 0.8349,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221530|ts:2:yes": {
-   "id": "id1000001772221530|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Nottingham Forest to score",
-   "match": "Manchester United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-27T16:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7434,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1000001772221520|1x2:2": {
    "id": "id1000001772221520|1x2:2",
    "key": "1x2:2",
@@ -67620,20 +67430,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 7432,
-    "wins": 5520,
-    "p_sum": 5336.4334,
-    "implied_sum": 5837.3212,
-    "claimed_sum": -633.5221,
-    "return_sum": -395.067
+    "n": 7438,
+    "wins": 5524,
+    "p_sum": 5340.8732,
+    "implied_sum": 5841.9696,
+    "claimed_sum": -633.7915,
+    "return_sum": -395.827
    },
    "flat": {
-    "n": 8694,
-    "wins": 7234,
-    "p_sum": 7266.8083,
-    "implied_sum": 7371.9751,
-    "claimed_sum": -124.6241,
-    "return_sum": -151.826
+    "n": 8698,
+    "wins": 7238,
+    "p_sum": 7270.2838,
+    "implied_sum": 7375.5123,
+    "claimed_sum": -124.6951,
+    "return_sum": -151.286
    },
    "some": {
     "n": 612,
@@ -67662,12 +67472,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2649,
-    "wins": 2028,
-    "p_sum": 2008.9551,
-    "implied_sum": 2072.6381,
-    "claimed_sum": -81.5813,
-    "return_sum": -54.814
+    "n": 2656,
+    "wins": 2033,
+    "p_sum": 2014.3451,
+    "implied_sum": 2078.248,
+    "claimed_sum": -81.8625,
+    "return_sum": -55.534
    },
    "unknown": {
     "n": 43,
@@ -67710,22 +67520,22 @@
     "return_sum": 2.933
    },
    "own": {
-    "n": 1394,
-    "wins": 1095,
-    "p_sum": 1120.8697,
-    "implied_sum": 1153.2271,
-    "claimed_sum": -41.5868,
-    "return_sum": -69.677
+    "n": 1397,
+    "wins": 1098,
+    "p_sum": 1123.395,
+    "implied_sum": 1155.8028,
+    "claimed_sum": -41.646,
+    "return_sum": -69.177
    }
   },
   "market": {
    "ou": {
-    "n": 1258,
-    "wins": 1049,
-    "p_sum": 1032.2994,
-    "implied_sum": 1053.8668,
-    "claimed_sum": -25.9031,
-    "return_sum": -5.467
+    "n": 1262,
+    "wins": 1053,
+    "p_sum": 1035.5228,
+    "implied_sum": 1057.1616,
+    "claimed_sum": -25.9941,
+    "return_sum": -4.527
    },
    "dnb": {
     "n": 87,
@@ -67736,20 +67546,20 @@
     "return_sum": -1.216
    },
    "ah": {
-    "n": 477,
-    "wins": 388,
-    "p_sum": 386.1932,
-    "implied_sum": 399.178,
-    "claimed_sum": -15.8034,
-    "return_sum": -12.518
+    "n": 479,
+    "wins": 389,
+    "p_sum": 387.8516,
+    "implied_sum": 400.8871,
+    "claimed_sum": -15.8647,
+    "return_sum": -13.418
    },
    "ts": {
-    "n": 625,
-    "wins": 478,
-    "p_sum": 485.2991,
-    "implied_sum": 499.3358,
-    "claimed_sum": -17.9527,
-    "return_sum": -24.625
+    "n": 627,
+    "wins": 479,
+    "p_sum": 486.8774,
+    "implied_sum": 500.9671,
+    "claimed_sum": -18.0178,
+    "return_sum": -25.465
    },
    "1x2": {
     "n": 81,
@@ -67768,12 +67578,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 171,
-    "wins": 126,
-    "p_sum": 127.2128,
-    "implied_sum": 135.0038,
-    "claimed_sum": -9.7041,
-    "return_sum": -11.691
+    "n": 173,
+    "wins": 128,
+    "p_sum": 128.668,
+    "implied_sum": 136.5543,
+    "claimed_sum": -9.8271,
+    "return_sum": -11.111
    },
    "nfl-ml": {
     "n": 85,

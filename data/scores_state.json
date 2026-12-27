@@ -1,19 +1,5 @@
 {
  "fixtures": {
-  "id1000018577501824": {
-   "home": "Olympiacos Piraeus",
-   "away": "AEK Athens",
-   "league": "Super League",
-   "country": "Greece",
-   "kickoff": "2026-12-23T18:00:00Z"
-  },
-  "id1000020672202780": {
-   "home": "Arbroath FC",
-   "away": "Inverness Caledonian Thistle FC",
-   "league": "Championship",
-   "country": "Scotland",
-   "kickoff": "2026-12-23T19:30:00Z"
-  },
   "id1000020672202782": {
    "home": "Ayr United FC",
    "away": "Greenock Morton FC",
@@ -864,7 +850,7 @@
    "away": "Krzysztof Ratajski",
    "league": "World Darts",
    "country": "World",
-   "kickoff": "2026-12-27T19:15:00Z",
+   "kickoff": "2026-12-27T19:20:00Z",
    "league_id": 616
   },
   "id1000093777867138": {
@@ -2082,6 +2068,166 @@
    "country": "USA",
    "kickoff": "2026-12-30T02:00:00Z",
    "league_id": 27625
+  },
+  "id1500023472910074": {
+   "home": "Chicago Blackhawks",
+   "away": "Philadelphia Flyers",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T20:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720074": {
+   "home": "Houston Rockets",
+   "away": "Oklahoma City Thunder",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-27T20:30:00Z",
+   "league_id": 132
+  },
+  "id1500023472910078": {
+   "home": "St. Louis Blues",
+   "away": "New York Rangers",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T22:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720076": {
+   "home": "Cleveland Cavaliers",
+   "away": "Washington Wizards",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-27T23:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720078": {
+   "home": "Miami Heat",
+   "away": "Charlotte Hornets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-27T23:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720080": {
+   "home": "New York Knicks",
+   "away": "Brooklyn Nets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-27T23:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720082": {
+   "home": "Orlando Magic",
+   "away": "Milwaukee Bucks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-27T23:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720084": {
+   "home": "Sacramento Kings",
+   "away": "Utah Jazz",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-27T23:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910076": {
+   "home": "Columbus Blue Jackets",
+   "away": "Edmonton Oilers",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-27T23:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720086": {
+   "home": "Detroit Pistons",
+   "away": "Portland Trail Blazers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-28T00:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720088": {
+   "home": "San Antonio Spurs",
+   "away": "Atlanta Hawks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-28T00:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910066": {
+   "home": "Montreal Canadiens",
+   "away": "Dallas Stars",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-28T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910068": {
+   "home": "New Jersey Devils",
+   "away": "Boston Bruins",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-28T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910070": {
+   "home": "New York Islanders",
+   "away": "Ottawa Senators",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-28T00:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720090": {
+   "home": "Denver Nuggets",
+   "away": "Indiana Pacers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-28T01:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910072": {
+   "home": "Anaheim Ducks",
+   "away": "Colorado Avalanche",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-28T01:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720092": {
+   "home": "Golden State Warriors",
+   "away": "Minnesota Timberwolves",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-28T01:30:00Z",
+   "league_id": 132
+  },
+  "id1100013273720094": {
+   "home": "LA Clippers",
+   "away": "Philadelphia 76ers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-28T02:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720098": {
+   "home": "Los Angeles Lakers",
+   "away": "Memphis Grizzlies",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-28T02:00:00Z",
+   "league_id": 132
+  },
+  "id1402762576881374": {
+   "home": "Auburn Tigers",
+   "away": "Louisville Cardinals",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-30T16:30:00Z",
+   "league_id": 27625
   }
  },
  "scores": {
@@ -2892,6 +3038,70 @@
    "a": 3,
    "src": "es",
    "at": "2026-12-27T15:59:15Z"
+  },
+  "id1400003171516182": {
+   "s": "LIVE",
+   "min": null,
+   "h": 13,
+   "a": 6,
+   "src": "es",
+   "at": "2026-12-27T19:43:37Z"
+  },
+  "id1400003171516184": {
+   "s": "LIVE",
+   "min": null,
+   "h": 7,
+   "a": 12,
+   "src": "es",
+   "at": "2026-12-27T19:43:37Z"
+  },
+  "id1400003171516186": {
+   "s": "HT",
+   "min": null,
+   "h": 21,
+   "a": 16,
+   "src": "es",
+   "at": "2026-12-27T19:43:37Z"
+  },
+  "id1400003171516188": {
+   "s": "HT",
+   "min": null,
+   "h": 17,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-27T19:43:37Z"
+  },
+  "id1400003171516198": {
+   "s": "LIVE",
+   "min": null,
+   "h": 6,
+   "a": 20,
+   "src": "es",
+   "at": "2026-12-27T19:43:37Z"
+  },
+  "id1400003171516204": {
+   "s": "LIVE",
+   "min": null,
+   "h": 0,
+   "a": 7,
+   "src": "es",
+   "at": "2026-12-27T19:43:37Z"
+  },
+  "id1000001772221530": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-27T19:43:37Z"
+  },
+  "id1000001772221520": {
+   "s": "LIVE",
+   "min": 43,
+   "h": 0,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-27T19:43:37Z"
   }
  },
  "budget": {
@@ -2908,16 +3118,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-27T15:59:15Z"
+   "at": "2026-12-27T19:43:37Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-27T15:59:15Z"
+   "at": "2026-12-27T19:43:37Z"
   }
  },
- "last_called_at": "2026-12-27T15:59:15Z",
+ "last_called_at": "2026-12-27T19:43:37Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4378,18 +4588,57 @@
   "id1500022572484300": {},
   "id1900061677222364": {},
   "id1000093777867132": {},
-  "id1100026273432242": {}
+  "id1100026273432242": {},
+  "id1000093777867134": {},
+  "id1000093777867136": {},
+  "id1400003171516182": {
+   "es": "401873149"
+  },
+  "id1400003171516184": {
+   "es": "401873150"
+  },
+  "id1400003171516186": {
+   "es": "401873148"
+  },
+  "id1400003171516188": {
+   "es": "401873151"
+  },
+  "id1400003171516198": {
+   "es": "401873146"
+  },
+  "id1400003171516204": {
+   "es": "401873144"
+  },
+  "id1900061677222372": {},
+  "id1100023574132016": {},
+  "id1100023574131828": {},
+  "id1100023574131832": {},
+  "id1000001772221530": {
+   "fd": "560703",
+   "es": "401879195"
+  },
+  "id1000001772221520": {
+   "fd": "560704",
+   "es": "401878735"
+  },
+  "id1100026273432246": {},
+  "id1100022773451960": {},
+  "id1100015674295894": {},
+  "id1100026273432244": {},
+  "id1500076975517010": {},
+  "id2600042072875978": {},
+  "id1500022572484302": {}
  },
  "last_log": {
-  "at": "2026-12-27T15:59:15Z",
-  "want": 80,
+  "at": "2026-12-27T19:43:37Z",
+  "want": 98,
   "live": true,
   "called": true,
   "calls": [
    {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-25",
+    "from": "2026-12-26",
     "to": "2026-12-28",
     "status": 200,
     "error": "",
@@ -4397,10 +4646,10 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/eng.1",
+    "endpoint": "football/nfl",
     "status": 200,
     "error": "",
-    "results": 3
+    "results": 9
    },
    {
     "feed": "espn",
@@ -4415,17 +4664,22 @@
     "status": 200,
     "error": "",
     "results": 1
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/eng.1",
+    "status": 200,
+    "error": "",
+    "results": 3
    }
   ],
-  "changed": 1,
+  "changed": 8,
   "coverage": {
-   "checked": 80,
+   "checked": 98,
    "api_football": 0,
-   "football_data": 1,
-   "espn": 2,
+   "football_data": 2,
+   "espn": 9,
    "unmatched": [
-    "Kawkab Athletic Club of Marrakech v FUS Rabat (Moroccan Botola)",
-    "Bahcesehir Koleji v Trabzonspor Basketbol (Turkish Super Lig (basketball))",
     "Tasmania Jackjumpers v SE Melbourne Phoenix (Australian NBL)",
     "Bnei Sakhnin FC v Hapoel Be`er Sheva FC (Israel State Cup)",
     "FC Universitatea Cluj v KK Partizan Belgrade (ABA League)",
@@ -4441,6 +4695,9 @@
     "Al Sharqiya Enppi v National Bank of Egypt SC (Egyptian Premier League)",
     "Callan Rydz v Rob Cross (World Darts)",
     "Union Sportif Amal Tiznit v Raja Casablanca Athletic (Moroccan Botola)",
+    "Wydad Temara v Ittihad Tanger (Moroccan Botola)",
+    "Wydad AC v Hassania Union Sport Agadir (Moroccan Botola)",
+    "Martin Schindler v Krzysztof Ratajski (World Darts)",
     "Merkezefendi Belediyesi Denizli Basket v Fenerbahce Istanbul (Turkish Super Lig (basketball))",
     "Galatasaray SK v Turk Telekom (Turkish Super Lig (basketball))",
     "Besiktas JK v Korfez Basket (Turkish Super Lig (basketball))",
@@ -4448,6 +4705,9 @@
     "KK Krka Novo Mesto v KK Cibona (ABA League)",
     "BC Slovan Bratislava v KK Crvena zvezda Belgrade (ABA League)",
     "BC Vienna v KD Ilirija (ABA League)",
+    "Spartak Subotica v KK Mega Basket Belgrade (ABA League)",
+    "KK Cedevita Olimpija Ljubljana v HKK Siroki (ABA League)",
+    "KK Borac Cacak v Igokea Aleksandrovac (ABA League)",
     "Shinshu Brave Warriors v Nagasaki Velca (Japan B League)",
     "Shimane Susanoo Magic v Saga Ballooners (Japan B League)",
     "Wonju DB New Generation v Anyang Jungkwanjang Red Boosters (Korean KBL)",
@@ -4492,6 +4752,11 @@
     "JL Bourg Basket v Limoges CSP (French LNB)",
     "Medipolis SC Jena v Baskets Oldenburg (German BBL)",
     "Pallacanestro Trieste 2004 v Aquila Basket Trento (Italian Serie A (basketball))",
+    "Pallacanestro Varese v Universo Treviso Basket (Italian Serie A (basketball))",
+    "Bamberg Baskets v Wurzburg Baskets (German BBL)",
+    "Le Mans Sarthe Basket v Cholet Basket (French LNB)",
+    "Basket Scafati 1969 v Pallacanestro Reggiana (Italian Serie A (basketball))",
+    "Latvia U20 v Czechia U20 (World Juniors)",
     "Augsburger Panther v Nuremberg Ice Tigers (German DEL)",
     "Grizzlys Wolfsburg v Eisbaren Berlin (German DEL)",
     "Section Paloise v Asm Clermont Auvergne (Top 14)",
@@ -4501,9 +4766,12 @@
     "Rugby Club Vannes v Stade Rochelais (Top 14)",
     "Fischtown Pinguins v Iserlohn Roosters (German DEL)",
     "ERC Ingolstadt v Red Bull Munich (German DEL)",
-    "Straubing Tigers v Krefeld Pinguine (German DEL)"
+    "Straubing Tigers v Krefeld Pinguine (German DEL)",
+    "Racing 92 v Stade Francais Paris (Top 14)",
+    "Lowen Frankfurt v Kolner Haie (German DEL)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-27T01:28:14Z"
 }
