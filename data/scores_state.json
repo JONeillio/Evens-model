@@ -3019,52 +3019,52 @@
    "at": "2026-12-27T15:59:15Z"
   },
   "id1400003171516182": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 20,
-   "a": 6,
+   "h": 23,
+   "a": 20,
    "src": "es",
-   "at": "2026-12-27T20:03:50Z"
+   "at": "2026-12-27T23:16:47Z"
   },
   "id1400003171516184": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 10,
-   "a": 19,
+   "h": 20,
+   "a": 22,
    "src": "es",
-   "at": "2026-12-27T20:19:00Z"
+   "at": "2026-12-27T23:16:47Z"
   },
   "id1400003171516186": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 31,
+   "h": 41,
    "a": 16,
    "src": "es",
-   "at": "2026-12-27T20:24:04Z"
+   "at": "2026-12-27T23:16:47Z"
   },
   "id1400003171516188": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 31,
+   "h": 34,
    "a": 0,
    "src": "es",
-   "at": "2026-12-27T20:13:56Z"
+   "at": "2026-12-27T23:16:47Z"
   },
   "id1400003171516198": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 9,
-   "a": 23,
+   "a": 26,
    "src": "es",
-   "at": "2026-12-27T20:08:53Z"
+   "at": "2026-12-27T23:16:47Z"
   },
   "id1400003171516204": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 0,
-   "a": 10,
+   "h": 6,
+   "a": 16,
    "src": "es",
-   "at": "2026-12-27T20:08:53Z"
+   "at": "2026-12-27T23:16:47Z"
   },
   "id1000001772221530": {
    "s": "FT",
@@ -3075,20 +3075,100 @@
    "at": "2026-12-27T19:43:37Z"
   },
   "id1000001772221520": {
-   "s": "LIVE",
-   "min": 72,
-   "h": 0,
+   "s": "FT",
+   "min": null,
+   "h": 1,
    "a": 1,
-   "src": "es",
-   "at": "2026-12-27T20:29:08Z"
+   "src": "fd",
+   "at": "2026-12-27T23:16:47Z"
   },
   "id1500023472910074": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1400003171516190": {
+   "s": "LIVE",
+   "min": null,
+   "h": 16,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1400003171516192": {
+   "s": "LIVE",
+   "min": null,
+   "h": 13,
+   "a": 6,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1100013273720074": {
+   "s": "FT",
+   "min": null,
+   "h": 102,
+   "a": 119,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1500023472910078": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1100013273720076": {
+   "s": "LIVE",
+   "min": null,
+   "h": 11,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1100013273720078": {
+   "s": "LIVE",
+   "min": null,
+   "h": 12,
+   "a": 7,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1100013273720080": {
+   "s": "LIVE",
+   "min": null,
+   "h": 9,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1100013273720082": {
+   "s": "LIVE",
+   "min": null,
+   "h": 13,
+   "a": 10,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1100013273720084": {
+   "s": "LIVE",
+   "min": null,
+   "h": 12,
+   "a": 14,
+   "src": "es",
+   "at": "2026-12-27T23:16:47Z"
+  },
+  "id1500023472910076": {
    "s": "LIVE",
    "min": null,
    "h": 0,
-   "a": 0,
+   "a": 1,
    "src": "es",
-   "at": "2026-12-27T20:13:56Z"
+   "at": "2026-12-27T23:16:47Z"
   }
  },
  "budget": {
@@ -3105,16 +3185,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-27T20:29:08Z"
+   "at": "2026-12-27T23:16:47Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-27T20:29:08Z"
+   "at": "2026-12-27T23:16:47Z"
   }
  },
- "last_called_at": "2026-12-27T20:29:08Z",
+ "last_called_at": "2026-12-27T23:16:47Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4623,11 +4703,40 @@
   "id1500076975516990": {},
   "id1100013273720074": {
    "es": "401910195"
+  },
+  "id1900061677222362": {},
+  "id1400003171516190": {
+   "es": "401873152"
+  },
+  "id1400003171516192": {
+   "es": "401873153"
+  },
+  "id1900061677222350": {},
+  "id1500023472910078": {
+   "es": "401893007"
+  },
+  "id1100013273720076": {
+   "es": "401910196"
+  },
+  "id1100013273720078": {
+   "es": "401910197"
+  },
+  "id1100013273720080": {
+   "es": "401910198"
+  },
+  "id1100013273720082": {
+   "es": "401910199"
+  },
+  "id1100013273720084": {
+   "es": "401910200"
+  },
+  "id1500023472910076": {
+   "es": "401893006"
   }
  },
  "last_log": {
-  "at": "2026-12-27T20:29:08Z",
-  "want": 102,
+  "at": "2026-12-27T23:16:47Z",
+  "want": 113,
   "live": true,
   "called": true,
   "calls": [
@@ -4683,12 +4792,12 @@
     "results": 12
    }
   ],
-  "changed": 1,
+  "changed": 18,
   "coverage": {
-   "checked": 102,
+   "checked": 113,
    "api_football": 0,
    "football_data": 1,
-   "espn": 10,
+   "espn": 19,
    "unmatched": [
     "Tasmania Jackjumpers v SE Melbourne Phoenix (Australian NBL)",
     "Bnei Sakhnin FC v Hapoel Be`er Sheva FC (Israel State Cup)",
@@ -4709,6 +4818,8 @@
     "Wydad AC v Hassania Union Sport Agadir (Moroccan Botola)",
     "Martin Schindler v Krzysztof Ratajski (World Darts)",
     "Difaa Hassani d'el-Jadida v Rs Berkane (Moroccan Botola)",
+    "Beau Greaves v Jack Drayton (World Darts)",
+    "Luke Littler v Scott Williams (World Darts)",
     "Merkezefendi Belediyesi Denizli Basket v Fenerbahce Istanbul (Turkish Super Lig (basketball))",
     "Galatasaray SK v Turk Telekom (Turkish Super Lig (basketball))",
     "Besiktas JK v Korfez Basket (Turkish Super Lig (basketball))",
@@ -4783,7 +4894,8 @@
     "Lowen Frankfurt v Kolner Haie (German DEL)",
     "Stade Toulousain v RC Toulonnais (Top 14)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-27T01:28:14Z"
 }
