@@ -2887,11 +2887,11 @@
   },
   "id1000001772221518": {
    "s": "LIVE",
-   "min": 77,
-   "h": 0,
+   "min": 82,
+   "h": 1,
    "a": 3,
    "src": "es",
-   "at": "2026-12-27T15:34:03Z"
+   "at": "2026-12-27T15:39:06Z"
   }
  },
  "budget": {
@@ -2908,16 +2908,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-27T15:34:03Z"
+   "at": "2026-12-27T15:39:06Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-27T15:34:03Z"
+   "at": "2026-12-27T15:39:06Z"
   }
  },
- "last_called_at": "2026-12-27T15:34:03Z",
+ "last_called_at": "2026-12-27T15:39:06Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4375,10 +4375,11 @@
   "id1100022773451958": {},
   "id1500022572484296": {},
   "id1500022572484298": {},
-  "id1500022572484300": {}
+  "id1500022572484300": {},
+  "id1900061677222364": {}
  },
  "last_log": {
-  "at": "2026-12-27T15:34:03Z",
+  "at": "2026-12-27T15:39:06Z",
   "want": 78,
   "live": true,
   "called": true,
@@ -4421,7 +4422,6 @@
    "football_data": 1,
    "espn": 2,
    "unmatched": [
-    "Shabab Al Ahli Dubai v Al Wahda FC (UAE Pro League)",
     "Kawkab Athletic Club of Marrakech v FUS Rabat (Moroccan Botola)",
     "Bahcesehir Koleji v Trabzonspor Basketbol (Turkish Super Lig (basketball))",
     "Tasmania Jackjumpers v SE Melbourne Phoenix (Australian NBL)",
@@ -4437,6 +4437,7 @@
     "Adam Gawlas v Jermaine Wattimena (World Darts)",
     "Cor Dekker v Kevin Doets (World Darts)",
     "Al Sharqiya Enppi v National Bank of Egypt SC (Egyptian Premier League)",
+    "Callan Rydz v Rob Cross (World Darts)",
     "Merkezefendi Belediyesi Denizli Basket v Fenerbahce Istanbul (Turkish Super Lig (basketball))",
     "Galatasaray SK v Turk Telekom (Turkish Super Lig (basketball))",
     "Besiktas JK v Korfez Basket (Turkish Super Lig (basketball))",
