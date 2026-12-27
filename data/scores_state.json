@@ -3045,10 +3045,10 @@
   "id1400003171516188": {
    "s": "LIVE",
    "min": null,
-   "h": 17,
+   "h": 24,
    "a": 0,
    "src": "es",
-   "at": "2026-12-27T19:48:40Z"
+   "at": "2026-12-27T19:53:43Z"
   },
   "id1400003171516198": {
    "s": "LIVE",
@@ -3097,16 +3097,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-27T19:48:40Z"
+   "at": "2026-12-27T19:53:43Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-27T19:48:40Z"
+   "at": "2026-12-27T19:53:43Z"
   }
  },
- "last_called_at": "2026-12-27T19:48:40Z",
+ "last_called_at": "2026-12-27T19:53:43Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4606,11 +4606,15 @@
   "id1100026273432244": {},
   "id1500076975517010": {},
   "id2600042072875978": {},
-  "id1500022572484302": {}
+  "id1500022572484302": {},
+  "id1000093777867138": {},
+  "id1500023472910074": {
+   "es": "401893005"
+  }
  },
  "last_log": {
-  "at": "2026-12-27T19:48:40Z",
-  "want": 97,
+  "at": "2026-12-27T19:53:43Z",
+  "want": 99,
   "live": true,
   "called": true,
   "calls": [
@@ -4650,14 +4654,21 @@
     "status": 200,
     "error": "",
     "results": 3
+   },
+   {
+    "feed": "espn",
+    "endpoint": "hockey/nhl",
+    "status": 200,
+    "error": "",
+    "results": 7
    }
   ],
-  "changed": 3,
+  "changed": 1,
   "coverage": {
-   "checked": 97,
+   "checked": 99,
    "api_football": 0,
    "football_data": 1,
-   "espn": 8,
+   "espn": 9,
    "unmatched": [
     "Tasmania Jackjumpers v SE Melbourne Phoenix (Australian NBL)",
     "Bnei Sakhnin FC v Hapoel Be`er Sheva FC (Israel State Cup)",
@@ -4677,6 +4688,7 @@
     "Wydad Temara v Ittihad Tanger (Moroccan Botola)",
     "Wydad AC v Hassania Union Sport Agadir (Moroccan Botola)",
     "Martin Schindler v Krzysztof Ratajski (World Darts)",
+    "Difaa Hassani d'el-Jadida v Rs Berkane (Moroccan Botola)",
     "Merkezefendi Belediyesi Denizli Basket v Fenerbahce Istanbul (Turkish Super Lig (basketball))",
     "Galatasaray SK v Turk Telekom (Turkish Super Lig (basketball))",
     "Besiktas JK v Korfez Basket (Turkish Super Lig (basketball))",
