@@ -1,58 +1,42 @@
 {
- "started_at": "2026-12-26T16:59:27Z",
+ "started_at": "2026-12-27T11:46:14Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): Italian SuperLega, Moroccan Botola, ICE Hockey League, Polish PLK, Polish PlusLiga, Pro League, Israel State Cup, NHL, Australian NBL, Japan B League, Korean KBL, A-League, Super Smash, Japan Rugby League One",
-  "Refreshed team names for sport 15 (6 were unknown).",
-  "Refreshed team names for sport 26 (6 were unknown)."
+  "Not priced this time (saving requests): German BBL, KHL, French LNB, ABA League, Italian Serie A (basketball), Greek Basket League, Liga Portugal, Spanish ACB, Elite League, Pro League, VTB United League, Polish PLK, Polish PlusLiga, ICE Hockey League, Lithuanian LKL, Egyptian Premier League, Super League Basketball, Moroccan Botola, Tunisian Ligue 1, Serie B, NFL, NHL, NBA, Italian SuperLega"
  ],
  "plan": {
-  "slot": "teatime",
+  "slot": "midday",
   "fetch": true,
-  "old_prices_dropped": 1,
-  "allowance": 6,
-  "remaining": 29,
-  "used_today": 4,
+  "old_prices_dropped": 11,
+  "allowance": 3,
+  "remaining": 21,
+  "used_today": 0,
   "groups": [
    [
+    "World Darts",
     "Premier League",
-    "Premiership",
-    "NFL",
-    "United Rugby Championship",
-    "Prem Rugby"
-   ],
-   [
-    "NBA",
-    "College bowls",
-    "French LNB",
-    "German BBL",
-    "ABA League"
-   ],
-   [
     "Turkish Super Lig (basketball)",
-    "World Juniors",
-    "Elite League",
-    "Italian Serie A (basketball)",
-    "Spengler Cup"
+    "German DEL",
+    "Top 14"
    ]
   ],
-  "planned_calls": 6
+  "planned_calls": 3
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 221,
-  "remaining": 29
+  "used": 229,
+  "remaining": 21
  },
  "nfl": {
-  "prop_legs": 187,
-  "projections": 330
+  "prop_legs": 152,
+  "projections": 268
  },
- "builder_seconds": 0.04,
- "fixtures": 93,
- "legs": 3034,
- "slips": 34,
+ "builder_seconds": 0.03,
+ "fixtures": 73,
+ "legs": 2256,
+ "slips": 25,
  "books": [
   "bet365"
  ],
@@ -63,102 +47,46 @@
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.45,
+   "seconds": 0.3,
    "billable": false,
    "note": ""
   },
   {
+   "endpoint": "fixtures",
+   "params": {
+    "sportId": 19,
+    "from": "2026-12-27T11:46:14Z",
+    "to": "2027-01-05T11:46:14Z"
+   },
+   "status": 200,
+   "seconds": 0.15,
+   "billable": true,
+   "note": ""
+  },
+  {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,36,31,419,424",
+    "tournamentIds": "616,17,519,225,420",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.91,
+   "seconds": 0.57,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,36,31,419,424",
+    "tournamentIds": "616,17,519,225,420",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 1.14,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "132,27625,156,227,235",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.75,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "132,27625,156,227,235",
-    "bookmaker": "bet365",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 1.13,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "519,769,1442,262,481",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.4,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "519,769,1442,262,481",
-    "bookmaker": "bet365",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.64,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "participants",
-   "params": {
-    "sportId": 15
-   },
-   "status": 200,
-   "seconds": 0.33,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "participants",
-   "params": {
-    "sportId": 26
-   },
-   "status": 200,
-   "seconds": 0.34,
+   "seconds": 0.85,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-26T16:59:58Z"
+ "finished_at": "2026-12-27T11:46:31Z"
 }
