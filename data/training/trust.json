@@ -1,7 +1,7 @@
 {
- "at": "2026-12-26T11:16:18Z",
- "games": 747,
- "bets": 11280,
+ "at": "2026-12-27T11:32:47Z",
+ "games": 826,
+ "bets": 12485,
  "level": {
   "trusted": 0.8,
   "trial": 0.4,
@@ -10,52 +10,52 @@
  "groups": {
   "College football handicap": {
    "status": "paper",
-   "games": 2,
-   "bets": 24,
-   "z": 1.03,
+   "games": 7,
+   "bets": 84,
+   "z": 2.37,
    "said": 0.5,
    "came": 0.5,
    "edges": {
-    "bets": 3,
+    "bets": 7,
     "return": {
-     "mean": 0.3033,
-     "se": null,
-     "games": 1
+     "mean": 0.7322,
+     "se": 0.2146,
+     "games": 3
     },
     "vs_close": {
-     "mean": 0.1388,
-     "se": null,
-     "games": 1
+     "mean": 0.105,
+     "se": 0.0337,
+     "games": 2
     }
    }
   },
   "College football total points": {
    "status": "paper",
-   "games": 2,
-   "bets": 22,
-   "z": -0.94,
+   "games": 7,
+   "bets": 78,
+   "z": 0.25,
    "said": 0.5,
    "came": 0.5,
    "edges": {
-    "bets": 0,
+    "bets": 2,
     "return": {
-     "mean": 0.0,
+     "mean": 0.95,
      "se": null,
-     "games": 0
+     "games": 1
     },
     "vs_close": {
-     "mean": 0.0,
+     "mean": 0.0776,
      "se": null,
-     "games": 0
+     "games": 1
     }
    }
   },
   "College football winner": {
    "status": "paper",
-   "games": 2,
-   "bets": 3,
-   "z": 30.63,
-   "said": 0.5591,
+   "games": 7,
+   "bets": 9,
+   "z": -0.96,
+   "said": 0.6059,
    "came": 0.6667,
    "edges": {
     "bets": 0,
@@ -73,11 +73,11 @@
   },
   "Football both score": {
    "status": "trial",
-   "games": 535,
-   "bets": 972,
-   "z": 1.34,
-   "said": 0.5153,
-   "came": 0.5093,
+   "games": 595,
+   "bets": 1078,
+   "z": 1.23,
+   "said": 0.5159,
+   "came": 0.5102,
    "edges": {
     "bets": 5,
     "return": {
@@ -94,32 +94,32 @@
   },
   "Football goals": {
    "status": "trial",
-   "games": 537,
-   "bets": 2379,
-   "z": 0.77,
-   "said": 0.652,
-   "came": 0.6461,
+   "games": 597,
+   "bets": 2690,
+   "z": 0.76,
+   "said": 0.6553,
+   "came": 0.6509,
    "edges": {
-    "bets": 25,
+    "bets": 27,
     "return": {
-     "mean": -0.0756,
-     "se": 0.1811,
-     "games": 17
+     "mean": -0.024,
+     "se": 0.1655,
+     "games": 19
     },
     "vs_close": {
-     "mean": 0.0125,
-     "se": 0.0094,
-     "games": 17
+     "mean": 0.0153,
+     "se": 0.0091,
+     "games": 19
     }
    }
   },
   "Football handicap": {
    "status": "paper",
-   "games": 63,
-   "bets": 63,
-   "z": -0.49,
-   "said": 0.6494,
-   "came": 0.7143,
+   "games": 102,
+   "bets": 102,
+   "z": -0.76,
+   "said": 0.6598,
+   "came": 0.6863,
    "edges": {
     "bets": 2,
     "return": {
@@ -136,51 +136,114 @@
   },
   "Football result": {
    "status": "trial",
-   "games": 522,
-   "bets": 1936,
-   "z": 0.3,
-   "said": 0.6342,
-   "came": 0.6276,
+   "games": 582,
+   "bets": 2213,
+   "z": 0.2,
+   "said": 0.6359,
+   "came": 0.6277,
    "edges": {
-    "bets": 9,
+    "bets": 13,
     "return": {
-     "mean": 0.2706,
-     "se": 0.3054,
-     "games": 8
+     "mean": 0.1718,
+     "se": 0.2484,
+     "games": 11
     },
     "vs_close": {
-     "mean": -0.0172,
-     "se": 0.0199,
-     "games": 8
+     "mean": -0.0093,
+     "se": 0.0149,
+     "games": 11
     }
    }
   },
   "Football team goals": {
    "status": "trusted",
-   "games": 396,
-   "bets": 968,
-   "z": 2.28,
-   "said": 0.6335,
-   "came": 0.6333,
+   "games": 456,
+   "bets": 1117,
+   "z": 1.96,
+   "said": 0.6329,
+   "came": 0.6347,
    "edges": {
-    "bets": 7,
+    "bets": 14,
     "return": {
-     "mean": -0.431,
-     "se": 0.2687,
-     "games": 7
+     "mean": -0.1091,
+     "se": 0.188,
+     "games": 14
     },
     "vs_close": {
-     "mean": 0.0107,
-     "se": 0.0052,
-     "games": 7
+     "mean": 0.0138,
+     "se": 0.0046,
+     "games": 13
+    }
+   }
+  },
+  "Ice hockey handicap": {
+   "status": "paper",
+   "games": 11,
+   "bets": 43,
+   "z": 0.49,
+   "said": 0.7375,
+   "came": 0.6977,
+   "edges": {
+    "bets": 0,
+    "return": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    },
+    "vs_close": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    }
+   }
+  },
+  "Ice hockey total points": {
+   "status": "paper",
+   "games": 11,
+   "bets": 52,
+   "z": 1.4,
+   "said": 0.5749,
+   "came": 0.5769,
+   "edges": {
+    "bets": 0,
+    "return": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    },
+    "vs_close": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    }
+   }
+  },
+  "Ice hockey winner": {
+   "status": "paper",
+   "games": 11,
+   "bets": 17,
+   "z": -1.55,
+   "said": 0.5465,
+   "came": 0.5294,
+   "edges": {
+    "bets": 0,
+    "return": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
+    },
+    "vs_close": {
+     "mean": 0.0,
+     "se": null,
+     "games": 0
     }
    }
   },
   "NBA handicap": {
    "status": "trial",
-   "games": 96,
-   "bets": 743,
-   "z": 1.65,
+   "games": 97,
+   "bets": 755,
+   "z": 1.59,
    "said": 0.5003,
    "came": 0.5007,
    "edges": {
@@ -199,9 +262,9 @@
   },
   "NBA total points": {
    "status": "paper",
-   "games": 105,
-   "bets": 1219,
-   "z": -0.08,
+   "games": 106,
+   "bets": 1235,
+   "z": -0.07,
    "said": 0.5003,
    "came": 0.5004,
    "edges": {
@@ -220,11 +283,11 @@
   },
   "NBA winner": {
    "status": "trial",
-   "games": 96,
-   "bets": 121,
-   "z": 0.69,
-   "said": 0.6314,
-   "came": 0.6364,
+   "games": 97,
+   "bets": 122,
+   "z": 0.75,
+   "said": 0.6318,
+   "came": 0.6311,
    "edges": {
     "bets": 0,
     "return": {
@@ -241,11 +304,11 @@
   },
   "NFL handicap": {
    "status": "paper",
-   "games": 103,
-   "bets": 1259,
-   "z": -0.34,
-   "said": 0.5419,
-   "came": 0.5473,
+   "games": 105,
+   "bets": 1284,
+   "z": -0.19,
+   "said": 0.5417,
+   "came": 0.546,
    "edges": {
     "bets": 31,
     "return": {
@@ -262,32 +325,32 @@
   },
   "NFL total points": {
    "status": "trial",
-   "games": 103,
-   "bets": 1453,
-   "z": 1.18,
+   "games": 105,
+   "bets": 1486,
+   "z": 0.98,
    "said": 0.5405,
-   "came": 0.5416,
+   "came": 0.5404,
    "edges": {
-    "bets": 81,
+    "bets": 83,
     "return": {
-     "mean": 0.1106,
-     "se": 0.1038,
-     "games": 38
+     "mean": 0.0821,
+     "se": 0.105,
+     "games": 39
     },
     "vs_close": {
-     "mean": 0.0216,
-     "se": 0.0043,
-     "games": 34
+     "mean": 0.0211,
+     "se": 0.0042,
+     "games": 35
     }
    }
   },
   "NFL winner": {
    "status": "paper",
-   "games": 102,
-   "bets": 118,
-   "z": -0.55,
-   "said": 0.6604,
-   "came": 0.6695,
+   "games": 104,
+   "bets": 120,
+   "z": -0.51,
+   "said": 0.6623,
+   "came": 0.6667,
    "edges": {
     "bets": 4,
     "return": {
