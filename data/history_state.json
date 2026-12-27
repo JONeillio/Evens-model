@@ -12186,34 +12186,34 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2230,
-   "wins": 1939,
-   "p_sum": 1952.1037,
-   "price_sum": 2488.271
+   "n": 2233,
+   "wins": 1942,
+   "p_sum": 1954.7335,
+   "price_sum": 2491.611
   },
   "0.75": {
-   "n": 2352,
-   "wins": 1838,
-   "p_sum": 1820.8333,
-   "price_sum": 2889.365
+   "n": 2357,
+   "wins": 1841,
+   "p_sum": 1824.6662,
+   "price_sum": 2895.635
   },
   "0.70": {
-   "n": 2175,
-   "wins": 1607,
-   "p_sum": 1579.2608,
-   "price_sum": 2856.269
+   "n": 2180,
+   "wins": 1612,
+   "p_sum": 1582.8985,
+   "price_sum": 2862.739
   },
   "0.90": {
-   "n": 2257,
-   "wins": 2069,
-   "p_sum": 2090.1103,
-   "price_sum": 2406.782
+   "n": 2260,
+   "wins": 2072,
+   "p_sum": 2092.9088,
+   "price_sum": 2409.965
   },
   "0.65": {
-   "n": 1892,
+   "n": 1894,
    "wins": 1311,
-   "p_sum": 1278.9595,
-   "price_sum": 2629.549
+   "p_sum": 1280.3245,
+   "price_sum": 2632.389
   },
   "0.80": {
    "n": 2286,
@@ -38733,216 +38733,6 @@
    "result": null,
    "score": null
   },
-  "id1000013672897476|ah:1:+1.5": {
-   "id": "id1000013672897476|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Melbourne City FC +1.5 (handicap)",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9231,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|ah:2:+1.5": {
-   "id": "id1000013672897476|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Auckland FC +1.5 (handicap)",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7606,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|ou:0.5:over": {
-   "id": "id1000013672897476|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9433,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|ou:1.5:over": {
-   "id": "id1000013672897476|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7739,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|ou:3.5:under": {
-   "id": "id1000013672897476|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7087,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|ou:4.5:under": {
-   "id": "id1000013672897476|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8663,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|ts:2:yes": {
-   "id": "id1000013672897476|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Auckland FC to score",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6925,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|ah:1:+1.5": {
-   "id": "id1000013672897478|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Adelaide United FC +1.5 (handicap)",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.062,
-   "p_win": 0.9321,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|ah:2:+1.5": {
-   "id": "id1000013672897478|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Central Coast Mariners +1.5 (handicap)",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.44,
-   "p_win": 0.6725,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|dnb:1": {
-   "id": "id1000013672897478|dnb:1",
-   "key": "dnb:1",
-   "label": "Adelaide United FC (draw no bet)",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.3,
-   "p_win": 0.5641,
-   "p_void": 0.2054,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|ou:1.5:over": {
-   "id": "id1000013672897478|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.12,
-   "p_win": 0.8715,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|ou:4.5:under": {
-   "id": "id1000013672897478|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.28,
-   "p_win": 0.742,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|ts:1:yes": {
-   "id": "id1000013672897478|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Adelaide United FC to score",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.1,
-   "p_win": 0.892,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|ts:2:yes": {
-   "id": "id1000013672897478|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Central Coast Mariners to score",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.3,
-   "p_win": 0.75,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
   "id1900061677222360|drt-ml:2": {
    "id": "id1900061677222360|drt-ml:2",
    "key": "drt-ml:2",
@@ -39007,66 +38797,6 @@
     "home": "Coventry",
     "away": "Chelsea"
    },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|dc:12": {
-   "id": "id1000013672897476|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.28,
-   "p_win": 0.738,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897476|dc:1X": {
-   "id": "id1000013672897476|dc:1X",
-   "key": "dc:1X",
-   "label": "Melbourne City FC or draw",
-   "match": "Melbourne City FC v Auckland FC",
-   "league": "A-League",
-   "kickoff": "2026-12-27T07:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7391,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|dc:12": {
-   "id": "id1000013672897478|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7886,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000013672897478|dc:1X": {
-   "id": "id1000013672897478|dc:1X",
-   "key": "dc:1X",
-   "label": "Adelaide United FC or draw",
-   "match": "Adelaide United FC v Central Coast Mariners",
-   "league": "A-League",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7598,
-   "p_void": 0.0,
-   "fd": null,
    "source": "sharp",
    "result": null,
    "score": null
@@ -58853,20 +58583,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 7417,
-    "wins": 5508,
-    "p_sum": 5325.4361,
-    "implied_sum": 5825.7355,
-    "claimed_sum": -632.7672,
-    "return_sum": -395.297
+    "n": 7427,
+    "wins": 5516,
+    "p_sum": 5332.7611,
+    "implied_sum": 5833.4506,
+    "claimed_sum": -633.2678,
+    "return_sum": -395.137
    },
    "flat": {
-    "n": 8680,
-    "wins": 7223,
-    "p_sum": 7254.8113,
-    "implied_sum": 7359.7485,
-    "claimed_sum": -124.3557,
-    "return_sum": -149.929
+    "n": 8688,
+    "wins": 7229,
+    "p_sum": 7261.7502,
+    "implied_sum": 7366.8216,
+    "claimed_sum": -124.5105,
+    "return_sum": -151.406
    },
    "some": {
     "n": 612,
@@ -58895,12 +58625,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2626,
-    "wins": 2011,
-    "p_sum": 1991.3433,
-    "implied_sum": 2054.2817,
-    "claimed_sum": -80.6408,
-    "return_sum": -52.524
+    "n": 2641,
+    "wins": 2022,
+    "p_sum": 2002.8087,
+    "implied_sum": 2066.2421,
+    "claimed_sum": -81.2652,
+    "return_sum": -54.024
    },
    "unknown": {
     "n": 43,
@@ -58943,46 +58673,46 @@
     "return_sum": 2.933
    },
    "own": {
-    "n": 1388,
-    "wins": 1089,
-    "p_sum": 1115.4872,
-    "implied_sum": 1147.7713,
-    "claimed_sum": -41.504,
-    "return_sum": -70.3
+    "n": 1391,
+    "wins": 1092,
+    "p_sum": 1118.2857,
+    "implied_sum": 1150.599,
+    "claimed_sum": -41.535,
+    "return_sum": -70.117
    }
   },
   "market": {
    "ou": {
-    "n": 1248,
-    "wins": 1040,
-    "p_sum": 1024.1675,
-    "implied_sum": 1045.521,
-    "claimed_sum": -25.6407,
-    "return_sum": -6.077
+    "n": 1254,
+    "wins": 1046,
+    "p_sum": 1029.0732,
+    "implied_sum": 1050.5757,
+    "claimed_sum": -25.8228,
+    "return_sum": -4.897
    },
    "dnb": {
-    "n": 85,
-    "wins": 71,
-    "p_sum": 59.5171,
-    "implied_sum": 72.3409,
-    "claimed_sum": -15.3314,
-    "return_sum": -1.766
+    "n": 86,
+    "wins": 72,
+    "p_sum": 60.227,
+    "implied_sum": 73.1101,
+    "claimed_sum": -15.4085,
+    "return_sum": -1.466
    },
    "ah": {
-    "n": 471,
-    "wins": 385,
-    "p_sum": 381.2945,
-    "implied_sum": 394.1711,
-    "claimed_sum": -15.6613,
-    "return_sum": -9.691
+    "n": 475,
+    "wins": 387,
+    "p_sum": 384.5828,
+    "implied_sum": 397.5221,
+    "claimed_sum": -15.7408,
+    "return_sum": -11.558
    },
    "ts": {
-    "n": 620,
-    "wins": 475,
-    "p_sum": 481.4197,
-    "implied_sum": 495.3479,
-    "claimed_sum": -17.8134,
-    "return_sum": -23.275
+    "n": 623,
+    "wins": 476,
+    "p_sum": 483.7542,
+    "implied_sum": 497.7405,
+    "claimed_sum": -17.8877,
+    "return_sum": -25.175
    },
    "1x2": {
     "n": 81,
@@ -59001,12 +58731,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 165,
-    "wins": 120,
-    "p_sum": 122.6063,
-    "implied_sum": 130.1013,
-    "claimed_sum": -9.3418,
-    "return_sum": -13.041
+    "n": 169,
+    "wins": 124,
+    "p_sum": 125.6318,
+    "implied_sum": 133.322,
+    "claimed_sum": -9.5842,
+    "return_sum": -12.071
    },
    "nfl-ml": {
     "n": 85,

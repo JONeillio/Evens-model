@@ -1874,6 +1874,214 @@
    "country": "World",
    "kickoff": "2026-12-28T01:30:00Z",
    "league_id": 769
+  },
+  "id1500022572484292": {
+   "home": "Augsburger Panther",
+   "away": "Nuremberg Ice Tigers",
+   "league": "German DEL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T13:00:00Z",
+   "league_id": 225
+  },
+  "id1500022572484294": {
+   "home": "Grizzlys Wolfsburg",
+   "away": "Eisbaren Berlin",
+   "league": "German DEL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T13:00:00Z",
+   "league_id": 225
+  },
+  "id2600042072875974": {
+   "home": "Section Paloise",
+   "away": "Asm Clermont Auvergne",
+   "league": "Top 14",
+   "country": "France",
+   "kickoff": "2026-12-27T13:00:00Z",
+   "league_id": 420
+  },
+  "id2600042072875970": {
+   "home": "Castres Olympique",
+   "away": "Union Bordeaux Begles",
+   "league": "Top 14",
+   "country": "France",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 420
+  },
+  "id2600042072875972": {
+   "home": "Montpellier Herault Rugby",
+   "away": "Bayonne",
+   "league": "Top 14",
+   "country": "France",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 420
+  },
+  "id2600042072875976": {
+   "home": "USA Perpignan",
+   "away": "Lyon Ou",
+   "league": "Top 14",
+   "country": "France",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 420
+  },
+  "id2600042072875982": {
+   "home": "Rugby Club Vannes",
+   "away": "Stade Rochelais",
+   "league": "Top 14",
+   "country": "France",
+   "kickoff": "2026-12-27T15:00:00Z",
+   "league_id": 420
+  },
+  "id1500022572484296": {
+   "home": "Fischtown Pinguins",
+   "away": "Iserlohn Roosters",
+   "league": "German DEL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T15:30:00Z",
+   "league_id": 225
+  },
+  "id1500022572484298": {
+   "home": "ERC Ingolstadt",
+   "away": "Red Bull Munich",
+   "league": "German DEL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T15:30:00Z",
+   "league_id": 225
+  },
+  "id1500022572484300": {
+   "home": "Straubing Tigers",
+   "away": "Krefeld Pinguine",
+   "league": "German DEL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T15:30:00Z",
+   "league_id": 225
+  },
+  "id2600042072875978": {
+   "home": "Racing 92",
+   "away": "Stade Francais Paris",
+   "league": "Top 14",
+   "country": "France",
+   "kickoff": "2026-12-27T17:05:00Z",
+   "league_id": 420
+  },
+  "id1500022572484302": {
+   "home": "Lowen Frankfurt",
+   "away": "Kolner Haie",
+   "league": "German DEL",
+   "country": "Germany",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "league_id": 225
+  },
+  "id2600042072875980": {
+   "home": "Stade Toulousain",
+   "away": "RC Toulonnais",
+   "league": "Top 14",
+   "country": "France",
+   "kickoff": "2026-12-27T20:05:00Z",
+   "league_id": 420
+  },
+  "id1900061677222314": {
+   "home": "Ross Smith",
+   "away": "Niels Zonneveld",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-28T19:15:00Z",
+   "league_id": 616
+  },
+  "id1900061677222358": {
+   "home": "Luke Humphries",
+   "away": "Ritchie Edhouse",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-28T20:45:00Z",
+   "league_id": 616
+  },
+  "id1900061677222366": {
+   "home": "Gian van Veen",
+   "away": "Daryl Gurney",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-28T22:15:00Z",
+   "league_id": 616
+  },
+  "id1900061677222312": {
+   "home": "Cam Crabtree",
+   "away": "Man Lok Leung",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-29T12:45:00Z",
+   "league_id": 616
+  },
+  "id1900061677222324": {
+   "home": "Max Hopp",
+   "away": "Dave Chisnall",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-29T14:15:00Z",
+   "league_id": 616
+  },
+  "id1900061677222316": {
+   "home": "Stephen Bunting",
+   "away": "Raymond van Barneveld",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-29T15:45:00Z",
+   "league_id": 616
+  },
+  "id1402762576881370": {
+   "home": "South Carolina Gamecocks",
+   "away": "East Carolina Pirates",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-29T19:00:00Z",
+   "league_id": 27625
+  },
+  "id1900061677222322": {
+   "home": "Michael van Gerwen",
+   "away": "Ryan Joyce",
+   "league": "World Darts",
+   "country": "World",
+   "kickoff": "2026-12-29T19:15:00Z",
+   "league_id": 616
+  },
+  "id1000001772221546": {
+   "home": "Hull City",
+   "away": "Leeds United",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league_id": 17
+  },
+  "id1000001772221554": {
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league_id": 17
+  },
+  "id1000001772221542": {
+   "home": "Everton FC",
+   "away": "Manchester City",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2026-12-29T20:15:00Z",
+   "league_id": 17
+  },
+  "id1402762576881462": {
+   "home": "Clemson Tigers",
+   "away": "Oklahoma State Cowboys",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-29T22:30:00Z",
+   "league_id": 27625
+  },
+  "id1402762576881372": {
+   "home": "Oregon Ducks",
+   "away": "Houston Cougars",
+   "league": "College bowls",
+   "country": "USA",
+   "kickoff": "2026-12-30T02:00:00Z",
+   "league_id": 27625
   }
  },
  "scores": {
@@ -2654,12 +2862,12 @@
    "at": "2026-12-27T07:41:04Z"
   },
   "id1000013672897476": {
-   "s": "LIVE",
-   "min": 68,
-   "h": 2,
+   "s": "FT",
+   "min": null,
+   "h": 3,
    "a": 0,
    "src": "es",
-   "at": "2026-12-27T08:26:32Z"
+   "at": "2026-12-27T15:13:51Z"
   },
   "id1100013273720072": {
    "s": "FT",
@@ -2668,6 +2876,22 @@
    "a": 122,
    "src": "es",
    "at": "2026-12-27T07:41:04Z"
+  },
+  "id1000013672897478": {
+   "s": "FT",
+   "min": null,
+   "h": 3,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-27T15:13:51Z"
+  },
+  "id1000001772221518": {
+   "s": "LIVE",
+   "min": 57,
+   "h": 0,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-27T15:13:51Z"
   }
  },
  "budget": {
@@ -2684,16 +2908,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-27T08:26:32Z"
+   "at": "2026-12-27T15:13:51Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-27T08:26:32Z"
+   "at": "2026-12-27T15:13:51Z"
   }
  },
- "last_called_at": "2026-12-27T08:26:32Z",
+ "last_called_at": "2026-12-27T15:13:51Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4118,11 +4342,39 @@
   "id1100013273720072": {
    "es": "401910194"
   },
-  "id2700247874770678": {}
+  "id2700247874770678": {},
+  "id1000013672897478": {
+   "es": "401892114"
+  },
+  "id1900061677222360": {},
+  "id1000001772221518": {
+   "fd": "560706",
+   "es": "401878736"
+  },
+  "id1900061677222352": {},
+  "id1000080873463798": {},
+  "id1100023574131830": {},
+  "id1100023574131826": {},
+  "id1100023574132018": {},
+  "id1000003672201796": {},
+  "id1100026273432248": {},
+  "id1100051973495612": {},
+  "id1100022773451956": {},
+  "id1100015674295888": {},
+  "id1100015674295892": {},
+  "id1100026273432240": {},
+  "id1100051973495618": {},
+  "id1500022572484292": {},
+  "id1500022572484294": {},
+  "id2600042072875974": {},
+  "id2600042072875970": {},
+  "id2600042072875972": {},
+  "id2600042072875976": {},
+  "id2600042072875982": {}
  },
  "last_log": {
-  "at": "2026-12-27T08:26:32Z",
-  "want": 71,
+  "at": "2026-12-27T15:13:51Z",
+  "want": 76,
   "live": true,
   "called": true,
   "calls": [
@@ -4144,37 +4396,33 @@
    },
    {
     "feed": "espn",
+    "endpoint": "soccer/eng.1",
+    "status": 200,
+    "error": "",
+    "results": 3
+   },
+   {
+    "feed": "espn",
     "endpoint": "soccer/eng.5",
     "status": 200,
     "error": "",
     "results": 12
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/sco.1",
+    "status": 200,
+    "error": "",
+    "results": 1
    }
   ],
-  "changed": 1,
+  "changed": 3,
   "coverage": {
-   "checked": 71,
+   "checked": 76,
    "api_football": 0,
-   "football_data": 0,
-   "espn": 2,
+   "football_data": 1,
+   "espn": 4,
    "unmatched": [
-    "Sydney Kings v Illawarra Hawks (Australian NBL)",
-    "Levanga Hokkaido v Gunma Crane Thunders (Japan B League)",
-    "Utsunomiya Brex v Kobe Storks (Japan B League)",
-    "Shenzhen Leopards v Zhejiang Zhezheng Lions (Chinese CBA)",
-    "Nanjing Monkey Kings v Zhejiang Golden Bulls (Chinese CBA)",
-    "Shanghai Sharks v Shandong Kirin (Chinese CBA)",
-    "Sichuan Blue Whales v Guangzhou Loong Lions (Chinese CBA)",
-    "Ningbo Rockets v Jiangsu Dragons (Chinese CBA)",
-    "Xinjiang Flying Tigers v Fujian Sturgeons (Chinese CBA)",
-    "Liaoning Flying Leopards v Tianjin Pioneers (Chinese CBA)",
-    "Hapoel Jerusalem FC v Hapoel Haifa FC (Israel State Cup)",
-    "Hapoel Kfar Shalem FC v Hapoel Afula FC (Israel State Cup)",
-    "Hapoel Rishon Lezion FC v Hapoel Petah Tikva FC (Israel State Cup)",
-    "MS Football Hapoel Kiryat Yam v Hapoel Ironi Kiryat Shmona FC (Israel State Cup)",
-    "Ironi Modiin v Hapoel Ramat Gan Givatayim FC (Israel State Cup)",
-    "FC Kafr Qasim v Maccabi Petah Tikva FC (Israel State Cup)",
-    "Maccabi Netanya FC v Hapoel Kfar Saba FC (Israel State Cup)",
-    "Al Jazira v Al Dhafra SSC (UAE Pro League)",
     "Dubai Basketball v KK Bosna Royal Sarajevo (ABA League)",
     "Shabab Al Ahli Dubai v Al Wahda FC (UAE Pro League)",
     "Kawkab Athletic Club of Marrakech v FUS Rabat (Moroccan Botola)",
@@ -4189,10 +4437,16 @@
     "Moghreb Athletic de Tetouan v AS Far Rabat (Moroccan Botola)",
     "CODM Meknes v Maghreb AS de Fes (Moroccan Botola)",
     "Brisbane Bullets v Cairns Taipans (Australian NBL)",
+    "Adam Gawlas v Jermaine Wattimena (World Darts)",
+    "Cor Dekker v Kevin Doets (World Darts)",
+    "Al Sharqiya Enppi v National Bank of Egypt SC (Egyptian Premier League)",
     "Merkezefendi Belediyesi Denizli Basket v Fenerbahce Istanbul (Turkish Super Lig (basketball))",
     "Galatasaray SK v Turk Telekom (Turkish Super Lig (basketball))",
     "Besiktas JK v Korfez Basket (Turkish Super Lig (basketball))",
     "Cayirova Belediyesi v Anadolu Efes SK (Turkish Super Lig (basketball))",
+    "KK Krka Novo Mesto v KK Cibona (ABA League)",
+    "BC Slovan Bratislava v KK Crvena zvezda Belgrade (ABA League)",
+    "BC Vienna v KD Ilirija (ABA League)",
     "Shinshu Brave Warriors v Nagasaki Velca (Japan B League)",
     "Shimane Susanoo Magic v Saga Ballooners (Japan B League)",
     "Wonju DB New Generation v Anyang Jungkwanjang Red Boosters (Korean KBL)",
@@ -4209,6 +4463,7 @@
     "Seahorses Mikawa v San-En Neophoenix (Japan B League)",
     "Perth Scorchers v Melbourne Stars (Big Bash)",
     "Sydney Thunder v Melbourne Renegades (Big Bash)",
+    "Heart of Midlothian FC v Hibernian FC (Premiership)",
     "Paris Basketball v Saint Quentin (French LNB)",
     "Roanne Chorale v Elan Chalon (French LNB)",
     "Riesen Ludwigsburg v Skyliners Frankfurt (German BBL)",
@@ -4225,9 +4480,24 @@
     "Scaligera Basket Verona v Reyer Venezia (Italian Serie A (basketball))",
     "Sweden U20 v Finland U20 (World Juniors)",
     "Canada U20 v Switzerland U20 (World Juniors)",
-    "USA U20 v Germany U20 (World Juniors)"
+    "USA U20 v Germany U20 (World Juniors)",
+    "APU Udine v Napoli Basket (Italian Serie A (basketball))",
+    "Karsiyaka Basket v Tofas SK Bursa (Turkish Super Lig (basketball))",
+    "Hamburg Towers v Alba Berlin (German BBL)",
+    "Boulazac Basket Dordogne v Nanterre 92 (French LNB)",
+    "BCM Gravelines Dunkerque v Elan Bearnais Pau-Lacq-Orthez (French LNB)",
+    "Olimpia Milano v Maxima Roma (Italian Serie A (basketball))",
+    "Bordo BK v Esenler Erokspor (Turkish Super Lig (basketball))",
+    "Augsburger Panther v Nuremberg Ice Tigers (German DEL)",
+    "Grizzlys Wolfsburg v Eisbaren Berlin (German DEL)",
+    "Section Paloise v Asm Clermont Auvergne (Top 14)",
+    "Castres Olympique v Union Bordeaux Begles (Top 14)",
+    "Montpellier Herault Rugby v Bayonne (Top 14)",
+    "USA Perpignan v Lyon Ou (Top 14)",
+    "Rugby Club Vannes v Stade Rochelais (Top 14)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-27T01:28:14Z"
 }
