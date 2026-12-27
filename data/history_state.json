@@ -11413,8 +11413,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "4-1"
     }
    ],
    "status": "pending",
@@ -12040,52 +12040,52 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2164,
-   "wins": 1893,
-   "p_sum": 1894.0828,
-   "price_sum": 2415.168
+   "n": 2165,
+   "wins": 1894,
+   "p_sum": 1894.9375,
+   "price_sum": 2416.308
   },
   "0.75": {
-   "n": 2284,
-   "wins": 1792,
-   "p_sum": 1768.049,
-   "price_sum": 2805.965
+   "n": 2286,
+   "wins": 1794,
+   "p_sum": 1769.5957,
+   "price_sum": 2808.465
   },
   "0.70": {
-   "n": 2100,
-   "wins": 1556,
-   "p_sum": 1524.5042,
-   "price_sum": 2759.139
+   "n": 2101,
+   "wins": 1557,
+   "p_sum": 1525.2496,
+   "price_sum": 2760.449
   },
   "0.90": {
-   "n": 2153,
-   "wins": 1978,
-   "p_sum": 1994.0466,
-   "price_sum": 2296.02
+   "n": 2155,
+   "wins": 1980,
+   "p_sum": 1995.9284,
+   "price_sum": 2298.115
   },
   "0.65": {
-   "n": 1826,
+   "n": 1827,
    "wins": 1267,
-   "p_sum": 1234.141,
-   "price_sum": 2538.259
+   "p_sum": 1234.8407,
+   "price_sum": 2539.629
   },
   "0.80": {
-   "n": 2217,
-   "wins": 1868,
-   "p_sum": 1831.621,
-   "price_sum": 2592.604
+   "n": 2220,
+   "wins": 1870,
+   "p_sum": 1834.1109,
+   "price_sum": 2596.034
   },
   "0.95": {
-   "n": 919,
-   "wins": 868,
-   "p_sum": 883.4991,
-   "price_sum": 948.077
+   "n": 920,
+   "wins": 869,
+   "p_sum": 884.4702,
+   "price_sum": 949.097
   },
   "0.55": {
-   "n": 673,
-   "wins": 421,
-   "p_sum": 389.5447,
-   "price_sum": 1012.12
+   "n": 674,
+   "wins": 422,
+   "p_sum": 390.1073,
+   "price_sum": 1013.7
   },
   "0.60": {
    "n": 1871,
@@ -40837,186 +40837,6 @@
    "result": null,
    "score": null
   },
-  "id1500023472910064|nhl-sp:1:+1.5": {
-   "id": "id1500023472910064|nhl-sp:1:+1.5",
-   "key": "nhl-sp:1:+1.5",
-   "label": "Florida Panthers +1.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.31,
-   "p_win": 0.7454,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-sp:1:+2.5": {
-   "id": "id1500023472910064|nhl-sp:1:+2.5",
-   "key": "nhl-sp:1:+2.5",
-   "label": "Florida Panthers +2.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.13,
-   "p_win": 0.8395,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-sp:2:+1.5": {
-   "id": "id1500023472910064|nhl-sp:2:+1.5",
-   "key": "nhl-sp:2:+1.5",
-   "label": "Tampa Bay Lightning +1.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.37,
-   "p_win": 0.6997,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-sp:2:+2.5": {
-   "id": "id1500023472910064|nhl-sp:2:+2.5",
-   "key": "nhl-sp:2:+2.5",
-   "label": "Tampa Bay Lightning +2.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.16,
-   "p_win": 0.8068,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-sp:2:+3.5": {
-   "id": "id1500023472910064|nhl-sp:2:+3.5",
-   "key": "nhl-sp:2:+3.5",
-   "label": "Tampa Bay Lightning +3.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9384,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-tot:2.5:over": {
-   "id": "id1500023472910064|nhl-tot:2.5:over",
-   "key": "nhl-tot:2.5:over",
-   "label": "Over 2.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.02,
-   "p_win": 0.9711,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-tot:3.5:over": {
-   "id": "id1500023472910064|nhl-tot:3.5:over",
-   "key": "nhl-tot:3.5:over",
-   "label": "Over 3.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8547,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-tot:4.5:over": {
-   "id": "id1500023472910064|nhl-tot:4.5:over",
-   "key": "nhl-tot:4.5:over",
-   "label": "Over 4.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.27,
-   "p_win": 0.761,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-tot:6.5:under": {
-   "id": "id1500023472910064|nhl-tot:6.5:under",
-   "key": "nhl-tot:6.5:under",
-   "label": "Under 6.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.58,
-   "p_win": 0.5626,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-tot:7.5:under": {
-   "id": "id1500023472910064|nhl-tot:7.5:under",
-   "key": "nhl-tot:7.5:under",
-   "label": "Under 7.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.23,
-   "p_win": 0.7857,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-tot:8.5:under": {
-   "id": "id1500023472910064|nhl-tot:8.5:under",
-   "key": "nhl-tot:8.5:under",
-   "label": "Under 8.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.14,
-   "p_win": 0.8436,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910064|nhl-tot:9.5:under": {
-   "id": "id1500023472910064|nhl-tot:9.5:under",
-   "key": "nhl-tot:9.5:under",
-   "label": "Under 9.5 goals",
-   "match": "Florida Panthers v Tampa Bay Lightning",
-   "league": "NHL",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "price": 1.045,
-   "p_win": 0.9434,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1500023472910044|nhl-sp:1:+1.5": {
    "id": "id1500023472910044|nhl-sp:1:+1.5",
    "key": "nhl-sp:1:+1.5",
@@ -64155,20 +63975,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 7068,
-    "wins": 5281,
-    "p_sum": 5080.4663,
-    "implied_sum": 5564.1213,
-    "claimed_sum": -610.873,
-    "return_sum": -351.479
+    "n": 7075,
+    "wins": 5286,
+    "p_sum": 5085.7652,
+    "implied_sum": 5569.7088,
+    "claimed_sum": -611.2464,
+    "return_sum": -352.129
    },
    "flat": {
-    "n": 8418,
-    "wins": 7011,
-    "p_sum": 7019.6617,
-    "implied_sum": 7120.2523,
-    "claimed_sum": -119.5398,
-    "return_sum": -118.875
+    "n": 8423,
+    "wins": 7016,
+    "p_sum": 7024.1147,
+    "implied_sum": 7124.7826,
+    "claimed_sum": -119.6272,
+    "return_sum": -118.31
    },
    "some": {
     "n": 612,
@@ -64197,12 +64017,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2543,
-    "wins": 1953,
-    "p_sum": 1931.9975,
-    "implied_sum": 1991.9645,
-    "claimed_sum": -76.5384,
-    "return_sum": -47.027
+    "n": 2549,
+    "wins": 1957,
+    "p_sum": 1936.4951,
+    "implied_sum": 1996.715,
+    "claimed_sum": -76.8682,
+    "return_sum": -47.867
    },
    "unknown": {
     "n": 43,
@@ -64245,12 +64065,12 @@
     "return_sum": 5.133
    },
    "own": {
-    "n": 946,
-    "wins": 762,
-    "p_sum": 757.415,
-    "implied_sum": 779.5025,
-    "claimed_sum": -28.4901,
-    "return_sum": -20.228
+    "n": 952,
+    "wins": 768,
+    "p_sum": 762.6693,
+    "implied_sum": 784.8698,
+    "claimed_sum": -28.6211,
+    "return_sum": -19.473
    }
   },
   "market": {
@@ -64381,6 +64201,22 @@
     "implied_sum": 192.1627,
     "claimed_sum": -8.3717,
     "return_sum": 6.22
+   },
+   "nhl-sp": {
+    "n": 5,
+    "wins": 3,
+    "p_sum": 4.0298,
+    "implied_sum": 4.1928,
+    "claimed_sum": -0.1951,
+    "return_sum": -1.51
+   },
+   "nhl-tot": {
+    "n": 7,
+    "wins": 7,
+    "p_sum": 5.7221,
+    "implied_sum": 5.925,
+    "claimed_sum": -0.2657,
+    "return_sum": 1.425
    }
   }
  },
