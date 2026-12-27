@@ -2887,11 +2887,11 @@
   },
   "id1000001772221518": {
    "s": "LIVE",
-   "min": 87,
+   "min": 90,
    "h": 1,
    "a": 3,
    "src": "es",
-   "at": "2026-12-27T15:44:08Z"
+   "at": "2026-12-27T15:49:11Z"
   }
  },
  "budget": {
@@ -2908,16 +2908,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-27T15:44:08Z"
+   "at": "2026-12-27T15:49:11Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-27T15:44:08Z"
+   "at": "2026-12-27T15:49:11Z"
   }
  },
- "last_called_at": "2026-12-27T15:44:08Z",
+ "last_called_at": "2026-12-27T15:49:11Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4379,7 +4379,7 @@
   "id1900061677222364": {}
  },
  "last_log": {
-  "at": "2026-12-27T15:44:08Z",
+  "at": "2026-12-27T15:49:11Z",
   "want": 78,
   "live": true,
   "called": true,
