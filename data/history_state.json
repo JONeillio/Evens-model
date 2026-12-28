@@ -12910,52 +12910,52 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2397,
-   "wins": 2086,
-   "p_sum": 2098.519,
-   "price_sum": 2673.745
+   "n": 2399,
+   "wins": 2088,
+   "p_sum": 2100.277,
+   "price_sum": 2675.955
   },
   "0.75": {
-   "n": 2523,
-   "wins": 1974,
-   "p_sum": 1953.4171,
-   "price_sum": 3100.658
+   "n": 2525,
+   "wins": 1976,
+   "p_sum": 1954.9665,
+   "price_sum": 3103.138
   },
   "0.70": {
-   "n": 2344,
-   "wins": 1727,
-   "p_sum": 1702.0937,
-   "price_sum": 3078.009
+   "n": 2345,
+   "wins": 1728,
+   "p_sum": 1702.8228,
+   "price_sum": 3079.329
   },
   "0.90": {
-   "n": 2489,
-   "wins": 2274,
-   "p_sum": 2304.6171,
-   "price_sum": 2653.543
+   "n": 2491,
+   "wins": 2276,
+   "p_sum": 2306.4537,
+   "price_sum": 2655.685
   },
   "0.65": {
-   "n": 2054,
-   "wins": 1418,
-   "p_sum": 1388.4527,
-   "price_sum": 2857.219
+   "n": 2055,
+   "wins": 1419,
+   "p_sum": 1389.1083,
+   "price_sum": 2858.659
   },
   "0.80": {
-   "n": 2449,
-   "wins": 2042,
-   "p_sum": 2023.3475,
-   "price_sum": 2863.211
+   "n": 2451,
+   "wins": 2044,
+   "p_sum": 2024.9801,
+   "price_sum": 2865.611
   },
   "0.95": {
-   "n": 1073,
-   "wins": 1012,
-   "p_sum": 1031.5756,
-   "price_sum": 1106.433
+   "n": 1075,
+   "wins": 1014,
+   "p_sum": 1033.4949,
+   "price_sum": 1108.493
   },
   "0.55": {
-   "n": 763,
-   "wins": 470,
-   "p_sum": 442.285,
-   "price_sum": 1151.15
+   "n": 764,
+   "wins": 471,
+   "p_sum": 442.8535,
+   "price_sum": 1152.72
   },
   "0.60": {
    "n": 2159,
@@ -49174,201 +49174,6 @@
    "result": null,
    "score": null
   },
-  "id1500023472910092|nhl-sp:1:+1.5": {
-   "id": "id1500023472910092|nhl-sp:1:+1.5",
-   "key": "nhl-sp:1:+1.5",
-   "label": "Minnesota Wild +1.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.26,
-   "p_win": 0.7763,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-sp:1:+2.5": {
-   "id": "id1500023472910092|nhl-sp:1:+2.5",
-   "key": "nhl-sp:1:+2.5",
-   "label": "Minnesota Wild +2.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.11,
-   "p_win": 0.8654,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-sp:2:+1.5": {
-   "id": "id1500023472910092|nhl-sp:2:+1.5",
-   "key": "nhl-sp:2:+1.5",
-   "label": "Vegas Golden Knights +1.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.44,
-   "p_win": 0.6556,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-sp:2:+2.5": {
-   "id": "id1500023472910092|nhl-sp:2:+2.5",
-   "key": "nhl-sp:2:+2.5",
-   "label": "Vegas Golden Knights +2.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.22,
-   "p_win": 0.7731,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-sp:2:+3.5": {
-   "id": "id1500023472910092|nhl-sp:2:+3.5",
-   "key": "nhl-sp:2:+3.5",
-   "label": "Vegas Golden Knights +3.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9183,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-sp:2:+4.5": {
-   "id": "id1500023472910092|nhl-sp:2:+4.5",
-   "key": "nhl-sp:2:+4.5",
-   "label": "Vegas Golden Knights +4.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.025,
-   "p_win": 0.9653,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-tot:10.5:under": {
-   "id": "id1500023472910092|nhl-tot:10.5:under",
-   "key": "nhl-tot:10.5:under",
-   "label": "Under 10.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.035,
-   "p_win": 0.954,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-tot:3.5:over": {
-   "id": "id1500023472910092|nhl-tot:3.5:over",
-   "key": "nhl-tot:3.5:over",
-   "label": "Over 3.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.1,
-   "p_win": 0.8926,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-tot:4.5:over": {
-   "id": "id1500023472910092|nhl-tot:4.5:over",
-   "key": "nhl-tot:4.5:over",
-   "label": "Over 4.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8099,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-tot:5.5:over": {
-   "id": "id1500023472910092|nhl-tot:5.5:over",
-   "key": "nhl-tot:5.5:over",
-   "label": "Over 5.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.57,
-   "p_win": 0.5685,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-tot:7.5:under": {
-   "id": "id1500023472910092|nhl-tot:7.5:under",
-   "key": "nhl-tot:7.5:under",
-   "label": "Under 7.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.32,
-   "p_win": 0.7291,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-tot:8.5:under": {
-   "id": "id1500023472910092|nhl-tot:8.5:under",
-   "key": "nhl-tot:8.5:under",
-   "label": "Under 8.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.2,
-   "p_win": 0.8227,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1500023472910092|nhl-tot:9.5:under": {
-   "id": "id1500023472910092|nhl-tot:9.5:under",
-   "key": "nhl-tot:9.5:under",
-   "label": "Under 9.5 goals",
-   "match": "Minnesota Wild v Vegas Golden Knights",
-   "league": "NHL",
-   "kickoff": "2026-12-28T19:00:00Z",
-   "price": 1.071,
-   "p_win": 0.9183,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1500023472910080|nhl-sp:1:+1.5": {
    "id": "id1500023472910080|nhl-sp:1:+1.5",
    "key": "nhl-sp:1:+1.5",
@@ -53157,20 +52962,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 8193,
-    "wins": 6052,
-    "p_sum": 5868.3382,
-    "implied_sum": 6400.8338,
-    "claimed_sum": -675.9614,
-    "return_sum": -436.528
+    "n": 8198,
+    "wins": 6057,
+    "p_sum": 5871.9299,
+    "implied_sum": 6404.6433,
+    "claimed_sum": -676.2586,
+    "return_sum": -434.868
    },
    "flat": {
-    "n": 9333,
-    "wins": 7784,
-    "p_sum": 7833.6301,
-    "implied_sum": 7949.542,
-    "claimed_sum": -136.6305,
-    "return_sum": -181.55
+    "n": 9341,
+    "wins": 7792,
+    "p_sum": 7840.6875,
+    "implied_sum": 7956.7206,
+    "claimed_sum": -136.7676,
+    "return_sum": -180.588
    },
    "some": {
     "n": 616,
@@ -53199,12 +53004,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2869,
-    "wins": 2193,
-    "p_sum": 2171.6203,
-    "implied_sum": 2241.8924,
-    "claimed_sum": -90.3504,
-    "return_sum": -60.528
+    "n": 2875,
+    "wins": 2199,
+    "p_sum": 2176.0819,
+    "implied_sum": 2246.5713,
+    "claimed_sum": -90.6447,
+    "return_sum": -58.728
    },
    "unknown": {
     "n": 43,
@@ -53247,12 +53052,12 @@
     "return_sum": -2.192
    },
    "own": {
-    "n": 2436,
-    "wins": 1913,
-    "p_sum": 1957.2816,
-    "implied_sum": 2014.089,
-    "claimed_sum": -73.0674,
-    "return_sum": -119.686
+    "n": 2443,
+    "wins": 1920,
+    "p_sum": 1963.4691,
+    "implied_sum": 2020.3982,
+    "claimed_sum": -73.2074,
+    "return_sum": -118.864
    }
   },
   "market": {
@@ -53385,20 +53190,20 @@
     "return_sum": 3.26
    },
    "nhl-sp": {
-    "n": 103,
-    "wins": 85,
-    "p_sum": 84.8896,
-    "implied_sum": 87.6204,
-    "claimed_sum": -3.3675,
-    "return_sum": -2.846
+    "n": 109,
+    "wins": 91,
+    "p_sum": 89.8436,
+    "implied_sum": 92.7384,
+    "claimed_sum": -3.5686,
+    "return_sum": -1.72
    },
    "nhl-tot": {
-    "n": 123,
-    "wins": 105,
-    "p_sum": 101.087,
-    "implied_sum": 104.108,
-    "claimed_sum": -3.8341,
-    "return_sum": 1.19
+    "n": 130,
+    "wins": 112,
+    "p_sum": 106.7821,
+    "implied_sum": 109.9781,
+    "claimed_sum": -4.0673,
+    "return_sum": 2.686
    },
    "nhl-ml": {
     "n": 11,
