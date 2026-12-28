@@ -3585,16 +3585,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-28T21:02:08Z"
+   "at": "2026-12-28T21:07:12Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-28T21:02:08Z"
+   "at": "2026-12-28T21:07:12Z"
   }
  },
- "last_called_at": "2026-12-28T21:02:08Z",
+ "last_called_at": "2026-12-28T21:07:12Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -5211,8 +5211,8 @@
   }
  },
  "last_log": {
-  "at": "2026-12-28T21:02:08Z",
-  "want": 69,
+  "at": "2026-12-28T21:07:12Z",
+  "want": 60,
   "live": true,
   "called": true,
   "calls": [
@@ -5241,25 +5241,18 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/eng.5",
-    "status": 200,
-    "error": "",
-    "results": 9
-   },
-   {
-    "feed": "espn",
     "endpoint": "hockey/nhl",
     "status": 200,
     "error": "",
     "results": 7
    }
   ],
-  "changed": 11,
+  "changed": 0,
   "coverage": {
-   "checked": 69,
+   "checked": 60,
    "api_football": 0,
    "football_data": 0,
-   "espn": 11,
+   "espn": 2,
    "unmatched": [
     "Brisbane Bullets v Cairns Taipans (Australian NBL)",
     "Adam Gawlas v Jermaine Wattimena (World Darts)",
@@ -5320,8 +5313,7 @@
     "Ross Smith v Niels Zonneveld (World Darts)",
     "Luke Humphries v Ritchie Edhouse (World Darts)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-28T00:02:10Z"
 }
