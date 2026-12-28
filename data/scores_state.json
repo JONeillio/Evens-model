@@ -3221,10 +3221,10 @@
   "id1100013273720090": {
    "s": "LIVE",
    "min": null,
-   "h": 116,
-   "a": 91,
+   "h": 123,
+   "a": 102,
    "src": "es",
-   "at": "2026-12-28T03:18:13Z"
+   "at": "2026-12-28T03:23:16Z"
   },
   "id1500023472910072": {
    "s": "LIVE",
@@ -3237,18 +3237,18 @@
   "id1100013273720092": {
    "s": "LIVE",
    "min": null,
-   "h": 75,
+   "h": 80,
    "a": 79,
    "src": "es",
-   "at": "2026-12-28T03:18:13Z"
+   "at": "2026-12-28T03:23:16Z"
   },
   "id1100013273720094": {
    "s": "LIVE",
    "min": null,
-   "h": 61,
-   "a": 65,
+   "h": 65,
+   "a": 70,
    "src": "es",
-   "at": "2026-12-28T03:18:13Z"
+   "at": "2026-12-28T03:23:16Z"
   },
   "id1100013273720098": {
    "s": "HT",
@@ -3273,16 +3273,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-28T03:18:13Z"
+   "at": "2026-12-28T03:23:16Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-28T03:18:13Z"
+   "at": "2026-12-28T03:23:16Z"
   }
  },
- "last_called_at": "2026-12-28T03:18:13Z",
+ "last_called_at": "2026-12-28T03:23:16Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4857,7 +4857,7 @@
   }
  },
  "last_log": {
-  "at": "2026-12-28T03:18:13Z",
+  "at": "2026-12-28T03:23:16Z",
   "want": 102,
   "live": true,
   "called": true,
@@ -4907,7 +4907,7 @@
     "results": 7
    }
   ],
-  "changed": 4,
+  "changed": 3,
   "coverage": {
    "checked": 102,
    "api_football": 0,
