@@ -11910,8 +11910,8 @@
      "p_void": 0.0,
      "fd": null,
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "16-10"
     }
    ],
    "status": "pending",
@@ -12642,58 +12642,58 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2308,
-   "wins": 2006,
-   "p_sum": 2020.4609,
-   "price_sum": 2575.228
+   "n": 2320,
+   "wins": 2016,
+   "p_sum": 2031.0107,
+   "price_sum": 2588.578
   },
   "0.75": {
-   "n": 2418,
-   "wins": 1887,
-   "p_sum": 1871.9168,
-   "price_sum": 2971.585
+   "n": 2426,
+   "wins": 1893,
+   "p_sum": 1878.1133,
+   "price_sum": 2981.565
   },
   "0.70": {
-   "n": 2230,
-   "wins": 1645,
-   "p_sum": 1619.1262,
-   "price_sum": 2929.409
+   "n": 2238,
+   "wins": 1651,
+   "p_sum": 1624.9413,
+   "price_sum": 2940.069
   },
   "0.90": {
-   "n": 2355,
-   "wins": 2151,
-   "p_sum": 2180.6454,
-   "price_sum": 2511.208
+   "n": 2369,
+   "wins": 2160,
+   "p_sum": 2193.6012,
+   "price_sum": 2526.1
   },
   "0.65": {
-   "n": 1934,
-   "wins": 1339,
-   "p_sum": 1307.4062,
-   "price_sum": 2688.849
+   "n": 1940,
+   "wins": 1343,
+   "p_sum": 1311.4817,
+   "price_sum": 2697.319
   },
   "0.80": {
-   "n": 2346,
-   "wins": 1965,
-   "p_sum": 1938.2114,
-   "price_sum": 2743.532
+   "n": 2356,
+   "wins": 1972,
+   "p_sum": 1946.4849,
+   "price_sum": 2755.272
   },
   "0.95": {
-   "n": 1023,
-   "wins": 964,
-   "p_sum": 983.5075,
-   "price_sum": 1055.019
+   "n": 1027,
+   "wins": 968,
+   "p_sum": 987.3416,
+   "price_sum": 1059.143
   },
   "0.55": {
-   "n": 719,
-   "wins": 445,
-   "p_sum": 416.5481,
-   "price_sum": 1083.56
+   "n": 721,
+   "wins": 446,
+   "p_sum": 417.7414,
+   "price_sum": 1086.72
   },
   "0.60": {
-   "n": 2006,
-   "wins": 1326,
-   "p_sum": 1255.1918,
-   "price_sum": 2973.508
+   "n": 2012,
+   "wins": 1330,
+   "p_sum": 1258.9087,
+   "price_sum": 2982.708
   }
  },
  "legs_pending": {
@@ -39082,1056 +39082,6 @@
    "result": null,
    "score": null
   },
-  "id1400003171516190|nfl-sp:1:+1.5": {
-   "id": "id1400003171516190|nfl-sp:1:+1.5",
-   "key": "nfl-sp:1:+1.5",
-   "label": "Las Vegas Raiders +1.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.54,
-   "p_win": 0.6181,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+10.5": {
-   "id": "id1400003171516190|nfl-sp:1:+10.5",
-   "key": "nfl-sp:1:+10.5",
-   "label": "Las Vegas Raiders +10.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.11,
-   "p_win": 0.8804,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+11.5": {
-   "id": "id1400003171516190|nfl-sp:1:+11.5",
-   "key": "nfl-sp:1:+11.5",
-   "label": "Las Vegas Raiders +11.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.098,
-   "p_win": 0.894,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+12.5": {
-   "id": "id1400003171516190|nfl-sp:1:+12.5",
-   "key": "nfl-sp:1:+12.5",
-   "label": "Las Vegas Raiders +12.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.087,
-   "p_win": 0.9036,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+13.5": {
-   "id": "id1400003171516190|nfl-sp:1:+13.5",
-   "key": "nfl-sp:1:+13.5",
-   "label": "Las Vegas Raiders +13.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.071,
-   "p_win": 0.9183,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+14.5": {
-   "id": "id1400003171516190|nfl-sp:1:+14.5",
-   "key": "nfl-sp:1:+14.5",
-   "label": "Las Vegas Raiders +14.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.052,
-   "p_win": 0.9363,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+15.5": {
-   "id": "id1400003171516190|nfl-sp:1:+15.5",
-   "key": "nfl-sp:1:+15.5",
-   "label": "Las Vegas Raiders +15.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.045,
-   "p_win": 0.9433,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+16.5": {
-   "id": "id1400003171516190|nfl-sp:1:+16.5",
-   "key": "nfl-sp:1:+16.5",
-   "label": "Las Vegas Raiders +16.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.038,
-   "p_win": 0.9507,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+17.5": {
-   "id": "id1400003171516190|nfl-sp:1:+17.5",
-   "key": "nfl-sp:1:+17.5",
-   "label": "Las Vegas Raiders +17.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.027,
-   "p_win": 0.963,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+2.5": {
-   "id": "id1400003171516190|nfl-sp:1:+2.5",
-   "key": "nfl-sp:1:+2.5",
-   "label": "Las Vegas Raiders +2.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.51,
-   "p_win": 0.6317,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+3.5": {
-   "id": "id1400003171516190|nfl-sp:1:+3.5",
-   "key": "nfl-sp:1:+3.5",
-   "label": "Las Vegas Raiders +3.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.37,
-   "p_win": 0.7234,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+4.5": {
-   "id": "id1400003171516190|nfl-sp:1:+4.5",
-   "key": "nfl-sp:1:+4.5",
-   "label": "Las Vegas Raiders +4.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.31,
-   "p_win": 0.7341,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+5.5": {
-   "id": "id1400003171516190|nfl-sp:1:+5.5",
-   "key": "nfl-sp:1:+5.5",
-   "label": "Las Vegas Raiders +5.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.29,
-   "p_win": 0.747,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+6.5": {
-   "id": "id1400003171516190|nfl-sp:1:+6.5",
-   "key": "nfl-sp:1:+6.5",
-   "label": "Las Vegas Raiders +6.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.25,
-   "p_win": 0.7752,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+7.5": {
-   "id": "id1400003171516190|nfl-sp:1:+7.5",
-   "key": "nfl-sp:1:+7.5",
-   "label": "Las Vegas Raiders +7.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.19,
-   "p_win": 0.8164,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+8.5": {
-   "id": "id1400003171516190|nfl-sp:1:+8.5",
-   "key": "nfl-sp:1:+8.5",
-   "label": "Las Vegas Raiders +8.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.16,
-   "p_win": 0.8364,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:1:+9.5": {
-   "id": "id1400003171516190|nfl-sp:1:+9.5",
-   "key": "nfl-sp:1:+9.5",
-   "label": "Las Vegas Raiders +9.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.14,
-   "p_win": 0.8529,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+10.5": {
-   "id": "id1400003171516190|nfl-sp:2:+10.5",
-   "key": "nfl-sp:2:+10.5",
-   "label": "Tennessee Titans +10.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.26,
-   "p_win": 0.7665,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+11.5": {
-   "id": "id1400003171516190|nfl-sp:2:+11.5",
-   "key": "nfl-sp:2:+11.5",
-   "label": "Tennessee Titans +11.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.21,
-   "p_win": 0.7993,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+12.5": {
-   "id": "id1400003171516190|nfl-sp:2:+12.5",
-   "key": "nfl-sp:2:+12.5",
-   "label": "Tennessee Titans +12.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.2,
-   "p_win": 0.8099,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+13.5": {
-   "id": "id1400003171516190|nfl-sp:2:+13.5",
-   "key": "nfl-sp:2:+13.5",
-   "label": "Tennessee Titans +13.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.16,
-   "p_win": 0.8364,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+14.5": {
-   "id": "id1400003171516190|nfl-sp:2:+14.5",
-   "key": "nfl-sp:2:+14.5",
-   "label": "Tennessee Titans +14.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.13,
-   "p_win": 0.864,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+15.5": {
-   "id": "id1400003171516190|nfl-sp:2:+15.5",
-   "key": "nfl-sp:2:+15.5",
-   "label": "Tennessee Titans +15.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.11,
-   "p_win": 0.8808,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+16.5": {
-   "id": "id1400003171516190|nfl-sp:2:+16.5",
-   "key": "nfl-sp:2:+16.5",
-   "label": "Tennessee Titans +16.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.1,
-   "p_win": 0.8914,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+17.5": {
-   "id": "id1400003171516190|nfl-sp:2:+17.5",
-   "key": "nfl-sp:2:+17.5",
-   "label": "Tennessee Titans +17.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.079,
-   "p_win": 0.9106,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+18.5": {
-   "id": "id1400003171516190|nfl-sp:2:+18.5",
-   "key": "nfl-sp:2:+18.5",
-   "label": "Tennessee Titans +18.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.064,
-   "p_win": 0.925,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+19.5": {
-   "id": "id1400003171516190|nfl-sp:2:+19.5",
-   "key": "nfl-sp:2:+19.5",
-   "label": "Tennessee Titans +19.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.056,
-   "p_win": 0.9326,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+20.5": {
-   "id": "id1400003171516190|nfl-sp:2:+20.5",
-   "key": "nfl-sp:2:+20.5",
-   "label": "Tennessee Titans +20.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.044,
-   "p_win": 0.9443,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+21.5": {
-   "id": "id1400003171516190|nfl-sp:2:+21.5",
-   "key": "nfl-sp:2:+21.5",
-   "label": "Tennessee Titans +21.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.032,
-   "p_win": 0.9574,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+22.5": {
-   "id": "id1400003171516190|nfl-sp:2:+22.5",
-   "key": "nfl-sp:2:+22.5",
-   "label": "Tennessee Titans +22.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.027,
-   "p_win": 0.963,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+5.5": {
-   "id": "id1400003171516190|nfl-sp:2:+5.5",
-   "key": "nfl-sp:2:+5.5",
-   "label": "Tennessee Titans +5.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.58,
-   "p_win": 0.5971,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+6.5": {
-   "id": "id1400003171516190|nfl-sp:2:+6.5",
-   "key": "nfl-sp:2:+6.5",
-   "label": "Tennessee Titans +6.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.51,
-   "p_win": 0.6317,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+7.5": {
-   "id": "id1400003171516190|nfl-sp:2:+7.5",
-   "key": "nfl-sp:2:+7.5",
-   "label": "Tennessee Titans +7.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.4,
-   "p_win": 0.6915,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+8.5": {
-   "id": "id1400003171516190|nfl-sp:2:+8.5",
-   "key": "nfl-sp:2:+8.5",
-   "label": "Tennessee Titans +8.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.35,
-   "p_win": 0.7118,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-sp:2:+9.5": {
-   "id": "id1400003171516190|nfl-sp:2:+9.5",
-   "key": "nfl-sp:2:+9.5",
-   "label": "Tennessee Titans +9.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.32,
-   "p_win": 0.7279,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:31.5:over": {
-   "id": "id1400003171516190|nfl-tot:31.5:over",
-   "key": "nfl-tot:31.5:over",
-   "label": "Over 31.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.046,
-   "p_win": 0.9428,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:32.5:over": {
-   "id": "id1400003171516190|nfl-tot:32.5:over",
-   "key": "nfl-tot:32.5:over",
-   "label": "Over 32.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.046,
-   "p_win": 0.9423,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:33.5:over": {
-   "id": "id1400003171516190|nfl-tot:33.5:over",
-   "key": "nfl-tot:33.5:over",
-   "label": "Over 33.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.065,
-   "p_win": 0.924,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:34.5:over": {
-   "id": "id1400003171516190|nfl-tot:34.5:over",
-   "key": "nfl-tot:34.5:over",
-   "label": "Over 34.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.078,
-   "p_win": 0.9118,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:35.5:over": {
-   "id": "id1400003171516190|nfl-tot:35.5:over",
-   "key": "nfl-tot:35.5:over",
-   "label": "Over 35.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.086,
-   "p_win": 0.9045,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:36.5:over": {
-   "id": "id1400003171516190|nfl-tot:36.5:over",
-   "key": "nfl-tot:36.5:over",
-   "label": "Over 36.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.1,
-   "p_win": 0.8914,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:37.5:over": {
-   "id": "id1400003171516190|nfl-tot:37.5:over",
-   "key": "nfl-tot:37.5:over",
-   "label": "Over 37.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.13,
-   "p_win": 0.862,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:38.5:over": {
-   "id": "id1400003171516190|nfl-tot:38.5:over",
-   "key": "nfl-tot:38.5:over",
-   "label": "Over 38.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.15,
-   "p_win": 0.8463,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:39.5:over": {
-   "id": "id1400003171516190|nfl-tot:39.5:over",
-   "key": "nfl-tot:39.5:over",
-   "label": "Over 39.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.16,
-   "p_win": 0.8361,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:40.5:over": {
-   "id": "id1400003171516190|nfl-tot:40.5:over",
-   "key": "nfl-tot:40.5:over",
-   "label": "Over 40.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.2,
-   "p_win": 0.8084,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:41.5:over": {
-   "id": "id1400003171516190|nfl-tot:41.5:over",
-   "key": "nfl-tot:41.5:over",
-   "label": "Over 41.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.24,
-   "p_win": 0.7803,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:42.5:over": {
-   "id": "id1400003171516190|nfl-tot:42.5:over",
-   "key": "nfl-tot:42.5:over",
-   "label": "Over 42.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.25,
-   "p_win": 0.772,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:43.5:over": {
-   "id": "id1400003171516190|nfl-tot:43.5:over",
-   "key": "nfl-tot:43.5:over",
-   "label": "Over 43.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.31,
-   "p_win": 0.7348,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:44.5:over": {
-   "id": "id1400003171516190|nfl-tot:44.5:over",
-   "key": "nfl-tot:44.5:over",
-   "label": "Over 44.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.37,
-   "p_win": 0.7185,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:45.5:over": {
-   "id": "id1400003171516190|nfl-tot:45.5:over",
-   "key": "nfl-tot:45.5:over",
-   "label": "Over 45.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.4,
-   "p_win": 0.681,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:46.5:over": {
-   "id": "id1400003171516190|nfl-tot:46.5:over",
-   "key": "nfl-tot:46.5:over",
-   "label": "Over 46.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.44,
-   "p_win": 0.6627,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:47.5:over": {
-   "id": "id1400003171516190|nfl-tot:47.5:over",
-   "key": "nfl-tot:47.5:over",
-   "label": "Over 47.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.53,
-   "p_win": 0.6212,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:48.5:over": {
-   "id": "id1400003171516190|nfl-tot:48.5:over",
-   "key": "nfl-tot:48.5:over",
-   "label": "Over 48.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.57,
-   "p_win": 0.6004,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:55.5:under": {
-   "id": "id1400003171516190|nfl-tot:55.5:under",
-   "key": "nfl-tot:55.5:under",
-   "label": "Under 55.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.58,
-   "p_win": 0.5962,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:56.5:under": {
-   "id": "id1400003171516190|nfl-tot:56.5:under",
-   "key": "nfl-tot:56.5:under",
-   "label": "Under 56.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.54,
-   "p_win": 0.6138,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:57.5:under": {
-   "id": "id1400003171516190|nfl-tot:57.5:under",
-   "key": "nfl-tot:57.5:under",
-   "label": "Under 57.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.46,
-   "p_win": 0.6543,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:58.5:under": {
-   "id": "id1400003171516190|nfl-tot:58.5:under",
-   "key": "nfl-tot:58.5:under",
-   "label": "Under 58.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.4,
-   "p_win": 0.6877,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:59.5:under": {
-   "id": "id1400003171516190|nfl-tot:59.5:under",
-   "key": "nfl-tot:59.5:under",
-   "label": "Under 59.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.37,
-   "p_win": 0.6983,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:60.5:under": {
-   "id": "id1400003171516190|nfl-tot:60.5:under",
-   "key": "nfl-tot:60.5:under",
-   "label": "Under 60.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.34,
-   "p_win": 0.7176,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:61.5:under": {
-   "id": "id1400003171516190|nfl-tot:61.5:under",
-   "key": "nfl-tot:61.5:under",
-   "label": "Under 61.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.28,
-   "p_win": 0.7525,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:62.5:under": {
-   "id": "id1400003171516190|nfl-tot:62.5:under",
-   "key": "nfl-tot:62.5:under",
-   "label": "Under 62.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.26,
-   "p_win": 0.7653,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:63.5:under": {
-   "id": "id1400003171516190|nfl-tot:63.5:under",
-   "key": "nfl-tot:63.5:under",
-   "label": "Under 63.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.23,
-   "p_win": 0.7854,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:64.5:under": {
-   "id": "id1400003171516190|nfl-tot:64.5:under",
-   "key": "nfl-tot:64.5:under",
-   "label": "Under 64.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.2,
-   "p_win": 0.8091,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:65.5:under": {
-   "id": "id1400003171516190|nfl-tot:65.5:under",
-   "key": "nfl-tot:65.5:under",
-   "label": "Under 65.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.17,
-   "p_win": 0.8301,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:66.5:under": {
-   "id": "id1400003171516190|nfl-tot:66.5:under",
-   "key": "nfl-tot:66.5:under",
-   "label": "Under 66.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.15,
-   "p_win": 0.8444,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:67.5:under": {
-   "id": "id1400003171516190|nfl-tot:67.5:under",
-   "key": "nfl-tot:67.5:under",
-   "label": "Under 67.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.13,
-   "p_win": 0.8625,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:68.5:under": {
-   "id": "id1400003171516190|nfl-tot:68.5:under",
-   "key": "nfl-tot:68.5:under",
-   "label": "Under 68.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.11,
-   "p_win": 0.8804,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:69.5:under": {
-   "id": "id1400003171516190|nfl-tot:69.5:under",
-   "key": "nfl-tot:69.5:under",
-   "label": "Under 69.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.1,
-   "p_win": 0.8908,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:70.5:under": {
-   "id": "id1400003171516190|nfl-tot:70.5:under",
-   "key": "nfl-tot:70.5:under",
-   "label": "Under 70.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.092,
-   "p_win": 0.8992,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1400003171516190|nfl-tot:71.5:under": {
-   "id": "id1400003171516190|nfl-tot:71.5:under",
-   "key": "nfl-tot:71.5:under",
-   "label": "Under 71.5 points",
-   "match": "Las Vegas Raiders v Tennessee Titans",
-   "league": "NFL",
-   "kickoff": "2026-12-27T21:05:00Z",
-   "price": 1.073,
-   "p_win": 0.9164,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1400003171516192|nfl-ml:2": {
    "id": "id1400003171516192|nfl-ml:2",
    "key": "nfl-ml:2",
@@ -60149,20 +59099,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 7633,
-    "wins": 5660,
-    "p_sum": 5477.1847,
-    "implied_sum": 5984.4287,
-    "claimed_sum": -642.3146,
-    "return_sum": -404.326
+    "n": 7662,
+    "wins": 5680,
+    "p_sum": 5497.5762,
+    "implied_sum": 6005.6837,
+    "claimed_sum": -643.5114,
+    "return_sum": -405.916
    },
    "flat": {
-    "n": 8985,
-    "wins": 7479,
-    "p_sum": 7525.5824,
-    "implied_sum": 7635.6579,
-    "claimed_sum": -130.1029,
-    "return_sum": -171.489
+    "n": 9026,
+    "wins": 7510,
+    "p_sum": 7561.8014,
+    "implied_sum": 7672.6086,
+    "claimed_sum": -130.9225,
+    "return_sum": -178.074
    },
    "some": {
     "n": 612,
@@ -60191,12 +59141,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 2706,
-    "wins": 2064,
-    "p_sum": 2049.8169,
-    "implied_sum": 2115.1614,
-    "claimed_sum": -83.8334,
-    "return_sum": -63.643
+    "n": 2711,
+    "wins": 2068,
+    "p_sum": 2053.2561,
+    "implied_sum": 2118.6992,
+    "claimed_sum": -83.9752,
+    "return_sum": -62.933
    },
    "unknown": {
     "n": 43,
@@ -60239,12 +59189,12 @@
     "return_sum": 2.933
    },
    "own": {
-    "n": 1829,
-    "wins": 1444,
-    "p_sum": 1479.5333,
-    "implied_sum": 1521.4943,
-    "claimed_sum": -53.6065,
-    "return_sum": -89.77
+    "n": 1894,
+    "wins": 1491,
+    "p_sum": 1532.7046,
+    "implied_sum": 1576.1623,
+    "claimed_sum": -55.4811,
+    "return_sum": -98.655
    }
   },
   "market": {
@@ -60313,20 +59263,20 @@
     "return_sum": 2.872
    },
    "nfl-sp": {
-    "n": 4046,
-    "wins": 3300,
-    "p_sum": 3325.0838,
-    "implied_sum": 3381.1966,
-    "claimed_sum": -69.7851,
-    "return_sum": -95.434
+    "n": 4081,
+    "wins": 3334,
+    "p_sum": 3354.0498,
+    "implied_sum": 3410.8988,
+    "claimed_sum": -70.6979,
+    "return_sum": -90.094
    },
    "nfl-tot": {
-    "n": 4083,
-    "wins": 3301,
-    "p_sum": 3314.2573,
-    "implied_sum": 3367.5684,
-    "claimed_sum": -66.248,
-    "return_sum": -72.119
+    "n": 4118,
+    "wins": 3318,
+    "p_sum": 3341.9018,
+    "implied_sum": 3396.0719,
+    "claimed_sum": -67.3516,
+    "return_sum": -85.634
    },
    "rush_yds": {
     "n": 1139,
@@ -83638,6 +82588,286 @@
   "id1400003171516198|nfl-tot:44.5:under": {
    "r": "won",
    "k": "2026-12-27T18:00:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+1.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+10.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+11.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+12.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+13.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+14.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+15.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+16.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+17.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+2.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+3.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+4.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+5.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+6.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+7.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+8.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:1:+9.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+10.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+11.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+12.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+13.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+14.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+15.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+16.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+17.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+18.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+19.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+20.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+21.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+22.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+5.5": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+6.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+7.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+8.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-sp:2:+9.5": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:31.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:32.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:33.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:34.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:35.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:36.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:37.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:38.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:39.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:40.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:41.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:42.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:43.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:44.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:45.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:46.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:47.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:48.5:over": {
+   "r": "lost",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:55.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:56.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:57.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:58.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:59.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:60.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:61.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:62.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:63.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:64.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:65.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:66.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:67.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:68.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:69.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:70.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
+  },
+  "id1400003171516190|nfl-tot:71.5:under": {
+   "r": "won",
+   "k": "2026-12-27T21:05:00Z"
   }
  }
 }
