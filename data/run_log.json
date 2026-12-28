@@ -1,22 +1,21 @@
 {
- "started_at": "2026-12-27T18:02:37Z",
+ "started_at": "2026-12-28T14:13:27Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): Serie B, A-League"
+  "Refreshed team names for sport 19 (4 were unknown)."
  ],
  "plan": {
-  "slot": "teatime",
+  "slot": "midday",
   "fetch": true,
-  "old_prices_dropped": 0,
+  "old_prices_dropped": 45,
   "allowance": 2,
-  "remaining": 18,
-  "used_today": 3,
+  "remaining": 16,
+  "used_today": 0,
   "groups": [
    [
-    "Premier League",
     "World Darts",
-    "NFL",
+    "National League",
     "NHL",
     "NBA"
    ]
@@ -26,55 +25,65 @@
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 232,
-  "remaining": 18
+  "used": 234,
+  "remaining": 16
  },
  "nfl": {
-  "prop_legs": 85,
-  "projections": 104
+  "prop_legs": 25,
+  "projections": 28
  },
  "builder_seconds": 0.01,
- "fixtures": 50,
- "legs": 1415,
- "slips": 17,
+ "fixtures": 44,
+ "legs": 545,
+ "slips": 15,
  "books": [
   "bet365"
  ],
- "model_fixtures": 4,
+ "model_fixtures": 22,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.45,
+   "seconds": 0.39,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,616,31,234,132",
+    "tournamentIds": "616,173,234,132",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.82,
+   "seconds": 0.79,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "17,616,31,234,132",
+    "tournamentIds": "616,173,234,132",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 1.01,
+   "seconds": 0.98,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "participants",
+   "params": {
+    "sportId": 19
+   },
+   "status": 200,
+   "seconds": 0.42,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-27T18:02:50Z"
+ "finished_at": "2026-12-28T14:13:47Z"
 }
