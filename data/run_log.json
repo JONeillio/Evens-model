@@ -1,23 +1,21 @@
 {
- "started_at": "2026-12-28T14:13:27Z",
+ "started_at": "2026-12-28T23:57:37Z",
  "mode": "scheduled",
  "errors": [],
- "notes": [
-  "Refreshed team names for sport 19 (4 were unknown)."
- ],
+ "notes": [],
  "plan": {
-  "slot": "midday",
+  "slot": "teatime",
   "fetch": true,
-  "old_prices_dropped": 45,
+  "old_prices_dropped": 0,
   "allowance": 2,
-  "remaining": 16,
-  "used_today": 0,
+  "remaining": 13,
+  "used_today": 2,
   "groups": [
    [
-    "World Darts",
-    "National League",
+    "NFL",
+    "NBA",
     "NHL",
-    "NBA"
+    "World Darts"
    ]
   ],
   "planned_calls": 2
@@ -25,65 +23,55 @@
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 234,
-  "remaining": 16
+  "used": 237,
+  "remaining": 13
  },
  "nfl": {
-  "prop_legs": 25,
+  "prop_legs": 23,
   "projections": 28
  },
- "builder_seconds": 0.01,
- "fixtures": 44,
- "legs": 545,
- "slips": 15,
+ "builder_seconds": 0.0,
+ "fixtures": 37,
+ "legs": 509,
+ "slips": 17,
  "books": [
   "bet365"
  ],
- "model_fixtures": 22,
+ "model_fixtures": 13,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.39,
+   "seconds": 0.37,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "616,173,234,132",
+    "tournamentIds": "31,132,234,616",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.79,
+   "seconds": 0.48,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "616,173,234,132",
+    "tournamentIds": "31,132,234,616",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.98,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "participants",
-   "params": {
-    "sportId": 19
-   },
-   "status": 200,
-   "seconds": 0.42,
+   "seconds": 0.61,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-28T14:13:47Z"
+ "finished_at": "2026-12-28T23:57:50Z"
 }
