@@ -3171,12 +3171,12 @@
    "at": "2026-12-28T02:52:56Z"
   },
   "id1400003171516194": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 24,
-   "a": 20,
+   "a": 30,
    "src": "es",
-   "at": "2026-12-28T03:28:18Z"
+   "at": "2026-12-28T10:28:46Z"
   },
   "id1100013273720086": {
    "s": "FT",
@@ -3227,36 +3227,44 @@
    "at": "2026-12-28T03:28:18Z"
   },
   "id1500023472910072": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 4,
-   "a": 2,
+   "a": 3,
    "src": "es",
-   "at": "2026-12-28T03:38:24Z"
+   "at": "2026-12-28T10:28:46Z"
   },
   "id1100013273720092": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 90,
-   "a": 95,
+   "h": 105,
+   "a": 104,
    "src": "es",
-   "at": "2026-12-28T03:38:24Z"
+   "at": "2026-12-28T10:28:46Z"
   },
   "id1100013273720094": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 77,
-   "a": 79,
+   "h": 117,
+   "a": 119,
    "src": "es",
-   "at": "2026-12-28T03:38:24Z"
+   "at": "2026-12-28T10:28:46Z"
   },
   "id1100013273720098": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 63,
-   "a": 62,
+   "h": 110,
+   "a": 98,
    "src": "es",
-   "at": "2026-12-28T03:38:24Z"
+   "at": "2026-12-28T10:28:46Z"
+  },
+  "id1000013672897480": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-28T10:28:46Z"
   }
  },
  "budget": {
@@ -3273,16 +3281,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-28T03:38:24Z"
+   "at": "2026-12-28T10:28:46Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-28T03:38:24Z"
+   "at": "2026-12-28T10:28:46Z"
   }
  },
- "last_called_at": "2026-12-28T03:38:24Z",
+ "last_called_at": "2026-12-28T10:28:46Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4854,11 +4862,14 @@
   },
   "id1100013273720098": {
    "es": "401910206"
+  },
+  "id1000013672897480": {
+   "es": "401892113"
   }
  },
  "last_log": {
-  "at": "2026-12-28T03:38:24Z",
-  "want": 101,
+  "at": "2026-12-28T10:28:46Z",
+  "want": 85,
   "live": true,
   "called": true,
   "calls": [
@@ -4877,6 +4888,13 @@
     "status": 200,
     "error": "",
     "results": 9
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/aus.1",
+    "status": 200,
+    "error": "",
+    "results": 1
    },
    {
     "feed": "espn",
@@ -4907,14 +4925,13 @@
     "results": 12
    }
   ],
-  "changed": 4,
+  "changed": 6,
   "coverage": {
-   "checked": 101,
+   "checked": 85,
    "api_football": 0,
    "football_data": 0,
-   "espn": 6,
+   "espn": 7,
    "unmatched": [
-    "Tasmania Jackjumpers v SE Melbourne Phoenix (Australian NBL)",
     "Bnei Sakhnin FC v Hapoel Be`er Sheva FC (Israel State Cup)",
     "FC Universitatea Cluj v KK Partizan Belgrade (ABA League)",
     "Maccabi Haifa FC v Hapoel Ra`anana FC (Israel State Cup)",
@@ -4935,7 +4952,6 @@
     "Difaa Hassani d'el-Jadida v Rs Berkane (Moroccan Botola)",
     "Beau Greaves v Jack Drayton (World Darts)",
     "Luke Littler v Scott Williams (World Darts)",
-    "Merkezefendi Belediyesi Denizli Basket v Fenerbahce Istanbul (Turkish Super Lig (basketball))",
     "Galatasaray SK v Turk Telekom (Turkish Super Lig (basketball))",
     "Besiktas JK v Korfez Basket (Turkish Super Lig (basketball))",
     "Cayirova Belediyesi v Anadolu Efes SK (Turkish Super Lig (basketball))",
@@ -4945,21 +4961,6 @@
     "Spartak Subotica v KK Mega Basket Belgrade (ABA League)",
     "KK Cedevita Olimpija Ljubljana v HKK Siroki (ABA League)",
     "KK Borac Cacak v Igokea Aleksandrovac (ABA League)",
-    "Shinshu Brave Warriors v Nagasaki Velca (Japan B League)",
-    "Shimane Susanoo Magic v Saga Ballooners (Japan B League)",
-    "Wonju DB New Generation v Anyang Jungkwanjang Red Boosters (Korean KBL)",
-    "Altiri Chiba v Alvark Tokyo (Japan B League)",
-    "Akita Northern Happinets v Toyama Grouses (Japan B League)",
-    "Shiga Lakestars v Hiroshima Dragonflies (Japan B League)",
-    "Nagoya Diamond Dolphins v Osaka Evessa (Japan B League)",
-    "Yokohama B-Corsairs v Sendai 89Ers (Japan B League)",
-    "Sydney Sixers v Brisbane Heat (Big Bash)",
-    "Kyoto Hannaryz v Ryukyu Golden Kings Okinawa (Japan B League)",
-    "KT Sonicboom v KCC Egis (Korean KBL)",
-    "Tokyo Sunrockers v Ibaraki Robots (Japan B League)",
-    "Kawasaki Brave Thunders v Chiba Jets Funabashi (Japan B League)",
-    "Seahorses Mikawa v San-En Neophoenix (Japan B League)",
-    "Perth Scorchers v Melbourne Stars (Big Bash)",
     "Sydney Thunder v Melbourne Renegades (Big Bash)",
     "Heart of Midlothian FC v Hibernian FC (Premiership)",
     "Paris Basketball v Saint Quentin (French LNB)",
@@ -5010,7 +5011,8 @@
     "Lowen Frankfurt v Kolner Haie (German DEL)",
     "Stade Toulousain v RC Toulonnais (Top 14)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-28T00:02:10Z"
 }
