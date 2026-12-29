@@ -3646,9 +3646,9 @@
    "s": "LIVE",
    "min": null,
    "h": 14,
-   "a": 0,
+   "a": 7,
    "src": "es",
-   "at": "2026-12-29T03:32:56Z"
+   "at": "2026-12-29T03:38:00Z"
   },
   "id1500023472910080": {
    "s": "FT",
@@ -3701,18 +3701,18 @@
   "id1100013273720102": {
    "s": "LIVE",
    "min": null,
-   "h": 125,
-   "a": 114,
+   "h": 134,
+   "a": 120,
    "src": "es",
-   "at": "2026-12-29T03:32:56Z"
+   "at": "2026-12-29T03:38:00Z"
   },
   "id1100013273720104": {
    "s": "LIVE",
    "min": null,
-   "h": 76,
-   "a": 57,
+   "h": 85,
+   "a": 63,
    "src": "es",
-   "at": "2026-12-29T03:32:56Z"
+   "at": "2026-12-29T03:38:00Z"
   },
   "id1500023472910090": {
    "s": "LIVE",
@@ -3737,16 +3737,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-29T03:32:56Z"
+   "at": "2026-12-29T03:38:00Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-29T03:32:56Z"
+   "at": "2026-12-29T03:38:00Z"
   }
  },
- "last_called_at": "2026-12-29T03:32:56Z",
+ "last_called_at": "2026-12-29T03:38:00Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -5400,25 +5400,11 @@
   }
  },
  "last_log": {
-  "at": "2026-12-29T03:32:56Z",
-  "want": 70,
+  "at": "2026-12-29T03:38:00Z",
+  "want": 62,
   "live": true,
   "called": true,
   "calls": [
-   {
-    "feed": "api_football",
-    "endpoint": "status",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
-   },
-   {
-    "feed": "api_football",
-    "endpoint": "fixtures",
-    "date": "2026-12-28",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-    "results": 0
-   },
    {
     "feed": "football_data",
     "endpoint": "matches",
@@ -5437,13 +5423,6 @@
    },
    {
     "feed": "espn",
-    "endpoint": "football/college-football",
-    "status": 200,
-    "error": "",
-    "results": 2
-   },
-   {
-    "feed": "espn",
     "endpoint": "football/nfl",
     "status": 200,
     "error": "",
@@ -5451,25 +5430,25 @@
    },
    {
     "feed": "espn",
-    "endpoint": "hockey/nhl",
-    "status": 200,
-    "error": "",
-    "results": 7
-   },
-   {
-    "feed": "espn",
     "endpoint": "basketball/nba",
     "status": 200,
     "error": "",
     "results": 4
+   },
+   {
+    "feed": "espn",
+    "endpoint": "hockey/nhl",
+    "status": 200,
+    "error": "",
+    "results": 7
    }
   ],
-  "changed": 12,
+  "changed": 3,
   "coverage": {
-   "checked": 70,
+   "checked": 62,
    "api_football": 0,
    "football_data": 0,
-   "espn": 13,
+   "espn": 5,
    "unmatched": [
     "Brisbane Bullets v Cairns Taipans (Australian NBL)",
     "Adam Gawlas v Jermaine Wattimena (World Darts)",
@@ -5529,8 +5508,7 @@
     "Luke Humphries v Ritchie Edhouse (World Darts)",
     "Gian van Veen v Daryl Gurney (World Darts)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-29T03:32:56Z"
 }
