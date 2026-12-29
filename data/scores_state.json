@@ -1,53 +1,5 @@
 {
  "fixtures": {
-  "id1100154073657648": {
-   "home": "Goyang Skygunners",
-   "away": "Mobis Phoebus",
-   "league": "Korean KBL",
-   "country": "South Korea",
-   "kickoff": "2026-12-25T05:00:00Z",
-   "league_id": 1540
-  },
-  "id1100154073657650": {
-   "home": "LG Sakers",
-   "away": "Daegu Pegasus",
-   "league": "Korean KBL",
-   "country": "South Korea",
-   "kickoff": "2026-12-25T05:00:00Z",
-   "league_id": 1540
-  },
-  "id1100154073657652": {
-   "home": "Seoul SK Knights",
-   "away": "Samsung Thunders",
-   "league": "Korean KBL",
-   "country": "South Korea",
-   "kickoff": "2026-12-25T07:30:00Z",
-   "league_id": 1540
-  },
-  "id1100152472016962": {
-   "home": "Sydney Kings",
-   "away": "Illawarra Hawks",
-   "league": "Australian NBL",
-   "country": "Australia",
-   "kickoff": "2026-12-25T08:30:00Z",
-   "league_id": 1524
-  },
-  "id1100150272696532": {
-   "home": "Levanga Hokkaido",
-   "away": "Gunma Crane Thunders",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-25T10:05:00Z",
-   "league_id": 1502
-  },
-  "id1100150272696534": {
-   "home": "Utsunomiya Brex",
-   "away": "Kobe Storks",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-25T10:05:00Z",
-   "league_id": 1502
-  },
   "id1100156674786958": {
    "home": "Shenzhen Leopards",
    "away": "Zhejiang Zhezheng Lions",
@@ -3643,12 +3595,12 @@
    "at": "2026-12-29T03:32:56Z"
   },
   "id1400003171516196": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 17,
    "a": 10,
    "src": "es",
-   "at": "2026-12-29T04:03:17Z"
+   "at": "2026-12-29T11:31:30Z"
   },
   "id1500023472910080": {
    "s": "FT",
@@ -3707,28 +3659,28 @@
    "at": "2026-12-29T03:43:04Z"
   },
   "id1100013273720104": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 107,
-   "a": 103,
+   "h": 110,
+   "a": 107,
    "src": "es",
-   "at": "2026-12-29T04:18:27Z"
+   "at": "2026-12-29T11:31:30Z"
   },
   "id1500023472910090": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
    "h": 2,
-   "a": 1,
+   "a": 3,
    "src": "es",
-   "at": "2026-12-29T03:32:56Z"
+   "at": "2026-12-29T11:31:30Z"
   },
   "id1100013273720106": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 26,
-   "a": 42,
+   "h": 101,
+   "a": 113,
    "src": "es",
-   "at": "2026-12-29T04:18:27Z"
+   "at": "2026-12-29T11:31:30Z"
   }
  },
  "budget": {
@@ -3745,16 +3697,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-29T04:18:27Z"
+   "at": "2026-12-29T11:31:30Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-29T04:18:27Z"
+   "at": "2026-12-29T11:31:30Z"
   }
  },
- "last_called_at": "2026-12-29T04:18:27Z",
+ "last_called_at": "2026-12-29T11:31:30Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -5408,9 +5360,9 @@
   }
  },
  "last_log": {
-  "at": "2026-12-29T04:18:27Z",
-  "want": 61,
-  "live": true,
+  "at": "2026-12-29T11:31:30Z",
+  "want": 58,
+  "live": false,
   "called": true,
   "calls": [
    {
@@ -5451,14 +5403,13 @@
     "results": 7
    }
   ],
-  "changed": 2,
+  "changed": 4,
   "coverage": {
-   "checked": 61,
+   "checked": 58,
    "api_football": 0,
    "football_data": 0,
    "espn": 4,
    "unmatched": [
-    "Brisbane Bullets v Cairns Taipans (Australian NBL)",
     "Adam Gawlas v Jermaine Wattimena (World Darts)",
     "Cor Dekker v Kevin Doets (World Darts)",
     "Al Sharqiya Enppi v National Bank of Egypt SC (Egyptian Premier League)",
@@ -5476,13 +5427,11 @@
     "Spartak Subotica v KK Mega Basket Belgrade (ABA League)",
     "KK Cedevita Olimpija Ljubljana v HKK Siroki (ABA League)",
     "KK Borac Cacak v Igokea Aleksandrovac (ABA League)",
-    "Sydney Thunder v Melbourne Renegades (Big Bash)",
     "Alan Soutar v Niko Springer (World Darts)",
     "Archie Self v Andrew Gilding (World Darts)",
     "Al Mokawloon Al Arab v Abo Qair Semads (Egyptian Premier League)",
     "Justin Hood v Gary Anderson (World Darts)",
     "Heart of Midlothian FC v Hibernian FC (Premiership)",
-    "APU Udine v Napoli Basket (Italian Serie A (basketball))",
     "Karsiyaka Basket v Tofas SK Bursa (Turkish Super Lig (basketball))",
     "Hamburg Towers v Alba Berlin (German BBL)",
     "Boulazac Basket Dordogne v Nanterre 92 (French LNB)",
@@ -5516,7 +5465,8 @@
     "Luke Humphries v Ritchie Edhouse (World Darts)",
     "Gian van Veen v Daryl Gurney (World Darts)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-29T03:32:56Z"
 }
