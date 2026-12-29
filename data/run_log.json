@@ -1,20 +1,17 @@
 {
- "started_at": "2026-12-28T23:57:37Z",
+ "started_at": "2026-12-29T13:29:50Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [],
  "plan": {
-  "slot": "teatime",
+  "slot": "midday",
   "fetch": true,
-  "old_prices_dropped": 0,
+  "old_prices_dropped": 40,
   "allowance": 2,
-  "remaining": 13,
-  "used_today": 2,
+  "remaining": 11,
+  "used_today": 0,
   "groups": [
    [
-    "NFL",
-    "NBA",
-    "NHL",
     "World Darts"
    ]
   ],
@@ -23,21 +20,21 @@
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 237,
-  "remaining": 13
+  "used": 239,
+  "remaining": 11
  },
  "nfl": {
-  "prop_legs": 23,
-  "projections": 28
+  "prop_legs": 17,
+  "projections": 31
  },
  "builder_seconds": 0.0,
- "fixtures": 37,
- "legs": 509,
- "slips": 17,
+ "fixtures": 22,
+ "legs": 268,
+ "slips": 7,
  "books": [
   "bet365"
  ],
- "model_fixtures": 13,
+ "model_fixtures": 3,
  "fd_errors": [],
  "calls": [
   {
@@ -51,27 +48,27 @@
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "31,132,234,616",
+    "tournamentIds": "616",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.48,
+   "seconds": 0.16,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "31,132,234,616",
+    "tournamentIds": "616",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.61,
+   "seconds": 0.19,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-28T23:57:50Z"
+ "finished_at": "2026-12-29T13:29:59Z"
 }
