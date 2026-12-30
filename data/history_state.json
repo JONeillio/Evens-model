@@ -12899,8 +12899,8 @@
       "away": "Nott'm Forest"
      },
      "source": "sharp",
-     "result": null,
-     "score": null
+     "result": "won",
+     "score": "2-2"
     }
    ],
    "status": "pending",
@@ -13435,46 +13435,46 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2553,
-   "wins": 2211,
-   "p_sum": 2235.5311,
-   "price_sum": 2847.138
+   "n": 2559,
+   "wins": 2217,
+   "p_sum": 2240.7334,
+   "price_sum": 2853.838
   },
   "0.75": {
-   "n": 2662,
-   "wins": 2074,
-   "p_sum": 2061.3234,
-   "price_sum": 3273.188
+   "n": 2671,
+   "wins": 2082,
+   "p_sum": 2068.2602,
+   "price_sum": 3284.308
   },
   "0.70": {
-   "n": 2493,
-   "wins": 1830,
-   "p_sum": 1810.4312,
-   "price_sum": 3274.909
+   "n": 2501,
+   "wins": 1835,
+   "p_sum": 1816.2524,
+   "price_sum": 3285.399
   },
   "0.90": {
-   "n": 2707,
-   "wins": 2461,
-   "p_sum": 2506.1753,
-   "price_sum": 2885.662
+   "n": 2714,
+   "wins": 2468,
+   "p_sum": 2512.7124,
+   "price_sum": 2893.058
   },
   "0.65": {
-   "n": 2188,
-   "wins": 1501,
-   "p_sum": 1479.4102,
-   "price_sum": 3045.319
+   "n": 2193,
+   "wins": 1505,
+   "p_sum": 1482.8371,
+   "price_sum": 3052.359
   },
   "0.80": {
-   "n": 2608,
-   "wins": 2165,
-   "p_sum": 2154.6944,
-   "price_sum": 3049.754
+   "n": 2618,
+   "wins": 2175,
+   "p_sum": 2162.8949,
+   "price_sum": 3061.614
   },
   "0.95": {
-   "n": 1148,
-   "wins": 1084,
-   "p_sum": 1103.6137,
-   "price_sum": 1183.63
+   "n": 1150,
+   "wins": 1086,
+   "p_sum": 1105.5263,
+   "price_sum": 1185.7
   },
   "0.55": {
    "n": 818,
@@ -13483,10 +13483,10 @@
    "price_sum": 1238.2
   },
   "0.60": {
-   "n": 2325,
-   "wins": 1524,
-   "p_sum": 1454.6862,
-   "price_sum": 3455.808
+   "n": 2330,
+   "wins": 1526,
+   "p_sum": 1457.8397,
+   "price_sum": 3463.348
   }
  },
  "legs_pending": {
@@ -21281,804 +21281,6 @@
    "result": null,
    "score": null
   },
-  "id1000001772221538|ah:1:+1.5": {
-   "id": "id1000001772221538|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Coventry City +1.5 (handicap)",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.4,
-   "p_win": 0.6803,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|ah:2:+1.5": {
-   "id": "id1000001772221538|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Brentford FC +1.5 (handicap)",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.062,
-   "p_win": 0.9321,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|dc:12": {
-   "id": "id1000001772221538|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.22,
-   "p_win": 0.7685,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|dc:2X": {
-   "id": "id1000001772221538|dc:2X",
-   "key": "dc:2X",
-   "label": "Brentford FC or draw",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.2,
-   "p_win": 0.7853,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|ou:0.5:over": {
-   "id": "id1000001772221538|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.03,
-   "p_win": 0.9586,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|ou:1.5:over": {
-   "id": "id1000001772221538|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.2,
-   "p_win": 0.815,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|ou:3.5:under": {
-   "id": "id1000001772221538|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.53,
-   "p_win": 0.6262,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|ou:4.5:under": {
-   "id": "id1000001772221538|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.2,
-   "p_win": 0.815,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ah:1:+1.5": {
-   "id": "id1000001772221540|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Crystal Palace +1.5 (handicap)",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.28,
-   "p_win": 0.7542,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ah:2:+1.5": {
-   "id": "id1000001772221540|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "AFC Bournemouth +1.5 (handicap)",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.083,
-   "p_win": 0.9113,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|dc:12": {
-   "id": "id1000001772221540|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.28,
-   "p_win": 0.7398,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|dc:2X": {
-   "id": "id1000001772221540|dc:2X",
-   "key": "dc:2X",
-   "label": "AFC Bournemouth or draw",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.28,
-   "p_win": 0.737,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ou:0.5:over": {
-   "id": "id1000001772221540|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9475,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ou:1.5:over": {
-   "id": "id1000001772221540|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.22,
-   "p_win": 0.8025,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ou:3.5:under": {
-   "id": "id1000001772221540|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.44,
-   "p_win": 0.6805,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ou:4.5:under": {
-   "id": "id1000001772221540|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.16,
-   "p_win": 0.843,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|1x2:2": {
-   "id": "id1000001772221544|1x2:2",
-   "key": "1x2:2",
-   "label": "Arsenal FC to win",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.51,
-   "p_win": 0.6359,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|ah:1:+1.5": {
-   "id": "id1000001772221544|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Fulham FC +1.5 (handicap)",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6324,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|dc:12": {
-   "id": "id1000001772221544|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.2,
-   "p_win": 0.7763,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|dc:2X": {
-   "id": "id1000001772221544|dc:2X",
-   "key": "dc:2X",
-   "label": "Arsenal FC or draw",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.1,
-   "p_win": 0.8505,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|dnb:2": {
-   "id": "id1000001772221544|dnb:2",
-   "key": "dnb:2",
-   "label": "Arsenal FC (draw no bet)",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.18,
-   "p_win": 0.6421,
-   "p_void": 0.2207,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|ou:0.5:over": {
-   "id": "id1000001772221544|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.05,
-   "p_win": 0.9368,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|ou:1.5:over": {
-   "id": "id1000001772221544|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.28,
-   "p_win": 0.75,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|ou:3.5:under": {
-   "id": "id1000001772221544|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.33,
-   "p_win": 0.7279,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|ou:4.5:under": {
-   "id": "id1000001772221544|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.12,
-   "p_win": 0.8762,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ah:1:+1.5": {
-   "id": "id1000001772221550|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Manchester United +1.5 (handicap)",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.04,
-   "p_win": 0.954,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ah:2:+1.5": {
-   "id": "id1000001772221550|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Sunderland AFC +1.5 (handicap)",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6439,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|dc:12": {
-   "id": "id1000001772221550|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.22,
-   "p_win": 0.7781,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|dc:1X": {
-   "id": "id1000001772221550|dc:1X",
-   "key": "dc:1X",
-   "label": "Manchester United or draw",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.16,
-   "p_win": 0.823,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|dnb:1": {
-   "id": "id1000001772221550|dnb:1",
-   "key": "dnb:1",
-   "label": "Manchester United (draw no bet)",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.22,
-   "p_win": 0.6163,
-   "p_void": 0.2166,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ou:0.5:over": {
-   "id": "id1000001772221550|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.04,
-   "p_win": 0.9494,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ou:1.5:over": {
-   "id": "id1000001772221550|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.22,
-   "p_win": 0.8025,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ou:3.5:under": {
-   "id": "id1000001772221550|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.44,
-   "p_win": 0.6777,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ou:4.5:under": {
-   "id": "id1000001772221550|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.16,
-   "p_win": 0.843,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ah:1:+1.5": {
-   "id": "id1000001772221552|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Newcastle United +1.5 (handicap)",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.071,
-   "p_win": 0.9231,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ah:2:+1.5": {
-   "id": "id1000001772221552|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Nottingham Forest +1.5 (handicap)",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.25,
-   "p_win": 0.7727,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|dc:12": {
-   "id": "id1000001772221552|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.3,
-   "p_win": 0.7292,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|dc:1X": {
-   "id": "id1000001772221552|dc:1X",
-   "key": "dc:1X",
-   "label": "Newcastle United or draw",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.28,
-   "p_win": 0.732,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ou:0.5:over": {
-   "id": "id1000001772221552|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.05,
-   "p_win": 0.9369,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ou:1.5:over": {
-   "id": "id1000001772221552|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.25,
-   "p_win": 0.765,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ou:3.5:under": {
-   "id": "id1000001772221552|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.36,
-   "p_win": 0.7136,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ou:4.5:under": {
-   "id": "id1000001772221552|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.12,
-   "p_win": 0.8762,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1000001772221536|ah:1:+1.5": {
    "id": "id1000001772221536|ah:1:+1.5",
    "key": "ah:1:+1.5",
@@ -24694,196 +23896,6 @@
    "p_void": 0.0,
    "fd": null,
    "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|dnb:2": {
-   "id": "id1000001772221538|dnb:2",
-   "key": "dnb:2",
-   "label": "Brentford FC (draw no bet)",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.3,
-   "p_win": 0.5657,
-   "p_void": 0.2286,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|ts:1:yes": {
-   "id": "id1000001772221538|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Coventry City to score",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.36,
-   "p_win": 0.693,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221538|ts:2:yes": {
-   "id": "id1000001772221538|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Brentford FC to score",
-   "match": "Coventry City v Brentford FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8708,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Coventry",
-    "away": "Brentford"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ts:1:yes": {
-   "id": "id1000001772221540|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Crystal Palace to score",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.36,
-   "p_win": 0.7084,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221540|ts:2:yes": {
-   "id": "id1000001772221540|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "AFC Bournemouth to score",
-   "match": "Crystal Palace v AFC Bournemouth",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.18,
-   "p_win": 0.8262,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Crystal Palace",
-    "away": "Bournemouth"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221544|ts:2:yes": {
-   "id": "id1000001772221544|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Arsenal FC to score",
-   "match": "Fulham FC v Arsenal FC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.14,
-   "p_win": 0.8603,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Fulham",
-    "away": "Arsenal"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ts:1:yes": {
-   "id": "id1000001772221550|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Manchester United to score",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.11,
-   "p_win": 0.8683,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221550|ts:2:yes": {
-   "id": "id1000001772221550|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Sunderland AFC to score",
-   "match": "Manchester United v Sunderland AFC",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.5,
-   "p_win": 0.6151,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Man United",
-    "away": "Sunderland"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ts:1:yes": {
-   "id": "id1000001772221552|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Newcastle United to score",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.18,
-   "p_win": 0.8064,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221552|ts:2:yes": {
-   "id": "id1000001772221552|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Nottingham Forest to score",
-   "match": "Newcastle United v Nottingham Forest",
-   "league": "Premier League",
-   "kickoff": "2026-12-30T19:30:00Z",
-   "price": 1.4,
-   "p_win": 0.6954,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Newcastle",
-    "away": "Nott'm Forest"
-   },
-   "source": "sharp",
    "result": null,
    "score": null
   },
@@ -31270,20 +30282,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 8844,
-    "wins": 6478,
-    "p_sum": 6321.7223,
-    "implied_sum": 6876.6812,
-    "claimed_sum": -706.9345,
-    "return_sum": -503.974
+    "n": 8872,
+    "wins": 6499,
+    "p_sum": 6342.5125,
+    "implied_sum": 6898.5249,
+    "claimed_sum": -708.2835,
+    "return_sum": -505.634
    },
    "flat": {
-    "n": 9933,
-    "wins": 8282,
-    "p_sum": 8365.6424,
-    "implied_sum": 8492.0754,
-    "claimed_sum": -148.4243,
-    "return_sum": -231.095
+    "n": 9957,
+    "wins": 8305,
+    "p_sum": 8386.0431,
+    "implied_sum": 8512.8609,
+    "claimed_sum": -148.8788,
+    "return_sum": -228.449
    },
    "some": {
     "n": 616,
@@ -31312,12 +30324,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 3056,
-    "wins": 2330,
-    "p_sum": 2308.4361,
-    "implied_sum": 2385.0264,
-    "claimed_sum": -98.8538,
-    "return_sum": -67.804
+    "n": 3096,
+    "wins": 2362,
+    "p_sum": 2339.2331,
+    "implied_sum": 2417.0793,
+    "claimed_sum": -100.4474,
+    "return_sum": -68.474
    },
    "unknown": {
     "n": 43,
@@ -31360,54 +30372,54 @@
     "return_sum": -1.502
    },
    "own": {
-    "n": 3474,
-    "wins": 2682,
-    "p_sum": 2786.4694,
-    "implied_sum": 2867.9169,
-    "claimed_sum": -104.8441,
-    "return_sum": -224.677
+    "n": 3486,
+    "wins": 2694,
+    "p_sum": 2796.8633,
+    "implied_sum": 2878.4931,
+    "claimed_sum": -105.054,
+    "return_sum": -223.021
    }
   },
   "market": {
    "ou": {
-    "n": 1324,
-    "wins": 1108,
-    "p_sum": 1086.1551,
-    "implied_sum": 1109.1806,
-    "claimed_sum": -27.7177,
-    "return_sum": 0.099
+    "n": 1344,
+    "wins": 1126,
+    "p_sum": 1102.4986,
+    "implied_sum": 1125.9061,
+    "claimed_sum": -28.1889,
+    "return_sum": 1.449
    },
    "dnb": {
-    "n": 94,
-    "wins": 78,
-    "p_sum": 66.5278,
-    "implied_sum": 79.6357,
-    "claimed_sum": -15.6803,
-    "return_sum": -2.046
+    "n": 97,
+    "wins": 81,
+    "p_sum": 68.8717,
+    "implied_sum": 82.0721,
+    "claimed_sum": -15.7949,
+    "return_sum": -1.346
    },
    "ah": {
-    "n": 506,
-    "wins": 409,
-    "p_sum": 409.733,
-    "implied_sum": 423.3452,
-    "claimed_sum": -16.6184,
-    "return_sum": -17.041
+    "n": 515,
+    "wins": 415,
+    "p_sum": 416.937,
+    "implied_sum": 430.7344,
+    "claimed_sum": -16.8627,
+    "return_sum": -19.035
    },
    "ts": {
-    "n": 658,
-    "wins": 503,
-    "p_sum": 511.271,
-    "implied_sum": 526.0906,
-    "claimed_sum": -18.9261,
-    "return_sum": -27.367
+    "n": 667,
+    "wins": 510,
+    "p_sum": 518.2149,
+    "implied_sum": 533.3162,
+    "claimed_sum": -19.2863,
+    "return_sum": -27.887
    },
    "1x2": {
-    "n": 87,
-    "wins": 57,
-    "p_sum": 61.4529,
-    "implied_sum": 62.2148,
-    "claimed_sum": -1.0926,
-    "return_sum": -7.67
+    "n": 88,
+    "wins": 58,
+    "p_sum": 62.0888,
+    "implied_sum": 62.8771,
+    "claimed_sum": -1.1324,
+    "return_sum": -7.16
    },
    "btts": {
     "n": 2,
@@ -31418,12 +30430,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 210,
-    "wins": 156,
-    "p_sum": 156.7326,
-    "implied_sum": 166.2465,
-    "claimed_sum": -11.8542,
-    "return_sum": -12.808
+    "n": 220,
+    "wins": 165,
+    "p_sum": 164.4523,
+    "implied_sum": 174.4366,
+    "claimed_sum": -12.4278,
+    "return_sum": -11.868
    },
    "nfl-ml": {
     "n": 95,
