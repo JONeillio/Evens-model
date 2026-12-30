@@ -100,3 +100,16 @@ def test_simulated_and_youth_games_are_never_followed():
     from pathlib import Path
     names = [l["name"] for l in json.loads((Path(__file__).parents[1] / "config/settings.json").read_text())["leagues"]]
     assert not [n for n in names if re.search(r"SRL|simulated|esport|U1\d|U2\d|reserve", n, re.I)]
+
+
+def test_football_list_updates_first_even_when_requests_are_scarce():
+    sports = [{"id": 10, "refresh_days": 2.5}, {"id": 11, "refresh_days": 3}, {"id": 19, "refresh_days": 2.5}]
+    now = T("2026-12-30T08:00")
+    # basketball and darts are more out of date than football, but football still goes first
+    cal = {"10": {"at": "2026-12-27T08:00:00Z"}, "11": {"at": "2026-12-20T08:00:00Z"}, "19": {"at": "2026-12-20T08:00:00Z"}}
+    ids = lambda room: [s["id"] for s in fetch.lists_to_refresh(cal, now, sports, room)]
+    assert ids(0) == []
+    assert ids(1) == ids(2) == ids(3) == [10]
+    assert ids(4)[0] == 10 and len(ids(4)) == 2                   # 2 left to price a group
+    cal["10"]["at"] = "2026-12-30T06:00:00Z"                      # fresh list: don't pay again
+    assert ids(2) == [] and 10 not in ids(9)

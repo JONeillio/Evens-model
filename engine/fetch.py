@@ -87,6 +87,21 @@ def stale_sports(cal: dict, now: datetime, sports: list[dict]) -> list[dict]:
     return [s for _, s in sorted(out, key=lambda x: -x[0])]
 
 
+def lists_to_refresh(cal: dict, now: datetime, sports: list[dict], room: int) -> list[dict]:
+    """The stale fixture lists this run should update. Football (first in settings) always goes
+    first, even when only one request is left: without its list no football can be priced or
+    shown (30 Dec 2026: a rationed month-end left it out of date for two days). Other sports
+    only update while there is still enough left to price something afterwards."""
+    if not sports:
+        return []
+    main, out = sports[0]["id"], []
+    for s in sorted(stale_sports(cal, now, sports), key=lambda s: s["id"] != main):
+        left = room - len(out)
+        if left >= (1 if s["id"] == main else 3):
+            out.append(s)
+    return out
+
+
 def flip_name(name: str) -> str:
     """'Littler, Luke' -> 'Luke Littler' (individual sports list the surname first)."""
     parts = [p.strip() for p in str(name or "").split(",")]

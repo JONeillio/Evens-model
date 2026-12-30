@@ -123,10 +123,8 @@ class Run:
         self.log["plan"].update({"allowance": allow, "remaining": usage["remaining"], "used_today": used_today})
         leagues = {l["id"]: l for l in self.s["leagues"]}
 
-        # Fixture lists that have gone stale (1 request per sport, every few days).
-        for sp in fetch.stale_sports(self.calendar, self.now, self.s["sports"]):
-            if allow - self.api.billable_calls < 3:
-                break
+        # Fixture lists that have gone stale (1 request per sport, every few days), football first.
+        for sp in fetch.lists_to_refresh(self.calendar, self.now, self.s["sports"], allow - self.api.billable_calls):
             try:
                 rows = self.api.fixtures(sportId=sp["id"], **{"from": self.now.strftime("%Y-%m-%dT%H:%M:%SZ"),
                                          "to": (self.now + timedelta(days=sp["days_ahead"])).strftime("%Y-%m-%dT%H:%M:%SZ")})
