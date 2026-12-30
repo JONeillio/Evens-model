@@ -1,21 +1,5 @@
 {
  "fixtures": {
-  "id1400003171516178": {
-   "home": "Denver Broncos",
-   "away": "Buffalo Bills",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-25T21:30:00Z",
-   "league_id": 31
-  },
-  "id1100013273682660": {
-   "home": "Los Angeles Lakers",
-   "away": "Philadelphia 76ers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-25T22:00:00Z",
-   "league_id": 132
-  },
   "id1100013273682664": {
    "home": "Minnesota Timberwolves",
    "away": "Oklahoma City Thunder",
@@ -2303,25 +2287,121 @@
    "country": "USA",
    "kickoff": "2027-01-01T01:15:00Z",
    "league_id": 31
+  },
+  "id1100013273720108": {
+   "home": "Atlanta Hawks",
+   "away": "Chicago Bulls",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T00:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720110": {
+   "home": "Charlotte Hornets",
+   "away": "Orlando Magic",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T00:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720112": {
+   "home": "Indiana Pacers",
+   "away": "LA Clippers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T00:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720116": {
+   "home": "Dallas Mavericks",
+   "away": "Miami Heat",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T01:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720118": {
+   "home": "Memphis Grizzlies",
+   "away": "San Antonio Spurs",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T01:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720120": {
+   "home": "Oklahoma City Thunder",
+   "away": "Milwaukee Bucks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T01:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720122": {
+   "home": "Portland Trail Blazers",
+   "away": "Brooklyn Nets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T03:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720124": {
+   "home": "Sacramento Kings",
+   "away": "Philadelphia 76ers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T03:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720126": {
+   "home": "Los Angeles Lakers",
+   "away": "Houston Rockets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-30T03:30:00Z",
+   "league_id": 132
+  },
+  "id1500023472910124": {
+   "home": "New York Islanders",
+   "away": "Washington Capitals",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-30T21:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910116": {
+   "home": "Florida Panthers",
+   "away": "Buffalo Sabres",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T00:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910118": {
+   "home": "Boston Bruins",
+   "away": "Edmonton Oilers",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T00:30:00Z",
+   "league_id": 234
+  },
+  "id1500023472910120": {
+   "home": "Vancouver Canucks",
+   "away": "Seattle Kraken",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T02:30:00Z",
+   "league_id": 234
+  },
+  "id1500023472910122": {
+   "home": "Los Angeles Kings",
+   "away": "Toronto Maple Leafs",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T03:00:00Z",
+   "league_id": 234
   }
  },
  "scores": {
-  "id1400003171516178": {
-   "s": "FT",
-   "min": null,
-   "h": 20,
-   "a": 24,
-   "src": "es",
-   "at": "2026-12-26T00:51:34Z"
-  },
-  "id1100013273682660": {
-   "s": "FT",
-   "min": null,
-   "h": 104,
-   "a": 126,
-   "src": "es",
-   "at": "2026-12-26T00:46:31Z"
-  },
   "id1100013273682664": {
    "s": "FT",
    "min": null,
@@ -3499,56 +3579,136 @@
    "at": "2026-12-29T11:31:30Z"
   },
   "id1000017372740992": {
-   "s": "LIVE",
-   "min": 45,
-   "h": 3,
+   "s": "FT",
+   "min": null,
+   "h": 6,
    "a": 0,
    "src": "es",
-   "at": "2026-12-29T19:47:11Z"
+   "at": "2026-12-30T00:19:01Z"
   },
   "id1402762576881370": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 7,
-   "a": 21,
+   "h": 35,
+   "a": 27,
    "src": "es",
-   "at": "2026-12-29T19:42:08Z"
+   "at": "2026-12-30T00:19:01Z"
   },
   "id1000001772221546": {
-   "s": "LIVE",
-   "min": 17,
+   "s": "FT",
+   "min": null,
    "h": 0,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-29T19:47:11Z"
+   "a": 5,
+   "src": "fd",
+   "at": "2026-12-30T00:19:01Z"
   },
   "id1000001772221554": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "fd",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1000017372740986": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1000017372741000": {
+   "s": "FT",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1000001772221542": {
+   "s": "FT",
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "fd",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1402762576881462": {
+   "s": "HT",
+   "min": null,
+   "h": 10,
+   "a": 24,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1500023472910094": {
    "s": "LIVE",
-   "min": 17,
+   "min": null,
+   "h": 0,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1500023472910096": {
+   "s": "LIVE",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1500023472910098": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1500023472910100": {
+   "s": "LIVE",
+   "min": null,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1500023472910102": {
+   "s": "LIVE",
+   "min": null,
    "h": 1,
    "a": 0,
    "src": "es",
-   "at": "2026-12-29T19:47:11Z"
+   "at": "2026-12-30T00:19:01Z"
   },
-  "id1000017372740986": {
+  "id1100013273720108": {
    "s": "LIVE",
-   "min": 1,
-   "h": 0,
-   "a": 0,
+   "min": null,
+   "h": 4,
+   "a": 12,
    "src": "es",
-   "at": "2026-12-29T19:47:11Z"
+   "at": "2026-12-30T00:19:01Z"
   },
-  "id1000017372741000": {
+  "id1100013273720110": {
    "s": "LIVE",
-   "min": 1,
-   "h": 0,
-   "a": 0,
+   "min": null,
+   "h": 16,
+   "a": 8,
    "src": "es",
-   "at": "2026-12-29T19:47:11Z"
+   "at": "2026-12-30T00:19:01Z"
+  },
+  "id1100013273720112": {
+   "s": "LIVE",
+   "min": null,
+   "h": 12,
+   "a": 8,
+   "src": "es",
+   "at": "2026-12-30T00:19:01Z"
   }
  },
  "budget": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "api_football": 1,
   "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
@@ -3556,26 +3716,26 @@
   "api_football": {
    "ok": false,
    "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-29T03:32:56Z"
+   "at": "2026-12-30T00:19:01Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-29T19:47:11Z"
+   "at": "2026-12-30T00:19:01Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-29T19:47:11Z"
+   "at": "2026-12-30T00:19:01Z"
   }
  },
- "last_called_at": "2026-12-29T19:47:11Z",
+ "last_called_at": "2026-12-30T00:19:01Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-29",
+ "af_status_date": "2026-12-30",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -5245,22 +5405,69 @@
   },
   "id1000017372741000": {
    "es": "401889116"
+  },
+  "id1000001772221542": {
+   "fd": "560720",
+   "es": "401879192"
+  },
+  "id1402762576881462": {
+   "es": "401874425"
+  },
+  "id1900061677222320": {},
+  "id1900061677222318": {},
+  "id1500023472910094": {
+   "es": "401893019"
+  },
+  "id1500023472910096": {
+   "es": "401893020"
+  },
+  "id1500023472910098": {
+   "es": "401893021"
+  },
+  "id1500023472910100": {
+   "es": "401893022"
+  },
+  "id1500023472910102": {
+   "es": "401893023"
+  },
+  "id1100013273720108": {
+   "es": "401910211"
+  },
+  "id1100013273720110": {
+   "es": "401910212"
+  },
+  "id1100013273720112": {
+   "es": "401910213"
   }
  },
  "last_log": {
-  "at": "2026-12-29T19:47:11Z",
-  "want": 23,
+  "at": "2026-12-30T00:19:01Z",
+  "want": 30,
   "live": true,
   "called": true,
   "calls": [
    {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-29",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "results": 0
+   },
+   {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-27",
-    "to": "2026-12-30",
+    "from": "2026-12-28",
+    "to": "2026-12-31",
     "status": 200,
     "error": "",
-    "results": 24
+    "results": 28
    },
    {
     "feed": "espn",
@@ -5282,34 +5489,46 @@
     "status": 200,
     "error": "",
     "results": 3
+   },
+   {
+    "feed": "espn",
+    "endpoint": "hockey/nhl",
+    "status": 200,
+    "error": "",
+    "results": 11
+   },
+   {
+    "feed": "espn",
+    "endpoint": "basketball/nba",
+    "status": 200,
+    "error": "",
+    "results": 9
    }
   ],
-  "changed": 5,
+  "changed": 16,
   "coverage": {
-   "checked": 23,
+   "checked": 30,
    "api_football": 0,
-   "football_data": 2,
-   "espn": 6,
+   "football_data": 3,
+   "espn": 16,
    "unmatched": [
-    "Difaa Hassani d'el-Jadida v Rs Berkane (Moroccan Botola)",
-    "Beau Greaves v Jack Drayton (World Darts)",
-    "Luke Littler v Scott Williams (World Darts)",
     "Alan Soutar v Niko Springer (World Darts)",
     "Archie Self v Andrew Gilding (World Darts)",
     "Al Mokawloon Al Arab v Abo Qair Semads (Egyptian Premier League)",
     "Justin Hood v Gary Anderson (World Darts)",
-    "Slovakia U20 v Sweden U20 (World Juniors)",
     "Germany U20 v Finland U20 (World Juniors)",
-    "Stade Toulousain v RC Toulonnais (Top 14)",
     "Ross Smith v Niels Zonneveld (World Darts)",
     "Luke Humphries v Ritchie Edhouse (World Darts)",
     "Gian van Veen v Daryl Gurney (World Darts)",
     "Cam Crabtree v Man Lok Leung (World Darts)",
     "Max Hopp v Dave Chisnall (World Darts)",
     "Stephen Bunting v Raymond van Barneveld (World Darts)",
-    "Michael van Gerwen v Ryan Joyce (World Darts)"
+    "Michael van Gerwen v Ryan Joyce (World Darts)",
+    "Greaves, Beau v Cross, Rob (World Darts)",
+    "Littler, Luke v Dekker, Cor (World Darts)"
    ]
-  }
+  },
+  "history_updated": true
  },
- "af_last_at": "2026-12-29T03:32:56Z"
+ "af_last_at": "2026-12-30T00:19:01Z"
 }
