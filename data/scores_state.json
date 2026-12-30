@@ -1,213 +1,5 @@
 {
  "fixtures": {
-  "id1100023574132014": {
-   "home": "FC Universitatea Cluj",
-   "away": "KK Partizan Belgrade",
-   "league": "ABA League",
-   "country": "Adriatic",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 235
-  },
-  "id1000001872340200": {
-   "home": "Blackburn Rovers",
-   "away": "Birmingham City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340204": {
-   "home": "Cardiff City",
-   "away": "Millwall FC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340206": {
-   "home": "Charlton Athletic",
-   "away": "Southampton FC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340208": {
-   "home": "Lincoln City",
-   "away": "West Bromwich Albion",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340210": {
-   "home": "Portsmouth FC",
-   "away": "Watford FC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340212": {
-   "home": "Preston North End",
-   "away": "Derby County",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340214": {
-   "home": "Queens Park Rangers",
-   "away": "Bristol City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340218": {
-   "home": "Stoke City",
-   "away": "Wrexham AFC",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340220": {
-   "home": "West Ham United",
-   "away": "Norwich City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001872340222": {
-   "home": "Wolverhampton Wanderers",
-   "away": "Swansea City",
-   "league": "Championship",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 18
-  },
-  "id1000001772221522": {
-   "home": "Everton FC",
-   "away": "Sunderland AFC",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 17
-  },
-  "id1000001772221524": {
-   "home": "Fulham FC",
-   "away": "Brighton & Hove Albion",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 17
-  },
-  "id1000001772221528": {
-   "home": "Ipswich Town",
-   "away": "Brentford FC",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 17
-  },
-  "id1000001772221534": {
-   "home": "Tottenham Hotspur",
-   "away": "AFC Bournemouth",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 17
-  },
-  "id1000037076189650": {
-   "home": "Maccabi Haifa FC",
-   "away": "Hapoel Ra`anana FC",
-   "league": "Israel State Cup",
-   "country": "Israel",
-   "kickoff": "2026-12-26T15:30:00Z",
-   "league_id": 370
-  },
-  "id1000093777867126": {
-   "home": "Union Touarga",
-   "away": "Renaissance Zemamra",
-   "league": "Moroccan Botola",
-   "country": "Morocco",
-   "kickoff": "2026-12-26T16:00:00Z",
-   "league_id": 937
-  },
-  "id1402762576881358": {
-   "home": "Northwestern Wildcats",
-   "away": "Virginia Cavaliers",
-   "league": "College bowls",
-   "country": "USA",
-   "kickoff": "2026-12-26T17:00:00Z",
-   "league_id": 27625
-  },
-  "id1100023574131824": {
-   "home": "Buducnost Podgorica",
-   "away": "KK FMP Belgrade",
-   "league": "ABA League",
-   "country": "Adriatic",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "league_id": 235
-  },
-  "id1000001772221526": {
-   "home": "Hull City",
-   "away": "Liverpool FC",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "league_id": 17
-  },
-  "id1000037076189646": {
-   "home": "Beitar Jerusalem FC",
-   "away": "MS Ashdod",
-   "league": "Israel State Cup",
-   "country": "Israel",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "league_id": 370
-  },
-  "id1000093777867128": {
-   "home": "Moghreb Athletic de Tetouan",
-   "away": "AS Far Rabat",
-   "league": "Moroccan Botola",
-   "country": "Morocco",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "league_id": 937
-  },
-  "id1402762576881360": {
-   "home": "Pittsburgh Panthers",
-   "away": "James Madison Dukes",
-   "league": "College bowls",
-   "country": "USA",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "league_id": 27625
-  },
-  "id1000093777867130": {
-   "home": "CODM Meknes",
-   "away": "Maghreb AS de Fes",
-   "league": "Moroccan Botola",
-   "country": "Morocco",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "league_id": 937
-  },
-  "id1000001772221532": {
-   "home": "Newcastle United",
-   "away": "Manchester City",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-26T20:00:00Z",
-   "league_id": 17
-  },
-  "id1402762576881362": {
-   "home": "North Carolina Tar Heels",
-   "away": "Illinois Fighting Illini",
-   "league": "College bowls",
-   "country": "USA",
-   "kickoff": "2026-12-26T20:30:00Z",
-   "league_id": 27625
-  },
   "id1400003171516200": {
    "home": "Indianapolis Colts",
    "away": "Cincinnati Bengals",
@@ -520,22 +312,6 @@
    "kickoff": "2026-12-28T01:20:00Z",
    "league_id": 31
   },
-  "id1100051973495616": {
-   "home": "Besiktas JK",
-   "away": "Korfez Basket",
-   "league": "Turkish Super Lig (basketball)",
-   "country": "Turkey",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 519
-  },
-  "id1100051973495610": {
-   "home": "Cayirova Belediyesi",
-   "away": "Anadolu Efes SK",
-   "league": "Turkish Super Lig (basketball)",
-   "country": "Turkey",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "league_id": 519
-  },
   "id1100023574131830": {
    "home": "KK Krka Novo Mesto",
    "away": "KK Cibona",
@@ -632,334 +408,6 @@
    "kickoff": "2026-12-28T15:30:00Z",
    "league_id": 616
   },
-  "id1000002472341502": {
-   "home": "Bradford City FC",
-   "away": "Stockport County FC",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341504": {
-   "home": "Burton Albion",
-   "away": "Sheffield Wednesday",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341506": {
-   "home": "Doncaster Rovers",
-   "away": "Wigan Athletic",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341508": {
-   "home": "Huddersfield Town",
-   "away": "Blackpool FC",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341510": {
-   "home": "Leicester City",
-   "away": "AFC Wimbledon",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341512": {
-   "home": "Luton Town",
-   "away": "Bromley FC",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341514": {
-   "home": "Mansfield Town",
-   "away": "Barnsley FC",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341516": {
-   "home": "Milton Keynes Dons",
-   "away": "Leyton Orient London",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341518": {
-   "home": "Notts County",
-   "away": "Cambridge United",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341520": {
-   "home": "Oxford United",
-   "away": "Plymouth Argyle",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341522": {
-   "home": "Peterborough United",
-   "away": "Wycombe Wanderers",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002472341524": {
-   "home": "Stevenage FC",
-   "away": "Reading FC",
-   "league": "League One",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 24
-  },
-  "id1000002572342502": {
-   "home": "Barnet FC",
-   "away": "Colchester United",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342504": {
-   "home": "Bristol Rovers",
-   "away": "Walsall FC",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342506": {
-   "home": "Cheltenham Town",
-   "away": "Port Vale",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342508": {
-   "home": "Chesterfield FC",
-   "away": "Northampton Town",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342510": {
-   "home": "Crawley Town",
-   "away": "Gillingham FC",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342512": {
-   "home": "Exeter City",
-   "away": "Newport County",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342514": {
-   "home": "Fleetwood Town",
-   "away": "Crewe Alexandra",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342516": {
-   "home": "Oldham Athletic",
-   "away": "York City FC",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342518": {
-   "home": "Rotherham United",
-   "away": "Rochdale AFC",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342520": {
-   "home": "Salford City",
-   "away": "Grimsby Town",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342522": {
-   "home": "Shrewsbury Town",
-   "away": "Swindon Town",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000002572342524": {
-   "home": "Tranmere Rovers FC",
-   "away": "Accrington Stanley",
-   "league": "League Two",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 25
-  },
-  "id1000017372740960": {
-   "home": "Barrow AFC",
-   "away": "AFC Fylde",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740962": {
-   "home": "Boreham Wood FC",
-   "away": "Wealdstone FC",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740966": {
-   "home": "Gateshead FC",
-   "away": "Carlisle United",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740968": {
-   "home": "Harrogate Town",
-   "away": "FC Halifax Town",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740970": {
-   "home": "Hartlepool United",
-   "away": "Boston United FC",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740972": {
-   "home": "Kidderminster Harriers FC",
-   "away": "Forest Green Rovers",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740974": {
-   "home": "Scunthorpe United",
-   "away": "Altrincham FC",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740976": {
-   "home": "Solihull Moors FC",
-   "away": "Tamworth FC",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740978": {
-   "home": "Southend United",
-   "away": "Hornchurch FC",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000017372740980": {
-   "home": "Yeovil Town",
-   "away": "Sutton United",
-   "league": "National League",
-   "country": "England",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 173
-  },
-  "id1000003672201790": {
-   "home": "Celtic Glasgow",
-   "away": "Motherwell FC",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 36
-  },
-  "id1000003672201792": {
-   "home": "Dundee FC",
-   "away": "St Mirren FC",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 36
-  },
-  "id1000003672201794": {
-   "home": "Falkirk FC",
-   "away": "Dundee United",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 36
-  },
-  "id1000003672201800": {
-   "home": "St. Johnstone FC",
-   "away": "Aberdeen FC",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-26T15:00:00Z",
-   "league_id": 36
-  },
-  "id1000003672201798": {
-   "home": "Kilmarnock FC",
-   "away": "Glasgow Rangers",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-26T17:45:00Z",
-   "league_id": 36
-  },
-  "id1100013273720058": {
-   "home": "Washington Wizards",
-   "away": "Portland Trail Blazers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "league_id": 132
-  },
-  "id1100013273720060": {
-   "home": "Atlanta Hawks",
-   "away": "Charlotte Hornets",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-26T20:30:00Z",
-   "league_id": 132
-  },
   "id1100013273720062": {
    "home": "Utah Jazz",
    "away": "Indiana Pacers",
@@ -1055,126 +503,6 @@
    "country": "USA",
    "kickoff": "2026-12-29T01:15:00Z",
    "league_id": 31
-  },
-  "id1100015674295896": {
-   "home": "Paris Basketball",
-   "away": "Saint Quentin",
-   "league": "French LNB",
-   "country": "France",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "league_id": 156
-  },
-  "id1100015674295898": {
-   "home": "Roanne Chorale",
-   "away": "Elan Chalon",
-   "league": "French LNB",
-   "country": "France",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "league_id": 156
-  },
-  "id1100022773451950": {
-   "home": "Riesen Ludwigsburg",
-   "away": "Skyliners Frankfurt",
-   "league": "German BBL",
-   "country": "Germany",
-   "kickoff": "2026-12-26T17:30:00Z",
-   "league_id": 227
-  },
-  "id1500144272730972": {
-   "home": "Coventry Blaze",
-   "away": "Cardiff Devils",
-   "league": "Elite League",
-   "country": "Britain",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "league_id": 1442
-  },
-  "id1500076975517006": {
-   "home": "Czechia U20",
-   "away": "Norway U20",
-   "league": "World Juniors",
-   "country": "World",
-   "kickoff": "2026-12-26T18:00:00Z",
-   "league_id": 769
-  },
-  "id1500144272730970": {
-   "home": "Belfast Giants",
-   "away": "Glasgow Clan",
-   "league": "Elite League",
-   "country": "Britain",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "league_id": 1442
-  },
-  "id1500144272730974": {
-   "home": "Fife Flyers",
-   "away": "Dundee Stars",
-   "league": "Elite League",
-   "country": "Britain",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "league_id": 1442
-  },
-  "id1500144272730976": {
-   "home": "Manchester Storm",
-   "away": "Guildford Flames",
-   "league": "Elite League",
-   "country": "Britain",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "league_id": 1442
-  },
-  "id1100022773451952": {
-   "home": "Mitteldeutscher BC",
-   "away": "Niners Chemnitz",
-   "league": "German BBL",
-   "country": "Germany",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "league_id": 227
-  },
-  "id1100022773451954": {
-   "home": "Rasta Vechta",
-   "away": "Baskets Bonn",
-   "league": "German BBL",
-   "country": "Germany",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "league_id": 227
-  },
-  "id1100026273432234": {
-   "home": "Virtus Bologna",
-   "away": "Derthona Basket",
-   "league": "Italian Serie A (basketball)",
-   "country": "Italy",
-   "kickoff": "2026-12-26T19:00:00Z",
-   "league_id": 262
-  },
-  "id1500048172119450": {
-   "home": "Frolunda HC",
-   "away": "US Collegiate Selects",
-   "league": "Spengler Cup",
-   "country": "Switzerland",
-   "kickoff": "2026-12-26T19:15:00Z",
-   "league_id": 481
-  },
-  "id1100015674295902": {
-   "home": "ASVEL Lyon-Villeurbanne",
-   "away": "JDA Dijon Basket",
-   "league": "French LNB",
-   "country": "France",
-   "kickoff": "2026-12-26T19:30:00Z",
-   "league_id": 156
-  },
-  "id1100026273432238": {
-   "home": "Scaligera Basket Verona",
-   "away": "Reyer Venezia",
-   "league": "Italian Serie A (basketball)",
-   "country": "Italy",
-   "kickoff": "2026-12-26T19:30:00Z",
-   "league_id": 262
-  },
-  "id1500076975516986": {
-   "home": "Sweden U20",
-   "away": "Finland U20",
-   "league": "World Juniors",
-   "country": "World",
-   "kickoff": "2026-12-26T20:30:00Z",
-   "league_id": 769
   },
   "id1500076975517004": {
    "home": "Canada U20",
@@ -2303,494 +1631,86 @@
    "country": "Scotland",
    "kickoff": "2027-01-02T12:30:00Z",
    "league_id": 36
+  },
+  "id1000001772221556": {
+   "home": "Arsenal FC",
+   "away": "Ipswich Town",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000001772221560": {
+   "home": "Brentford FC",
+   "away": "Crystal Palace",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000001772221568": {
+   "home": "Liverpool FC",
+   "away": "Coventry City",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000001772221572": {
+   "home": "Nottingham Forest",
+   "away": "Fulham FC",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000001772221574": {
+   "home": "Sunderland AFC",
+   "away": "Hull City",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 17
+  },
+  "id1000003672201816": {
+   "home": "Falkirk FC",
+   "away": "Hibernian FC",
+   "league": "Premiership",
+   "country": "Scotland",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 36
+  },
+  "id1000003672201818": {
+   "home": "Heart of Midlothian FC",
+   "away": "Kilmarnock FC",
+   "league": "Premiership",
+   "country": "Scotland",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 36
+  },
+  "id1000003672201820": {
+   "home": "Motherwell FC",
+   "away": "St. Johnstone FC",
+   "league": "Premiership",
+   "country": "Scotland",
+   "kickoff": "2027-01-02T15:00:00Z",
+   "league_id": 36
+  },
+  "id1000001772221558": {
+   "home": "AFC Bournemouth",
+   "away": "Aston Villa",
+   "league": "Premier League",
+   "country": "England",
+   "kickoff": "2027-01-02T17:30:00Z",
+   "league_id": 17
   }
  },
  "scores": {
-  "id1000001872340200": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340204": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340206": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340208": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340210": {
-   "s": "FT",
-   "min": null,
-   "h": 4,
-   "a": 4,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340212": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340214": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340218": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340220": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001872340222": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001772221522": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001772221524": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 4,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001772221528": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000001772221534": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 0,
-   "src": "fd",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1402762576881358": {
-   "s": "FT",
-   "min": null,
-   "h": 20,
-   "a": 14,
-   "src": "es",
-   "at": "2026-12-26T22:10:35Z"
-  },
-  "id1000001772221526": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "fd",
-   "at": "2026-12-26T22:10:35Z"
-  },
-  "id1000002472341502": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341504": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341506": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341508": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341510": {
-   "s": "FT",
-   "min": null,
-   "h": 4,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341512": {
-   "s": "FT",
-   "min": null,
-   "h": 5,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341514": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341516": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341518": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341520": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341522": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002472341524": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342502": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342504": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342506": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342508": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342510": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342512": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342514": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342516": {
-   "s": "FT",
-   "min": null,
-   "h": 5,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342518": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342520": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342522": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000002572342524": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740960": {
-   "s": "PST",
-   "min": null,
-   "h": 0,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740962": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740966": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740968": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740970": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740972": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 4,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740974": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740976": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740978": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000017372740980": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000003672201790": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000003672201792": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000003672201794": {
-   "s": "FT",
-   "min": null,
-   "h": 0,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000003672201800": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-26T18:25:35Z"
-  },
-  "id1000003672201798": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 4,
-   "src": "es",
-   "at": "2026-12-26T22:10:35Z"
-  },
-  "id1100013273720058": {
-   "s": "FT",
-   "min": null,
-   "h": 123,
-   "a": 113,
-   "src": "es",
-   "at": "2026-12-26T22:10:35Z"
-  },
-  "id1402762576881360": {
-   "s": "FT",
-   "min": null,
-   "h": 17,
-   "a": 31,
-   "src": "es",
-   "at": "2026-12-26T22:45:54Z"
-  },
-  "id1000001772221532": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 2,
-   "src": "fd",
-   "at": "2026-12-26T22:10:35Z"
-  },
-  "id1402762576881362": {
-   "s": "FT",
-   "min": null,
-   "h": 14,
-   "a": 35,
-   "src": "es",
-   "at": "2026-12-27T01:28:14Z"
-  },
   "id1400003171516200": {
    "s": "FT",
    "min": null,
    "h": 23,
    "a": 41,
-   "src": "es",
-   "at": "2026-12-27T01:28:14Z"
-  },
-  "id1100013273720060": {
-   "s": "FT",
-   "min": null,
-   "h": 107,
-   "a": 111,
    "src": "es",
    "at": "2026-12-27T01:28:14Z"
   },
@@ -3641,6 +2561,118 @@
    "a": 113,
    "src": "es",
    "at": "2026-12-30T06:52:25Z"
+  },
+  "id1402762576881374": {
+   "s": "FT",
+   "min": null,
+   "h": 61,
+   "a": 17,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000001772221538": {
+   "s": "LIVE",
+   "min": 65,
+   "h": 1,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000001772221540": {
+   "s": "LIVE",
+   "min": 61,
+   "h": 0,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000001772221544": {
+   "s": "LIVE",
+   "min": 67,
+   "h": 1,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000001772221550": {
+   "s": "LIVE",
+   "min": 66,
+   "h": 1,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000001772221552": {
+   "s": "LIVE",
+   "min": 65,
+   "h": 2,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000001772221536": {
+   "s": "LIVE",
+   "min": 39,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000001772221548": {
+   "s": "LIVE",
+   "min": 40,
+   "h": 0,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000003672201802": {
+   "s": "LIVE",
+   "min": 50,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000003672201804": {
+   "s": "LIVE",
+   "min": 49,
+   "h": 1,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000003672201806": {
+   "s": "LIVE",
+   "min": 53,
+   "h": 1,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000003672201808": {
+   "s": "LIVE",
+   "min": 49,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000003672201810": {
+   "s": "LIVE",
+   "min": 48,
+   "h": 2,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
+  },
+  "id1000023872531092": {
+   "s": "LIVE",
+   "min": 37,
+   "h": 1,
+   "a": 0,
+   "src": "es",
+   "at": "2026-12-30T20:54:49Z"
   }
  },
  "budget": {
@@ -3657,16 +2689,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-30T14:45:40Z"
+   "at": "2026-12-30T20:54:49Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-30T06:52:25Z"
+   "at": "2026-12-30T20:54:49Z"
   }
  },
- "last_called_at": "2026-12-30T14:45:40Z",
+ "last_called_at": "2026-12-30T20:54:49Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -5413,44 +4445,135 @@
   },
   "id1100013273720126": {
    "es": "401910219"
+  },
+  "id1402762576881374": {
+   "es": "401874427"
+  },
+  "id1000001772221538": {
+   "fd": "560713",
+   "es": "401878730"
+  },
+  "id1000001772221540": {
+   "fd": "560721",
+   "es": "401879193"
+  },
+  "id1000001772221544": {
+   "fd": "560712",
+   "es": "401879191"
+  },
+  "id1000001772221550": {
+   "fd": "560717",
+   "es": "401879188"
+  },
+  "id1000001772221552": {
+   "fd": "560715",
+   "es": "401879187"
+  },
+  "id1000001772221536": {
+   "fd": "560714",
+   "es": "401879194"
+  },
+  "id1000001772221548": {
+   "fd": "560718",
+   "es": "401879189"
+  },
+  "id1900061677222330": {},
+  "id1900061677222326": {},
+  "id1500023472910124": {
+   "es": "401893030"
+  },
+  "id1000003672201802": {
+   "es": "401878296"
+  },
+  "id1000003672201804": {
+   "es": "401878295"
+  },
+  "id1000003672201806": {
+   "es": "401878294"
+  },
+  "id1000003672201808": {
+   "es": "401878293"
+  },
+  "id1000003672201810": {
+   "es": "401878292"
+  },
+  "id1000003672201812": {},
+  "id1000023872531092": {
+   "fd": "567400",
+   "es": "401885356"
   }
  },
  "last_log": {
-  "at": "2026-12-30T14:45:40Z",
-  "want": 11,
-  "live": false,
+  "at": "2026-12-30T20:54:49Z",
+  "want": 25,
+  "live": true,
   "called": true,
   "calls": [
    {
     "feed": "football_data",
     "endpoint": "matches",
     "from": "2026-12-28",
-    "to": "2026-12-30",
+    "to": "2026-12-31",
     "status": 200,
     "error": "",
-    "results": 20
+    "results": 28
+   },
+   {
+    "feed": "espn",
+    "endpoint": "football/college-football",
+    "status": 200,
+    "error": "",
+    "results": 3
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/eng.1",
+    "status": 200,
+    "error": "",
+    "results": 7
+   },
+   {
+    "feed": "espn",
+    "endpoint": "hockey/nhl",
+    "status": 200,
+    "error": "",
+    "results": 5
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/sco.1",
+    "status": 200,
+    "error": "",
+    "results": 6
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/por.1",
+    "status": 200,
+    "error": "",
+    "results": 1
    }
   ],
-  "changed": 0,
+  "changed": 14,
   "coverage": {
-   "checked": 11,
+   "checked": 25,
    "api_football": 0,
-   "football_data": 0,
-   "espn": 0,
+   "football_data": 8,
+   "espn": 15,
    "unmatched": [
-    "Al Mokawloon Al Arab v Abo Qair Semads (Egyptian Premier League)",
-    "Justin Hood v Gary Anderson (World Darts)",
-    "Ross Smith v Niels Zonneveld (World Darts)",
-    "Luke Humphries v Ritchie Edhouse (World Darts)",
     "Gian van Veen v Daryl Gurney (World Darts)",
     "Cam Crabtree v Man Lok Leung (World Darts)",
     "Max Hopp v Dave Chisnall (World Darts)",
     "Stephen Bunting v Raymond van Barneveld (World Darts)",
     "Michael van Gerwen v Ryan Joyce (World Darts)",
     "Greaves, Beau v Cross, Rob (World Darts)",
-    "Littler, Luke v Dekker, Cor (World Darts)"
+    "Littler, Luke v Dekker, Cor (World Darts)",
+    "Humphries, Luke v Wattimena, Jermaine (World Darts)",
+    "Gurney, Daryl v Anderson, Gary (World Darts)",
+    "St. Johnstone FC v Heart of Midlothian FC (Premiership)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-30T00:19:01Z"
 }
