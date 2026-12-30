@@ -1,13 +1,5 @@
 {
  "fixtures": {
-  "id1100013273682664": {
-   "home": "Minnesota Timberwolves",
-   "away": "Oklahoma City Thunder",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-26T01:00:00Z",
-   "league_id": 132
-  },
   "id1400003171516180": {
    "home": "Seattle Seahawks",
    "away": "Los Angeles Rams",
@@ -2402,14 +2394,6 @@
   }
  },
  "scores": {
-  "id1100013273682664": {
-   "s": "FT",
-   "min": null,
-   "h": 107,
-   "a": 114,
-   "src": "es",
-   "at": "2026-12-26T06:39:54Z"
-  },
   "id1400003171516180": {
    "s": "FT",
    "min": null,
@@ -3645,10 +3629,10 @@
   "id1500023472910094": {
    "s": "LIVE",
    "min": null,
-   "h": 0,
+   "h": 1,
    "a": 2,
    "src": "es",
-   "at": "2026-12-30T00:44:17Z"
+   "at": "2026-12-30T01:04:29Z"
   },
   "id1500023472910096": {
    "s": "LIVE",
@@ -3685,26 +3669,26 @@
   "id1100013273720108": {
    "s": "LIVE",
    "min": null,
-   "h": 35,
-   "a": 46,
+   "h": 40,
+   "a": 50,
    "src": "es",
-   "at": "2026-12-30T00:59:26Z"
+   "at": "2026-12-30T01:04:29Z"
   },
   "id1100013273720110": {
    "s": "LIVE",
    "min": null,
    "h": 41,
-   "a": 34,
+   "a": 37,
    "src": "es",
-   "at": "2026-12-30T00:59:26Z"
+   "at": "2026-12-30T01:04:29Z"
   },
   "id1100013273720112": {
    "s": "LIVE",
    "min": null,
-   "h": 45,
-   "a": 54,
+   "h": 48,
+   "a": 64,
    "src": "es",
-   "at": "2026-12-30T00:59:26Z"
+   "at": "2026-12-30T01:04:29Z"
   }
  },
  "budget": {
@@ -3721,16 +3705,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-30T00:59:26Z"
+   "at": "2026-12-30T01:04:29Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-30T00:59:26Z"
+   "at": "2026-12-30T01:04:29Z"
   }
  },
- "last_called_at": "2026-12-30T00:59:26Z",
+ "last_called_at": "2026-12-30T01:04:29Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -5456,7 +5440,7 @@
   }
  },
  "last_log": {
-  "at": "2026-12-30T00:59:26Z",
+  "at": "2026-12-30T01:04:29Z",
   "want": 28,
   "live": true,
   "called": true,
@@ -5492,7 +5476,7 @@
     "results": 9
    }
   ],
-  "changed": 3,
+  "changed": 4,
   "coverage": {
    "checked": 28,
    "api_football": 0,
@@ -5514,7 +5498,8 @@
     "Greaves, Beau v Cross, Rob (World Darts)",
     "Littler, Luke v Dekker, Cor (World Darts)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-30T00:19:01Z"
 }
