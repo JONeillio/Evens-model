@@ -1,75 +1,92 @@
 {
- "started_at": "2026-12-29T20:58:13Z",
- "mode": "scheduled",
+ "started_at": "2026-12-30T08:21:28Z",
+ "mode": "manual",
  "errors": [],
- "notes": [],
+ "notes": [
+  "Not priced this time (saving requests): Moroccan Botola, UAE Pro League, Thai League 1, Algerian Ligue 1, NI Premiership, Saudi Pro League, A-League, Cymru Premier"
+ ],
  "plan": {
-  "slot": "teatime",
+  "slot": "morning",
   "fetch": true,
-  "old_prices_dropped": 12,
-  "allowance": 2,
-  "remaining": 9,
-  "used_today": 2,
+  "old_prices_dropped": 30,
+  "allowance": 3,
+  "remaining": 7,
+  "used_today": 0,
   "groups": [
    [
+    "Premier League",
+    "Premiership",
     "NBA",
-    "NHL"
+    "NHL",
+    "Liga Portugal"
    ]
   ],
-  "planned_calls": 2
+  "planned_calls": 3
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 241,
-  "remaining": 9
+  "used": 243,
+  "remaining": 7
  },
  "nfl": {
-  "prop_legs": 17,
-  "projections": 31
+  "prop_legs": 0,
+  "projections": 0
  },
- "builder_seconds": 0.01,
- "fixtures": 29,
- "legs": 507,
- "slips": 6,
+ "builder_seconds": 0.03,
+ "fixtures": 28,
+ "legs": 435,
+ "slips": 7,
  "books": [
   "bet365"
  ],
- "model_fixtures": 0,
+ "model_fixtures": 14,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.46,
+   "seconds": 0.58,
    "billable": false,
    "note": ""
   },
   {
-   "endpoint": "odds-by-tournaments",
+   "endpoint": "fixtures",
    "params": {
-    "tournamentIds": "132,234",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
+    "sportId": 10,
+    "from": "2026-12-30T08:21:28Z",
+    "to": "2027-01-03T08:21:28Z"
    },
    "status": 200,
-   "seconds": 0.78,
+   "seconds": 0.64,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "132,234",
+    "tournamentIds": "17,36,132,234,238",
+    "bookmaker": "pinnacle",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.93,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "17,36,132,234,238",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 1.07,
+   "seconds": 1.31,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-29T20:58:23Z"
+ "finished_at": "2026-12-30T08:21:50Z"
 }
