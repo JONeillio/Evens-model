@@ -1,12 +1,12 @@
 {
- "started_at": "2026-12-30T12:48:47Z",
+ "started_at": "2026-12-30T20:14:32Z",
  "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): UAE Pro League, Moroccan Botola, Premier League, Premiership, NHL, Liga Portugal, Algerian Ligue 1, NI Premiership"
+  "Not priced this time (saving requests): NHL, NBA, A-League"
  ],
  "plan": {
-  "slot": "midday",
+  "slot": "teatime",
   "fetch": false,
   "old_prices_dropped": 0,
   "allowance": 0,
@@ -25,24 +25,24 @@
   "prop_legs": 0,
   "projections": 0
  },
- "builder_seconds": 0.04,
- "fixtures": 30,
- "legs": 452,
- "slips": 7,
+ "builder_seconds": 0.0,
+ "fixtures": 23,
+ "legs": 379,
+ "slips": 3,
  "books": [
   "bet365"
  ],
- "model_fixtures": 16,
+ "model_fixtures": 11,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.34,
+   "seconds": 0.42,
    "billable": false,
    "note": ""
   }
  ],
- "finished_at": "2026-12-30T12:48:59Z"
+ "finished_at": "2026-12-30T20:14:44Z"
 }
