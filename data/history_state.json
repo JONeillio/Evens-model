@@ -12835,7 +12835,7 @@
   {
    "key": "2026-12-30T19:30:00Z",
    "slip_id": "8e28b7bc738e",
-   "published_at": "2026-12-30T08:21:28Z",
+   "published_at": "2026-12-30T12:48:47Z",
    "label": "Wed 19:30–20:15",
    "start": "2026-12-30T19:30:00Z",
    "book": "bet365",
@@ -13155,7 +13155,7 @@
   {
    "key": "2026-12-30T19:45:00Z",
    "slip_id": "7033593f8e26",
-   "published_at": "2026-12-30T08:21:28Z",
+   "published_at": "2026-12-30T12:48:47Z",
    "label": "Wed 19:45–21:00",
    "start": "2026-12-30T19:45:00Z",
    "book": "bet365",
@@ -13226,7 +13226,7 @@
   {
    "key": "2026-12-30T20:15:00Z",
    "slip_id": "5590d381b325",
-   "published_at": "2026-12-30T08:21:28Z",
+   "published_at": "2026-12-30T12:48:47Z",
    "label": "Wed 20:15–21:00",
    "start": "2026-12-30T20:15:00Z",
    "book": "bet365",
@@ -13297,7 +13297,7 @@
   {
    "key": "2026-12-31T00:00:00Z",
    "slip_id": "114e6ae08f4c",
-   "published_at": "2026-12-30T08:21:28Z",
+   "published_at": "2026-12-30T12:48:47Z",
    "label": "Thu 00:00–00:30",
    "start": "2026-12-31T00:00:00Z",
    "book": "bet365",
@@ -33586,6 +33586,329 @@
    "p_win": 0.9434,
    "p_void": 0.0,
    "fd": null,
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|ah:1:+1.5": {
+   "id": "id1000001772221562|ah:1:+1.5",
+   "key": "ah:1:+1.5",
+   "label": "Brighton & Hove Albion +1.5 (handicap)",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.062,
+   "p_win": 0.9321,
+   "p_void": 0.0,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|ah:2:+1.5": {
+   "id": "id1000001772221562|ah:2:+1.5",
+   "key": "ah:2:+1.5",
+   "label": "Manchester United +1.5 (handicap)",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.44,
+   "p_win": 0.6615,
+   "p_void": 0.0,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|dc:12": {
+   "id": "id1000001772221562|dc:12",
+   "key": "dc:12",
+   "label": "Either team to win",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.22,
+   "p_win": 0.7814,
+   "p_void": 0.0,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|dc:1X": {
+   "id": "id1000001772221562|dc:1X",
+   "key": "dc:1X",
+   "label": "Brighton & Hove Albion or draw",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.18,
+   "p_win": 0.7924,
+   "p_void": 0.0,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|dnb:1": {
+   "id": "id1000001772221562|dnb:1",
+   "key": "dnb:1",
+   "label": "Brighton & Hove Albion (draw no bet)",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.3,
+   "p_win": 0.5907,
+   "p_void": 0.2143,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|ou:0.5:over": {
+   "id": "id1000001772221562|ou:0.5:over",
+   "key": "ou:0.5:over",
+   "label": "Over 0.5 goals",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.02,
+   "p_win": 0.9684,
+   "p_void": 0.0,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "sharp",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|ou:1.5:over": {
+   "id": "id1000001772221562|ou:1.5:over",
+   "key": "ou:1.5:over",
+   "label": "Over 1.5 goals",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.16,
+   "p_win": 0.843,
+   "p_void": 0.0,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000001772221562|ou:4.5:under": {
+   "id": "id1000001772221562|ou:4.5:under",
+   "key": "ou:4.5:under",
+   "label": "Under 4.5 goals",
+   "match": "Brighton & Hove Albion v Manchester United",
+   "league": "Premier League",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.25,
+   "p_win": 0.7824,
+   "p_void": 0.0,
+   "fd": {
+    "div": "E0",
+    "home": "Brighton",
+    "away": "Man United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|ah:1:+1.5": {
+   "id": "id1000003672201814|ah:1:+1.5",
+   "key": "ah:1:+1.5",
+   "label": "Dundee FC +1.5 (handicap)",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.2,
+   "p_win": 0.8122,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|ah:2:+1.5": {
+   "id": "id1000003672201814|ah:2:+1.5",
+   "key": "ah:2:+1.5",
+   "label": "Dundee United +1.5 (handicap)",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.14,
+   "p_win": 0.8598,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|dc:12": {
+   "id": "id1000003672201814|dc:12",
+   "key": "dc:12",
+   "label": "Either team to win",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.28,
+   "p_win": 0.7327,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|dc:1X": {
+   "id": "id1000003672201814|dc:1X",
+   "key": "dc:1X",
+   "label": "Dundee FC or draw",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.57,
+   "p_win": 0.5974,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|dc:2X": {
+   "id": "id1000003672201814|dc:2X",
+   "key": "dc:2X",
+   "label": "Dundee United or draw",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.4,
+   "p_win": 0.6699,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|ou:0.5:over": {
+   "id": "id1000003672201814|ou:0.5:over",
+   "key": "ou:0.5:over",
+   "label": "Over 0.5 goals",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.03,
+   "p_win": 0.9643,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|ou:1.5:over": {
+   "id": "id1000003672201814|ou:1.5:over",
+   "key": "ou:1.5:over",
+   "label": "Over 1.5 goals",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.2,
+   "p_win": 0.815,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|ou:3.5:under": {
+   "id": "id1000003672201814|ou:3.5:under",
+   "key": "ou:3.5:under",
+   "label": "Under 3.5 goals",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.5,
+   "p_win": 0.6459,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
+   "source": "own",
+   "result": null,
+   "score": null
+  },
+  "id1000003672201814|ou:4.5:under": {
+   "id": "id1000003672201814|ou:4.5:under",
+   "key": "ou:4.5:under",
+   "label": "Under 4.5 goals",
+   "match": "Dundee FC v Dundee United",
+   "league": "Premiership",
+   "kickoff": "2027-01-02T12:30:00Z",
+   "price": 1.2,
+   "p_win": 0.815,
+   "p_void": 0.0,
+   "fd": {
+    "div": "SC0",
+    "home": "Dundee",
+    "away": "Dundee United"
+   },
    "source": "own",
    "result": null,
    "score": null
