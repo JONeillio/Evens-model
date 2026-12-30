@@ -2572,107 +2572,107 @@
   },
   "id1000001772221538": {
    "s": "LIVE",
-   "min": 65,
+   "min": 70,
    "h": 1,
    "a": 2,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000001772221540": {
    "s": "LIVE",
-   "min": 61,
+   "min": 66,
    "h": 0,
    "a": 0,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000001772221544": {
    "s": "LIVE",
-   "min": 67,
+   "min": 72,
    "h": 1,
    "a": 2,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000001772221550": {
    "s": "LIVE",
-   "min": 66,
-   "h": 1,
+   "min": 71,
+   "h": 2,
    "a": 0,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000001772221552": {
    "s": "LIVE",
-   "min": 65,
+   "min": 70,
    "h": 2,
    "a": 2,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000001772221536": {
    "s": "LIVE",
-   "min": 39,
+   "min": 44,
    "h": 2,
    "a": 0,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000001772221548": {
    "s": "LIVE",
-   "min": 40,
+   "min": 45,
    "h": 0,
    "a": 1,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000003672201802": {
    "s": "LIVE",
-   "min": 50,
+   "min": 55,
    "h": 1,
    "a": 1,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000003672201804": {
    "s": "LIVE",
-   "min": 49,
+   "min": 54,
    "h": 1,
    "a": 1,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000003672201806": {
    "s": "LIVE",
-   "min": 53,
+   "min": 58,
    "h": 1,
    "a": 0,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000003672201808": {
    "s": "LIVE",
-   "min": 49,
+   "min": 54,
    "h": 2,
    "a": 0,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000003672201810": {
    "s": "LIVE",
-   "min": 48,
+   "min": 53,
    "h": 2,
    "a": 0,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "id1000023872531092": {
    "s": "LIVE",
-   "min": 37,
+   "min": 42,
    "h": 1,
    "a": 0,
    "src": "es",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   }
  },
  "budget": {
@@ -2689,16 +2689,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-30T20:54:49Z"
+   "at": "2026-12-30T20:59:53Z"
   }
  },
- "last_called_at": "2026-12-30T20:54:49Z",
+ "last_called_at": "2026-12-30T20:59:53Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4504,8 +4504,8 @@
   }
  },
  "last_log": {
-  "at": "2026-12-30T20:54:49Z",
-  "want": 25,
+  "at": "2026-12-30T20:59:53Z",
+  "want": 24,
   "live": true,
   "called": true,
   "calls": [
@@ -4517,13 +4517,6 @@
     "status": 200,
     "error": "",
     "results": 28
-   },
-   {
-    "feed": "espn",
-    "endpoint": "football/college-football",
-    "status": 200,
-    "error": "",
-    "results": 3
    },
    {
     "feed": "espn",
@@ -4554,12 +4547,12 @@
     "results": 1
    }
   ],
-  "changed": 14,
+  "changed": 13,
   "coverage": {
-   "checked": 25,
+   "checked": 24,
    "api_football": 0,
    "football_data": 8,
-   "espn": 15,
+   "espn": 14,
    "unmatched": [
     "Gian van Veen v Daryl Gurney (World Darts)",
     "Cam Crabtree v Man Lok Leung (World Darts)",
@@ -4572,8 +4565,7 @@
     "Gurney, Daryl v Anderson, Gary (World Darts)",
     "St. Johnstone FC v Heart of Midlothian FC (Premiership)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-30T00:19:01Z"
 }
