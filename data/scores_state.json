@@ -1,21 +1,5 @@
 {
  "fixtures": {
-  "id1400003171516180": {
-   "home": "Seattle Seahawks",
-   "away": "Los Angeles Rams",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-26T01:15:00Z",
-   "league_id": 31
-  },
-  "id1100013273682668": {
-   "home": "Golden State Warriors",
-   "away": "Denver Nuggets",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-26T03:30:00Z",
-   "league_id": 132
-  },
   "id1100152472016964": {
    "home": "Tasmania Jackjumpers",
    "away": "SE Melbourne Phoenix",
@@ -671,70 +655,6 @@
    "country": "Australia",
    "kickoff": "2026-12-28T08:00:00Z",
    "league_id": 136
-  },
-  "id1100150272696542": {
-   "home": "Shinshu Brave Warriors",
-   "away": "Nagasaki Velca",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-26T04:05:00Z",
-   "league_id": 1502
-  },
-  "id1100150272696536": {
-   "home": "Shimane Susanoo Magic",
-   "away": "Saga Ballooners",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-26T04:10:00Z",
-   "league_id": 1502
-  },
-  "id1100154073657654": {
-   "home": "Wonju DB New Generation",
-   "away": "Anyang Jungkwanjang Red Boosters",
-   "league": "Korean KBL",
-   "country": "South Korea",
-   "kickoff": "2026-12-26T05:00:00Z",
-   "league_id": 1540
-  },
-  "id1100150272696538": {
-   "home": "Altiri Chiba",
-   "away": "Alvark Tokyo",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-26T05:05:00Z",
-   "league_id": 1502
-  },
-  "id1100150272696540": {
-   "home": "Akita Northern Happinets",
-   "away": "Toyama Grouses",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-26T05:05:00Z",
-   "league_id": 1502
-  },
-  "id1100150272696546": {
-   "home": "Shiga Lakestars",
-   "away": "Hiroshima Dragonflies",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-26T05:05:00Z",
-   "league_id": 1502
-  },
-  "id1100150272696544": {
-   "home": "Nagoya Diamond Dolphins",
-   "away": "Osaka Evessa",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-26T05:05:00Z",
-   "league_id": 1502
-  },
-  "id1100150272696548": {
-   "home": "Yokohama B-Corsairs",
-   "away": "Sendai 89Ers",
-   "league": "Japan B League",
-   "country": "Japan",
-   "kickoff": "2026-12-26T06:05:00Z",
-   "league_id": 1502
   },
   "id2700247874770674": {
    "home": "Sydney Sixers",
@@ -2394,22 +2314,6 @@
   }
  },
  "scores": {
-  "id1400003171516180": {
-   "s": "FT",
-   "min": null,
-   "h": 20,
-   "a": 13,
-   "src": "es",
-   "at": "2026-12-26T06:39:54Z"
-  },
-  "id1100013273682668": {
-   "s": "FT",
-   "min": null,
-   "h": 108,
-   "a": 116,
-   "src": "es",
-   "at": "2026-12-26T06:39:54Z"
-  },
   "id1000013672897474": {
    "s": "FT",
    "min": null,
@@ -3619,76 +3523,180 @@
    "at": "2026-12-30T00:19:01Z"
   },
   "id1402762576881462": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 10,
-   "a": 27,
+   "h": 21,
+   "a": 44,
    "src": "es",
-   "at": "2026-12-30T00:44:17Z"
+   "at": "2026-12-30T06:52:25Z"
   },
   "id1500023472910094": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 1,
-   "a": 2,
+   "h": 3,
+   "a": 4,
    "src": "es",
-   "at": "2026-12-30T01:04:29Z"
+   "at": "2026-12-30T06:52:25Z"
   },
   "id1500023472910096": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 4,
-   "a": 1,
+   "h": 5,
+   "a": 2,
    "src": "es",
-   "at": "2026-12-30T00:39:14Z"
+   "at": "2026-12-30T06:52:25Z"
   },
   "id1500023472910098": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 2,
-   "a": 1,
+   "h": 4,
+   "a": 5,
    "src": "es",
-   "at": "2026-12-30T00:44:17Z"
+   "at": "2026-12-30T06:52:25Z"
   },
   "id1500023472910100": {
-   "s": "LIVE",
+   "s": "FT",
+   "min": null,
+   "h": 5,
+   "a": 4,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1500023472910102": {
+   "s": "FT",
+   "min": null,
+   "h": 4,
+   "a": 7,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1100013273720108": {
+   "s": "FT",
+   "min": null,
+   "h": 112,
+   "a": 111,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1100013273720110": {
+   "s": "FT",
+   "min": null,
+   "h": 102,
+   "a": 79,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1100013273720112": {
+   "s": "FT",
+   "min": null,
+   "h": 120,
+   "a": 118,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1402762576881372": {
+   "s": "FT",
+   "min": null,
+   "h": 38,
+   "a": 16,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1500023472910104": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 5,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1500023472910106": {
+   "s": "FT",
+   "min": null,
+   "h": 5,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1500023472910108": {
+   "s": "FT",
+   "min": null,
+   "h": 5,
+   "a": 3,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1500023472910110": {
+   "s": "FT",
+   "min": null,
+   "h": 5,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1500023472910112": {
+   "s": "FT",
    "min": null,
    "h": 3,
    "a": 1,
    "src": "es",
-   "at": "2026-12-30T00:49:20Z"
+   "at": "2026-12-30T06:52:25Z"
   },
-  "id1500023472910102": {
-   "s": "LIVE",
+  "id1500023472910114": {
+   "s": "FT",
    "min": null,
    "h": 2,
-   "a": 4,
+   "a": 5,
    "src": "es",
-   "at": "2026-12-30T00:49:20Z"
+   "at": "2026-12-30T06:52:25Z"
   },
-  "id1100013273720108": {
-   "s": "LIVE",
+  "id1100013273720116": {
+   "s": "FT",
    "min": null,
-   "h": 40,
-   "a": 50,
+   "h": 115,
+   "a": 99,
    "src": "es",
-   "at": "2026-12-30T01:04:29Z"
+   "at": "2026-12-30T06:52:25Z"
   },
-  "id1100013273720110": {
-   "s": "LIVE",
+  "id1100013273720118": {
+   "s": "FT",
    "min": null,
-   "h": 41,
-   "a": 37,
+   "h": 104,
+   "a": 123,
    "src": "es",
-   "at": "2026-12-30T01:04:29Z"
+   "at": "2026-12-30T06:52:25Z"
   },
-  "id1100013273720112": {
-   "s": "LIVE",
+  "id1100013273720120": {
+   "s": "FT",
    "min": null,
-   "h": 48,
-   "a": 64,
+   "h": 116,
+   "a": 104,
    "src": "es",
-   "at": "2026-12-30T01:04:29Z"
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1100013273720122": {
+   "s": "FT",
+   "min": null,
+   "h": 132,
+   "a": 118,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1100013273720124": {
+   "s": "FT",
+   "min": null,
+   "h": 85,
+   "a": 128,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
+  },
+  "id1100013273720126": {
+   "s": "FT",
+   "min": null,
+   "h": 131,
+   "a": 113,
+   "src": "es",
+   "at": "2026-12-30T06:52:25Z"
   }
  },
  "budget": {
@@ -3705,16 +3713,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-30T01:04:29Z"
+   "at": "2026-12-30T06:52:25Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-30T01:04:29Z"
+   "at": "2026-12-30T06:52:25Z"
   }
  },
- "last_called_at": "2026-12-30T01:04:29Z",
+ "last_called_at": "2026-12-30T06:52:25Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -5437,11 +5445,35 @@
   },
   "id1100013273720120": {
    "es": "401910216"
+  },
+  "id1402762576881372": {
+   "es": "401874426"
+  },
+  "id1500023472910108": {
+   "es": "401893026"
+  },
+  "id1500023472910110": {
+   "es": "401893027"
+  },
+  "id1500023472910112": {
+   "es": "401893028"
+  },
+  "id1500023472910114": {
+   "es": "401893029"
+  },
+  "id1100013273720122": {
+   "es": "401910217"
+  },
+  "id1100013273720124": {
+   "es": "401910218"
+  },
+  "id1100013273720126": {
+   "es": "401910219"
   }
  },
  "last_log": {
-  "at": "2026-12-30T01:04:29Z",
-  "want": 28,
+  "at": "2026-12-30T06:52:25Z",
+  "want": 35,
   "live": true,
   "called": true,
   "calls": [
@@ -5476,18 +5508,17 @@
     "results": 9
    }
   ],
-  "changed": 4,
+  "changed": 22,
   "coverage": {
-   "checked": 28,
+   "checked": 35,
    "api_football": 0,
    "football_data": 0,
-   "espn": 14,
+   "espn": 22,
    "unmatched": [
     "Alan Soutar v Niko Springer (World Darts)",
     "Archie Self v Andrew Gilding (World Darts)",
     "Al Mokawloon Al Arab v Abo Qair Semads (Egyptian Premier League)",
     "Justin Hood v Gary Anderson (World Darts)",
-    "Germany U20 v Finland U20 (World Juniors)",
     "Ross Smith v Niels Zonneveld (World Darts)",
     "Luke Humphries v Ritchie Edhouse (World Darts)",
     "Gian van Veen v Daryl Gurney (World Darts)",
