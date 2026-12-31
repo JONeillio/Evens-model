@@ -1,61 +1,5 @@
 {
  "fixtures": {
-  "id1000013672897478": {
-   "home": "Adelaide United FC",
-   "away": "Central Coast Mariners",
-   "league": "A-League",
-   "country": "Australia",
-   "kickoff": "2026-12-27T09:00:00Z",
-   "league_id": 136
-  },
-  "id1900061677222360": {
-   "home": "Adam Gawlas",
-   "away": "Jermaine Wattimena",
-   "league": "World Darts",
-   "country": "World",
-   "kickoff": "2026-12-27T12:45:00Z",
-   "league_id": 616
-  },
-  "id1000001772221518": {
-   "home": "Coventry City",
-   "away": "Chelsea FC",
-   "league": "Premier League",
-   "country": "England",
-   "kickoff": "2026-12-27T14:00:00Z",
-   "league_id": 17
-  },
-  "id1900061677222352": {
-   "home": "Cor Dekker",
-   "away": "Kevin Doets",
-   "league": "World Darts",
-   "country": "World",
-   "kickoff": "2026-12-27T14:15:00Z",
-   "league_id": 616
-  },
-  "id1000080873463798": {
-   "home": "Al Sharqiya Enppi",
-   "away": "National Bank of Egypt SC",
-   "league": "Egyptian Premier League",
-   "country": "Egypt",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 808
-  },
-  "id1900061677222364": {
-   "home": "Callan Rydz",
-   "away": "Rob Cross",
-   "league": "World Darts",
-   "country": "World",
-   "kickoff": "2026-12-27T15:45:00Z",
-   "league_id": 616
-  },
-  "id1000093777867132": {
-   "home": "Union Sportif Amal Tiznit",
-   "away": "Raja Casablanca Athletic",
-   "league": "Moroccan Botola",
-   "country": "Morocco",
-   "kickoff": "2026-12-27T16:00:00Z",
-   "league_id": 937
-  },
   "id1000093777867134": {
    "home": "Wydad Temara",
    "away": "Ittihad Tanger",
@@ -176,30 +120,6 @@
    "kickoff": "2026-12-28T01:20:00Z",
    "league_id": 31
   },
-  "id1100023574131830": {
-   "home": "KK Krka Novo Mesto",
-   "away": "KK Cibona",
-   "league": "ABA League",
-   "country": "Adriatic",
-   "kickoff": "2026-12-27T12:00:00Z",
-   "league_id": 235
-  },
-  "id1100023574131826": {
-   "home": "BC Slovan Bratislava",
-   "away": "KK Crvena zvezda Belgrade",
-   "league": "ABA League",
-   "country": "Adriatic",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 235
-  },
-  "id1100023574132018": {
-   "home": "BC Vienna",
-   "away": "KD Ilirija",
-   "league": "ABA League",
-   "country": "Adriatic",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 235
-  },
   "id1100023574132016": {
    "home": "Spartak Subotica",
    "away": "KK Mega Basket Belgrade",
@@ -232,14 +152,6 @@
    "kickoff": "2026-12-28T08:00:00Z",
    "league_id": 136
   },
-  "id2700247874770678": {
-   "home": "Sydney Thunder",
-   "away": "Melbourne Renegades",
-   "league": "Big Bash",
-   "country": "Australia",
-   "kickoff": "2026-12-27T08:15:00Z",
-   "league_id": 2478
-  },
   "id1900061677222310": {
    "home": "Alan Soutar",
    "away": "Niko Springer",
@@ -271,14 +183,6 @@
    "country": "World",
    "kickoff": "2026-12-28T15:30:00Z",
    "league_id": 616
-  },
-  "id1000003672201796": {
-   "home": "Heart of Midlothian FC",
-   "away": "Hibernian FC",
-   "league": "Premiership",
-   "country": "Scotland",
-   "kickoff": "2026-12-27T12:00:00Z",
-   "league_id": 36
   },
   "id1000001772221530": {
    "home": "Manchester United",
@@ -319,86 +223,6 @@
    "country": "USA",
    "kickoff": "2026-12-29T01:15:00Z",
    "league_id": 31
-  },
-  "id1100026273432248": {
-   "home": "APU Udine",
-   "away": "Napoli Basket",
-   "league": "Italian Serie A (basketball)",
-   "country": "Italy",
-   "kickoff": "2026-12-27T11:00:00Z",
-   "league_id": 262
-  },
-  "id1100051973495612": {
-   "home": "Karsiyaka Basket",
-   "away": "Tofas SK Bursa",
-   "league": "Turkish Super Lig (basketball)",
-   "country": "Turkey",
-   "kickoff": "2026-12-27T12:30:00Z",
-   "league_id": 519
-  },
-  "id1100022773451956": {
-   "home": "Hamburg Towers",
-   "away": "Alba Berlin",
-   "league": "German BBL",
-   "country": "Germany",
-   "kickoff": "2026-12-27T14:00:00Z",
-   "league_id": 227
-  },
-  "id1100015674295888": {
-   "home": "Boulazac Basket Dordogne",
-   "away": "Nanterre 92",
-   "league": "French LNB",
-   "country": "France",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 156
-  },
-  "id1100015674295892": {
-   "home": "BCM Gravelines Dunkerque",
-   "away": "Elan Bearnais Pau-Lacq-Orthez",
-   "league": "French LNB",
-   "country": "France",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 156
-  },
-  "id1100026273432240": {
-   "home": "Olimpia Milano",
-   "away": "Maxima Roma",
-   "league": "Italian Serie A (basketball)",
-   "country": "Italy",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 262
-  },
-  "id1100051973495618": {
-   "home": "Bordo BK",
-   "away": "Esenler Erokspor",
-   "league": "Turkish Super Lig (basketball)",
-   "country": "Turkey",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 519
-  },
-  "id1100015674295890": {
-   "home": "JL Bourg Basket",
-   "away": "Limoges CSP",
-   "league": "French LNB",
-   "country": "France",
-   "kickoff": "2026-12-27T15:30:00Z",
-   "league_id": 156
-  },
-  "id1100022773451958": {
-   "home": "Medipolis SC Jena",
-   "away": "Baskets Oldenburg",
-   "league": "German BBL",
-   "country": "Germany",
-   "kickoff": "2026-12-27T15:30:00Z",
-   "league_id": 227
-  },
-  "id1100026273432242": {
-   "home": "Pallacanestro Trieste 2004",
-   "away": "Aquila Basket Trento",
-   "league": "Italian Serie A (basketball)",
-   "country": "Italy",
-   "kickoff": "2026-12-27T16:00:00Z",
-   "league_id": 262
   },
   "id1100026273432246": {
    "home": "Pallacanestro Varese",
@@ -455,86 +279,6 @@
    "country": "World",
    "kickoff": "2026-12-28T01:30:00Z",
    "league_id": 769
-  },
-  "id1500022572484292": {
-   "home": "Augsburger Panther",
-   "away": "Nuremberg Ice Tigers",
-   "league": "German DEL",
-   "country": "Germany",
-   "kickoff": "2026-12-27T13:00:00Z",
-   "league_id": 225
-  },
-  "id1500022572484294": {
-   "home": "Grizzlys Wolfsburg",
-   "away": "Eisbaren Berlin",
-   "league": "German DEL",
-   "country": "Germany",
-   "kickoff": "2026-12-27T13:00:00Z",
-   "league_id": 225
-  },
-  "id2600042072875974": {
-   "home": "Section Paloise",
-   "away": "Asm Clermont Auvergne",
-   "league": "Top 14",
-   "country": "France",
-   "kickoff": "2026-12-27T13:00:00Z",
-   "league_id": 420
-  },
-  "id2600042072875970": {
-   "home": "Castres Olympique",
-   "away": "Union Bordeaux Begles",
-   "league": "Top 14",
-   "country": "France",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 420
-  },
-  "id2600042072875972": {
-   "home": "Montpellier Herault Rugby",
-   "away": "Bayonne",
-   "league": "Top 14",
-   "country": "France",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 420
-  },
-  "id2600042072875976": {
-   "home": "USA Perpignan",
-   "away": "Lyon Ou",
-   "league": "Top 14",
-   "country": "France",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 420
-  },
-  "id2600042072875982": {
-   "home": "Rugby Club Vannes",
-   "away": "Stade Rochelais",
-   "league": "Top 14",
-   "country": "France",
-   "kickoff": "2026-12-27T15:00:00Z",
-   "league_id": 420
-  },
-  "id1500022572484296": {
-   "home": "Fischtown Pinguins",
-   "away": "Iserlohn Roosters",
-   "league": "German DEL",
-   "country": "Germany",
-   "kickoff": "2026-12-27T15:30:00Z",
-   "league_id": 225
-  },
-  "id1500022572484298": {
-   "home": "ERC Ingolstadt",
-   "away": "Red Bull Munich",
-   "league": "German DEL",
-   "country": "Germany",
-   "kickoff": "2026-12-27T15:30:00Z",
-   "league_id": 225
-  },
-  "id1500022572484300": {
-   "home": "Straubing Tigers",
-   "away": "Krefeld Pinguine",
-   "league": "German DEL",
-   "country": "Germany",
-   "kickoff": "2026-12-27T15:30:00Z",
-   "league_id": 225
   },
   "id2600042072875978": {
    "home": "Racing 92",
@@ -1503,25 +1247,273 @@
    "country": "England",
    "kickoff": "2027-01-02T17:30:00Z",
    "league_id": 17
+  },
+  "id1000025472522252": {
+   "home": "Ammanford",
+   "away": "Trefelin BGC",
+   "league": "Cymru Premier",
+   "country": "Wales",
+   "kickoff": "2026-12-31T14:30:00Z",
+   "league_id": 254
+  },
+  "id1000095576638978": {
+   "home": "Al-Kholood",
+   "away": "Al-Hazm",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2026-12-31T15:10:00Z",
+   "league_id": 955
+  },
+  "id1000095576638976": {
+   "home": "Al-Ittihad Club",
+   "away": "Al-Taawoun FC",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2026-12-31T17:00:00Z",
+   "league_id": 955
+  },
+  "id1100013273720140": {
+   "home": "Charlotte Hornets",
+   "away": "San Antonio Spurs",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-31T18:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910130": {
+   "home": "Ottawa Senators",
+   "away": "Pittsburgh Penguins",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T19:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910132": {
+   "home": "Detroit Red Wings",
+   "away": "Carolina Hurricanes",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T19:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910134": {
+   "home": "Tampa Bay Lightning",
+   "away": "Montreal Canadiens",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T19:00:00Z",
+   "league_id": 234
+  },
+  "id1500023472910136": {
+   "home": "Columbus Blue Jackets",
+   "away": "Washington Capitals",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T19:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720142": {
+   "home": "Atlanta Hawks",
+   "away": "Milwaukee Bucks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-31T20:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720144": {
+   "home": "Cleveland Cavaliers",
+   "away": "LA Clippers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-31T20:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720146": {
+   "home": "Indiana Pacers",
+   "away": "Orlando Magic",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-31T20:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910138": {
+   "home": "Vegas Golden Knights",
+   "away": "St. Louis Blues",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T20:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720148": {
+   "home": "Minnesota Timberwolves",
+   "away": "Denver Nuggets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-31T21:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720150": {
+   "home": "Sacramento Kings",
+   "away": "Brooklyn Nets",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2026-12-31T23:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910140": {
+   "home": "Utah Mammoth",
+   "away": "Colorado Avalanche",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2026-12-31T23:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720152": {
+   "home": "New Orleans Pelicans",
+   "away": "Los Angeles Lakers",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2027-01-01T01:00:00Z",
+   "league_id": 132
+  },
+  "id1100013273720154": {
+   "home": "Oklahoma City Thunder",
+   "away": "Miami Heat",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2027-01-01T01:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910126": {
+   "home": "Calgary Flames",
+   "away": "Winnipeg Jets",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2027-01-01T01:00:00Z",
+   "league_id": 234
+  },
+  "id1100013273720156": {
+   "home": "Phoenix Suns",
+   "away": "New York Knicks",
+   "league": "NBA",
+   "country": "USA",
+   "kickoff": "2027-01-01T02:00:00Z",
+   "league_id": 132
+  },
+  "id1500023472910128": {
+   "home": "Dallas Stars",
+   "away": "New York Rangers",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2027-01-01T02:00:00Z",
+   "league_id": 234
+  },
+  "id1000095576638990": {
+   "home": "Abha Club",
+   "away": "Al-Fateh SC",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2027-01-01T12:50:00Z",
+   "league_id": 955
+  },
+  "id1000095576638988": {
+   "home": "Neom SC",
+   "away": "Al Ahli Saudi FC",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2027-01-01T14:00:00Z",
+   "league_id": 955
+  },
+  "id1000025472522256": {
+   "home": "Briton Ferry",
+   "away": "Haverfordwest County AFC",
+   "league": "Cymru Premier",
+   "country": "Wales",
+   "kickoff": "2027-01-01T14:30:00Z",
+   "league_id": 254
+  },
+  "id1000025472522260": {
+   "home": "Flint Town United",
+   "away": "Llandudno FC",
+   "league": "Cymru Premier",
+   "country": "Wales",
+   "kickoff": "2027-01-01T14:30:00Z",
+   "league_id": 254
+  },
+  "id1000025472522262": {
+   "home": "Pen-y-Bont FC",
+   "away": "Cambrian United",
+   "league": "Cymru Premier",
+   "country": "Wales",
+   "kickoff": "2027-01-01T14:30:00Z",
+   "league_id": 254
+  },
+  "id1000095576638982": {
+   "home": "Al Nassr Club",
+   "away": "Al Hilal SFC",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2027-01-01T16:30:00Z",
+   "league_id": 955
+  },
+  "id1000025472522258": {
+   "home": "Colwyn Bay",
+   "away": "Caernarfon Town FC",
+   "league": "Cymru Premier",
+   "country": "Wales",
+   "kickoff": "2027-01-01T17:15:00Z",
+   "league_id": 254
+  },
+  "id1500023472910142": {
+   "home": "Nashville Predators",
+   "away": "Florida Panthers",
+   "league": "NHL",
+   "country": "USA",
+   "kickoff": "2027-01-01T19:00:00Z",
+   "league_id": 234
+  },
+  "id1000095576638980": {
+   "home": "Al-Faisaly FC",
+   "away": "Al-Riyadh SC",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2027-01-02T13:30:00Z",
+   "league_id": 955
+  },
+  "id1000095576638986": {
+   "home": "Diriyah Club",
+   "away": "Al-Shabab FC (SA)",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2027-01-02T14:55:00Z",
+   "league_id": 955
+  },
+  "id1000095576638984": {
+   "home": "Al Qadsiah",
+   "away": "Al-Khaleej Club",
+   "league": "Saudi Pro League",
+   "country": "Saudi Arabia",
+   "kickoff": "2027-01-02T16:30:00Z",
+   "league_id": 955
+  },
+  "id1000023872531124": {
+   "home": "Sporting CP",
+   "away": "Santa Clara Azores",
+   "league": "Liga Portugal",
+   "country": "Portugal",
+   "kickoff": "2027-01-02T20:30:00Z",
+   "league_id": 238
+  },
+  "id1000003672201822": {
+   "home": "Glasgow Rangers",
+   "away": "Celtic Glasgow",
+   "league": "Premiership",
+   "country": "Scotland",
+   "kickoff": "2027-01-03T12:00:00Z",
+   "league_id": 36
   }
  },
  "scores": {
-  "id1000013672897478": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 0,
-   "src": "es",
-   "at": "2026-12-27T15:13:51Z"
-  },
-  "id1000001772221518": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-27T15:59:15Z"
-  },
   "id1400003171516182": {
    "s": "FT",
    "min": null,
@@ -2385,6 +2377,14 @@
    "a": 105,
    "src": "es",
    "at": "2026-12-31T08:03:38Z"
+  },
+  "id1000095576638978": {
+   "s": "HT",
+   "min": null,
+   "h": 0,
+   "a": 1,
+   "src": "es",
+   "at": "2026-12-31T16:16:33Z"
   }
  },
  "budget": {
@@ -2401,16 +2401,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-31T08:03:38Z"
+   "at": "2026-12-31T16:16:33Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-31T08:03:38Z"
+   "at": "2026-12-31T16:16:33Z"
   }
  },
- "last_called_at": "2026-12-31T08:03:38Z",
+ "last_called_at": "2026-12-31T16:16:33Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4243,12 +4243,16 @@
   },
   "id1100013273720138": {
    "es": "401910225"
+  },
+  "id1000025472522252": {},
+  "id1000095576638978": {
+   "es": "401900842"
   }
  },
  "last_log": {
-  "at": "2026-12-31T08:03:38Z",
-  "want": 19,
-  "live": false,
+  "at": "2026-12-31T16:16:33Z",
+  "want": 8,
+  "live": true,
   "called": true,
   "calls": [
    {
@@ -4262,13 +4266,6 @@
    },
    {
     "feed": "espn",
-    "endpoint": "hockey/nhl",
-    "status": 200,
-    "error": "",
-    "results": 5
-   },
-   {
-    "feed": "espn",
     "endpoint": "soccer/sco.1",
     "status": 200,
     "error": "",
@@ -4276,31 +4273,35 @@
    },
    {
     "feed": "espn",
-    "endpoint": "basketball/nba",
+    "endpoint": "soccer/wal.1",
     "status": 200,
     "error": "",
-    "results": 6
+    "results": 0
+   },
+   {
+    "feed": "espn",
+    "endpoint": "soccer/ksa.1",
+    "status": 200,
+    "error": "",
+    "results": 3
    }
   ],
-  "changed": 10,
+  "changed": 1,
   "coverage": {
-   "checked": 19,
+   "checked": 8,
    "api_football": 0,
    "football_data": 0,
-   "espn": 10,
+   "espn": 1,
    "unmatched": [
-    "Cam Crabtree v Man Lok Leung (World Darts)",
-    "Max Hopp v Dave Chisnall (World Darts)",
-    "Stephen Bunting v Raymond van Barneveld (World Darts)",
     "Michael van Gerwen v Ryan Joyce (World Darts)",
     "Greaves, Beau v Cross, Rob (World Darts)",
     "Littler, Luke v Dekker, Cor (World Darts)",
     "Humphries, Luke v Wattimena, Jermaine (World Darts)",
     "Gurney, Daryl v Anderson, Gary (World Darts)",
-    "St. Johnstone FC v Heart of Midlothian FC (Premiership)"
+    "St. Johnstone FC v Heart of Midlothian FC (Premiership)",
+    "Ammanford v Trefelin BGC (Cymru Premier)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-31T01:24:00Z"
 }
