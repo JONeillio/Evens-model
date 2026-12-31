@@ -1,43 +1,38 @@
 {
- "started_at": "2026-12-31T13:03:28Z",
+ "started_at": "2026-12-31T20:32:07Z",
  "mode": "scheduled",
  "errors": [],
- "notes": [],
+ "notes": [
+  "Not priced this time (saving requests): NFL, NBA, NHL, A-League"
+ ],
  "plan": {
-  "slot": "midday",
-  "fetch": true,
-  "old_prices_dropped": 0,
-  "allowance": 2,
-  "remaining": 4,
-  "used_today": 0,
-  "groups": [
-   [
-    "Saudi Pro League",
-    "NBA",
-    "Cymru Premier",
-    "NHL"
-   ]
-  ],
-  "planned_calls": 2
+  "slot": "teatime",
+  "fetch": false,
+  "old_prices_dropped": 33,
+  "allowance": 1,
+  "remaining": 2,
+  "used_today": 2,
+  "groups": [],
+  "planned_calls": 0
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 246,
-  "remaining": 4
+  "used": 248,
+  "remaining": 2
  },
  "nfl": {
   "prop_legs": 0,
   "projections": 0
  },
- "builder_seconds": 0.01,
- "fixtures": 45,
- "legs": 661,
- "slips": 18,
+ "builder_seconds": 0.0,
+ "fixtures": 19,
+ "legs": 314,
+ "slips": 6,
  "books": [
   "bet365"
  ],
- "model_fixtures": 13,
+ "model_fixtures": 0,
  "fd_errors": [],
  "calls": [
   {
@@ -47,31 +42,7 @@
    "seconds": 0.34,
    "billable": false,
    "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "955,132,254,234",
-    "bookmaker": "pinnacle",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.92,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "odds-by-tournaments",
-   "params": {
-    "tournamentIds": "955,132,254,234",
-    "bookmaker": "bet365",
-    "oddsFormat": "decimal"
-   },
-   "status": 200,
-   "seconds": 0.84,
-   "billable": true,
-   "note": ""
   }
  ],
- "finished_at": "2026-12-31T13:03:44Z"
+ "finished_at": "2026-12-31T20:32:10Z"
 }
