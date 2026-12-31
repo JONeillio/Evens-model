@@ -1,13 +1,5 @@
 {
  "fixtures": {
-  "id1900061677222350": {
-   "home": "Luke Littler",
-   "away": "Scott Williams",
-   "league": "World Darts",
-   "country": "World",
-   "kickoff": "2026-12-27T22:15:00Z",
-   "league_id": 616
-  },
   "id1400003171516194": {
    "home": "Dallas Cowboys",
    "away": "Jacksonville Jaguars",
@@ -2091,28 +2083,28 @@
    "at": "2026-12-31T21:52:54Z"
   },
   "id1100013273720142": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 126,
-   "a": 108,
+   "h": 128,
+   "a": 111,
    "src": "es",
-   "at": "2026-12-31T22:13:07Z"
+   "at": "2026-12-31T22:18:10Z"
   },
   "id1100013273720144": {
    "s": "LIVE",
    "min": null,
-   "h": 124,
-   "a": 110,
+   "h": 130,
+   "a": 117,
    "src": "es",
-   "at": "2026-12-31T22:13:07Z"
+   "at": "2026-12-31T22:18:10Z"
   },
   "id1100013273720146": {
    "s": "LIVE",
    "min": null,
-   "h": 89,
-   "a": 118,
+   "h": 96,
+   "a": 130,
    "src": "es",
-   "at": "2026-12-31T22:13:07Z"
+   "at": "2026-12-31T22:18:10Z"
   },
   "id1500023472910138": {
    "s": "LIVE",
@@ -2145,16 +2137,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-31T22:13:07Z"
+   "at": "2026-12-31T22:18:10Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-31T22:13:07Z"
+   "at": "2026-12-31T22:18:10Z"
   }
  },
- "last_called_at": "2026-12-31T22:13:07Z",
+ "last_called_at": "2026-12-31T22:18:10Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4027,19 +4019,19 @@
   }
  },
  "last_log": {
-  "at": "2026-12-31T22:13:07Z",
-  "want": 10,
+  "at": "2026-12-31T22:18:10Z",
+  "want": 9,
   "live": true,
   "called": true,
   "calls": [
    {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-29",
+    "from": "2026-12-30",
     "to": "2027-01-01",
     "status": 200,
     "error": "",
-    "results": 25
+    "results": 8
    },
    {
     "feed": "espn",
@@ -4070,20 +4062,20 @@
     "results": 8
    }
   ],
-  "changed": 4,
+  "changed": 3,
   "coverage": {
-   "checked": 10,
+   "checked": 9,
    "api_football": 0,
    "football_data": 0,
    "espn": 5,
    "unmatched": [
-    "Littler, Luke v Dekker, Cor (World Darts)",
     "Humphries, Luke v Wattimena, Jermaine (World Darts)",
     "Gurney, Daryl v Anderson, Gary (World Darts)",
     "St. Johnstone FC v Heart of Midlothian FC (Premiership)",
     "Ammanford v Trefelin BGC (Cymru Premier)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2026-12-31T01:24:00Z"
 }
