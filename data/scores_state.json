@@ -192,14 +192,6 @@
    "kickoff": "2026-12-30T02:00:00Z",
    "league_id": 27625
   },
-  "id1500023472910078": {
-   "home": "St. Louis Blues",
-   "away": "New York Rangers",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T22:00:00Z",
-   "league_id": 234
-  },
   "id1100013273720076": {
    "home": "Cleveland Cavaliers",
    "away": "Washington Wizards",
@@ -1282,14 +1274,6 @@
   }
  },
  "scores": {
-  "id1500023472910078": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 4,
-   "src": "es",
-   "at": "2026-12-28T02:52:56Z"
-  },
   "id1100013273720076": {
    "s": "FT",
    "min": null,
@@ -2109,26 +2093,26 @@
   "id1100013273720142": {
    "s": "LIVE",
    "min": null,
-   "h": 103,
-   "a": 90,
+   "h": 108,
+   "a": 92,
    "src": "es",
-   "at": "2026-12-31T21:57:58Z"
+   "at": "2026-12-31T22:03:02Z"
   },
   "id1100013273720144": {
    "s": "LIVE",
    "min": null,
-   "h": 107,
-   "a": 89,
+   "h": 121,
+   "a": 99,
    "src": "es",
-   "at": "2026-12-31T21:57:58Z"
+   "at": "2026-12-31T22:03:02Z"
   },
   "id1100013273720146": {
    "s": "LIVE",
    "min": null,
-   "h": 78,
-   "a": 98,
+   "h": 81,
+   "a": 106,
    "src": "es",
-   "at": "2026-12-31T21:57:58Z"
+   "at": "2026-12-31T22:03:02Z"
   },
   "id1500023472910138": {
    "s": "LIVE",
@@ -2141,10 +2125,10 @@
   "id1100013273720148": {
    "s": "LIVE",
    "min": null,
-   "h": 37,
-   "a": 41,
+   "h": 44,
+   "a": 47,
    "src": "es",
-   "at": "2026-12-31T21:57:58Z"
+   "at": "2026-12-31T22:03:02Z"
   }
  },
  "budget": {
@@ -2161,16 +2145,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-31T21:57:58Z"
+   "at": "2026-12-31T22:03:02Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-31T21:57:58Z"
+   "at": "2026-12-31T22:03:02Z"
   }
  },
- "last_called_at": "2026-12-31T21:57:58Z",
+ "last_called_at": "2026-12-31T22:03:02Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4043,7 +4027,7 @@
   }
  },
  "last_log": {
-  "at": "2026-12-31T21:57:58Z",
+  "at": "2026-12-31T22:03:02Z",
   "want": 10,
   "live": true,
   "called": true,
