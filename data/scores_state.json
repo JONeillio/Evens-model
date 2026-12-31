@@ -1,93 +1,5 @@
 {
  "fixtures": {
-  "id1402762576881364": {
-   "home": "Central Michigan Chippewas",
-   "away": "Marshall Herd",
-   "league": "College bowls",
-   "country": "USA",
-   "kickoff": "2026-12-26T22:30:00Z",
-   "league_id": 27625
-  },
-  "id1500023472910064": {
-   "home": "Florida Panthers",
-   "away": "Tampa Bay Lightning",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "league_id": 234
-  },
-  "id1500023472910044": {
-   "home": "Boston Bruins",
-   "away": "New York Islanders",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:00:00Z",
-   "league_id": 234
-  },
-  "id1500023472910046": {
-   "home": "Buffalo Sabres",
-   "away": "New Jersey Devils",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:00:00Z",
-   "league_id": 234
-  },
-  "id1500023472910048": {
-   "home": "Montreal Canadiens",
-   "away": "Toronto Maple Leafs",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:00:00Z",
-   "league_id": 234
-  },
-  "id1500023472910052": {
-   "home": "Carolina Hurricanes",
-   "away": "Pittsburgh Penguins",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:00:00Z",
-   "league_id": 234
-  },
-  "id1500023472910054": {
-   "home": "Nashville Predators",
-   "away": "Detroit Red Wings",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:00:00Z",
-   "league_id": 234
-  },
-  "id1500023472910056": {
-   "home": "Minnesota Wild",
-   "away": "Winnipeg Jets",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:00:00Z",
-   "league_id": 234
-  },
-  "id1402762576881460": {
-   "home": "UCF Knights",
-   "away": "Minnesota Golden Gophers",
-   "league": "College bowls",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:30:00Z",
-   "league_id": 27625
-  },
-  "id1400003171516202": {
-   "home": "Minnesota Vikings",
-   "away": "Washington Commanders",
-   "league": "NFL",
-   "country": "USA",
-   "kickoff": "2026-12-27T01:00:00Z",
-   "league_id": 31
-  },
-  "id1500023472910050": {
-   "home": "Washington Capitals",
-   "away": "Columbus Blue Jackets",
-   "league": "NHL",
-   "country": "USA",
-   "kickoff": "2026-12-27T01:00:00Z",
-   "league_id": 234
-  },
   "id1500023472910058": {
    "home": "Calgary Flames",
    "away": "Vancouver Canucks",
@@ -400,46 +312,6 @@
    "kickoff": "2026-12-28T15:30:00Z",
    "league_id": 616
   },
-  "id1100013273720062": {
-   "home": "Utah Jazz",
-   "away": "Indiana Pacers",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-26T22:00:00Z",
-   "league_id": 132
-  },
-  "id1100013273720064": {
-   "home": "Brooklyn Nets",
-   "away": "New Orleans Pelicans",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "league_id": 132
-  },
-  "id1100013273720066": {
-   "home": "Orlando Magic",
-   "away": "Toronto Raptors",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-27T00:00:00Z",
-   "league_id": 132
-  },
-  "id1100013273720068": {
-   "home": "Chicago Bulls",
-   "away": "Detroit Pistons",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-27T01:00:00Z",
-   "league_id": 132
-  },
-  "id1100013273720070": {
-   "home": "Dallas Mavericks",
-   "away": "Phoenix Suns",
-   "league": "NBA",
-   "country": "USA",
-   "kickoff": "2026-12-27T01:00:00Z",
-   "league_id": 132
-  },
   "id1100013273720072": {
    "home": "LA Clippers",
    "away": "Memphis Grizzlies",
@@ -495,14 +367,6 @@
    "country": "USA",
    "kickoff": "2026-12-29T01:15:00Z",
    "league_id": 31
-  },
-  "id1500076975517004": {
-   "home": "Canada U20",
-   "away": "Switzerland U20",
-   "league": "World Juniors",
-   "country": "World",
-   "kickoff": "2026-12-26T23:00:00Z",
-   "league_id": 769
   },
   "id1500076975516984": {
    "home": "USA U20",
@@ -1698,134 +1562,6 @@
   }
  },
  "scores": {
-  "id1100013273720062": {
-   "s": "FT",
-   "min": null,
-   "h": 114,
-   "a": 118,
-   "src": "es",
-   "at": "2026-12-27T01:28:14Z"
-  },
-  "id1402762576881364": {
-   "s": "FT",
-   "min": null,
-   "h": 24,
-   "a": 41,
-   "src": "es",
-   "at": "2026-12-27T01:58:37Z"
-  },
-  "id1500023472910064": {
-   "s": "FT",
-   "min": null,
-   "h": 4,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-27T01:48:29Z"
-  },
-  "id1500023472910044": {
-   "s": "FT",
-   "min": null,
-   "h": 5,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1500023472910046": {
-   "s": "FT",
-   "min": null,
-   "h": 5,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1500023472910048": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1500023472910052": {
-   "s": "FT",
-   "min": null,
-   "h": 8,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1500023472910054": {
-   "s": "FT",
-   "min": null,
-   "h": 3,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1500023472910056": {
-   "s": "FT",
-   "min": null,
-   "h": 2,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1402762576881460": {
-   "s": "FT",
-   "min": null,
-   "h": 24,
-   "a": 3,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1400003171516202": {
-   "s": "FT",
-   "min": null,
-   "h": 10,
-   "a": 17,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1500023472910050": {
-   "s": "FT",
-   "min": null,
-   "h": 6,
-   "a": 4,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1100013273720064": {
-   "s": "FT",
-   "min": null,
-   "h": 113,
-   "a": 110,
-   "src": "es",
-   "at": "2026-12-27T01:38:22Z"
-  },
-  "id1100013273720066": {
-   "s": "FT",
-   "min": null,
-   "h": 94,
-   "a": 84,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1100013273720068": {
-   "s": "FT",
-   "min": null,
-   "h": 106,
-   "a": 115,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
-  "id1100013273720070": {
-   "s": "FT",
-   "min": null,
-   "h": 117,
-   "a": 109,
-   "src": "es",
-   "at": "2026-12-27T07:41:04Z"
-  },
   "id1500023472910058": {
    "s": "FT",
    "min": null,
@@ -2595,20 +2331,20 @@
    "at": "2026-12-30T21:30:14Z"
   },
   "id1000001772221536": {
-   "s": "LIVE",
-   "min": 60,
+   "s": "FT",
+   "min": null,
    "h": 2,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-30T21:40:21Z"
+   "a": 5,
+   "src": "fd",
+   "at": "2026-12-31T01:24:00Z"
   },
   "id1000001772221548": {
-   "s": "LIVE",
-   "min": 68,
+   "s": "FT",
+   "min": null,
    "h": 0,
-   "a": 2,
-   "src": "es",
-   "at": "2026-12-30T21:40:21Z"
+   "a": 4,
+   "src": "fd",
+   "at": "2026-12-31T01:24:00Z"
   },
   "id1000003672201802": {
    "s": "FT",
@@ -2651,24 +2387,64 @@
    "at": "2026-12-30T21:40:21Z"
   },
   "id1000023872531092": {
-   "s": "LIVE",
-   "min": 65,
+   "s": "FT",
+   "min": null,
    "h": 1,
    "a": 1,
-   "src": "es",
-   "at": "2026-12-30T21:40:21Z"
+   "src": "fd",
+   "at": "2026-12-31T01:24:00Z"
   },
   "id1500023472910124": {
+   "s": "FT",
+   "min": null,
+   "h": 2,
+   "a": 4,
+   "src": "es",
+   "at": "2026-12-31T01:24:00Z"
+  },
+  "id1500023472910116": {
    "s": "LIVE",
    "min": null,
-   "h": 0,
-   "a": 0,
+   "h": 2,
+   "a": 3,
    "src": "es",
-   "at": "2026-12-30T21:10:00Z"
+   "at": "2026-12-31T01:24:00Z"
+  },
+  "id1500023472910118": {
+   "s": "LIVE",
+   "min": null,
+   "h": 1,
+   "a": 2,
+   "src": "es",
+   "at": "2026-12-31T01:24:00Z"
+  },
+  "id1100013273720128": {
+   "s": "HT",
+   "min": null,
+   "h": 54,
+   "a": 57,
+   "src": "es",
+   "at": "2026-12-31T01:24:00Z"
+  },
+  "id1100013273720130": {
+   "s": "LIVE",
+   "min": null,
+   "h": 44,
+   "a": 33,
+   "src": "es",
+   "at": "2026-12-31T01:24:00Z"
+  },
+  "id1100013273720132": {
+   "s": "LIVE",
+   "min": null,
+   "h": 14,
+   "a": 16,
+   "src": "es",
+   "at": "2026-12-31T01:24:00Z"
   }
  },
  "budget": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "api_football": 1,
   "af_blocked": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
@@ -2676,26 +2452,26 @@
   "api_football": {
    "ok": false,
    "note": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-   "at": "2026-12-30T00:19:01Z"
+   "at": "2026-12-31T01:24:00Z"
   },
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-30T21:40:21Z"
+   "at": "2026-12-31T01:24:00Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-30T21:40:21Z"
+   "at": "2026-12-31T01:24:00Z"
   }
  },
- "last_called_at": "2026-12-30T21:40:21Z",
+ "last_called_at": "2026-12-31T01:24:00Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
  },
- "af_status_date": "2026-12-30",
+ "af_status_date": "2026-12-31",
  "links": {
   "id1000001872340012": {
    "af": "1563253",
@@ -4493,22 +4269,51 @@
   "id1000023872531092": {
    "fd": "567400",
    "es": "401885356"
+  },
+  "id1500023472910116": {
+   "es": "401893031"
+  },
+  "id1500023472910118": {
+   "es": "401893032"
+  },
+  "id1100013273720128": {
+   "es": "401910220"
+  },
+  "id1100013273720130": {
+   "es": "401910221"
+  },
+  "id1100013273720132": {
+   "es": "401910222"
   }
  },
  "last_log": {
-  "at": "2026-12-30T21:40:21Z",
-  "want": 19,
+  "at": "2026-12-31T01:24:00Z",
+  "want": 18,
   "live": true,
   "called": true,
   "calls": [
    {
+    "feed": "api_football",
+    "endpoint": "status",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
+   },
+   {
+    "feed": "api_football",
+    "endpoint": "fixtures",
+    "date": "2026-12-30",
+    "status": 200,
+    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
+    "results": 0
+   },
+   {
     "feed": "football_data",
     "endpoint": "matches",
-    "from": "2026-12-28",
-    "to": "2026-12-31",
+    "from": "2026-12-29",
+    "to": "2027-01-01",
     "status": 200,
     "error": "",
-    "results": 28
+    "results": 25
    },
    {
     "feed": "espn",
@@ -4537,16 +4342,22 @@
     "status": 200,
     "error": "",
     "results": 1
+   },
+   {
+    "feed": "espn",
+    "endpoint": "basketball/nba",
+    "status": 200,
+    "error": "",
+    "results": 6
    }
   ],
-  "changed": 8,
+  "changed": 9,
   "coverage": {
-   "checked": 19,
+   "checked": 18,
    "api_football": 0,
    "football_data": 3,
    "espn": 9,
    "unmatched": [
-    "Gian van Veen v Daryl Gurney (World Darts)",
     "Cam Crabtree v Man Lok Leung (World Darts)",
     "Max Hopp v Dave Chisnall (World Darts)",
     "Stephen Bunting v Raymond van Barneveld (World Darts)",
@@ -4560,5 +4371,5 @@
   },
   "history_updated": true
  },
- "af_last_at": "2026-12-30T00:19:01Z"
+ "af_last_at": "2026-12-31T01:24:00Z"
 }
