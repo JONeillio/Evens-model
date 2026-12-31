@@ -2093,18 +2093,18 @@
   "id1100013273720144": {
    "s": "LIVE",
    "min": null,
-   "h": 130,
-   "a": 117,
+   "h": 135,
+   "a": 123,
    "src": "es",
-   "at": "2026-12-31T22:18:10Z"
+   "at": "2026-12-31T22:23:13Z"
   },
   "id1100013273720146": {
    "s": "LIVE",
    "min": null,
-   "h": 96,
-   "a": 130,
+   "h": 107,
+   "a": 135,
    "src": "es",
-   "at": "2026-12-31T22:18:10Z"
+   "at": "2026-12-31T22:23:13Z"
   },
   "id1500023472910138": {
    "s": "LIVE",
@@ -2137,16 +2137,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-31T22:18:10Z"
+   "at": "2026-12-31T22:23:13Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-31T22:18:10Z"
+   "at": "2026-12-31T22:23:13Z"
   }
  },
- "last_called_at": "2026-12-31T22:18:10Z",
+ "last_called_at": "2026-12-31T22:23:13Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4019,8 +4019,8 @@
   }
  },
  "last_log": {
-  "at": "2026-12-31T22:18:10Z",
-  "want": 9,
+  "at": "2026-12-31T22:23:13Z",
+  "want": 8,
   "live": true,
   "called": true,
   "calls": [
@@ -4062,20 +4062,19 @@
     "results": 8
    }
   ],
-  "changed": 3,
+  "changed": 2,
   "coverage": {
-   "checked": 9,
+   "checked": 8,
    "api_football": 0,
    "football_data": 0,
-   "espn": 5,
+   "espn": 4,
    "unmatched": [
     "Humphries, Luke v Wattimena, Jermaine (World Darts)",
     "Gurney, Daryl v Anderson, Gary (World Darts)",
     "St. Johnstone FC v Heart of Midlothian FC (Premiership)",
     "Ammanford v Trefelin BGC (Cymru Premier)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-31T01:24:00Z"
 }
