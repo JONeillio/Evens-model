@@ -2429,18 +2429,18 @@
   "id1100013273720130": {
    "s": "LIVE",
    "min": null,
-   "h": 44,
-   "a": 33,
+   "h": 47,
+   "a": 35,
    "src": "es",
-   "at": "2026-12-31T01:24:00Z"
+   "at": "2026-12-31T01:29:04Z"
   },
   "id1100013273720132": {
    "s": "LIVE",
    "min": null,
-   "h": 14,
-   "a": 16,
+   "h": 21,
+   "a": 26,
    "src": "es",
-   "at": "2026-12-31T01:24:00Z"
+   "at": "2026-12-31T01:29:04Z"
   }
  },
  "budget": {
@@ -2457,16 +2457,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2026-12-31T01:24:00Z"
+   "at": "2026-12-31T01:29:04Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2026-12-31T01:24:00Z"
+   "at": "2026-12-31T01:29:04Z"
   }
  },
- "last_called_at": "2026-12-31T01:24:00Z",
+ "last_called_at": "2026-12-31T01:29:04Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4287,25 +4287,11 @@
   }
  },
  "last_log": {
-  "at": "2026-12-31T01:24:00Z",
-  "want": 18,
+  "at": "2026-12-31T01:29:04Z",
+  "want": 14,
   "live": true,
   "called": true,
   "calls": [
-   {
-    "feed": "api_football",
-    "endpoint": "status",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com."
-   },
-   {
-    "feed": "api_football",
-    "endpoint": "fixtures",
-    "date": "2026-12-30",
-    "status": 200,
-    "error": "access: Your account is suspended, check on https://dashboard.api-football.com.",
-    "results": 0
-   },
    {
     "feed": "football_data",
     "endpoint": "matches",
@@ -4314,13 +4300,6 @@
     "status": 200,
     "error": "",
     "results": 25
-   },
-   {
-    "feed": "espn",
-    "endpoint": "soccer/eng.1",
-    "status": 200,
-    "error": "",
-    "results": 7
    },
    {
     "feed": "espn",
@@ -4338,25 +4317,18 @@
    },
    {
     "feed": "espn",
-    "endpoint": "soccer/por.1",
-    "status": 200,
-    "error": "",
-    "results": 1
-   },
-   {
-    "feed": "espn",
     "endpoint": "basketball/nba",
     "status": 200,
     "error": "",
     "results": 6
    }
   ],
-  "changed": 9,
+  "changed": 2,
   "coverage": {
-   "checked": 18,
+   "checked": 14,
    "api_football": 0,
-   "football_data": 3,
-   "espn": 9,
+   "football_data": 0,
+   "espn": 5,
    "unmatched": [
     "Cam Crabtree v Man Lok Leung (World Darts)",
     "Max Hopp v Dave Chisnall (World Darts)",
@@ -4368,8 +4340,7 @@
     "Gurney, Daryl v Anderson, Gary (World Darts)",
     "St. Johnstone FC v Heart of Midlothian FC (Premiership)"
    ]
-  },
-  "history_updated": true
+  }
  },
  "af_last_at": "2026-12-31T01:24:00Z"
 }
