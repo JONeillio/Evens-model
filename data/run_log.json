@@ -1,48 +1,140 @@
 {
- "started_at": "2026-12-31T20:32:07Z",
- "mode": "scheduled",
+ "started_at": "2027-01-01T10:52:48Z",
+ "mode": "manual",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): NFL, NBA, NHL, A-League"
+  "Not priced this time (saving requests): Saudi Pro League, NHL, College bowls, Prem Rugby, Chinese CBA, Turkish Super Lig (basketball), Elite League, A-League, ICE Hockey League, Polish PLK, Super League Basketball, Super Smash, Cymru Premier, Premiership, National League, United Rugby Championship, Serie A, LaLiga, Big Bash, Ligue 1, Japan B League, Finnish Liiga, Swedish SHL, German BBL, Top 14, ABA League, Italian Serie A (basketball), German DEL, Korean KBL, Australian NBL, World Juniors, Spanish ACB, Championship, UAE Pro League, Moroccan Botola, NI Premiership, Ligue 2, League One, League Two, Tunisian Ligue 1, LaLiga 2, Algerian Ligue 1"
  ],
  "plan": {
-  "slot": "teatime",
-  "fetch": false,
+  "slot": "morning",
+  "fetch": true,
   "old_prices_dropped": 33,
-  "allowance": 1,
-  "remaining": 2,
-  "used_today": 2,
-  "groups": [],
-  "planned_calls": 0
+  "allowance": 7,
+  "remaining": 250,
+  "used_today": 0,
+  "groups": [
+   [
+    "Championship",
+    "League One",
+    "League Two",
+    "Premier League",
+    "NBA"
+   ]
+  ],
+  "planned_calls": 7
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 248,
-  "remaining": 2
+  "used": 0,
+  "remaining": 250
  },
  "nfl": {
   "prop_legs": 0,
   "projections": 0
  },
- "builder_seconds": 0.0,
- "fixtures": 19,
- "legs": 314,
- "slips": 6,
+ "builder_seconds": 0.11,
+ "fixtures": 63,
+ "legs": 772,
+ "slips": 14,
  "books": [
   "bet365"
  ],
- "model_fixtures": 0,
+ "model_fixtures": 45,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.34,
+   "seconds": 0.38,
    "billable": false,
+   "note": ""
+  },
+  {
+   "endpoint": "fixtures",
+   "params": {
+    "sportId": 14,
+    "from": "2027-01-01T10:52:48Z",
+    "to": "2027-01-10T10:52:48Z"
+   },
+   "status": 200,
+   "seconds": 0.19,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "fixtures",
+   "params": {
+    "sportId": 11,
+    "from": "2027-01-01T10:52:48Z",
+    "to": "2027-01-05T10:52:48Z"
+   },
+   "status": 200,
+   "seconds": 0.55,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "fixtures",
+   "params": {
+    "sportId": 15,
+    "from": "2027-01-01T10:52:48Z",
+    "to": "2027-01-06T10:52:48Z"
+   },
+   "status": 200,
+   "seconds": 0.38,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "fixtures",
+   "params": {
+    "sportId": 26,
+    "from": "2027-01-01T10:52:48Z",
+    "to": "2027-01-10T10:52:48Z"
+   },
+   "status": 200,
+   "seconds": 0.16,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "fixtures",
+   "params": {
+    "sportId": 27,
+    "from": "2027-01-01T10:52:48Z",
+    "to": "2027-01-10T10:52:48Z"
+   },
+   "status": 200,
+   "seconds": 0.16,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "18,24,25,17,132",
+    "bookmaker": "pinnacle",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.68,
+   "billable": true,
+   "note": ""
+  },
+  {
+   "endpoint": "odds-by-tournaments",
+   "params": {
+    "tournamentIds": "18,24,25,17,132",
+    "bookmaker": "bet365",
+    "oddsFormat": "decimal"
+   },
+   "status": 200,
+   "seconds": 0.84,
+   "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2026-12-31T20:32:10Z"
+ "finished_at": "2027-01-01T10:53:27Z"
 }
