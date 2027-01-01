@@ -1,13 +1,5 @@
 {
  "fixtures": {
-  "id1000013672897480": {
-   "home": "Sydney FC",
-   "away": "Macarthur FC",
-   "league": "A-League",
-   "country": "Australia",
-   "kickoff": "2026-12-28T08:00:00Z",
-   "league_id": 136
-  },
   "id1900061677222310": {
    "home": "Alan Soutar",
    "away": "Niko Springer",
@@ -1122,14 +1114,6 @@
   }
  },
  "scores": {
-  "id1000013672897480": {
-   "s": "FT",
-   "min": null,
-   "h": 1,
-   "a": 1,
-   "src": "es",
-   "at": "2026-12-28T10:28:46Z"
-  },
   "id1402762576881366": {
    "s": "FT",
    "min": null,
@@ -1843,12 +1827,12 @@
    "at": "2027-01-01T02:14:57Z"
   },
   "id1400003171516206": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 17,
-   "a": 17,
+   "h": 37,
+   "a": 30,
    "src": "es",
-   "at": "2027-01-01T03:00:27Z"
+   "at": "2027-01-01T09:46:51Z"
   },
   "id1100013273720150": {
    "s": "FT",
@@ -1867,44 +1851,44 @@
    "at": "2027-01-01T02:14:57Z"
   },
   "id1100013273720152": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 81,
-   "a": 94,
+   "h": 111,
+   "a": 116,
    "src": "es",
-   "at": "2027-01-01T03:00:27Z"
+   "at": "2027-01-01T09:46:51Z"
   },
   "id1100013273720154": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 86,
-   "a": 87,
+   "h": 114,
+   "a": 109,
    "src": "es",
-   "at": "2027-01-01T03:00:27Z"
+   "at": "2027-01-01T09:46:51Z"
   },
   "id1500023472910126": {
-   "s": "LIVE",
+   "s": "FT",
    "min": null,
-   "h": 3,
-   "a": 0,
-   "src": "es",
-   "at": "2027-01-01T02:14:57Z"
-  },
-  "id1100013273720156": {
-   "s": "LIVE",
-   "min": null,
-   "h": 53,
-   "a": 41,
-   "src": "es",
-   "at": "2027-01-01T03:00:27Z"
-  },
-  "id1500023472910128": {
-   "s": "LIVE",
-   "min": null,
-   "h": 1,
+   "h": 5,
    "a": 2,
    "src": "es",
-   "at": "2027-01-01T02:30:08Z"
+   "at": "2027-01-01T09:46:51Z"
+  },
+  "id1100013273720156": {
+   "s": "FT",
+   "min": null,
+   "h": 121,
+   "a": 102,
+   "src": "es",
+   "at": "2027-01-01T09:46:51Z"
+  },
+  "id1500023472910128": {
+   "s": "FT",
+   "min": null,
+   "h": 4,
+   "a": 5,
+   "src": "es",
+   "at": "2027-01-01T09:46:51Z"
   }
  },
  "budget": {
@@ -1921,16 +1905,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2027-01-01T03:00:27Z"
+   "at": "2027-01-01T09:46:51Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2027-01-01T03:00:27Z"
+   "at": "2027-01-01T09:46:51Z"
   }
  },
- "last_called_at": "2027-01-01T03:00:27Z",
+ "last_called_at": "2027-01-01T09:46:51Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -3827,9 +3811,9 @@
   }
  },
  "last_log": {
-  "at": "2027-01-01T03:00:27Z",
+  "at": "2027-01-01T09:46:51Z",
   "want": 10,
-  "live": true,
+  "live": false,
   "called": true,
   "calls": [
    {
@@ -3877,7 +3861,7 @@
     "results": 8
    }
   ],
-  "changed": 4,
+  "changed": 6,
   "coverage": {
    "checked": 10,
    "api_football": 0,
@@ -3889,7 +3873,8 @@
     "St. Johnstone FC v Heart of Midlothian FC (Premiership)",
     "Ammanford v Trefelin BGC (Cymru Premier)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2027-01-01T02:14:57Z"
 }
