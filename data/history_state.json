@@ -14318,40 +14318,40 @@
  ],
  "calibration": {
   "0.85": {
-   "n": 2663,
+   "n": 2665,
    "wins": 2311,
-   "p_sum": 2332.1177,
-   "price_sum": 2969.464
+   "p_sum": 2333.8704,
+   "price_sum": 2971.704
   },
   "0.75": {
-   "n": 2807,
-   "wins": 2192,
-   "p_sum": 2173.7561,
-   "price_sum": 3453.518
+   "n": 2811,
+   "wins": 2195,
+   "p_sum": 2176.8559,
+   "price_sum": 3458.528
   },
   "0.70": {
-   "n": 2674,
-   "wins": 1970,
-   "p_sum": 1942.1738,
-   "price_sum": 3513.189
+   "n": 2681,
+   "wins": 1974,
+   "p_sum": 1947.2045,
+   "price_sum": 3522.549
   },
   "0.90": {
-   "n": 2890,
-   "wins": 2635,
-   "p_sum": 2675.7413,
-   "price_sum": 3080.226
+   "n": 2894,
+   "wins": 2639,
+   "p_sum": 2679.4509,
+   "price_sum": 3084.48
   },
   "0.65": {
-   "n": 2365,
-   "wins": 1618,
-   "p_sum": 1599.2897,
-   "price_sum": 3294.549
+   "n": 2366,
+   "wins": 1619,
+   "p_sum": 1599.975,
+   "price_sum": 3295.949
   },
   "0.80": {
-   "n": 2780,
-   "wins": 2317,
-   "p_sum": 2296.6269,
-   "price_sum": 3251.904
+   "n": 2783,
+   "wins": 2320,
+   "p_sum": 2299.0455,
+   "price_sum": 3255.574
   },
   "0.95": {
    "n": 1218,
@@ -14360,10 +14360,10 @@
    "price_sum": 1255.649
   },
   "0.55": {
-   "n": 865,
-   "wins": 525,
-   "p_sum": 502.3428,
-   "price_sum": 1312.35
+   "n": 866,
+   "wins": 526,
+   "p_sum": 502.9353,
+   "price_sum": 1313.92
   },
   "0.60": {
    "n": 2498,
@@ -15290,215 +15290,6 @@
    "p_win": 0.89,
    "p_void": 0.0,
    "fd": null,
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ah:1:+1.5": {
-   "id": "id1000001772221566|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Leeds United +1.5 (handicap)",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.05,
-   "p_win": 0.9433,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ah:2:+1.5": {
-   "id": "id1000001772221566|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Everton FC +1.5 (handicap)",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.3,
-   "p_win": 0.7407,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|dc:12": {
-   "id": "id1000001772221566|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.28,
-   "p_win": 0.7294,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|dc:1X": {
-   "id": "id1000001772221566|dc:1X",
-   "key": "dc:1X",
-   "label": "Leeds United or draw",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.18,
-   "p_win": 0.79,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|dnb:1": {
-   "id": "id1000001772221566|dnb:1",
-   "key": "dnb:1",
-   "label": "Leeds United (draw no bet)",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.33,
-   "p_win": 0.562,
-   "p_void": 0.2511,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ou:0.5:over": {
-   "id": "id1000001772221566|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.071,
-   "p_win": 0.919,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ou:1.5:over": {
-   "id": "id1000001772221566|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.36,
-   "p_win": 0.7085,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ou:3.5:under": {
-   "id": "id1000001772221566|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.25,
-   "p_win": 0.7824,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ou:4.5:under": {
-   "id": "id1000001772221566|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.083,
-   "p_win": 0.9113,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ts:1:yes": {
-   "id": "id1000001772221566|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Leeds United to score",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.22,
-   "p_win": 0.8023,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001772221566|ts:2:yes": {
-   "id": "id1000001772221566|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Everton FC to score",
-   "match": "Leeds United v Everton FC",
-   "league": "Premier League",
-   "kickoff": "2027-01-01T20:00:00Z",
-   "price": 1.57,
-   "p_win": 0.5925,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E0",
-    "home": "Leeds",
-    "away": "Everton"
-   },
    "source": "sharp",
    "result": null,
    "score": null
@@ -18489,21 +18280,6 @@
    "result": null,
    "score": null
   },
-  "id1500023472910142|nhl-sp:1:+1.5": {
-   "id": "id1500023472910142|nhl-sp:1:+1.5",
-   "key": "nhl-sp:1:+1.5",
-   "label": "Nashville Predators +1.5 goals",
-   "match": "Nashville Predators v Florida Panthers",
-   "league": "NHL",
-   "kickoff": "2027-01-01T19:00:00Z",
-   "price": 1.4,
-   "p_win": 0.6853,
-   "p_void": 0.0,
-   "fd": null,
-   "source": "own",
-   "result": null,
-   "score": null
-  },
   "id1000001772221562|ts:1:yes": {
    "id": "id1000001772221562|ts:1:yes",
    "key": "ts:1:yes",
@@ -19734,196 +19510,6 @@
     "div": "E3",
     "home": "Swindon",
     "away": "Crawley Town"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ah:1:+1.5": {
-   "id": "id1000001872340252|ah:1:+1.5",
-   "key": "ah:1:+1.5",
-   "label": "Burnley FC +1.5 (handicap)",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.2,
-   "p_win": 0.8122,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ah:2:+1.5": {
-   "id": "id1000001872340252|ah:2:+1.5",
-   "key": "ah:2:+1.5",
-   "label": "Sheffield United +1.5 (handicap)",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.1,
-   "p_win": 0.8953,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "own",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|dc:12": {
-   "id": "id1000001872340252|dc:12",
-   "key": "dc:12",
-   "label": "Either team to win",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.3,
-   "p_win": 0.711,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|dc:2X": {
-   "id": "id1000001872340252|dc:2X",
-   "key": "dc:2X",
-   "label": "Sheffield United or draw",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.36,
-   "p_win": 0.7157,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ou:0.5:over": {
-   "id": "id1000001872340252|ou:0.5:over",
-   "key": "ou:0.5:over",
-   "label": "Over 0.5 goals",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.05,
-   "p_win": 0.936,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ou:1.5:over": {
-   "id": "id1000001872340252|ou:1.5:over",
-   "key": "ou:1.5:over",
-   "label": "Over 1.5 goals",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.25,
-   "p_win": 0.777,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ou:3.5:under": {
-   "id": "id1000001872340252|ou:3.5:under",
-   "key": "ou:3.5:under",
-   "label": "Under 3.5 goals",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.4,
-   "p_win": 0.702,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ou:4.5:under": {
-   "id": "id1000001872340252|ou:4.5:under",
-   "key": "ou:4.5:under",
-   "label": "Under 4.5 goals",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.14,
-   "p_win": 0.8574,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ts:1:yes": {
-   "id": "id1000001872340252|ts:1:yes",
-   "key": "ts:1:yes",
-   "label": "Burnley FC to score",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.36,
-   "p_win": 0.7234,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
-   },
-   "source": "sharp",
-   "result": null,
-   "score": null
-  },
-  "id1000001872340252|ts:2:yes": {
-   "id": "id1000001872340252|ts:2:yes",
-   "key": "ts:2:yes",
-   "label": "Sheffield United to score",
-   "match": "Burnley FC v Sheffield United",
-   "league": "Championship",
-   "kickoff": "2027-01-01T17:30:00Z",
-   "price": 1.25,
-   "p_win": 0.8041,
-   "p_void": 0.0,
-   "fd": {
-    "div": "E1",
-    "home": "Burnley",
-    "away": "Sheffield United"
    },
    "source": "sharp",
    "result": null,
@@ -31229,20 +30815,20 @@
  "evidence": {
   "edge": {
    "poor": {
-    "n": 9549,
-    "wins": 6985,
-    "p_sum": 6814.7894,
-    "implied_sum": 7394.837,
-    "claimed_sum": -741.252,
-    "return_sum": -521.454
+    "n": 9556,
+    "wins": 6991,
+    "p_sum": 6819.7468,
+    "implied_sum": 7400.0907,
+    "claimed_sum": -741.6458,
+    "return_sum": -520.364
    },
    "flat": {
-    "n": 10484,
-    "wins": 8780,
-    "p_sum": 8846.1136,
-    "implied_sum": 8981.5009,
-    "claimed_sum": -158.6371,
-    "return_sum": -221.036
+    "n": 10499,
+    "wins": 8790,
+    "p_sum": 8858.4454,
+    "implied_sum": 8994.0389,
+    "claimed_sum": -158.8847,
+    "return_sum": -224.172
    },
    "some": {
     "n": 618,
@@ -31271,12 +30857,12 @@
     "return_sum": -4.398
    },
    "sharp": {
-    "n": 3533,
-    "wins": 2711,
-    "p_sum": 2672.3669,
-    "implied_sum": 2762.9384,
-    "claimed_sum": -117.0656,
-    "return_sum": -65.937
+    "n": 3549,
+    "wins": 2723,
+    "p_sum": 2684.6263,
+    "implied_sum": 2775.5976,
+    "claimed_sum": -117.5811,
+    "return_sum": -66.716
    },
    "unknown": {
     "n": 43,
@@ -31319,46 +30905,46 @@
     "return_sum": 0.885
    },
    "own": {
-    "n": 4238,
-    "wins": 3292,
-    "p_sum": 3385.2709,
-    "implied_sum": 3485.1896,
-    "claimed_sum": -129.2262,
-    "return_sum": -236.002
+    "n": 4244,
+    "wins": 3296,
+    "p_sum": 3390.3007,
+    "implied_sum": 3490.3221,
+    "claimed_sum": -129.352,
+    "return_sum": -237.269
    }
   },
   "market": {
    "ou": {
-    "n": 1495,
-    "wins": 1257,
-    "p_sum": 1226.1067,
-    "implied_sum": 1252.6661,
-    "claimed_sum": -32.0926,
-    "return_sum": 5.995
+    "n": 1503,
+    "wins": 1262,
+    "p_sum": 1232.7003,
+    "implied_sum": 1259.4024,
+    "claimed_sum": -32.2657,
+    "return_sum": 3.809
    },
    "dnb": {
-    "n": 109,
-    "wins": 93,
-    "p_sum": 78.355,
-    "implied_sum": 91.8464,
-    "claimed_sum": -16.1525,
-    "return_sum": 1.474
+    "n": 110,
+    "wins": 94,
+    "p_sum": 79.1054,
+    "implied_sum": 92.5983,
+    "claimed_sum": -16.1544,
+    "return_sum": 1.804
    },
    "ah": {
-    "n": 587,
-    "wins": 477,
-    "p_sum": 476.5939,
-    "implied_sum": 491.8295,
-    "claimed_sum": -18.6301,
-    "return_sum": -18.011
+    "n": 591,
+    "wins": 479,
+    "p_sum": 479.9854,
+    "implied_sum": 495.2935,
+    "claimed_sum": -18.7173,
+    "return_sum": -19.761
    },
    "ts": {
-    "n": 745,
-    "wins": 573,
-    "p_sum": 578.5024,
-    "implied_sum": 595.4358,
-    "claimed_sum": -21.6391,
-    "return_sum": -26.88
+    "n": 749,
+    "wins": 577,
+    "p_sum": 581.4247,
+    "implied_sum": 598.4277,
+    "claimed_sum": -21.7412,
+    "return_sum": -25.48
    },
    "1x2": {
     "n": 95,
@@ -31377,12 +30963,12 @@
     "return_sum": 0.98
    },
    "dc": {
-    "n": 312,
-    "wins": 235,
-    "p_sum": 231.3381,
-    "implied_sum": 245.1813,
-    "claimed_sum": -17.485,
-    "return_sum": -13.612
+    "n": 316,
+    "wins": 238,
+    "p_sum": 234.2842,
+    "implied_sum": 248.3145,
+    "claimed_sum": -17.7215,
+    "return_sum": -13.852
    },
    "nfl-ml": {
     "n": 96,
@@ -31457,12 +31043,12 @@
     "return_sum": -35.783
    },
    "nhl-sp": {
-    "n": 280,
-    "wins": 229,
-    "p_sum": 231.4905,
-    "implied_sum": 238.8827,
-    "claimed_sum": -9.0515,
-    "return_sum": -11.917
+    "n": 281,
+    "wins": 230,
+    "p_sum": 232.1758,
+    "implied_sum": 239.597,
+    "claimed_sum": -9.0921,
+    "return_sum": -11.517
    },
    "nhl-tot": {
     "n": 339,
