@@ -1,140 +1,104 @@
 {
- "started_at": "2027-01-01T10:52:48Z",
- "mode": "manual",
+ "started_at": "2027-01-01T13:37:44Z",
+ "mode": "scheduled",
  "errors": [],
  "notes": [
-  "Not priced this time (saving requests): Saudi Pro League, NHL, College bowls, Prem Rugby, Chinese CBA, Turkish Super Lig (basketball), Elite League, A-League, ICE Hockey League, Polish PLK, Super League Basketball, Super Smash, Cymru Premier, Premiership, National League, United Rugby Championship, Serie A, LaLiga, Big Bash, Ligue 1, Japan B League, Finnish Liiga, Swedish SHL, German BBL, Top 14, ABA League, Italian Serie A (basketball), German DEL, Korean KBL, Australian NBL, World Juniors, Spanish ACB, Championship, UAE Pro League, Moroccan Botola, NI Premiership, Ligue 2, League One, League Two, Tunisian Ligue 1, LaLiga 2, Algerian Ligue 1"
+  "Not priced this time (saving requests): College bowls, Turkish Super Lig (basketball), Elite League, Super League Basketball, Polish PLK, ICE Hockey League, Cymru Premier, Premier League, NHL, Prem Rugby, NBA"
  ],
  "plan": {
-  "slot": "morning",
+  "slot": "midday",
   "fetch": true,
-  "old_prices_dropped": 33,
-  "allowance": 7,
-  "remaining": 250,
-  "used_today": 0,
+  "old_prices_dropped": 0,
+  "allowance": 4,
+  "remaining": 243,
+  "used_today": 7,
   "groups": [
    [
+    "World Darts",
     "Championship",
     "League One",
     "League Two",
-    "Premier League",
-    "NBA"
+    "Saudi Pro League"
    ]
   ],
-  "planned_calls": 7
+  "planned_calls": 4
  },
  "usage_before": {
   "plan": "free",
   "limit": 250,
-  "used": 0,
-  "remaining": 250
+  "used": 7,
+  "remaining": 243
  },
  "nfl": {
   "prop_legs": 0,
   "projections": 0
  },
- "builder_seconds": 0.11,
+ "builder_seconds": 0.06,
  "fixtures": 63,
- "legs": 772,
- "slips": 14,
+ "legs": 702,
+ "slips": 11,
  "books": [
   "bet365"
  ],
- "model_fixtures": 45,
+ "model_fixtures": 43,
  "fd_errors": [],
  "calls": [
   {
    "endpoint": "account",
    "params": {},
    "status": 200,
-   "seconds": 0.38,
+   "seconds": 0.31,
    "billable": false,
    "note": ""
   },
   {
    "endpoint": "fixtures",
    "params": {
-    "sportId": 14,
-    "from": "2027-01-01T10:52:48Z",
-    "to": "2027-01-10T10:52:48Z"
+    "sportId": 23,
+    "from": "2027-01-01T13:37:44Z",
+    "to": "2027-01-09T13:37:44Z"
    },
    "status": 200,
-   "seconds": 0.19,
+   "seconds": 0.42,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "fixtures",
    "params": {
-    "sportId": 11,
-    "from": "2027-01-01T10:52:48Z",
-    "to": "2027-01-05T10:52:48Z"
+    "sportId": 19,
+    "from": "2027-01-01T13:37:44Z",
+    "to": "2027-01-10T13:37:44Z"
    },
    "status": 200,
-   "seconds": 0.55,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "sportId": 15,
-    "from": "2027-01-01T10:52:48Z",
-    "to": "2027-01-06T10:52:48Z"
-   },
-   "status": 200,
-   "seconds": 0.38,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "sportId": 26,
-    "from": "2027-01-01T10:52:48Z",
-    "to": "2027-01-10T10:52:48Z"
-   },
-   "status": 200,
-   "seconds": 0.16,
-   "billable": true,
-   "note": ""
-  },
-  {
-   "endpoint": "fixtures",
-   "params": {
-    "sportId": 27,
-    "from": "2027-01-01T10:52:48Z",
-    "to": "2027-01-10T10:52:48Z"
-   },
-   "status": 200,
-   "seconds": 0.16,
+   "seconds": 0.13,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "18,24,25,17,132",
+    "tournamentIds": "616,18,24,25,955",
     "bookmaker": "pinnacle",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.68,
+   "seconds": 0.49,
    "billable": true,
    "note": ""
   },
   {
    "endpoint": "odds-by-tournaments",
    "params": {
-    "tournamentIds": "18,24,25,17,132",
+    "tournamentIds": "616,18,24,25,955",
     "bookmaker": "bet365",
     "oddsFormat": "decimal"
    },
    "status": 200,
-   "seconds": 0.84,
+   "seconds": 0.7,
    "billable": true,
    "note": ""
   }
  ],
- "finished_at": "2027-01-01T10:53:27Z"
+ "finished_at": "2027-01-01T13:38:12Z"
 }
