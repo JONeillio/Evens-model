@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T13:12:25Z",
- "games": 964,
- "bets": 15002,
+ "at": "2027-01-02T11:49:39Z",
+ "games": 1006,
+ "bets": 15693,
  "level": {
   "trusted": 0.8,
   "trial": 0.4,
@@ -73,11 +73,11 @@
   },
   "Football both score": {
    "status": "trial",
-   "games": 631,
-   "bets": 1141,
-   "z": 1.35,
-   "said": 0.5162,
-   "came": 0.5118,
+   "games": 665,
+   "bets": 1203,
+   "z": 1.44,
+   "said": 0.5163,
+   "came": 0.5112,
    "edges": {
     "bets": 6,
     "return": {
@@ -94,11 +94,11 @@
   },
   "Football goals": {
    "status": "trial",
-   "games": 633,
-   "bets": 2860,
-   "z": 0.64,
-   "said": 0.6561,
-   "came": 0.6563,
+   "games": 667,
+   "bets": 3044,
+   "z": 0.67,
+   "said": 0.6586,
+   "came": 0.6603,
    "edges": {
     "bets": 28,
     "return": {
@@ -115,11 +115,11 @@
   },
   "Football handicap": {
    "status": "trial",
-   "games": 128,
-   "bets": 128,
-   "z": 0.99,
-   "said": 0.6603,
-   "came": 0.6406,
+   "games": 144,
+   "bets": 144,
+   "z": 0.63,
+   "said": 0.6639,
+   "came": 0.6458,
    "edges": {
     "bets": 4,
     "return": {
@@ -136,74 +136,74 @@
   },
   "Football result": {
    "status": "trial",
-   "games": 618,
-   "bets": 2370,
-   "z": 0.14,
-   "said": 0.6382,
-   "came": 0.6329,
+   "games": 652,
+   "bets": 2536,
+   "z": 0.4,
+   "said": 0.6375,
+   "came": 0.6337,
    "edges": {
-    "bets": 16,
+    "bets": 19,
     "return": {
-     "mean": 0.12,
-     "se": 0.2131,
-     "games": 14
+     "mean": 0.2035,
+     "se": 0.1808,
+     "games": 17
     },
     "vs_close": {
-     "mean": -0.0051,
-     "se": 0.0118,
-     "games": 14
+     "mean": 0.0063,
+     "se": 0.0195,
+     "games": 17
     }
    }
   },
   "Football team goals": {
    "status": "trusted",
-   "games": 492,
-   "bets": 1197,
-   "z": 2.21,
-   "said": 0.6331,
-   "came": 0.6366,
+   "games": 526,
+   "bets": 1287,
+   "z": 1.94,
+   "said": 0.6327,
+   "came": 0.6371,
    "edges": {
-    "bets": 19,
+    "bets": 21,
     "return": {
-     "mean": 0.0212,
-     "se": 0.1471,
-     "games": 19
+     "mean": -0.0151,
+     "se": 0.1421,
+     "games": 21
     },
     "vs_close": {
-     "mean": 0.0112,
-     "se": 0.0035,
-     "games": 18
+     "mean": 0.0114,
+     "se": 0.0033,
+     "games": 19
     }
    }
   },
   "Ice hockey handicap": {
    "status": "trial",
-   "games": 49,
-   "bets": 196,
-   "z": 0.5,
-   "said": 0.7397,
-   "came": 0.7194,
+   "games": 51,
+   "bets": 204,
+   "z": 0.48,
+   "said": 0.7381,
+   "came": 0.7206,
    "edges": {
-    "bets": 0,
+    "bets": 1,
     "return": {
-     "mean": 0.0,
+     "mean": 0.31,
      "se": null,
-     "games": 0
+     "games": 1
     },
     "vs_close": {
-     "mean": 0.0,
+     "mean": 0.0204,
      "se": null,
-     "games": 0
+     "games": 1
     }
    }
   },
   "Ice hockey total points": {
    "status": "trial",
-   "games": 49,
-   "bets": 240,
-   "z": 0.22,
+   "games": 51,
+   "bets": 250,
+   "z": 0.09,
    "said": 0.5869,
-   "came": 0.5875,
+   "came": 0.592,
    "edges": {
     "bets": 0,
     "return": {
@@ -220,11 +220,11 @@
   },
   "Ice hockey winner": {
    "status": "paper",
-   "games": 49,
-   "bets": 79,
-   "z": -0.25,
-   "said": 0.5357,
-   "came": 0.557,
+   "games": 51,
+   "bets": 82,
+   "z": -0.72,
+   "said": 0.5366,
+   "came": 0.561,
    "edges": {
     "bets": 0,
     "return": {
@@ -241,9 +241,9 @@
   },
   "NBA handicap": {
    "status": "trusted",
-   "games": 144,
-   "bets": 1314,
-   "z": 1.65,
+   "games": 150,
+   "bets": 1382,
+   "z": 1.78,
    "said": 0.5004,
    "came": 0.5,
    "edges": {
@@ -262,9 +262,9 @@
   },
   "NBA total points": {
    "status": "paper",
-   "games": 153,
-   "bets": 1787,
-   "z": -0.21,
+   "games": 159,
+   "bets": 1865,
+   "z": -0.26,
    "said": 0.5002,
    "came": 0.5003,
    "edges": {
@@ -283,11 +283,11 @@
   },
   "NBA winner": {
    "status": "trial",
-   "games": 144,
-   "bets": 182,
-   "z": 0.44,
-   "said": 0.6315,
-   "came": 0.6538,
+   "games": 150,
+   "bets": 188,
+   "z": 0.32,
+   "said": 0.6366,
+   "came": 0.6596,
    "edges": {
     "bets": 0,
     "return": {

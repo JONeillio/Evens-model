@@ -1,15 +1,17 @@
 {
- "wanted": 26,
- "got": 21,
+ "wanted": 56,
+ "got": 49,
  "empty": 0,
  "errors": [
+  "id1000002572342552: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
+  "id1000002572342568: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
   "id1000001772221486: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
   "id1000001874193904: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
   "id1000001872339806: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
   "id1000023872531004: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl",
   "id1000017372740960: OddsPapi historical-odds returned 403: {\"error\":{\"message\":\"Restricted access to historical odds.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Historical odds are onl"
  ],
- "quota_before": 7,
- "quota_after": 7,
- "at": "2027-01-01T13:12:23+00:00"
+ "quota_before": 14,
+ "quota_after": 14,
+ "at": "2027-01-02T11:49:38+00:00"
 }
