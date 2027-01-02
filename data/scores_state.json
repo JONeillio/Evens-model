@@ -2363,12 +2363,12 @@
    "at": "2027-01-02T10:05:11Z"
   },
   "id1000013672897494": {
-   "s": "LIVE",
-   "min": 90,
+   "s": "FT",
+   "min": null,
    "h": 1,
    "a": 1,
    "src": "es",
-   "at": "2027-01-02T10:35:30Z"
+   "at": "2027-01-02T10:40:32Z"
   }
  },
  "budget": {
@@ -2385,16 +2385,16 @@
   "football_data": {
    "ok": true,
    "note": "",
-   "at": "2027-01-02T10:35:30Z"
+   "at": "2027-01-02T10:40:32Z"
   },
   "espn": {
    "ok": true,
    "note": "",
    "failed": [],
-   "at": "2027-01-02T10:35:30Z"
+   "at": "2027-01-02T10:40:32Z"
   }
  },
- "last_called_at": "2027-01-02T10:35:30Z",
+ "last_called_at": "2027-01-02T10:40:32Z",
  "af_status": {
   "ok": false,
   "note": "access: Your account is suspended, check on https://dashboard.api-football.com."
@@ -4440,7 +4440,7 @@
   }
  },
  "last_log": {
-  "at": "2027-01-02T10:35:30Z",
+  "at": "2027-01-02T10:40:32Z",
   "want": 11,
   "live": true,
   "called": true,
@@ -4500,7 +4500,8 @@
     "Luke Littler v Rob Cross (World Darts)",
     "Sydney Thunder v Perth Scorchers (Big Bash)"
    ]
-  }
+  },
+  "history_updated": true
  },
  "af_last_at": "2027-01-02T02:58:00Z"
 }
